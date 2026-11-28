@@ -1,22 +1,24 @@
-12:54:13 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-12:54:13 collecting videos…
-12:54:13   video feed BBC News: 15 in feed, 5 kept
-12:54:13   video feed Al Jazeera English: 15 in feed, 5 kept
-12:54:13   video feed DW News: 15 in feed, 5 kept
-12:54:13   video feed FRANCE 24 English: 15 in feed, 5 kept
-12:54:13   video feed Sky News: 15 in feed, 5 kept
-12:54:13   video feed Reuters: 15 in feed, 5 kept
-12:54:13   video feed Associated Press: 15 in feed, 5 kept
-12:54:13 videos: saved 24
-12:54:13 collecting feeds…
-12:54:16 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-12:54:16 450 new items
-12:54:17 354 candidate stories
-12:54:17 categories needing stories: politics, business, technology, science, health, sports, world → reserved politics
-12:54:17 writing: Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list (1 sources)
-12:54:32   source text: 0 chars
-12:54:37   ✓ published: /news/political-updates-featuring-presidential-thanksgiving-messaging-and/ [politics] image: wikimedia via idea "United States Capitol building"
-12:54:37 writing: Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says (5 sources)
-12:54:38   source text: 2980 / 1180 / 355 / 3948 chars
-12:54:46   ✓ published: /news/israeli-strike-on-gaza-clinic-kills-two-humanitarian-staff-members/ [world] image: wikimedia via name "Médecins Sans Frontières"
-12:54:46 done — 2 stories
+20:52:43 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+20:52:43 collecting videos…
+20:52:43   video feed BBC News: 15 in feed, 5 kept
+20:52:43   video feed Al Jazeera English: 15 in feed, 5 kept
+20:52:43   video feed DW News: 15 in feed, 5 kept
+20:52:43   video feed FRANCE 24 English: 15 in feed, 5 kept
+20:52:43   video feed Sky News: 15 in feed, 5 kept
+20:52:43   video feed Reuters: 15 in feed, 5 kept
+20:52:43   video feed Associated Press: 15 in feed, 5 kept
+20:52:43 videos: saved 24
+20:52:43 collecting feeds…
+20:52:45 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+20:52:45 567 new items
+20:52:46 427 candidate stories
+20:52:46 categories needing stories: business, technology, science, health, politics, sports → reserved business
+20:52:46 writing: Black Friday Shoppers Spend Big on Tech Despite Tight Budgets (1 sources)
+20:52:46   source text: 0 chars
+20:52:46   skipped: only paywalled sources, not enough readable text
+20:52:46 writing: At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured (5 sources)
+20:53:03   source text: 3483 / 4282 / 0 / 2047 chars
+20:53:08   too close to source wording — rewriting
+20:53:15 writer returned unusable output: { "headline": "School blast in eastern Afghanistan leaves ten dead and over one hundred wounded", "standfirst": "An accidental explosion at an explosives de
+20:53:15   skipped
+20:53:15 done — 0 stories

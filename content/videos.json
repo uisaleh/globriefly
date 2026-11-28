@@ -1,29 +1,109 @@
 {
-  "updatedAt": "2026-11-28T12:54:13.603Z",
+  "updatedAt": "2026-11-28T20:52:43.469Z",
   "videos": [
     {
-      "id": "zu-EycmdEp0",
-      "title": "Macy’s Thanksgiving Day Parade balloons reinflated ahead of rescheduled event.",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-11-28T12:30:10.000Z",
-      "description": ""
-    },
-    {
-      "id": "9_LolhtUlVY",
-      "title": "South Sudan Voter Registration Nears End Amid Election Concerns",
+      "id": "7gmn_0b17AU",
+      "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-11-28T12:23:41.000Z",
-      "description": "South Sudan is set to end voter registration on Saturday ahead of its first national elections since independence in 2011. The planned February vote faces delays and major challenges, including insecurity, funding shorta"
+      "publishedAt": "2026-11-28T20:45:39.000Z",
+      "description": "A UN-backed international tribunal in Hamburg has rejected Argentina’s request to block an offshore oil drilling project near the Falkland Islands."
     },
     {
-      "id": "1_JyjElweAQ",
-      "title": "Lead: The poison you can't see, smell or taste",
+      "id": "81k42zVH0O4",
+      "title": "Taiwan's ruling party makes nationwide gains while opposition holds Taipei",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-11-28T20:25:07.000Z",
+      "description": "Taiwan's ruling party made gains in local elections closely watched by China, though the opposition held onto the capital Taipei after a closely fought race with a lawmaker Beijing has sanctioned."
+    },
+    {
+      "id": "-ZOE27_woWc",
+      "title": "Why Albania's anti-government protests are escalating",
       "channel": "DW News",
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-11-28T12:15:38.000Z",
-      "description": "A proposed detonation of 9,500 pounds of lead azide in Iowa has sparked debate about lead contamination and environmental risks. Here's what we know about the health effects of lead exposure."
+      "publishedAt": "2026-11-28T20:22:39.000Z",
+      "description": "A peaceful rally in Tirana descended into hours of clashes, with protesters attacking government buildings and police using tear gas and water cannon. What is driving the escalating unrest – and what happens next?"
+    },
+    {
+      "id": "iA_mtn1fKZo",
+      "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-11-28T19:36:21.000Z",
+      "description": "An explosion at a school in Afghanistan’s Kunar province killed 10 people and wounded 110 others, most of them children, on Saturday, officials said. The blast appeared to have originated at a neighboring explosives depo"
+    },
+    {
+      "id": "OEDZc1yi97A",
+      "title": "‘Pacman’ of the French Presidential Race • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-11-28T19:08:14.000Z",
+      "description": "David Lisnard is the darkhorse emerging from the pack in the French Presidential race. The Conservative Mayor of Cannes has so far runs a successfully social media campaign, with the hashtag #ilsepassquelquechose (Someth"
+    },
+    {
+      "id": "iWEz6JZ35g0",
+      "title": "Pensions and benefits systems offline after ‘cyber attack’ on UK government",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-11-28T18:30:16.000Z",
+      "description": "Today, we look at the latest cyber incident at the Department for Work and Pensions, amid a wider spate of cyber-attacks and major IT glitches over the past month. Tech journalist Will Guyatt joins us to explain what thi"
+    },
+    {
+      "id": "y1gs8O0sDOY",
+      "title": "Full coverage",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-11-28T15:35:59.000Z",
+      "description": "Spain's voters are going to the polls in a crucial snap general election called by the country's left-wing prime minister, Pedro Sanchez."
+    },
+    {
+      "id": "DbReMCjjP9A",
+      "title": "Afghan school rocked by deadly blast",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-11-28T20:40:47.000Z",
+      "description": "At least 10 middle schoolchildren were killed and around 110 injured when dynamite for mining stored in a house next to a middle school exploded in Asadabad, eastern Afghanistan."
+    },
+    {
+      "id": "voM2CpmetUs",
+      "title": "'Housing is a right': key concern for Madrid renter ahead of election",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-11-28T15:59:11.000Z",
+      "description": "With Spain going to the polls in an early parliamentary election amid growing anger over rising rent and evictions, Madrid tenant and housing activist Richard Rodriguez says being able to afford a home is a human right."
+    },
+    {
+      "id": "b2tEOPUhTtQ",
+      "title": "America's AI boom",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-11-28T18:00:27.000Z",
+      "description": "The US wants to dominate AI. But protests, elections and community resistance in Texas could slow the data center boom powering that vision. #dwbusiness "
+    },
+    {
+      "id": "7xbkkwN-o3E",
+      "title": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-11-28T19:08:23.000Z",
+      "description": "The Macy's Thanksgiving Day Parade marked its 100th edition in New York City on Saturday, featuring giant character balloons, floats and marching bands, after a powerful storm forced the annual holiday tradition to be po"
+    },
+    {
+      "id": "o8VlwhmeRBc",
+      "title": "Ukraine restricts reporting on impact of Russian strikes • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-11-28T18:18:40.000Z",
+      "description": "Ukraine on Saturday said it would restrict media outlets from publishing details about the impact of Russian strikes on critical infrastructure, as Moscow steps up its bombardments ahead of winter. \"The idea is to maximi"
+    },
+    {
+      "id": "oOn5wq-ZK44",
+      "title": "Argentina's bid to block Falklands oil drilling rejected by an international tribunal.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-11-28T16:30:36.000Z",
+      "description": ""
     },
     {
       "id": "hA7XW_FvO8U",
@@ -34,28 +114,44 @@
       "description": "A ruling is read out at the International Tribunal for the Law of the Sea in Hamburg, in a dispute between Argentina and the UK over oil exploration in the Sea Lion field near the Falkland Islands. "
     },
     {
-      "id": "S8cx-HrOZWQ",
-      "title": "France holds nationwide protests against violence towards women • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-11-28T11:25:50.000Z",
-      "description": "Estimated 840 million women globally are subjected to violence."
+      "id": "Zz9A177pXFI",
+      "title": "Fire at refinery after earthquake hits California",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-11-28T20:39:59.000Z",
+      "description": "Subscribe to our channel: http://bit.ly/AJSubscribe"
     },
     {
-      "id": "M5zwfGjVps8",
-      "title": "Spain's party leaders hold final campaign rallies ahead of national election",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-11-28T10:39:39.000Z",
-      "description": "Spain is to elect a new government on Sunday in a snap election that could unseat prime minister Pedro Sánchez. On Friday evening, party leaders addressed their supporters at final campaign rallies ahead of the vote.\r"
-    },
-    {
-      "id": "YkMLnjoLsHg",
-      "title": "Bargain hunters beat the sunrise to Black Friday deals",
+      "id": "Xx1EPVsFY80",
+      "title": "Iran's flogging of singer was warning from anxious hardliners, insiders say",
       "channel": "Reuters",
       "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-11-27T23:12:32.000Z",
-      "description": "Inflation-weary US shoppers thronged malls and websites on Black Friday, the traditional kickoff to the holiday spending season, but many said they were struggling to find robust enough bargains to counter the pinch of h"
+      "publishedAt": "2026-11-28T15:28:29.000Z",
+      "description": "Iran's flogging of 29-year-old female singer Parastoo Ahmadi for offending public decency was a display of force by an embattled clerical elite straining to uphold public obedience it once took for granted, Iranian insid"
+    },
+    {
+      "id": "C66U5FyWA38",
+      "title": "At least 14 die on migrant boat near Spain's Canary Islands",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-11-28T15:59:50.000Z",
+      "description": "A migrant boat carrying around 100 people was rescued off Spain's Canary Islands, after at least 14 people died on board. Survivors were taken to the island of El Hierro, where military personnel assisted officials with "
+    },
+    {
+      "id": "3c2TzrSpQUY",
+      "title": "Paris march links women’s safety to wider struggle for equality",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-11-28T18:24:42.000Z",
+      "description": "Thousands of demonstrators marched through Paris on Saturday to protest gender-based and sexual violence, three days after the International Day for the Elimination of Violence Against Women. (AP video: Alexander Turnbul"
+    },
+    {
+      "id": "PqCpybKlF-4",
+      "title": "Protesters against gender-based violence denounce 149 femicides in France • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-11-28T15:35:53.000Z",
+      "description": "Protesters against gender-based violence took to the streets of Paris on Saturday, flooding the capital with banners that denounced, among other things, the 149 reported femicides that took place in France this year. FRA"
     },
     {
       "id": "T3HI3a0BTCA",
@@ -66,22 +162,6 @@
       "description": "As artificial intelligence becomes increasingly embedded in modern warfare, that question is no longer theoretical. "
     },
     {
-      "id": "9FY0X1Fc5Cg",
-      "title": "Tarantulas, scorpions and more found in luggage at Peru airport",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-11-28T12:17:45.000Z",
-      "description": "Peruvian authorities have intercepted two Chinese nationals at Lima's international airport as they attempted to smuggle 677 wildlife specimens to China in their luggage. The haul, including hundreds of tarantulas, centi"
-    },
-    {
-      "id": "Gq4uMWR2RcU",
-      "title": "Russian newspaper 'Novaya Gazeta' closes but some journalists keep on reporting",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-11-28T10:00:26.000Z",
-      "description": "Independent Russian news outlet Novaya Gazeta is closing down following mounting pressure from authorities. Kirill Martynov says, that it \"lasted an astonishingly long time in a completely unfree society.\"  "
-    },
-    {
       "id": "m1JPnkkj7D8",
       "title": "'They don't know how bad it is': AI expert on DWP cyber incident",
       "channel": "Sky News",
@@ -90,108 +170,28 @@
       "description": "A suspected cyber attack on the Department for Work and Pensions (DWP) has left people unable to access benefit and pension services."
     },
     {
-      "id": "mYsgEjmB3yM",
-      "title": "Israeli strike kills two Doctors Without Borders staff in Gaza • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-11-28T11:23:53.000Z",
-      "description": "Doctors Without Borders (MSF) said Saturday an Israeli strike killed two staff members at a clinic in Gaza, with the Israeli army labelling the pair as Hamas \"terrorists\". Noga Tarnopolsky is live from Jerusalem."
-    },
-    {
-      "id": "SM11qr1tptQ",
-      "title": "Taiwan holds elections to choose mayors and other local leaders as China looks on",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-11-28T10:03:10.000Z",
-      "description": "Taiwan is choosing mayors, council members and other local leaders across its 22 cities and counties. The election Saturday will test whether the ruling party can notch some wins at the local level. (AP Video by Taijing "
-    },
-    {
-      "id": "Q5vxPBjlXeE",
-      "title": "Hackers hit Air Force cloud as Musk unveils SpaceX share giveaway",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-11-27T22:21:08.000Z",
-      "description": "Hackers breach the US Air Force's flagship cloud platform, though the full scope of the intrusion is unclear. Black Friday shoppers head back to malls in a boost for in-person retail, while Elon Musk promises SpaceX shar"
-    },
-    {
-      "id": "robPkjK_ngk",
-      "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza.",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-11-28T10:30:10.000Z",
-      "description": ""
-    },
-    {
-      "id": "WTrW5aynfU8",
-      "title": "What can we learn from successful peace deals?",
+      "id": "KSEOiKImgyI",
+      "title": "Can Congress stop Trump? Vetoes, war and impeachment",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-11-28T11:30:16.000Z",
-      "description": "Having worked on peace deals in Bosnia and Herzegovina, Kosovo and her homeland Northern Ireland, Kate Fearon knows firsthand that negotiations are never simple."
+      "publishedAt": "2026-11-28T20:00:39.000Z",
+      "description": "Democrats have won control of both houses of Congress. But Donald Trump remains president, with powers that even an opposition-controlled legislature may struggle to constrain."
     },
     {
-      "id": "V3_tCTKHMvU",
-      "title": "Can Syria's ancient city of Palmyra rise again?",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-11-28T08:30:14.000Z",
-      "description": "For decades, Palmyra was one of Syria's most visited destinations, drawing people from around the world to its ancient ruins, some of which are roughly 2,000 years old."
-    },
-    {
-      "id": "Arfsd-Rm4q0",
-      "title": "Hospital admissions for flu have surged by 80% in a week",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-11-27T22:45:00.000Z",
-      "description": "Hospital admissions for flu cases have surged by 80% in the last week - so why is this happening and should we be worried?"
-    },
-    {
-      "id": "QoxFwerwAPY",
-      "title": "Uganda to withdraw troops from DR Congo • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-11-27T21:43:31.000Z",
-      "description": "First, Uganda is heading for the exit in eastern DR Congo. Kampala has announced the withdrawal of its troops from a key town in North Kivu, as relations with Kinshasa deteriorate following provocative comments from Ugan"
-    },
-    {
-      "id": "zT1axIKr5TM",
-      "title": "How 3D maps might help save forests",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-11-28T04:07:34.000Z",
-      "description": "Scientists have created the largest collection of 3D forest maps, using laser data to reveal tree height and structure across 56 countries. The Global Canopy Atlas, led by University of Bristol researchers, could help sc"
-    },
-    {
-      "id": "Qg6_0W2mJr8",
-      "title": "Thanksgiving storm floods roads in New Jersey’s Stone Harbor",
+      "id": "YkMLnjoLsHg",
+      "title": "Bargain hunters beat the sunrise to Black Friday deals",
       "channel": "Reuters",
       "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-11-27T19:24:52.000Z",
-      "description": "Flooded roads and strong winds in Stone Harbor, New Jersey, after a powerful storm disrupted the Thanksgiving holiday along much of the US East Coast, knocking out power to nearly 1 million customers at one point as wind"
+      "publishedAt": "2026-11-27T23:12:32.000Z",
+      "description": "Inflation-weary US shoppers thronged malls and websites on Black Friday, the traditional kickoff to the holiday spending season, but many said they were struggling to find robust enough bargains to counter the pinch of h"
     },
     {
-      "id": "447KgpcrLtI",
-      "title": "Nuclear watchdog sounds new Zaporizhzhia alert",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-11-27T23:45:27.000Z",
-      "description": "Ukraine's President Zelensky has expressed deep frustration with the US, saying it is not pushing Russia hard enough in talks to end Europe's bloodiest conflict since the Second World War. He told the BBC that he found i"
-    },
-    {
-      "id": "22G0mGYVDBs",
-      "title": "Security tries to remove Palestinian flag at Selfridges on Black Friday",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-11-28T11:27:51.000Z",
-      "description": "Pro-Palestinian protesters demonstrated in a Selfridges department store in London on Black Friday. They unfurled a Palestinian flag and urged shoppers to boycott brands linked to Israel as security tried to intervene. "
-    },
-    {
-      "id": "3LJ3Q6f5z3U",
-      "title": "Zelenskyy questions 'strange' Trump-Putin friendship",
+      "id": "rF1OVMP9584",
+      "title": "What Taiwan's local election results mean for China ties",
       "channel": "DW News",
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-11-28T02:30:19.000Z",
-      "description": "Ukrainian President Volodymyr Zelenskyy expressed frustration with the US stance toward Russian leader Vladimir Putin. Zelenskyy questioned Trump calling Putin his \"friend\" at a recent summit in China last week and liken"
+      "publishedAt": "2026-11-28T15:56:16.000Z",
+      "description": "Taipei's China-friendly KMT mayor has won another term, but Taiwan's ruling DPP gained ground nationwide. What do the mixed results reveal about the island's political mood – and its future relationship with Beijing? DW "
     }
   ]
 }

@@ -1,11 +1,5 @@
 {
   "urls": {
-    "https://www.politico.eu/article/effort-regulate-killer-robots-delayed-until-2028-ai-un/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": 1795281917820,
-    "https://www.thehindu.com/news/international/states-agree-toun-talks-aiming-to-regulate-killer-robots-by-2028/article71729173.ece": 1795281917820,
-    "https://www.aljazeera.com/news/2026/11/21/who-is-el-chapo-isidro-the-alleged-cartel-boss-arrested-in-mexico?traffic_source=rss": 1795281941773,
-    "https://abcnews.com/International/wireStory/mexico-detains-top-cartel-boss-el-chapo-isidro-138341584": 1795281941773,
-    "https://www.euronews.com/2026/11/21/mexico-captures-fbis-most-wanted-cartel-boss-el-chapo-isidro-triggering-violence": 1795281941773,
-    "https://news.sky.com/story/suspected-cartel-leader-el-chapo-isidro-from-fbi-most-wanted-list-captured-in-mexico-13614689": 1795281941773,
     "https://www.marketwatch.com/story/im-in-my-40s-should-i-accept-a-lower-pension-in-exchange-for-naming-my-husband-or-child-as-a-beneficiary-b2352059?mod=mw_rss_topstories": 1795302482140,
     "https://www.bbc.co.uk/iplayer/live/bbcone?at_medium=RSS&at_campaign=rss": 1795302487345,
     "https://sports.yahoo.com/articles/nelly-korda-cme-group-tour-225507388.html": 1795302487345,
@@ -207,11 +201,16 @@
     "https://www.thehindu.com/news/international/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza/article71754241.ece": 1795870484127,
     "https://www.france24.com/en/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza": 1795870484127,
     "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss": 1795870484127,
-    "https://www.channelnewsasia.com/world/israel-gaza-strike-doctors-without-borders-6589316": 1795870484127
+    "https://www.channelnewsasia.com/world/israel-gaza-strike-doctors-without-borders-6589316": 1795870484127,
+    "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html": 1795899166772,
+    "https://www.thehindu.com/news/international/explosion-at-school-in-eastern-afghanistan-kunar-death-toll-injuries/article71755715.ece": 1795899195107,
+    "https://www.channelnewsasia.com/world/explosion-school-in-eastern-afghanistan-kills-10-wounds-110-6589256": 1795899195107,
+    "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan": 1795899195107,
+    "https://www.scmp.com/news/world/russia-central-asia/article/3376136/afghanistan-school-explosion-kills-7-pupils-over-90-injured": 1795899195107,
+    "https://www.thehindu.com/news/international/several-students-reportedly-killed-wounded-in-explosion-at-a-middle-school-in-eastern-afghanistan/article71753929.ece": 1795899195107,
+    "https://abcnews.com/International/wireStory/explosion-middle-school-eastern-afghanistan-kills-wounds-students-138493977": 1795899195107
   },
   "fps": {
-    "2028-delayed-effort-killer-regulate-robots": 1795281917820,
-    "alleged-arrested-boss-cartel-chapo-isidro-mexico-who": 1795281941773,
     "day-match": 1795302487345,
     "come-computing-discovery-drug-energy-first-may-payoff": 1795329406125,
     "candy-deadly-dozens-factory-fire-hits-indonesian-missing": 1795329429769,
@@ -244,6 +243,7 @@
     "apple-chatgpt-countersues-iphone-maker-openai-secrets-stealing": 1795837895179,
     "100th-day-delay-historic-macy-parade-stream-thanksgiving": 1795837913964,
     "congress-holiday-list-messaging-politics-pre-thanksgiving-trump": 1795870476441,
-    "charity-decins-fronti-gaza-israeli-killed-res-sans": 1795870484127
+    "charity-decins-fronti-gaza-israeli-killed-res-sans": 1795870484127,
+    "100-afghanistan-eastern-explosion-injured-killed-least-school": 1795899195107
   }
 }
