@@ -97,6 +97,9 @@
   "publishedAt": "2026-11-29T10:15:14.226Z",
   "updatedAt": "2026-11-29T10:15:14.226Z",
   "readingMinutes": 4,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122175699368681745",
+    "sharedAt": "2026-11-29T10:18:48.223Z"
+  },
   "ogImage": "/og/millionaire-pet-music-creator-still-drives-used-car-and-collects-coupons.jpg"
 }
