@@ -112,6 +112,9 @@
   "publishedAt": "2026-11-29T01:59:55.028Z",
   "updatedAt": "2026-11-29T01:59:55.028Z",
   "readingMinutes": 2,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122175673946681745",
+    "sharedAt": "2026-11-29T02:03:25.761Z"
+  },
   "ogImage": "/og/how-did-iran-use-spacexs-starlink-during-the-conflict.jpg"
 }
