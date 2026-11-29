@@ -1,13 +1,37 @@
 {
-  "updatedAt": "2026-11-28T20:52:43.469Z",
+  "updatedAt": "2026-11-29T01:59:38.566Z",
   "videos": [
     {
-      "id": "7gmn_0b17AU",
-      "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
+      "id": "3_yt74VBQn4",
+      "title": "Can lasers give Ukraine an advantage?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-11-29T01:31:36.000Z",
+      "description": "Ukraine may have found an answer to Russia's Geran jet-powered drones, which have terrorized Kyiv and other Ukrainian cities this year. Faster and more precise than conventional drones, the Gerans are more difficult to i"
+    },
+    {
+      "id": "7Y5yDwXQvGg",
+      "title": "Electric scooter interrupts Polish football match",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-11-28T20:45:39.000Z",
-      "description": "A UN-backed international tribunal in Hamburg has rejected Argentina’s request to block an offshore oil drilling project near the Falkland Islands."
+      "publishedAt": "2026-11-29T01:30:25.000Z",
+      "description": "A pitch invader, wearing a helmet and riding an electric scooter, interrupted a third tier football match in Stalowa Wola, Poland. Security couldn't catch him and he left the stadium without punishment."
+    },
+    {
+      "id": "8vsv8Uwb1v4",
+      "title": "The Wrap with Gillian Joseph",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-11-28T23:33:58.000Z",
+      "description": "The Wrap with Gillian Joseph will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight."
+    },
+    {
+      "id": "tR-B5TqAQsA",
+      "title": "Thousands march in Tbilisi to mark two years of non-stop protests",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-11-28T22:07:13.000Z",
+      "description": "Thousands of protesters marched in Georgia’s capital on Saturday, marking two years of non-stop protests since the ruling Georgian Dream party announced its decision to halt the country’s European Union accession process"
     },
     {
       "id": "81k42zVH0O4",
@@ -16,22 +40,6 @@
       "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
       "publishedAt": "2026-11-28T20:25:07.000Z",
       "description": "Taiwan's ruling party made gains in local elections closely watched by China, though the opposition held onto the capital Taipei after a closely fought race with a lawmaker Beijing has sanctioned."
-    },
-    {
-      "id": "-ZOE27_woWc",
-      "title": "Why Albania's anti-government protests are escalating",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-11-28T20:22:39.000Z",
-      "description": "A peaceful rally in Tirana descended into hours of clashes, with protesters attacking government buildings and police using tear gas and water cannon. What is driving the escalating unrest – and what happens next?"
-    },
-    {
-      "id": "iA_mtn1fKZo",
-      "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-11-28T19:36:21.000Z",
-      "description": "An explosion at a school in Afghanistan’s Kunar province killed 10 people and wounded 110 others, most of them children, on Saturday, officials said. The blast appeared to have originated at a neighboring explosives depo"
     },
     {
       "id": "OEDZc1yi97A",
@@ -50,20 +58,36 @@
       "description": "Today, we look at the latest cyber incident at the Department for Work and Pensions, amid a wider spate of cyber-attacks and major IT glitches over the past month. Tech journalist Will Guyatt joins us to explain what thi"
     },
     {
-      "id": "y1gs8O0sDOY",
-      "title": "Full coverage",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-11-28T15:35:59.000Z",
-      "description": "Spain's voters are going to the polls in a crucial snap general election called by the country's left-wing prime minister, Pedro Sanchez."
+      "id": "Y18-dhBRYrw",
+      "title": "Albania: Clashes erupt as thousands protest PM Rama's government",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-11-29T00:52:30.000Z",
+      "description": "Police and protesters clashed in Albania as thousands called for Prime Minister Edi Rama to resign, in the latest of a series of demonstrations against his government. #dwnews"
     },
     {
-      "id": "DbReMCjjP9A",
-      "title": "Afghan school rocked by deadly blast",
+      "id": "wiaG_swKlzY",
+      "title": "Netanyahu's unity government offer to Eisenkot 'not going to work': Analysis",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-11-28T20:40:47.000Z",
-      "description": "At least 10 middle schoolchildren were killed and around 110 injured when dynamite for mining stored in a house next to a middle school exploded in Asadabad, eastern Afghanistan."
+      "publishedAt": "2026-11-29T00:28:20.000Z",
+      "description": "Israel's Prime Minister-designate Gadi Eisenkot is set to hold talks with his main rival, Benjamin Netanyahu, on Sunday morning as he seeks to form a coalition government. Netanyahu is proposing a unity government with E"
+    },
+    {
+      "id": "2kciwlRHKSY",
+      "title": "Queen calls for urgent action to address falling rates of child literacy in the UK",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-11-28T22:49:43.000Z",
+      "description": "The Queen has made a rare intervention on public policy, calling for urgent action to address falling rates of child literacy in the UK. "
+    },
+    {
+      "id": "iA_mtn1fKZo",
+      "title": "An explosion at a school in Afghanistan kills 10 people and wounds 110",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-11-28T19:36:21.000Z",
+      "description": "An explosion at a school in Afghanistan’s Kunar province killed 10 people and wounded 110 others, most of them children, on Saturday, officials said. The blast appeared to have originated at a neighboring explosives depo"
     },
     {
       "id": "voM2CpmetUs",
@@ -74,22 +98,6 @@
       "description": "With Spain going to the polls in an early parliamentary election amid growing anger over rising rent and evictions, Madrid tenant and housing activist Richard Rodriguez says being able to afford a home is a human right."
     },
     {
-      "id": "b2tEOPUhTtQ",
-      "title": "America's AI boom",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-11-28T18:00:27.000Z",
-      "description": "The US wants to dominate AI. But protests, elections and community resistance in Texas could slow the data center boom powering that vision. #dwbusiness "
-    },
-    {
-      "id": "7xbkkwN-o3E",
-      "title": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-11-28T19:08:23.000Z",
-      "description": "The Macy's Thanksgiving Day Parade marked its 100th edition in New York City on Saturday, featuring giant character balloons, floats and marching bands, after a powerful storm forced the annual holiday tradition to be po"
-    },
-    {
       "id": "o8VlwhmeRBc",
       "title": "Ukraine restricts reporting on impact of Russian strikes • FRANCE 24 English",
       "channel": "FRANCE 24 English",
@@ -98,28 +106,44 @@
       "description": "Ukraine on Saturday said it would restrict media outlets from publishing details about the impact of Russian strikes on critical infrastructure, as Moscow steps up its bombardments ahead of winter. \"The idea is to maximi"
     },
     {
-      "id": "oOn5wq-ZK44",
-      "title": "Argentina's bid to block Falklands oil drilling rejected by an international tribunal.",
+      "id": "5UOrZM8FXXI",
+      "title": "Argentina's bid to stop Falkland Islands oil drilling rejected",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-11-28T16:30:36.000Z",
-      "description": ""
+      "publishedAt": "2026-11-28T17:30:21.000Z",
+      "description": "Argentina's bid to block an oil exploration project near the Falkland Islands has been rejected by a UN-backed international tribunal."
     },
     {
-      "id": "hA7XW_FvO8U",
-      "title": "Court rules on Argentine bid to halt UK Falkland Islands oil drilling",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-11-28T11:51:16.000Z",
-      "description": "A ruling is read out at the International Tribunal for the Law of the Sea in Hamburg, in a dispute between Argentina and the UK over oil exploration in the Sea Lion field near the Falkland Islands. "
+      "id": "JMdC03q5z98",
+      "title": "Why Georgia's political crisis is entering a decisive phase",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-11-28T20:49:50.000Z",
+      "description": "Two years after Georgia's government froze EU accession talks, thousands are again marching in Tbilisi. With major parties facing a possible ban, the country's political crisis is entering a decisive phase. DW's Anja Koc"
     },
     {
-      "id": "Zz9A177pXFI",
-      "title": "Fire at refinery after earthquake hits California",
+      "id": "wd3GGnENuf0",
+      "title": "Pilot ordered to abort landing as earthquake shakes LAX",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-11-28T20:39:59.000Z",
-      "description": "Subscribe to our channel: http://bit.ly/AJSubscribe"
+      "publishedAt": "2026-11-29T00:24:02.000Z",
+      "description": "Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport as a magnitude 5 earthquake shook the area. The quake was followed by aftershocks, including one measuring "
+    },
+    {
+      "id": "nD33mD5xn4U",
+      "title": "What does the DWP cyber attack mean for the UK?",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-11-28T21:07:33.000Z",
+      "description": "The government has confirmed the Department for Work and Pensions has fallen victim to a cyber attack, with pensions and benefits services still offline. "
+    },
+    {
+      "id": "7xbkkwN-o3E",
+      "title": "WATCH: Mario, Dora, Spider-Man at Macy's 100th Thanksgiving Day parade",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-11-28T19:08:23.000Z",
+      "description": "The Macy's Thanksgiving Day Parade marked its 100th edition in New York City on Saturday, featuring giant character balloons, floats and marching bands, after a powerful storm forced the annual holiday tradition to be po"
     },
     {
       "id": "Xx1EPVsFY80",
@@ -128,22 +152,6 @@
       "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
       "publishedAt": "2026-11-28T15:28:29.000Z",
       "description": "Iran's flogging of 29-year-old female singer Parastoo Ahmadi for offending public decency was a display of force by an embattled clerical elite straining to uphold public obedience it once took for granted, Iranian insid"
-    },
-    {
-      "id": "C66U5FyWA38",
-      "title": "At least 14 die on migrant boat near Spain's Canary Islands",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-11-28T15:59:50.000Z",
-      "description": "A migrant boat carrying around 100 people was rescued off Spain's Canary Islands, after at least 14 people died on board. Survivors were taken to the island of El Hierro, where military personnel assisted officials with "
-    },
-    {
-      "id": "3c2TzrSpQUY",
-      "title": "Paris march links women’s safety to wider struggle for equality",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-11-28T18:24:42.000Z",
-      "description": "Thousands of demonstrators marched through Paris on Saturday to protest gender-based and sexual violence, three days after the International Day for the Elimination of Violence Against Women. (AP video: Alexander Turnbul"
     },
     {
       "id": "PqCpybKlF-4",
@@ -162,36 +170,28 @@
       "description": "As artificial intelligence becomes increasingly embedded in modern warfare, that question is no longer theoretical. "
     },
     {
-      "id": "m1JPnkkj7D8",
-      "title": "'They don't know how bad it is': AI expert on DWP cyber incident",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-11-28T11:43:42.000Z",
-      "description": "A suspected cyber attack on the Department for Work and Pensions (DWP) has left people unable to access benefit and pension services."
-    },
-    {
-      "id": "KSEOiKImgyI",
-      "title": "Can Congress stop Trump? Vetoes, war and impeachment",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-11-28T20:00:39.000Z",
-      "description": "Democrats have won control of both houses of Congress. But Donald Trump remains president, with powers that even an opposition-controlled legislature may struggle to constrain."
-    },
-    {
-      "id": "YkMLnjoLsHg",
-      "title": "Bargain hunters beat the sunrise to Black Friday deals",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-11-27T23:12:32.000Z",
-      "description": "Inflation-weary US shoppers thronged malls and websites on Black Friday, the traditional kickoff to the holiday spending season, but many said they were struggling to find robust enough bargains to counter the pinch of h"
-    },
-    {
-      "id": "rF1OVMP9584",
-      "title": "What Taiwan's local election results mean for China ties",
+      "id": "-ZOE27_woWc",
+      "title": "Why Albania's anti-government protests are escalating",
       "channel": "DW News",
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-11-28T15:56:16.000Z",
-      "description": "Taipei's China-friendly KMT mayor has won another term, but Taiwan's ruling DPP gained ground nationwide. What do the mixed results reveal about the island's political mood – and its future relationship with Beijing? DW "
+      "publishedAt": "2026-11-28T20:22:39.000Z",
+      "description": "A peaceful rally in Tirana descended into hours of clashes, with protesters attacking government buildings and police using tear gas and water cannon. What is driving the escalating unrest – and what happens next?"
+    },
+    {
+      "id": "DbReMCjjP9A",
+      "title": "Afghan school rocked by deadly blast",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-11-28T20:40:47.000Z",
+      "description": "At least 10 middle schoolchildren were killed and around 110 injured when dynamite for mining stored in a house next to a middle school exploded in Asadabad, eastern Afghanistan."
+    },
+    {
+      "id": "y1gs8O0sDOY",
+      "title": "Full coverage",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-11-28T15:35:59.000Z",
+      "description": "Spain's voters are going to the polls in a crucial snap general election called by the country's left-wing prime minister, Pedro Sanchez."
     }
   ]
 }

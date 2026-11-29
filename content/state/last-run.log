@@ -1,24 +1,24 @@
-20:52:43 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-20:52:43 collecting videos…
-20:52:43   video feed BBC News: 15 in feed, 5 kept
-20:52:43   video feed Al Jazeera English: 15 in feed, 5 kept
-20:52:43   video feed DW News: 15 in feed, 5 kept
-20:52:43   video feed FRANCE 24 English: 15 in feed, 5 kept
-20:52:43   video feed Sky News: 15 in feed, 5 kept
-20:52:43   video feed Reuters: 15 in feed, 5 kept
-20:52:43   video feed Associated Press: 15 in feed, 5 kept
-20:52:43 videos: saved 24
-20:52:43 collecting feeds…
-20:52:45 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-20:52:45 567 new items
-20:52:46 427 candidate stories
-20:52:46 categories needing stories: business, technology, science, health, politics, sports → reserved business
-20:52:46 writing: Black Friday Shoppers Spend Big on Tech Despite Tight Budgets (1 sources)
-20:52:46   source text: 0 chars
-20:52:46   skipped: only paywalled sources, not enough readable text
-20:52:46 writing: At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured (5 sources)
-20:53:03   source text: 3483 / 4282 / 0 / 2047 chars
-20:53:08   too close to source wording — rewriting
-20:53:15 writer returned unusable output: { "headline": "School blast in eastern Afghanistan leaves ten dead and over one hundred wounded", "standfirst": "An accidental explosion at an explosives de
-20:53:15   skipped
-20:53:15 done — 0 stories
+01:59:38 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+01:59:38 collecting videos…
+01:59:38   video feed BBC News: 15 in feed, 5 kept
+01:59:38   video feed Al Jazeera English: 15 in feed, 5 kept
+01:59:38   video feed DW News: 15 in feed, 5 kept
+01:59:38   video feed FRANCE 24 English: 15 in feed, 5 kept
+01:59:38   video feed Sky News: 15 in feed, 5 kept
+01:59:38   video feed Reuters: 15 in feed, 5 kept
+01:59:38   video feed Associated Press: 15 in feed, 5 kept
+01:59:38 videos: saved 24
+01:59:38 collecting feeds…
+01:59:42 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+01:59:42 499 new items
+01:59:42 373 candidate stories
+01:59:42 categories needing stories: business, technology, science, health, sports, politics → reserved business
+01:59:42 writing: ‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)? (1 sources)
+01:59:42   source text: 0 chars
+01:59:42   skipped: only paywalled sources, not enough readable text
+01:59:42 writing: Iran used Starlink in attacks on U.S. forces: report (5 sources)
+01:59:43   source text: 1683 / 1359 / 3681 chars
+01:59:50   ✓ published: /news/classified-report-reveals-iran-exploited-starlink-during-military/ [world] image: wikimedia via idea "Elon Musk SpaceX satellite"
+01:59:50 writing explainer for: Iran used Starlink in attacks on U.S. forces: report
+01:59:55   ✓ explainer: /news/how-did-iran-use-spacexs-starlink-during-the-conflict/
+01:59:55 done — 1 stories

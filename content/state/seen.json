@@ -1,17 +1,5 @@
 {
   "urls": {
-    "https://www.marketwatch.com/story/im-in-my-40s-should-i-accept-a-lower-pension-in-exchange-for-naming-my-husband-or-child-as-a-beneficiary-b2352059?mod=mw_rss_topstories": 1795302482140,
-    "https://www.bbc.co.uk/iplayer/live/bbcone?at_medium=RSS&at_campaign=rss": 1795302487345,
-    "https://sports.yahoo.com/articles/nelly-korda-cme-group-tour-225507388.html": 1795302487345,
-    "https://sports.yahoo.com/articles/mississippi-state-fans-something-celebrate-224337260.html": 1795302487345,
-    "https://www.billboard.com/lists/corona-capital-mexico-day-1-gorillaz-chvrches-yung-lean/": 1795302487345,
-    "\n                                                https://www.cbssports.com/college-football/news/ryan-day-buyout-contract-ohio-state-coach/\n                    ": 1795302487345,
-    "https://www.abc.net.au/news/2026-11-22/wallabies-wales-nations-championship-rugby-test-live-blog/107413660": 1795302487345,
-    "https://www.space.com/space-exploration/on-this-day-in-space-november-21-2026": 1795302487345,
-    "https://www.france24.com/en/new-day-of-protests-across-france": 1795302487345,
-    "https://www.billboard.com/music/latin/feid-macys-thanksgiving-day-parade-100th-edition-uplifting-1236386980/": 1795302487345,
-    "https://www.cnbc.com/make-it/2026/11/21/california-mining-modern-gold-rush.html": 1795302487345,
-    "https://www.scmp.com/sport/other-sport/article/3375337/asian-gaelic-games-brings-2-day-celebration-all-things-irish-hong-kong": 1795302487345,
     "https://www.cnbc.com/2026/11/22/quantum-computing-energy-applications.html": 1795329406125,
     "https://www.dw.com/en/dozens-missing-as-deadly-fire-hits-indonesian-candy-factory/a-80012342?maca=en-rss-en-all-1573-rdf": 1795329429769,
     "https://www.bbc.co.uk/news/articles/cw8dvg5pgm0eo?at_medium=RSS&at_campaign=rss": 1795329429769,
@@ -208,10 +196,15 @@
     "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan": 1795899195107,
     "https://www.scmp.com/news/world/russia-central-asia/article/3376136/afghanistan-school-explosion-kills-7-pupils-over-90-injured": 1795899195107,
     "https://www.thehindu.com/news/international/several-students-reportedly-killed-wounded-in-explosion-at-a-middle-school-in-eastern-afghanistan/article71753929.ece": 1795899195107,
-    "https://abcnews.com/International/wireStory/explosion-middle-school-eastern-afghanistan-kills-wounds-students-138493977": 1795899195107
+    "https://abcnews.com/International/wireStory/explosion-middle-school-eastern-afghanistan-kills-wounds-students-138493977": 1795899195107,
+    "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories": 1795917582956,
+    "https://www.thehindu.com/news/international/iran-used-starlink-in-attacks-on-us-forces-report/article71756732.ece": 1795917588717,
+    "https://fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/": 1795917588717,
+    "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says": 1795917588717,
+    "https://www.japantimes.co.jp/news/2026/11/29/world/iran-starlink-us-attacks/": 1795917588717,
+    "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/": 1795917588717
   },
   "fps": {
-    "day-match": 1795302487345,
     "come-computing-discovery-drug-energy-first-may-payoff": 1795329406125,
     "candy-deadly-dozens-factory-fire-hits-indonesian-missing": 1795329429769,
     "any-climate-cop31-deal-fail-fossil-fuel-language": 1795383841019,
@@ -244,6 +237,7 @@
     "100th-day-delay-historic-macy-parade-stream-thanksgiving": 1795837913964,
     "congress-holiday-list-messaging-politics-pre-thanksgiving-trump": 1795870476441,
     "charity-decins-fronti-gaza-israeli-killed-res-sans": 1795870484127,
-    "100-afghanistan-eastern-explosion-injured-killed-least-school": 1795899195107
+    "100-afghanistan-eastern-explosion-injured-killed-least-school": 1795899195107,
+    "attacks-forces-iran-report-starlink-used": 1795917588717
   }
 }
