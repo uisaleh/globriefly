@@ -1,37 +1,53 @@
 {
-  "updatedAt": "2026-11-29T01:59:38.566Z",
+  "updatedAt": "2026-11-29T10:14:57.140Z",
   "videos": [
     {
-      "id": "3_yt74VBQn4",
-      "title": "Can lasers give Ukraine an advantage?",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-11-29T01:31:36.000Z",
-      "description": "Ukraine may have found an answer to Russia's Geran jet-powered drones, which have terrorized Kyiv and other Ukrainian cities this year. Faster and more precise than conventional drones, the Gerans are more difficult to i"
-    },
-    {
-      "id": "7Y5yDwXQvGg",
-      "title": "Electric scooter interrupts Polish football match",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-11-29T01:30:25.000Z",
-      "description": "A pitch invader, wearing a helmet and riding an electric scooter, interrupted a third tier football match in Stalowa Wola, Poland. Security couldn't catch him and he left the stadium without punishment."
-    },
-    {
-      "id": "8vsv8Uwb1v4",
-      "title": "The Wrap with Gillian Joseph",
+      "id": "XyNpGu7mm8o",
+      "title": "Sunday Morning with... Matt Forde | Lucy Powell, Michael Gove, Rachel Millward",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-11-28T23:33:58.000Z",
-      "description": "The Wrap with Gillian Joseph will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight."
+      "publishedAt": "2026-11-29T10:03:06.000Z",
+      "description": "British comedian and impressionist, Matt Forde dives into the top political stories, looking beyond Westminster - to the issues and ideas shaping life across the UK. "
     },
     {
-      "id": "tR-B5TqAQsA",
+      "id": "v1hYix-Cm8E",
+      "title": "Senegal's Abdallah Sima scores fives as heroic Lens rally past Angers • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-11-29T09:47:39.000Z",
+      "description": "With a 2-1 deficit to overcome, Lens found a lifeline in the form of a brilliant performance by Abdallah Sima, propelling them to a resounding 5-2 victory. This triumph marked Ligue 1's first five-goal haul since 2014. L"
+    },
+    {
+      "id": "Zzw-9gjSCmM",
+      "title": "Spanish journalist assaulted by Israeli settlers",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-11-29T09:34:36.000Z",
+      "description": "Israeli settlers assaulted Spanish journalist Laura de Chiclana while she was reporting on settler violence in the occupied West Bank. The attack comes amid repeated attacks on journalists documenting settler violence ag"
+    },
+    {
+      "id": "RNaaONyZADQ",
       "title": "Thousands march in Tbilisi to mark two years of non-stop protests",
       "channel": "Associated Press",
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-11-28T22:07:13.000Z",
+      "publishedAt": "2026-11-29T09:23:49.000Z",
       "description": "Thousands of protesters marched in Georgia’s capital on Saturday, marking two years of non-stop protests since the ruling Georgian Dream party announced its decision to halt the country’s European Union accession process"
+    },
+    {
+      "id": "LPkSZBSl7W8",
+      "title": "Have we built an economy that needs AI to succeed?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-11-29T08:30:37.000Z",
+      "description": "The AI boom has fuelled stock market gains and economic growth, but what happens if the investments fail to pay off? Neil Shearing, group chief economist at Capital Economics, explains how exposed our economies, business"
+    },
+    {
+      "id": "BvU-HF0Z15E",
+      "title": "‘I was in shock’ over Russell Brand conviction, says Rosie O’Donnell.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-11-29T06:00:35.000Z",
+      "description": ""
     },
     {
       "id": "81k42zVH0O4",
@@ -42,12 +58,44 @@
       "description": "Taiwan's ruling party made gains in local elections closely watched by China, though the opposition held onto the capital Taipei after a closely fought race with a lawmaker Beijing has sanctioned."
     },
     {
+      "id": "Bk1_7z20vnA",
+      "title": "AI broke maths. What's next?",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-11-29T10:00:12.000Z",
+      "description": "AI is making extraordinary advances in mathematics, moving from solving relatively simple problems to tackling some of the hardest challenges in mathematical research. "
+    },
+    {
       "id": "OEDZc1yi97A",
-      "title": "‘Pacman’ of the French Presidential Race • FRANCE 24 English",
+      "title": "David Lisnard: ‘Pacman’ of the French Presidential Race • FRANCE 24 English",
       "channel": "FRANCE 24 English",
       "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
       "publishedAt": "2026-11-28T19:08:14.000Z",
       "description": "David Lisnard is the darkhorse emerging from the pack in the French Presidential race. The Conservative Mayor of Cannes has so far runs a successfully social media campaign, with the hashtag #ilsepassquelquechose (Someth"
+    },
+    {
+      "id": "J0aVkZI9p9k",
+      "title": "Myanmar military air strikes kill civilians at wedding venue and school",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-11-29T09:09:40.000Z",
+      "description": "Myanmar's military has carried out a series of air strikes targeting civilian areas, including a wedding venue in Shan State, a market and a school, killing dozens of people."
+    },
+    {
+      "id": "cAHrotnrfE8",
+      "title": "Filipino mother blaming Duterte crackdowns for sons’ deaths leaves to see trial in The Hague begin",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-11-29T04:32:21.000Z",
+      "description": "72-year-old Llore Pasco, whose two sons were killed in 2017 during Duterte’s drug crackdown, traveled from Manila to The Hague on Thursday to witness the former Philippine president’s trial, hoping it brings justice and "
+    },
+    {
+      "id": "rECGI91aBU4",
+      "title": "Did Italy’s €1 homes scheme really save its dying villages?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-11-29T07:00:08.000Z",
+      "description": "Cheap house auctions aimed at international buyers were intended to halt the decline of Italian villages. But did the scheme work — and who really benefited? "
     },
     {
       "id": "iWEz6JZ35g0",
@@ -58,44 +106,20 @@
       "description": "Today, we look at the latest cyber incident at the Department for Work and Pensions, amid a wider spate of cyber-attacks and major IT glitches over the past month. Tech journalist Will Guyatt joins us to explain what thi"
     },
     {
-      "id": "Y18-dhBRYrw",
-      "title": "Albania: Clashes erupt as thousands protest PM Rama's government",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-11-29T00:52:30.000Z",
-      "description": "Police and protesters clashed in Albania as thousands called for Prime Minister Edi Rama to resign, in the latest of a series of demonstrations against his government. #dwnews"
-    },
-    {
-      "id": "wiaG_swKlzY",
-      "title": "Netanyahu's unity government offer to Eisenkot 'not going to work': Analysis",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-11-29T00:28:20.000Z",
-      "description": "Israel's Prime Minister-designate Gadi Eisenkot is set to hold talks with his main rival, Benjamin Netanyahu, on Sunday morning as he seeks to form a coalition government. Netanyahu is proposing a unity government with E"
-    },
-    {
-      "id": "2kciwlRHKSY",
-      "title": "Queen calls for urgent action to address falling rates of child literacy in the UK",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-11-28T22:49:43.000Z",
-      "description": "The Queen has made a rare intervention on public policy, calling for urgent action to address falling rates of child literacy in the UK. "
-    },
-    {
-      "id": "iA_mtn1fKZo",
-      "title": "An explosion at a school in Afghanistan kills 10 people and wounds 110",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-11-28T19:36:21.000Z",
-      "description": "An explosion at a school in Afghanistan’s Kunar province killed 10 people and wounded 110 others, most of them children, on Saturday, officials said. The blast appeared to have originated at a neighboring explosives depo"
-    },
-    {
       "id": "voM2CpmetUs",
       "title": "'Housing is a right': key concern for Madrid renter ahead of election",
       "channel": "Reuters",
       "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
       "publishedAt": "2026-11-28T15:59:11.000Z",
       "description": "With Spain going to the polls in an early parliamentary election amid growing anger over rising rent and evictions, Madrid tenant and housing activist Richard Rodriguez says being able to afford a home is a human right."
+    },
+    {
+      "id": "8vsv8Uwb1v4",
+      "title": "The Wrap with Gillian Joseph",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-11-28T23:33:58.000Z",
+      "description": "The Wrap with Gillian Joseph will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight."
     },
     {
       "id": "o8VlwhmeRBc",
@@ -106,44 +130,36 @@
       "description": "Ukraine on Saturday said it would restrict media outlets from publishing details about the impact of Russian strikes on critical infrastructure, as Moscow steps up its bombardments ahead of winter. \"The idea is to maximi"
     },
     {
+      "id": "bYsf2w4kses",
+      "title": "Saudi-led coalition strikes Houthi targets in Yemen",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-11-29T09:02:48.000Z",
+      "description": "The Saudi-led coalition has released video showing air strikes in Yemen targeting ‘vital resources’ of Houthi missile and drone production. Overnight, Saudi authorities intercepted ballistic missiles fired towards Riyadh"
+    },
+    {
+      "id": "m_q9rEkz2K4",
+      "title": "Clashes erupt in Albania as protesters call for Edi Rama to resign",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-11-29T03:13:18.000Z",
+      "description": "Saturday’s protest was part of a series of demonstrations that began in late May, initially sparked by opposition to a major luxury tourism development on Albania’s southern coast that is linked to an investment firm fou"
+    },
+    {
+      "id": "sWsRv0R1ino",
+      "title": "LA earthquake forces plane to abort LAX landing",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-11-29T02:52:05.000Z",
+      "description": "A Delta flight was seconds from landing at Los Angeles airport when air traffic control ordered it to pull up and \"go around\" as a 5.0-magnitude earthquake struck. #dwnews "
+    },
+    {
       "id": "5UOrZM8FXXI",
       "title": "Argentina's bid to stop Falkland Islands oil drilling rejected",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
       "publishedAt": "2026-11-28T17:30:21.000Z",
       "description": "Argentina's bid to block an oil exploration project near the Falkland Islands has been rejected by a UN-backed international tribunal."
-    },
-    {
-      "id": "JMdC03q5z98",
-      "title": "Why Georgia's political crisis is entering a decisive phase",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-11-28T20:49:50.000Z",
-      "description": "Two years after Georgia's government froze EU accession talks, thousands are again marching in Tbilisi. With major parties facing a possible ban, the country's political crisis is entering a decisive phase. DW's Anja Koc"
-    },
-    {
-      "id": "wd3GGnENuf0",
-      "title": "Pilot ordered to abort landing as earthquake shakes LAX",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-11-29T00:24:02.000Z",
-      "description": "Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport as a magnitude 5 earthquake shook the area. The quake was followed by aftershocks, including one measuring "
-    },
-    {
-      "id": "nD33mD5xn4U",
-      "title": "What does the DWP cyber attack mean for the UK?",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-11-28T21:07:33.000Z",
-      "description": "The government has confirmed the Department for Work and Pensions has fallen victim to a cyber attack, with pensions and benefits services still offline. "
-    },
-    {
-      "id": "7xbkkwN-o3E",
-      "title": "WATCH: Mario, Dora, Spider-Man at Macy's 100th Thanksgiving Day parade",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-11-28T19:08:23.000Z",
-      "description": "The Macy's Thanksgiving Day Parade marked its 100th edition in New York City on Saturday, featuring giant character balloons, floats and marching bands, after a powerful storm forced the annual holiday tradition to be po"
     },
     {
       "id": "Xx1EPVsFY80",
@@ -154,6 +170,14 @@
       "description": "Iran's flogging of 29-year-old female singer Parastoo Ahmadi for offending public decency was a display of force by an embattled clerical elite straining to uphold public obedience it once took for granted, Iranian insid"
     },
     {
+      "id": "2kciwlRHKSY",
+      "title": "Queen calls for urgent action to address falling rates of child literacy in the UK",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-11-28T22:49:43.000Z",
+      "description": "The Queen has made a rare intervention on public policy, calling for urgent action to address falling rates of child literacy in the UK. "
+    },
+    {
       "id": "PqCpybKlF-4",
       "title": "Protesters against gender-based violence denounce 149 femicides in France • FRANCE 24 English",
       "channel": "FRANCE 24 English",
@@ -162,36 +186,12 @@
       "description": "Protesters against gender-based violence took to the streets of Paris on Saturday, flooding the capital with banners that denounced, among other things, the 149 reported femicides that took place in France this year. FRA"
     },
     {
-      "id": "T3HI3a0BTCA",
-      "title": "Autonomous weapons are here. But can we control them?",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-11-28T12:00:29.000Z",
-      "description": "As artificial intelligence becomes increasingly embedded in modern warfare, that question is no longer theoretical. "
-    },
-    {
-      "id": "-ZOE27_woWc",
-      "title": "Why Albania's anti-government protests are escalating",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-11-28T20:22:39.000Z",
-      "description": "A peaceful rally in Tirana descended into hours of clashes, with protesters attacking government buildings and police using tear gas and water cannon. What is driving the escalating unrest – and what happens next?"
-    },
-    {
-      "id": "DbReMCjjP9A",
-      "title": "Afghan school rocked by deadly blast",
+      "id": "7Y5yDwXQvGg",
+      "title": "Electric scooter interrupts Polish football match",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-11-28T20:40:47.000Z",
-      "description": "At least 10 middle schoolchildren were killed and around 110 injured when dynamite for mining stored in a house next to a middle school exploded in Asadabad, eastern Afghanistan."
-    },
-    {
-      "id": "y1gs8O0sDOY",
-      "title": "Full coverage",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-11-28T15:35:59.000Z",
-      "description": "Spain's voters are going to the polls in a crucial snap general election called by the country's left-wing prime minister, Pedro Sanchez."
+      "publishedAt": "2026-11-29T01:30:25.000Z",
+      "description": "A pitch invader, wearing a helmet and riding an electric scooter, interrupted a third tier football match in Stalowa Wola, Poland. Security couldn't catch him and he left the stadium without punishment."
     }
   ]
 }
