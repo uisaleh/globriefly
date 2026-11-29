@@ -1,31 +1,22 @@
-10:14:56 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-10:14:56 collecting videos…
-10:14:57   video feed BBC News: 15 in feed, 5 kept
-10:14:57   video feed Al Jazeera English: 15 in feed, 5 kept
-10:14:57   video feed DW News: 15 in feed, 5 kept
-10:14:57   video feed FRANCE 24 English: 15 in feed, 5 kept
-10:14:57   video feed Sky News: 15 in feed, 5 kept
-10:14:57   video feed Reuters: 15 in feed, 5 kept
-10:14:57   video feed Associated Press: 15 in feed, 5 kept
-10:14:57 videos: saved 24
-10:14:57 collecting feeds…
-10:15:00 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-10:15:00 420 new items
-10:15:00 321 candidate stories
-10:15:00 categories needing stories: business, technology, science, health, sports, entertainment, politics → reserved business
-10:15:00 writing: He made millions making calming music for pets—but he still drives a second-hand car, fights parking fines, and collects coupons (1 sources)
-10:15:00   source text: 7000 chars
-10:15:14   ✓ published: /news/millionaire-pet-music-creator-still-drives-used-car-and-collects-coupons/ [business] image: wikimedia via subject "person working on laptop"
-10:15:14 writing: The Beach Boys co-founder Mike Love dies aged 85 (12 sources)
-10:15:15   source text: 3319 / 3961 / 5478 chars
-10:15:16 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-10:15:31   too close to source wording — rewriting
-10:15:36   skipped
-10:15:36 done — 1 stories
+19:11:07 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+19:11:07 collecting videos…
+19:11:07   video feed BBC News: 15 in feed, 5 kept
+19:11:07   video feed Al Jazeera English: 15 in feed, 5 kept
+19:11:07   video feed DW News: 15 in feed, 5 kept
+19:11:07   video feed FRANCE 24 English: 15 in feed, 5 kept
+19:11:07   video feed Sky News: 15 in feed, 5 kept
+19:11:08   video feed Reuters: 15 in feed, 5 kept
+19:11:08   video feed Associated Press: 15 in feed, 5 kept
+19:11:08 videos: saved 24
+19:11:08 collecting feeds…
+19:11:10 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+19:11:10 569 new items
+19:11:10 410 candidate stories
+19:11:10 categories needing stories: politics, technology, science, health, sports, entertainment, business, world → reserved politics
+19:11:10 writing: Khanna says Democrats should 'try everything' to work with Trump on healthcare (1 sources)
+19:11:10   source text: 3369 chars
+19:11:19   ✓ published: /news/democratic-lawmaker-urges-bipartisan-cooperation-with-trump-on/ [politics] image: wikimedia via idea "Ro Khanna US Capitol"
+19:11:19 writing: Pakistan to send troops to Saudi Arabia for defence amid Houthi attacks (8 sources)
+19:11:20   source text: 1993 / 327 / 4958 / 6507 chars
+19:11:27   ✓ published: /news/pakistan-to-deploy-military-personnel-to-saudi-arabia-amid-houthi/ [world] image: wikimedia via idea "King Khalid International Airport Riyadh"
+19:11:27 done — 2 stories
