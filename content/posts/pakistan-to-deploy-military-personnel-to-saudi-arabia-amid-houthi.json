@@ -116,6 +116,9 @@
   "publishedAt": "2026-11-29T19:11:26.990Z",
   "updatedAt": "2026-11-29T19:11:26.990Z",
   "readingMinutes": 4,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122175729416681745",
+    "sharedAt": "2026-11-29T19:15:00.559Z"
+  },
   "ogImage": "/og/pakistan-to-deploy-military-personnel-to-saudi-arabia-amid-houthi.jpg"
 }
