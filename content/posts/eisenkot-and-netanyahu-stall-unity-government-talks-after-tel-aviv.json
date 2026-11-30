@@ -111,6 +111,9 @@
   "publishedAt": "2026-11-30T01:54:55.614Z",
   "updatedAt": "2026-11-30T01:54:55.614Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122175750062681745",
+    "sharedAt": "2026-11-30T01:58:36.466Z"
+  },
   "ogImage": "/og/eisenkot-and-netanyahu-stall-unity-government-talks-after-tel-aviv.jpg"
 }
