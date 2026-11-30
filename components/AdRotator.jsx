@@ -12,7 +12,8 @@ function pick(ads) {
   return ads[0];
 }
 
-export default function AdRotator({ ads = [] }) {
+export default function AdRotator({ ads: allAds = [] }) {
+  const ads = allAds.filter((a) => a.active !== false); // paused ads are skipped, even for visitors who had them
   const [ad, setAd] = useState(null);
   useEffect(() => {
     if (!ads.length) return;

@@ -19,9 +19,9 @@ export const site = {
   // Sticky 300×600 ad on article pages. Point `src` at any HTML5 ad in public/ads/, or set it to '' to show
   // the empty slot for an AdSense unit instead.
   // Sidebar ads (300×600). Each visitor is randomly given one, remembered in their browser.
-  // weight = share of visitors (equal weights = equal split). Add or remove ads here.
+  // weight = share of visitors (equal weights = equal split). active: false pauses an ad. Add or remove ads here.
   sidebarAds: [
-    { id: 'visimatrix', src: '/ads/visimatrix-300x600/', title: 'Advertisement: VisiMatrix', weight: 1 },
+    { id: 'visimatrix', src: '/ads/visimatrix-300x600/', title: 'Advertisement: VisiMatrix', weight: 1, active: false }, // paused — set active: true to run it again
     { id: 'speakerfolio', src: '/ads/speakerfolio-300x600/', title: 'Advertisement: Speakerfolio', weight: 1 },
   ],
   colors: {
