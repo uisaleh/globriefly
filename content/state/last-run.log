@@ -1,25 +1,26 @@
-01:54:29 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-01:54:29 collecting videos…
-01:54:29   video feed BBC News: 15 in feed, 5 kept
-01:54:29   video feed Al Jazeera English: 15 in feed, 5 kept
-01:54:29   video feed DW News: 15 in feed, 5 kept
-01:54:29   video feed FRANCE 24 English: 15 in feed, 5 kept
-01:54:29   video feed Sky News: 15 in feed, 5 kept
-01:54:29   video feed Reuters: 15 in feed, 5 kept
-01:54:29   video feed Associated Press: 15 in feed, 5 kept
-01:54:29 videos: saved 24
-01:54:29 collecting feeds…
-01:54:33 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-01:54:33 564 new items
-01:54:34 398 candidate stories
-01:54:34 categories needing stories: technology, science, health, sports, entertainment, politics, business → reserved technology
-01:54:34 writing: The best Cyber Monday deals you can already shop (2 sources)
-01:54:35   source text: 7000 / 2623 chars
-01:54:42   ✓ published: /news/top-tech-and-gadget-sales-emerge-for-cyber-monday-shopping-events/ [technology] image: wikimedia via name "Cyber Monday"
-01:54:42 writing: Eisenkot and Netanyahu halt unity government deal over major gaps (12 sources)
-01:54:42   source text: 3248 / 4407 / 4524 chars
-01:54:48   too close to source wording — rewriting
-01:54:56   ✓ published: /news/eisenkot-and-netanyahu-stall-unity-government-talks-after-tel-aviv/ [world] image: wikimedia via name "Gadi Eisenkot"
-01:54:56 writing explainer for: Eisenkot and Netanyahu halt unity government deal over major gaps
-01:54:59 writer returned unusable output: { "headline": "Why are Gadi Eisenkot and Benjamin Netanyahu at odds over Israel's government?", "standfirst": "Israel faces political turmoil as opposition 
-01:54:59 done — 2 stories
+11:29:07 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+11:29:07 collecting videos…
+11:29:07   video feed BBC News: 15 in feed, 5 kept
+11:29:07   video feed Al Jazeera English: 15 in feed, 5 kept
+11:29:07   video feed DW News: 15 in feed, 5 kept
+11:29:07   video feed FRANCE 24 English: 15 in feed, 5 kept
+11:29:07   video feed Sky News: 15 in feed, 5 kept
+11:29:07   video feed Reuters: 15 in feed, 5 kept
+11:29:07   video feed Associated Press: 15 in feed, 5 kept
+11:29:07 videos: saved 24
+11:29:07 collecting feeds…
+11:29:11 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+11:29:11 589 new items
+11:29:12 451 candidate stories
+11:29:12 categories needing stories: business, science, health, sports, entertainment, politics, technology, world → reserved business
+11:29:12 writing: Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump (2 sources)
+11:29:12   source text: 5556 / 569 chars
+11:29:17 writer returned unusable output: { "headline": "Spain votes out Socialist government, opening path for conservative coalition", "standfirst": "Spain's snap election ended eight years of Soc
+11:29:17   skipped
+11:29:17 writing: Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties (11 sources)
+11:29:18   source text: 4487 / 1303 / 4606 chars
+11:29:23   too close to source wording — rewriting
+11:29:32   ✓ published: /news/kim-jong-un-travels-to-beijing-for-high-level-summit-with-xi-jinping/ [world] image: wikimedia via idea "Kim Jong Un Xi Jinping"
+11:29:32 writing explainer for: Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties
+11:29:37   ✓ explainer: /news/why-is-kim-jong-un-making-a-rare-state-visit-to-china/
+11:29:37 done — 1 stories
