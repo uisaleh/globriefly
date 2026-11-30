@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import ListenPlayer from '@/components/ListenPlayer';
 import ArticleAutoScroll from '@/components/ArticleAutoScroll';
+import AdRotator from '@/components/AdRotator';
 import { notFound } from 'next/navigation';
 import { getAllPosts, getPost, related, trending, byCategory, formatDateTime, tagSlug } from '@/lib/posts';
 import { site } from '@/site.config.mjs';
@@ -229,8 +230,8 @@ export default async function ArticlePage({ params }) {
           )}
           <div className="ad-sticky">
             <span className="ad-label">Advertisement</span>
-            {site.sidebarAd?.src ? (
-              <iframe className="ad-frame" src={site.sidebarAd.src} title={site.sidebarAd.title} width="300" height="600" loading="lazy" scrolling="no" sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox" />
+            {site.sidebarAds?.length ? (
+              <AdRotator ads={site.sidebarAds} />
             ) : (
               <div className="ad-slot ad-tall">{/* Paste your AdSense 300×600 ad unit here */}</div>
             )}
