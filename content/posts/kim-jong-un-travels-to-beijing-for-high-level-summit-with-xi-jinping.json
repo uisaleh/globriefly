@@ -111,6 +111,9 @@
   "publishedAt": "2026-11-30T11:29:31.129Z",
   "updatedAt": "2026-11-30T11:29:31.129Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122175777680681745",
+    "sharedAt": "2026-11-30T11:32:46.741Z"
+  },
   "ogImage": "/og/kim-jong-un-travels-to-beijing-for-high-level-summit-with-xi-jinping.jpg"
 }
