@@ -94,6 +94,9 @@
   "publishedAt": "2026-12-01T19:07:38.578Z",
   "updatedAt": "2026-12-01T19:07:38.578Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122175876734681745",
+    "sharedAt": "2026-12-01T19:10:58.846Z"
+  },
   "ogImage": "/og/independent-designers-confront-fast-fashion-platforms-over-stolen.jpg"
 }
