@@ -1,25 +1,22 @@
-01:51:18 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-01:51:18 collecting videos…
-01:51:19   video feed BBC News: 15 in feed, 5 kept
-01:51:19   video feed Al Jazeera English: 15 in feed, 5 kept
-01:51:19   video feed DW News: 15 in feed, 5 kept
-01:51:19   video feed FRANCE 24 English: 15 in feed, 5 kept
-01:51:19   video feed Sky News: 15 in feed, 5 kept
-01:51:19   video feed Reuters: 15 in feed, 5 kept
-01:51:19   video feed Associated Press: 15 in feed, 5 kept
-01:51:19 videos: saved 24
-01:51:19 collecting feeds…
-01:51:20 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-01:51:20 804 new items
-01:51:21 642 candidate stories
-01:51:21 categories needing stories: politics, business, science, health, sports, entertainment, technology → reserved politics
-01:51:21 writing: Burnham warns AI reaching a 'tipping point' as he calls for new safeguards (2 sources)
-01:51:22   source text: 5070 / 738 chars
-01:51:30   ✓ published: /news/uk-prime-minister-warns-artificial-intelligence-is-reaching-a-dangerous/ [politics] image: wikimedia via idea "House of Commons London"
-01:51:30 writing: Judge Delays Execution of Fort Hood Shooter (10 sources)
-01:51:30   source text: 1926 / 2672 / 3986 chars
-01:51:35   too close to source wording — rewriting
-01:51:43   ✓ published: /news/federal-judge-blocks-imminent-execution-of-former-military-psychiatrist/ [world] image: wikimedia via idea "Fort Hood military base"
-01:51:43 writing explainer for: Judge Delays Execution of Fort Hood Shooter
-01:51:48   ✓ explainer: /news/why-was-the-execution-of-fort-hood-shooter-nidal-hasan-halted/
-01:51:48 done — 2 stories
+19:07:26 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+19:07:26 collecting videos…
+19:07:26   video feed BBC News: 15 in feed, 5 kept
+19:07:26   video feed Al Jazeera English: 15 in feed, 5 kept
+19:07:27   video feed DW News: 15 in feed, 5 kept
+19:07:27   video feed FRANCE 24 English: 15 in feed, 5 kept
+19:07:27   video feed Sky News: 15 in feed, 5 kept
+19:07:27   video feed Reuters: 15 in feed, 5 kept
+19:07:27   video feed Associated Press: 15 in feed, 5 kept
+19:07:27 videos: saved 24
+19:07:27 collecting feeds…
+19:07:30 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+19:07:30 913 new items
+19:07:31 741 candidate stories
+19:07:31 categories needing stories: business, technology, science, health, sports, entertainment, politics, world → reserved business
+19:07:31 writing: What Turning 40 Sounds Like (3 sources)
+19:07:32   source text: 1236 / 0 / 0 chars
+19:07:42   ✓ published: /news/independent-designers-confront-fast-fashion-platforms-over-stolen/ [business] image: none
+19:07:42 writing: United Nations accuses Israel of committing war crimes in Lebanon (9 sources)
+19:07:43   source text: 7000 / 6074 / 305 / 310 / 5581 chars
+19:07:48   ✓ published: /news/united-nations-human-rights-office-accuses-israel-and-hezbollah-of-war/ [world] image: wikimedia via idea "United Nations flag building"
+19:07:48 done — 2 stories

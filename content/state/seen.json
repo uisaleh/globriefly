@@ -1,13 +1,5 @@
 {
   "urls": {
-    "https://www.engadget.com/2326288/openai-employee-recorded-meetings-allegedly-affiliated-saudi-government/": 1795517511787,
-    "https://www.nytimes.com/2026/11/23/technology/openai-engineer-secret-recordings.html": 1795517511787,
-    "https://abcnews.com/International/wireStory/spokesperson-ousted-bangladeshi-prime-minister-sheikh-hasina-plans-138398785": 1795517540358,
-    "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-return-to-bangladesh/article71737182.ece": 1795517540358,
-    "https://www.aljazeera.com/news/2026/11/24/sheikh-hasina-plans-to-return-to-bangladesh-from-exile-on-december-16?traffic_source=rss": 1795517540358,
-    "https://www.dw.com/en/exiled-leader-sheikh-hasina-plans-to-return-to-bangladesh-on-dec-16/a-80028083?maca=en-rss-en-all-1573-rdf": 1795517540358,
-    "https://www.bbc.co.uk/news/articles/c60rk1yj07xeo?at_medium=RSS&at_campaign=rss": 1795517540358,
-    "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-december-return-6576891": 1795517540358,
     "https://www.nytimes.com/2026/11/24/us/politics/trump-rudy-giuliani-presidential-medal-of-freedom.html": 1795554456007,
     "https://www.scmp.com/news/world/united-states-canada/article/3375672/trump-awards-rudy-giuliani-medal-freedom-highest-us-civilian-honour": 1795554456007,
     "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss": 1795554524962,
@@ -204,11 +196,21 @@
     "https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution": 1796089902495,
     "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter": 1796089902495,
     "https://www.scmp.com/news/world/united-states-canada/article/3376357/us-judge-delays-firing-squad-execution-fort-hood-shooter-nidal-hasan": 1796089902495,
-    "https://www.channelnewsasia.com/world/nidal-hasan-execution-us-army-fort-shooter-6593741": 1796089902495
+    "https://www.channelnewsasia.com/world/nidal-hasan-execution-us-army-fort-shooter-6593741": 1796089902495,
+    "https://www.nytimes.com/2026/12/01/arts/music/amplifier-newsletter-bonnie-raitt-beyonce-40.html": 1796152057695,
+    "https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c?mod=mw_rss_topstories": 1796152057695,
+    "https://www.bbc.co.uk/sounds/play/w3ct990r?at_medium=RSS&at_campaign=rss": 1796152057695,
+    "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/": 1796152067646,
+    "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss": 1796152067646,
+    "https://www.aljazeera.com/video/newsfeed/2026/12/1/un-israel-committed-war-crimes-in-lebanon?traffic_source=rss": 1796152067646,
+    "https://www.france24.com/en/video/20261201-un-says-israel-likely-committed-war-crimes-in-lebanon": 1796152067646,
+    "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html": 1796152067646,
+    "https://www.channelnewsasia.com/world/israel-lebanon-war-crimes-un-investigation-6595631": 1796152067646,
+    "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights": 1796152067646,
+    "https://www.euronews.com/2026/12/01/un-accuses-israel-of-likely-crimes-against-humanity-in-lebanon": 1796152067646,
+    "https://news.sky.com/story/israel-committed-war-crimes-in-lebanon-un-report-suggests-13618662": 1796152067646
   },
   "fps": {
-    "affiliated-allegedly-employee-government-meetings-openai-recorded-saudi": 1795517511787,
-    "bangladesh-dec-exile-hasina-home-leader-ousted-plans": 1795517540358,
     "life-tech": 1795554524962,
     "agencies-breach-information-some-spy-suffer-unclassified": 1795582399366,
     "australia-china-islands-pact-sign-solomon-stymieing-sweeping": 1795582405755,
@@ -240,6 +242,8 @@
     "course-defeat-nchez-puts-reset-rightward-shift-spain": 1796038157920,
     "bid-china-first-jinping-jong-kim-make-state": 1796038170730,
     "burnham-calls-point-reaching-safeguards-tipping-warns": 1796089886341,
-    "delays-execution-fort-hood-judge-shooter": 1796089902495
+    "delays-execution-fort-hood-judge-shooter": 1796089902495,
+    "like-sounds-turning-what": 1796152057695,
+    "accuses-committing-crimes-israel-lebanon-nations-united-war": 1796152067646
   }
 }
