@@ -111,6 +111,9 @@
   "publishedAt": "2026-12-01T01:51:42.787Z",
   "updatedAt": "2026-12-01T01:51:42.787Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122175821318681745",
+    "sharedAt": "2026-12-01T01:55:21.631Z"
+  },
   "ogImage": "/og/federal-judge-blocks-imminent-execution-of-former-military-psychiatrist.jpg"
 }
