@@ -1,37 +1,125 @@
 {
-  "updatedAt": "2026-11-30T11:29:07.942Z",
+  "updatedAt": "2026-12-01T01:51:19.329Z",
   "videos": [
     {
-      "id": "kpSgivGpjhI",
-      "title": "Should the sale of smart glasses be restricted over the potential risks to privacy?",
+      "id": "NoUwMm7_jSA",
+      "title": "Students smash windows and damage street signs as protesters call for Edi Rama to resign",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-01T01:30:10.000Z",
+      "description": "Students continued their protests in Albania on Monday, smashing the windows of a security booth at State Police headquarters and damaging traffic lights and signs as they marched through the city."
+    },
+    {
+      "id": "01RwBET3lkg",
+      "title": "The Punisher on trial: How Philippines' Duterte ended up at the ICC",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-01T01:26:32.000Z",
+      "description": "Former Philippine leader Rodrigo Duterte denied charges of murder and attempted murder at the International Criminal Court for alleged crimes against humanity from a bloody anti-drug campaign. Here's a look at what the e"
+    },
+    {
+      "id": "PtyQYmYaiuQ",
+      "title": "Rihanna opens up about “terrifying” home shooting.",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-11-30T11:15:39.000Z",
-      "description": "Subscribe to our channel here: https://bbc.in/bbcnews"
+      "publishedAt": "2026-12-01T01:23:18.000Z",
+      "description": ""
     },
     {
-      "id": "TCptXUA5W40",
-      "title": "Victims' rights campaigners outraged ahead of Huw Edwards documentary",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-11-30T11:14:48.000Z",
-      "description": "A victims' rights campaigner has told Sky News that survivors of sexual abuse will be distressed if Channel 4 airs a documentary made with former BBC newsreader and convicted sex offender Huw Edwards."
+      "id": "v5d95HzkjDg",
+      "title": "Sheikh Hasina wants to go home",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-01T01:00:39.000Z",
+      "description": "Thousands of supporters of ousted Bangladeshi leader Sheikh Hasina took to the streets of her hometown on Sunday and Monday, ahead of her planned return to the country from exile. "
     },
     {
-      "id": "edDnPVQ1HeA",
-      "title": "From Trump to Meloni, far-right leaders congratulate Spain's Feijoo on election win • FRANCE 24",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-11-30T11:08:11.000Z",
-      "description": "In the wake of Sunday's snap election in Spain, right-wing and far right figures in Europe and beyond have been hailing the conservative Popular Party's (PP) victory. PP leader Alberto Nuñez Feijoo defeated socialist Pri"
-    },
-    {
-      "id": "GW2a09ACFDA",
-      "title": "Sarkozy appeals five-year sentence in Libya campaign funding case",
+      "id": "UhePjz5XwQ4",
+      "title": "Doha 'Medicide' exhibit honours Gaza's health workers and documents hospital destruction",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-11-30T10:21:21.000Z",
-      "description": "Former French President Nicolas Sarkozy is appealing his conviction and five-year prison sentence for criminal conspiracy linked to allegations that his 2007 presidential campaign received millions of euros from former L"
+      "publishedAt": "2026-12-01T00:55:03.000Z",
+      "description": "Israel's attacks on Gaza continue despite the US-brokered ceasefire. The UN says the destruction of hospitals and medical centres during the war has pushed health services into a \"cycle of dysfunction\"."
+    },
+    {
+      "id": "4NYzDbX0gOg",
+      "title": "PM warns Channel 4 over Huw Edwards film",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-11-30T23:00:28.000Z",
+      "description": "The Wrap will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight. "
+    },
+    {
+      "id": "KtGNztyGiJM",
+      "title": "Vox repatriation scheme may create some tension in PP coalition talks, expert says • FRANCE 24",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-11-30T22:38:50.000Z",
+      "description": "Negotiations are around the corner for Spain's centre-right People's party and far right Vox. Immigration and tighter border controls are seen dominating the talks: while Vox is pushing for mass deportations, the PP has "
+    },
+    {
+      "id": "mmTLLIqdR7Q",
+      "title": "A look inside Melania Trump's Christmas decorations at the White House",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-01T00:08:51.000Z",
+      "description": "US First Lady Melania Trump on Monday unveiled the Christmas decorations at the White House, filling it with flora ranging from succulents to hanging amaranth to traditional evergreens, and in one room, a futuristic spar"
+    },
+    {
+      "id": "A-66UVfjSQo",
+      "title": "Toyflation? US holiday shoppers face rare price rises for playthings",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-01T01:02:15.000Z",
+      "description": "Shoppers are in for a big sticker shock in the toy aisle this holiday season as the effects of high oil prices from the war in Iran deliver a lasting bite."
+    },
+    {
+      "id": "UYmNnwRM_4g",
+      "title": "Congress prepares to grill Jensen Huang over China security concerns",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-11-30T23:48:24.000Z",
+      "description": "Jensen Huang is to appear before Congress on Tuesday to face questions from US lawmakers, just days after he was reinstated as CEO of Nvidia."
+    },
+    {
+      "id": "smXleD4R37E",
+      "title": "A tennis racket for the Pope",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-11-30T22:43:51.000Z",
+      "description": "The German chancellor’s gift for the Pope may have been playful, but his first audience with the pontiff focused on Ukraine and AI. Defense was one of the talking points in talks afterwards with the Italian PM."
+    },
+    {
+      "id": "CK-fnEtREnU",
+      "title": "Israel greenlights Board of Peace plan: Will Gaza stabilisation force put reconstruction on track?",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-01T00:23:30.000Z",
+      "description": "It's been more than 400 days since a ceasefire was announced in Gaza."
+    },
+    {
+      "id": "xFEJuGQ83AM",
+      "title": "Russia says it's being pushed to verge of war with NATO",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-11-30T22:02:37.000Z",
+      "description": "'The only way to get Russia to stop killing women and children in Ukraine is to put the pressure on', that was what Estonia's leader Kristen Michal told our correspondent Ivor Bennett shortly before he closed his borders"
+    },
+    {
+      "id": "cqXeD2JHHUU",
+      "title": "'We talk to them' puppet makers bring Christmas windows to life • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-11-30T22:10:56.000Z",
+      "description": "December is upon us, and that means the Christmas season is underway. One family of puppeteers has carried on the tradition of animated shop windows for five generations, and this year brings a handcrafted show to Paris'"
+    },
+    {
+      "id": "3N_CF7f67FM",
+      "title": "Hakeem Jeffries accuses House Republicans for trying to 'bury' the Nvidia scandal",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-11-30T22:41:27.000Z",
+      "description": "House Democratic Leader Hakeem Jeffries accused Republicans of trying to bury the Nvidia scandal by holding Tuesday's interview with Nvidia CEO Jensen Huang behind closed doors and shutting out the House Intelligence Com"
     },
     {
       "id": "vLekFWIonlA",
@@ -42,68 +130,12 @@
       "description": "Zeeshan Ali, Pakistan's first person in orbit and the first foreigner to board China's space station, returned to Earth just before dawn on November 30, completing a five-day mission celebrated as a milestone for both co"
     },
     {
-      "id": "H1dbbxOTUCE",
-      "title": "Health clinic attacked as deaths top 6,000 in Congo’s Ebola outbreak",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-11-30T08:00:16.000Z",
-      "description": "Healthcare workers in eastern Congo have faced fierce resistance from communities when addressing the Ebola outbreak, and both burial teams and people raising awareness for response measures have been attacked.\r"
-    },
-    {
-      "id": "PRWEhrZ0rCE",
-      "title": "Socialists lose power as Spain swings right",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-11-30T03:10:29.000Z",
-      "description": "Spanish voters delivered a decisive rightward shift, ending Socialist Prime Minister Pedro Sanchez’s eight years in power. The conservative People's Party will need the far-right Vox party's support to form a government."
-    },
-    {
-      "id": "nSguae60CqY",
-      "title": "About 2,000 migrants arrived in Crete by boat since Friday, Greek officials say.",
+      "id": "Ci9P3sFCucI",
+      "title": "How the far right could return to power in Spain following elections",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-11-30T10:39:38.000Z",
-      "description": ""
-    },
-    {
-      "id": "qz4t5hlp1-8",
-      "title": "Trial of former Philippine President Rodrigo Duterte begins at ICC",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-11-30T07:46:52.000Z",
-      "description": "Watch from The Hague as the trial of former Philippine President Rodrigo Duterte begins at the International Criminal Court. "
-    },
-    {
-      "id": "bGn_UPjKBcI",
-      "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-11-29T18:27:33.000Z",
-      "description": "Joshua Leifer, journalist and columnist, and Noga Tarnopolsky, our correspondent in Jerusalem, are with us. "
-    },
-    {
-      "id": "u27IsAqM2P8",
-      "title": "Gaza Stabilisation Force: Israel limits mission to disarming Hamas",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-11-30T09:55:06.000Z",
-      "description": "Israel has approved an initial pilot deployment of an international stabilization force into Gaza, with its mission narrowly defined as disarming Hamas."
-    },
-    {
-      "id": "R9DVuUTn7qQ",
-      "title": "Venezuela set world record for largest marching band",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-11-30T07:51:20.000Z",
-      "description": "More than 13,000 Venezuelan musicians marched through Caracas to set a Guinness World Record for the world's largest marching band, organizers and Guinness officials said."
-    },
-    {
-      "id": "raUf0obpd8Y",
-      "title": "Victory for Spain's conservatives, as socialist Pedro Sanchez is ousted after eight years",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-11-30T07:05:09.000Z",
-      "description": "Popular Party candidate Alberto Núñez Feijóo celebrated the party's win Sunday in Spain's general election with supporters gathered outside the party's headquarter in Madrid. Conservative and far-right parties defeated S"
+      "publishedAt": "2026-11-30T22:30:19.000Z",
+      "description": "The far right could return to power in Spain for the first time since the dictatorship of Francisco Franco ended in 1975. The nationalist, anti-immigration Vox party, led by Santiago Abascal, is expected to form a govern"
     },
     {
       "id": "JaD74E1Rpk0",
@@ -114,84 +146,52 @@
       "description": "Spanish Prime Minister Pedro Sanchez has conceded defeat after the conservative People's Party and its potential far-right coalition partner Vox secured a combined parliamentary majority, bringing eight years of Socialis"
     },
     {
-      "id": "SZYf8kys9hA",
-      "title": "‘I've been in pain for years, but dentists won't touch my Turkey teeth’",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-11-30T06:00:31.000Z",
-      "description": "Going abroad for dental work has grown in popularity in recent years and for most the destination is Turkey."
+      "id": "Tq6vhe1BJbQ",
+      "title": "Fighting intensifies in Sudan's Blue Nile as army and RSF claim gains near Damazin",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-11-30T23:05:55.000Z",
+      "description": "Violence between Sudan's army and the paramilitary Rapid Support Forces (RSF) is intensifying in the southern Blue Nile state. Heavy fighting has been reported, with both sides claiming control of strategic areas near th"
     },
     {
-      "id": "y1gs8O0sDOY",
-      "title": "Full coverage",
+      "id": "zsssdqBLpKE",
+      "title": "Ghana's billion-dollar illegal gold mining crisis",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-11-29T16:27:35.000Z",
-      "description": "Spain's voters are going to the polls in a crucial snap general election called by the country's left-wing prime minister, Pedro Sanchez."
+      "publishedAt": "2026-11-30T21:59:44.000Z",
+      "description": "Deep inside Ghana's forests, illegal mining is poisoning water supplies and threatening millions of lives. Our Africa correspondent Yousra Elbagir joins Matt Barbet on the show to discuss the full report."
     },
     {
-      "id": "yolrVbCc7vg",
-      "title": "In Damascus, Syria, transforming war rubble into art and symbols of hope • FRANCE 24 English",
+      "id": "CIKnBlZphA0",
+      "title": "What we know: Spanish journalist assaulted by Israeli settler in the West Bank • FRANCE 24 English",
       "channel": "FRANCE 24 English",
       "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-11-29T17:43:44.000Z",
-      "description": "In Damascus, Syria, art rises from the ruins of war — turning rubble into a symbol of hope."
+      "publishedAt": "2026-11-30T21:41:52.000Z",
+      "description": "Israeli police have opened two investigations after three European journalists were assaulted by Israeli settlers near Jericho in the occupied West Bank. Viral footage shows Spanish journalist Laura de Chiclana being vio"
     },
     {
-      "id": "hczS9MKqpHo",
-      "title": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-11-30T09:41:56.000Z",
-      "description": "Pakistan’s military says it is sending troops to support Saudi Arabia as it continues to be attacked by Yemen’s Houthis. The announcement comes days after officials met in Islamabad under the Mecca defence pact."
-    },
-    {
-      "id": "cgIeRSoohgM",
-      "title": "Beach Boys vocalist Mike Love dies at 85",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-11-29T20:24:07.000Z",
-      "description": "Mike Love, the longtime frontman and co-founder of the Beach Boys who helped write some of the band's biggest hits while remaining one of its most controversial figures, died at the age of 85. No cause of death was given"
-    },
-    {
-      "id": "9_6QvJ-4sBY",
-      "title": "Albania police use water cannons to disperse protesters calling for Edi Rama to resign",
+      "id": "H1dbbxOTUCE",
+      "title": "Health clinic attacked as deaths top 6,000 in Congo’s Ebola outbreak",
       "channel": "Associated Press",
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-11-29T20:55:24.000Z",
-      "description": "Police used water cannons to disperse protesters who took to the streets of the Albanian capital for a second day on Sunday, calling for Prime Minister Edi Rama to resign. (AP video by Florent Bajrami, Erijon Xhabafti)\r"
+      "publishedAt": "2026-11-30T08:00:16.000Z",
+      "description": "Healthcare workers in eastern Congo have faced fierce resistance from communities when addressing the Ebola outbreak, and both burial teams and people raising awareness for response measures have been attacked.\r"
     },
     {
-      "id": "W8ZtqT6jCZM",
-      "title": "Spanish election results: Conservative PP and far-right Vox could form next government",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-11-29T23:33:25.000Z",
-      "description": "Spain's Prime Minister Pedro Sanchez has conceded defeat in Spain’s parliamentary election. The conservative People's Party and their potential partner in government, the far-right VOX, have secured a combined victory.  "
+      "id": "R9DVuUTn7qQ",
+      "title": "Venezuela set world record for largest marching band",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-11-30T07:51:20.000Z",
+      "description": "More than 13,000 Venezuelan musicians marched through Caracas to set a Guinness World Record for the world's largest marching band, organizers and Guinness officials said."
     },
     {
-      "id": "O5_E_9k-jso",
-      "title": "Questions remain as People's Party claims victory in Spain's election.",
+      "id": "IIMVgfvBJho",
+      "title": "Moment schoolgirl in Latvia narrowly escapes speeding train.",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-11-30T04:30:22.000Z",
+      "publishedAt": "2026-11-30T22:00:03.000Z",
       "description": ""
-    },
-    {
-      "id": "VWW_oU3J_84",
-      "title": "BBC boss faces questions from Public Accounts Committee",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-11-29T15:55:16.000Z",
-      "description": "BBC director-general Matt Brittin will answer questions from the Public Accounts Committee on the corporation's efficiency and transformation programme."
-    },
-    {
-      "id": "kptOBxzdsmA",
-      "title": "Gaza war disrupts vital treatment for children with autism",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-11-30T08:48:54.000Z",
-      "description": "Children with autism in Gaza are losing access to vital treatment as war and displacement disrupt specialist care. A temporary therapy tent in Deir al-Balah offers some support."
     }
   ]
 }

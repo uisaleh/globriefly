@@ -1,26 +1,25 @@
-11:29:07 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-11:29:07 collecting videos…
-11:29:07   video feed BBC News: 15 in feed, 5 kept
-11:29:07   video feed Al Jazeera English: 15 in feed, 5 kept
-11:29:07   video feed DW News: 15 in feed, 5 kept
-11:29:07   video feed FRANCE 24 English: 15 in feed, 5 kept
-11:29:07   video feed Sky News: 15 in feed, 5 kept
-11:29:07   video feed Reuters: 15 in feed, 5 kept
-11:29:07   video feed Associated Press: 15 in feed, 5 kept
-11:29:07 videos: saved 24
-11:29:07 collecting feeds…
-11:29:11 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-11:29:11 589 new items
-11:29:12 451 candidate stories
-11:29:12 categories needing stories: business, science, health, sports, entertainment, politics, technology, world → reserved business
-11:29:12 writing: Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump (2 sources)
-11:29:12   source text: 5556 / 569 chars
-11:29:17 writer returned unusable output: { "headline": "Spain votes out Socialist government, opening path for conservative coalition", "standfirst": "Spain's snap election ended eight years of Soc
-11:29:17   skipped
-11:29:17 writing: Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties (11 sources)
-11:29:18   source text: 4487 / 1303 / 4606 chars
-11:29:23   too close to source wording — rewriting
-11:29:32   ✓ published: /news/kim-jong-un-travels-to-beijing-for-high-level-summit-with-xi-jinping/ [world] image: wikimedia via idea "Kim Jong Un Xi Jinping"
-11:29:32 writing explainer for: Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties
-11:29:37   ✓ explainer: /news/why-is-kim-jong-un-making-a-rare-state-visit-to-china/
-11:29:37 done — 1 stories
+01:51:18 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+01:51:18 collecting videos…
+01:51:19   video feed BBC News: 15 in feed, 5 kept
+01:51:19   video feed Al Jazeera English: 15 in feed, 5 kept
+01:51:19   video feed DW News: 15 in feed, 5 kept
+01:51:19   video feed FRANCE 24 English: 15 in feed, 5 kept
+01:51:19   video feed Sky News: 15 in feed, 5 kept
+01:51:19   video feed Reuters: 15 in feed, 5 kept
+01:51:19   video feed Associated Press: 15 in feed, 5 kept
+01:51:19 videos: saved 24
+01:51:19 collecting feeds…
+01:51:20 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+01:51:20 804 new items
+01:51:21 642 candidate stories
+01:51:21 categories needing stories: politics, business, science, health, sports, entertainment, technology → reserved politics
+01:51:21 writing: Burnham warns AI reaching a 'tipping point' as he calls for new safeguards (2 sources)
+01:51:22   source text: 5070 / 738 chars
+01:51:30   ✓ published: /news/uk-prime-minister-warns-artificial-intelligence-is-reaching-a-dangerous/ [politics] image: wikimedia via idea "House of Commons London"
+01:51:30 writing: Judge Delays Execution of Fort Hood Shooter (10 sources)
+01:51:30   source text: 1926 / 2672 / 3986 chars
+01:51:35   too close to source wording — rewriting
+01:51:43   ✓ published: /news/federal-judge-blocks-imminent-execution-of-former-military-psychiatrist/ [world] image: wikimedia via idea "Fort Hood military base"
+01:51:43 writing explainer for: Judge Delays Execution of Fort Hood Shooter
+01:51:48   ✓ explainer: /news/why-was-the-execution-of-fort-hood-shooter-nidal-hasan-halted/
+01:51:48 done — 2 stories
