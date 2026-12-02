@@ -104,6 +104,9 @@
   "publishedAt": "2026-12-02T16:04:28.513Z",
   "updatedAt": "2026-12-02T16:04:28.513Z",
   "readingMinutes": 4,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122175940754681745",
+    "sharedAt": "2026-12-02T16:08:52.497Z"
+  },
   "ogImage": "/og/popular-apple-tablets-return-to-previous-cost-levels-through-new.jpg"
 }
