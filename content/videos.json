@@ -1,29 +1,141 @@
 {
-  "updatedAt": "2026-12-01T19:07:27.265Z",
+  "updatedAt": "2026-12-02T16:04:15.500Z",
   "videos": [
     {
-      "id": "GF7J4fZJC9c",
-      "title": "BREAKING",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-01T19:00:29.000Z",
-      "description": "Sir Michael Caine has died."
+      "id": "BAXhGmJ0i1g",
+      "title": "El Salvador mass trial begins for more than 560 alleged gang members",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-02T15:59:32.000Z",
+      "description": "A mass trial of more than 560 alleged members of a criminal gang, the Barrio 18 group, has started in El Salvador."
     },
     {
-      "id": "39srEH7XAds",
-      "title": "Chile arrests French athletes for desecrating archaeological site",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-01T18:46:46.000Z",
-      "description": "Chile has arrested 14 French runners for allegedly trespassing at a protected archaeological site. A video shared by their sponsor appeared to show them climbing the hill where the Giant of Tarapaca geoglyph is located."
-    },
-    {
-      "id": "YlP8JcHpWIQ",
-      "title": "'Court of last resort': ICC prosecution 'presents pretty compelling case' against Duterte",
+      "id": "VVyVI8KaFlQ",
+      "title": "'People are extremely scared': Deadly Russian drone attack hits central Kyiv • FRANCE 24 English",
       "channel": "FRANCE 24 English",
       "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-01T18:42:56.000Z",
-      "description": "“What happened to our empathy?” For Lian Buan, Senior Investigative Reporter at Rappler and Southeast Asia researcher at Human Rights Watch, the proceedings against former Philippine president at the International Crimin"
+      "publishedAt": "2026-12-02T15:50:41.000Z",
+      "description": "Debris ​from ​a Russian drone sparked fires ​in ‌central ⁠Kyiv ‌on Wednesday, ⁠the mayor said, ​following loud explosions. Thick black smoke billowed over the city’s opera house, a treasured landmark in the historic Old "
+    },
+    {
+      "id": "7Fzi4P0adho",
+      "title": "Hundreds flee eastern DR Congo into Burundi as rebels advance",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-02T15:45:12.000Z",
+      "description": "Hundreds of civilians fleeing violence in eastern Democratic Republic of Congo have crossed into Burundi."
+    },
+    {
+      "id": "NZGx9RqXKh0",
+      "title": "Trump tells reporters Jensen Huang needs to ‘get back to business’",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-02T15:23:20.000Z",
+      "description": "President Donald Trump told reporters in the Oval Office on Tuesday that he was tracking Nvidia CEO Jensen Huang’s testimony before congressional committees, and defended Huang’s opening statement that he didn’t think Al"
+    },
+    {
+      "id": "PFmMuVgdgMs",
+      "title": "Takeaways from Kim Jong Un's first state visit to China",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-02T15:01:13.000Z",
+      "description": "For all the bonhomie on display between Xi Jinping and Kim Jong Un during the first state visit to Beijing by a leader of a nuclear-armed North Korea since 1982, tense undercurrents run through the relationship."
+    },
+    {
+      "id": "BkwhT5h88bg",
+      "title": "The Patriot problem",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-02T15:00:21.000Z",
+      "description": "Almost five years into Russia's full-scale invasion, Ukraine is running out of the missiles that can stop Russia's ballistic attacks. But the shortage reaches far beyond Ukraine: the war with Iran has drained US and Gulf"
+    },
+    {
+      "id": "qs2eQ1VN9S8",
+      "title": "Are AI cyber attacks going to become the new normal?",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-02T13:39:22.000Z",
+      "description": "After the AI cyber attack on the DWP, the PM has warned we're at a tipping point. "
+    },
+    {
+      "id": "mYiINtkg2z4",
+      "title": "Chinese cuisine gains Unesco cultural heritage status.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-02T14:27:26.000Z",
+      "description": "Subscribe to our channel here: https://bbc.in/bbcnews"
+    },
+    {
+      "id": "UZfmV10sxKI",
+      "title": "FRANCE 24's 20th anniversary: Reporting from Rome and the Vatican with Seema Gupta • FRANCE 24",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-02T15:24:56.000Z",
+      "description": "As France 24 marks its 20th anniversary on December 6, we look back at two decades of international news reporting through the eyes of our 200 correspondents around the world. From political upheavals to historic moments"
+    },
+    {
+      "id": "R2JgMLShL70",
+      "title": "Several people killed in Russian strike on Ukraine bus station",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-02T15:10:39.000Z",
+      "description": "At least six people have been killed and 12 injured in a Russian strike on a bus station in Ukraine’s Kharkiv. President Volodymyr Zelenskyy said the station was deliberately targeted during the morning rush hour. Russia"
+    },
+    {
+      "id": "GUgYj2VdXZI",
+      "title": "Mother of soldier killed in Fort Hood attack reacts to pause of execution",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-02T13:52:27.000Z",
+      "description": "The mother of a soldier who was killed in the 2009 Fort Hood attack criticized a ruling on Monday that paused former Army Maj. Nidal Hasan’s execution just days before he was set to die."
+    },
+    {
+      "id": "kJerZ-v6ULo",
+      "title": "Ford quits Germany: another crisis point for Europe's auto sector",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-02T14:42:42.000Z",
+      "description": "Ford will cease car production in Germany in mid-2028 with the loss of around 2,300 jobs, citing high costs, competition from Chinese rivals and European regulation pushing automakers towards electric vehicles."
+    },
+    {
+      "id": "vN-9biQi238",
+      "title": "Powerful storm hits Southern California unleashing flooding",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-02T05:14:10.000Z",
+      "description": "A monster storm is moving through Southern California bringing life-threatening flash floods and torrential rains. Some drivers in the Los Angeles region were stranded in their submerged cars. Even Hollywood is hunkering"
+    },
+    {
+      "id": "Bi_wgweXyeo",
+      "title": "Will Moscow attempt false flag operation as Estonia border closes?",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-02T13:28:30.000Z",
+      "description": "Do you want to attend an evening with Deborah Haynes and Michael Clarke, plus special guests?"
+    },
+    {
+      "id": "2vyUdJoee8A",
+      "title": "The contraception conspiracy",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-02T13:00:30.000Z",
+      "description": "Influencers are spreading viral birth-control misinformation to millions. "
+    },
+    {
+      "id": "oTNSpQN5RIo",
+      "title": "2027 French presidential race: Lisnard makes unexpected breakthrough in new poll • FRANCE 24",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-02T15:22:45.000Z",
+      "description": "A new opinion poll has shaken up the race for France's 2027 presidential election, putting a previously less prominent figure in the spotlight. David Lisnard, the mayor of Cannes, is now projected to reach the second rou"
+    },
+    {
+      "id": "Mpkt5D8rAWI",
+      "title": "Displaced Palestinians struggle as Gaza winter storm floods tents",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-02T14:30:01.000Z",
+      "description": "A winter storm is reaching its peak in the Gaza Strip."
     },
     {
       "id": "kDw44jMPP4Q",
@@ -42,156 +154,44 @@
       "description": "Portuguese Foreign Minister Paulo Rangel said  the Russian government under President Vladimir Putin is a threat to European security — not its people or culture — and urged the United States not to treat the regime like"
     },
     {
-      "id": "73JLLSvCX9A",
-      "title": "Ford to end car production in Cologne after nearly a century",
+      "id": "PgY4r8TpoI8",
+      "title": "Why Warren Buffett was more than the world's greatest investor",
       "channel": "DW News",
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-01T18:24:50.000Z",
-      "description": "Ford plans to end vehicle production at its Cologne plant in June 2028, affecting around 2,300 jobs and ending an industrial chapter that began in the early 1930s. The company says high production costs and weak profitab"
+      "publishedAt": "2026-12-02T02:52:25.000Z",
+      "description": "Warren Buffett has died at the age of 96. The billionaire investor built Berkshire Hathaway into a trillion-dollar company and became one of the most admired figures in business. But Buffett's legacy goes far beyond stoc"
     },
     {
-      "id": "USnpKzC9tN0",
-      "title": "Acting legend Sir Michael Caine dies aged 93",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-01T18:06:40.000Z",
-      "description": "Legendary actor Sir Michael Caine has died at the age of 93."
-    },
-    {
-      "id": "4NYzDbX0gOg",
-      "title": "PM warns Channel 4 over Huw Edwards film",
+      "id": "Ux_9LZazwVA",
+      "title": "NATO chief gives update after meeting with foreign ministers",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-11-30T23:00:28.000Z",
-      "description": "The Wrap will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight. "
+      "publishedAt": "2026-12-02T08:52:05.000Z",
+      "description": "NATO Secretary General Mark Rutte holds a news conference in Brussels at the end of NATO foreign ministers meeting."
     },
     {
-      "id": "mhGa7P0cqto",
-      "title": "Pastor’s defiant message after Israeli settlers attack his church",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-01T18:11:46.000Z",
-      "description": "Israeli settler group ‘Hilltop Youth’ set fire to a Palestinian church in the village of Taybeh, in the occupied West Bank. Father Jack Abed, the pastor of the church, spoke to Al Jazeera about the attack which destroyed"
-    },
-    {
-      "id": "6PrcUlStpxQ",
-      "title": "'Like the Berlin Wall': Estonia closes its border with Russia amid sabotage fears • FRANCE 24",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-01T17:10:26.000Z",
-      "description": "Estonia's border with Russia was closed Tuesday following acts of sabotage targeting the defence sector that the country's domestic intelligence service blamed on Russia, part of a wider campaign by Moscow across Europe."
-    },
-    {
-      "id": "PKRexEXOWDg",
-      "title": "AP video journalist describes the scene as Jensen Huang testifies on Capitol Hill",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-01T18:25:05.000Z",
-      "description": "Nvidia’s reinstated CEO Jensen Huang told House panels Tuesday that he did not believe the Chinese woman with whom he had a relationship was a spy. AP video journalist River Zhang describes the moment Huang arrived on Ca"
-    },
-    {
-      "id": "KurMMiZKnZw",
-      "title": "UN chief says world is approaching climate tipping point",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-01T18:28:03.000Z",
-      "description": "UN Secretary-General Antonio Guterres said during an interview at the Reuters NEXT conference in New York that climate change is 'getting out of control,' with emissions reaching their highest level in 2025."
-    },
-    {
-      "id": "spFJNWl8yFQ",
-      "title": "A ''license to kill'' for French police?",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-01T18:00:21.000Z",
-      "description": "France has approved a controversial new law that presumes police officers acted lawfully when using their firearms. Supporters say it offers greater protection to officers facing dangerous situations. Opponents, includin"
-    },
-    {
-      "id": "PYZ74J743Qk",
-      "title": "Historic building lifted and moved to new location in Bern, Switzerland.",
+      "id": "4lQJcOKMp2Q",
+      "title": "US House of Representatives passes bill to release more Epstein files.",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-01T17:10:19.000Z",
+      "publishedAt": "2026-12-02T12:15:39.000Z",
       "description": ""
     },
     {
-      "id": "xFEJuGQ83AM",
-      "title": "Russia says it's being pushed to verge of war with NATO",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-11-30T22:02:37.000Z",
-      "description": "'The only way to get Russia to stop killing women and children in Ukraine is to put the pressure on', that was what Estonia's leader Kristen Michal told our correspondent Ivor Bennett shortly before he closed his borders"
-    },
-    {
-      "id": "6WMQBmg0RDQ",
-      "title": "Why is Modi expanding India’s parliament?",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-01T17:57:27.000Z",
-      "description": "India is planning to redraw its electoral map by supersizing parliament. But critics warn it could help Modi's ruling BJP stay in power and threaten India’s democracy. Al Jazeera’s Ava Warriner explains what’s at stake."
-    },
-    {
-      "id": "AR5yAXrrQZY",
-      "title": "Sistine Chapel cleaning sheds light on Michelangelo's technique • FRANCE 24 English",
+      "id": "YlP8JcHpWIQ",
+      "title": "'Court of last resort': ICC prosecution 'presents pretty compelling case' against Duterte",
       "channel": "FRANCE 24 English",
       "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-01T16:19:07.000Z",
-      "description": "The recent cleaning of the Sistine Chapel's “The Last Judgement” has uncovered a previously unconfirmed painting technique that Michelangelo apparently used to create the sculpted, fleshy corpses that populate his vision"
+      "publishedAt": "2026-12-01T18:42:56.000Z",
+      "description": "“What happened to our empathy?” For Lian Buan, Senior Investigative Reporter at Rappler and Southeast Asia researcher at Human Rights Watch, the proceedings against former Philippine president at the International Crimin"
     },
     {
-      "id": "wUBq9peyItU",
-      "title": "Ground stop was caused by a bad installation and a flaw in a fiber optic line, FAA leader says",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-01T18:09:12.000Z",
-      "description": "The nationwide ground stop that disrupted air traffic across the U.S. last month was caused by the combination of a bad installation of a new router with a flaw in a fiber optic line, the head of the Federal Aviation Adm"
-    },
-    {
-      "id": "OrPC29fEAQ4",
-      "title": "US lawmaker says he opposes Nvidia aiding China as Huang faces Congress",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-01T18:06:30.000Z",
-      "description": "The Republican chairman of the US House Foreign Affairs Committee said he would press Nvidia CEO Jensen Huang on what information may have reached Chinese government officials and whether the chipmaker worked to circumve"
-    },
-    {
-      "id": "UP8l4FnuGSI",
-      "title": "Fireworks banned in Switzerland",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-01T16:31:30.000Z",
-      "description": "In Switzerland, 60% of voters supported a ban on “noisy” fireworks. Will Germany be next?"
-    },
-    {
-      "id": "AT8p_li6Ybg",
-      "title": "Israeli extremists set fire to Palestinian churches in West Bank.",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-01T16:30:27.000Z",
-      "description": ""
-    },
-    {
-      "id": "zsssdqBLpKE",
-      "title": "Ghana's billion-dollar illegal gold mining crisis",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-11-30T21:59:44.000Z",
-      "description": "Deep inside Ghana's forests, illegal mining is poisoning water supplies and threatening millions of lives. Our Africa correspondent Yousra Elbagir joins Matt Barbet on the show to discuss the full report."
-    },
-    {
-      "id": "x6KYN3SYUDM",
-      "title": "Is the international justice system racist?",
+      "id": "IjU6lyLS2Ug",
+      "title": "Albania uses Israeli drones to curb protests",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-01T17:35:06.000Z",
-      "description": "Is the international justice system racist? #DohaDebates"
-    },
-    {
-      "id": "KtGNztyGiJM",
-      "title": "Vox repatriation scheme may create some tension in PP coalition talks, expert says • FRANCE 24",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-11-30T22:38:50.000Z",
-      "description": "Negotiations are around the corner for Spain's centre-right People's party and far right Vox. Immigration and tighter border controls are seen dominating the talks: while Vox is pushing for mass deportations, the PP has "
+      "publishedAt": "2026-12-02T14:10:10.000Z",
+      "description": "Albanian police used Israeli drones to tear-gas people during massive anti-government demonstrations over the weekend. Albanian protesters, mostly students, organised their biggest protests yet on Albania’s Independence "
     }
   ]
 }

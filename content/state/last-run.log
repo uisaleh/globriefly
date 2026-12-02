@@ -1,22 +1,57 @@
-19:07:26 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-19:07:26 collecting videos…
-19:07:26   video feed BBC News: 15 in feed, 5 kept
-19:07:26   video feed Al Jazeera English: 15 in feed, 5 kept
-19:07:27   video feed DW News: 15 in feed, 5 kept
-19:07:27   video feed FRANCE 24 English: 15 in feed, 5 kept
-19:07:27   video feed Sky News: 15 in feed, 5 kept
-19:07:27   video feed Reuters: 15 in feed, 5 kept
-19:07:27   video feed Associated Press: 15 in feed, 5 kept
-19:07:27 videos: saved 24
-19:07:27 collecting feeds…
-19:07:30 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-19:07:30 913 new items
-19:07:31 741 candidate stories
-19:07:31 categories needing stories: business, technology, science, health, sports, entertainment, politics, world → reserved business
-19:07:31 writing: What Turning 40 Sounds Like (3 sources)
-19:07:32   source text: 1236 / 0 / 0 chars
-19:07:42   ✓ published: /news/independent-designers-confront-fast-fashion-platforms-over-stolen/ [business] image: none
-19:07:42 writing: United Nations accuses Israel of committing war crimes in Lebanon (9 sources)
-19:07:43   source text: 7000 / 6074 / 305 / 310 / 5581 chars
-19:07:48   ✓ published: /news/united-nations-human-rights-office-accuses-israel-and-hezbollah-of-war/ [world] image: wikimedia via idea "United Nations flag building"
-19:07:48 done — 2 stories
+16:04:14 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+16:04:14 collecting videos…
+16:04:14   video feed BBC News: 15 in feed, 5 kept
+16:04:14   video feed Al Jazeera English: 15 in feed, 5 kept
+16:04:14   video feed DW News: 15 in feed, 5 kept
+16:04:15   video feed FRANCE 24 English: 15 in feed, 5 kept
+16:04:15   video feed Sky News: 15 in feed, 5 kept
+16:04:15   video feed Reuters: 15 in feed, 5 kept
+16:04:15   video feed Associated Press: 15 in feed, 5 kept
+16:04:15 videos: saved 24
+16:04:15 collecting feeds…
+16:04:19 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+16:04:19 824 new items
+16:04:21 633 candidate stories
+16:04:21 categories needing stories: politics, technology, science, health, sports, entertainment, world, business → reserved politics
+16:04:21 writing: The latest iPads deals have erased their price increases (2 sources)
+16:04:21   source text: 2636 / 0 / 0 chars
+16:04:29   ✓ published: /news/popular-apple-tablets-return-to-previous-cost-levels-through-new/ [politics] image: wikimedia via idea "iPad Pro Apple tablet"
+16:04:29 writing: Rubio warns Ukraine war risks spreading into other countries (5 sources)
+16:04:30   source text: 4306 / 4308 / 5587 chars
+16:04:38   too close to source wording — rewriting
+16:04:53 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+16:05:02 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+16:05:16 gemini gemini-3.6-flash failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+16:05:23 gemini gemini-3.6-flash failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+16:05:29   skipped
+16:05:29 writing explainer for: The latest iPads deals have erased their price increases
+16:05:39   ✓ explainer: /news/why-are-popular-apple-tablets-suddenly-dropping-in-price/
+16:05:39 done — 1 stories
