@@ -1,25 +1,21 @@
-16:04:14 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-16:04:14 collecting videos…
-16:04:14   video feed BBC News: 15 in feed, 5 kept
-16:04:14   video feed Al Jazeera English: 15 in feed, 5 kept
-16:04:14   video feed DW News: 15 in feed, 5 kept
-16:04:15   video feed FRANCE 24 English: 15 in feed, 5 kept
-16:04:15   video feed Sky News: 15 in feed, 5 kept
-16:04:15   video feed Reuters: 15 in feed, 5 kept
-16:04:15   video feed Associated Press: 15 in feed, 5 kept
-16:04:15 videos: saved 24
-16:04:15 collecting feeds…
-16:04:19 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-16:04:19 824 new items
-16:04:21 633 candidate stories
-16:04:21 categories needing stories: politics, technology, science, health, sports, entertainment, world, business → reserved politics
-16:04:21 writing: The latest iPads deals have erased their price increases (2 sources)
-16:04:21   source text: 2636 / 0 / 0 chars
-16:04:29   ✓ published: /news/popular-apple-tablets-return-to-previous-cost-levels-through-new/ [politics] image: wikimedia via idea "iPad Pro Apple tablet"
-16:04:29 writing: Rubio warns Ukraine war risks spreading into other countries (5 sources)
-16:04:30   source text: 4306 / 4308 / 5587 chars
-16:04:38   too close to source wording — rewriting
-16:04:53 gemini gemini-3.5-flash-lite failed (503): {
+18:05:37 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+18:05:37 collecting videos…
+18:05:37   video feed BBC News: 15 in feed, 5 kept
+18:05:37   video feed Al Jazeera English: 15 in feed, 5 kept
+18:05:37   video feed DW News: 15 in feed, 5 kept
+18:05:37   video feed FRANCE 24 English: 15 in feed, 5 kept
+18:05:37   video feed Sky News: 15 in feed, 5 kept
+18:05:37   video feed Reuters: 15 in feed, 5 kept
+18:05:37   video feed Associated Press: 15 in feed, 5 kept
+18:05:37 videos: saved 24
+18:05:37 collecting feeds…
+18:05:40 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+18:05:40 947 new items
+18:05:42 708 candidate stories
+18:05:42 categories needing stories: world, politics, business, technology, science, health, sports, entertainment → reserved world
+18:05:42 writing: Huang’s heated Senate grilling (6 sources)
+18:05:43   source text: 0 / 0 / 395 / 3948 / 7000 chars
+18:05:46 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -27,31 +23,10 @@
   }
 }
 
-16:05:02 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-16:05:16 gemini gemini-3.6-flash failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-16:05:23 gemini gemini-3.6-flash failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-16:05:29   skipped
-16:05:29 writing explainer for: The latest iPads deals have erased their price increases
-16:05:39   ✓ explainer: /news/why-are-popular-apple-tablets-suddenly-dropping-in-price/
-16:05:39 done — 1 stories
+18:06:19   ✓ published: /news/nvidia-chief-jensen-huang-faces-hostile-questioning-from-us-senators/ [world] image: wikimedia via name "Jensen Huang"
+18:06:19 writing: Best Movies of 2026 (4 sources)
+18:06:19   source text: 4025 / 4924 / 7000 chars
+18:06:41   ✓ published: /news/literary-and-scientific-works-shape-cultural-landscape-in-late-2026/ [entertainment] image: wikimedia via idea "open book on wooden table"
+18:06:41 writing explainer for: Huang’s heated Senate grilling
+18:06:45   ✓ explainer: /news/why-is-nvidia-chief-jensen-huang-facing-capitol-hill-scrutiny/
+18:06:45 done — 2 stories
