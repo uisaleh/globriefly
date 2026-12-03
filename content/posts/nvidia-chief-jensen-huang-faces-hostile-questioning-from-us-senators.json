@@ -132,6 +132,9 @@
   "publishedAt": "2026-12-03T18:06:18.687Z",
   "updatedAt": "2026-12-03T18:06:18.687Z",
   "readingMinutes": 4,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176020044681745",
+    "sharedAt": "2026-12-03T18:09:58.427Z"
+  },
   "ogImage": "/og/nvidia-chief-jensen-huang-faces-hostile-questioning-from-us-senators.jpg"
 }
