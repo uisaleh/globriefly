@@ -110,6 +110,9 @@
   "publishedAt": "2026-12-04T09:39:58.070Z",
   "updatedAt": "2026-12-04T09:39:58.070Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176068422681745",
+    "sharedAt": "2026-12-04T09:43:33.614Z"
+  },
   "ogImage": "/og/russell-brand-challenges-court-over-sexual-offence-convictions-and.jpg"
 }
