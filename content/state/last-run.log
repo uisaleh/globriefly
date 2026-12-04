@@ -1,21 +1,24 @@
-09:38:47 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-09:38:47 collecting videos…
-09:38:47   video feed BBC News: 15 in feed, 5 kept
-09:38:47   video feed Al Jazeera English: 15 in feed, 5 kept
-09:38:47   video feed DW News: 15 in feed, 5 kept
-09:38:47   video feed FRANCE 24 English: 15 in feed, 5 kept
-09:38:47   video feed Sky News: 15 in feed, 5 kept
-09:38:47   video feed Reuters: 15 in feed, 5 kept
-09:38:47   video feed Associated Press: 15 in feed, 5 kept
-09:38:47 videos: saved 24
-09:38:47 collecting feeds…
-09:38:51 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-09:38:51 667 new items
-09:38:51 501 candidate stories
-09:38:51 categories needing stories: politics, business, technology, science, health, sports, world → reserved politics
-09:38:51 writing: Vučić’s party to boycott Serbia’s presidential election (2 sources)
-09:38:52   source text: 2732 / 815 chars
-09:38:53 gemini gemini-3.5-flash-lite failed (503): {
+18:59:13 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+18:59:13 collecting videos…
+18:59:13   video feed BBC News: 15 in feed, 5 kept
+18:59:13   video feed Al Jazeera English: 15 in feed, 5 kept
+18:59:13   video feed DW News: 15 in feed, 5 kept
+18:59:13   video feed FRANCE 24 English: 15 in feed, 5 kept
+18:59:14   video feed Sky News: 15 in feed, 5 kept
+18:59:14   video feed Reuters: 15 in feed, 5 kept
+18:59:14   video feed Associated Press: 15 in feed, 5 kept
+18:59:14 videos: saved 24
+18:59:14 collecting feeds…
+18:59:18 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+18:59:18 903 new items
+18:59:19 675 candidate stories
+18:59:19 categories needing stories: world, business, technology, science, health, sports, politics → reserved world
+18:59:19 writing: Leaflets demanding free elections dropped over Cuba, angering Havana (6 sources)
+18:59:35   source text: 4643 / 4480 / 0 / 1881 chars
+18:59:45   ✓ published: /news/mystery-planes-drop-political-flyers-over-cuban-capital/ [world] image: wikimedia via idea "Havana skyline Cuba"
+18:59:45 writing: Odds that Jensen Huang departs Nvidia again rise after congressional testimony (4 sources)
+18:59:46   source text: 1824 / 2049 / 7000 chars
+18:59:47 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -23,19 +26,5 @@
   }
 }
 
-09:39:01 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-09:39:42   ✓ published: /news/vucics-party-to-boycott-serbias-upcoming-presidential-election/ [politics] image: wikimedia via idea "Belgrade Serbia parliament building"
-09:39:42 writing: Russell Brand Appeals Rape and Sexual Assault Convictions (6 sources)
-09:39:42   source text: 1592 / 1962 / 2113 chars
-09:39:52   too close to source wording — rewriting
-09:39:58   ✓ published: /news/russell-brand-challenges-court-over-sexual-offence-convictions-and/ [entertainment] image: wikimedia via idea "Southwark Crown Court London"
-09:39:58 writing explainer for: Russell Brand Appeals Rape and Sexual Assault Convictions
-09:40:04   ✓ explainer: /news/what-is-next-for-russell-brands-legal-battle/
-09:40:04 done — 2 stories
+19:00:06   ✓ published: /news/nvidia-ceo-jensen-huang-faces-tough-congressional-grilling-over-export/ [technology] image: wikimedia via name "Nvidia CEO Jensen Huang"
+19:00:06 done — 2 stories
