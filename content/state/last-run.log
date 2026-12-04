@@ -1,21 +1,21 @@
-18:05:37 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-18:05:37 collecting videos…
-18:05:37   video feed BBC News: 15 in feed, 5 kept
-18:05:37   video feed Al Jazeera English: 15 in feed, 5 kept
-18:05:37   video feed DW News: 15 in feed, 5 kept
-18:05:37   video feed FRANCE 24 English: 15 in feed, 5 kept
-18:05:37   video feed Sky News: 15 in feed, 5 kept
-18:05:37   video feed Reuters: 15 in feed, 5 kept
-18:05:37   video feed Associated Press: 15 in feed, 5 kept
-18:05:37 videos: saved 24
-18:05:37 collecting feeds…
-18:05:40 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-18:05:40 947 new items
-18:05:42 708 candidate stories
-18:05:42 categories needing stories: world, politics, business, technology, science, health, sports, entertainment → reserved world
-18:05:42 writing: Huang’s heated Senate grilling (6 sources)
-18:05:43   source text: 0 / 0 / 395 / 3948 / 7000 chars
-18:05:46 gemini gemini-3.5-flash-lite failed (503): {
+09:38:47 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+09:38:47 collecting videos…
+09:38:47   video feed BBC News: 15 in feed, 5 kept
+09:38:47   video feed Al Jazeera English: 15 in feed, 5 kept
+09:38:47   video feed DW News: 15 in feed, 5 kept
+09:38:47   video feed FRANCE 24 English: 15 in feed, 5 kept
+09:38:47   video feed Sky News: 15 in feed, 5 kept
+09:38:47   video feed Reuters: 15 in feed, 5 kept
+09:38:47   video feed Associated Press: 15 in feed, 5 kept
+09:38:47 videos: saved 24
+09:38:47 collecting feeds…
+09:38:51 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+09:38:51 667 new items
+09:38:51 501 candidate stories
+09:38:51 categories needing stories: politics, business, technology, science, health, sports, world → reserved politics
+09:38:51 writing: Vučić’s party to boycott Serbia’s presidential election (2 sources)
+09:38:52   source text: 2732 / 815 chars
+09:38:53 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -23,10 +23,19 @@
   }
 }
 
-18:06:19   ✓ published: /news/nvidia-chief-jensen-huang-faces-hostile-questioning-from-us-senators/ [world] image: wikimedia via name "Jensen Huang"
-18:06:19 writing: Best Movies of 2026 (4 sources)
-18:06:19   source text: 4025 / 4924 / 7000 chars
-18:06:41   ✓ published: /news/literary-and-scientific-works-shape-cultural-landscape-in-late-2026/ [entertainment] image: wikimedia via idea "open book on wooden table"
-18:06:41 writing explainer for: Huang’s heated Senate grilling
-18:06:45   ✓ explainer: /news/why-is-nvidia-chief-jensen-huang-facing-capitol-hill-scrutiny/
-18:06:45 done — 2 stories
+09:39:01 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+09:39:42   ✓ published: /news/vucics-party-to-boycott-serbias-upcoming-presidential-election/ [politics] image: wikimedia via idea "Belgrade Serbia parliament building"
+09:39:42 writing: Russell Brand Appeals Rape and Sexual Assault Convictions (6 sources)
+09:39:42   source text: 1592 / 1962 / 2113 chars
+09:39:52   too close to source wording — rewriting
+09:39:58   ✓ published: /news/russell-brand-challenges-court-over-sexual-offence-convictions-and/ [entertainment] image: wikimedia via idea "Southwark Crown Court London"
+09:39:58 writing explainer for: Russell Brand Appeals Rape and Sexual Assault Convictions
+09:40:04   ✓ explainer: /news/what-is-next-for-russell-brands-legal-battle/
+09:40:04 done — 2 stories
