@@ -104,6 +104,9 @@
   "publishedAt": "2026-12-05T10:36:28.216Z",
   "updatedAt": "2026-12-05T10:36:28.216Z",
   "readingMinutes": 2,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176144490681745",
+    "sharedAt": "2026-12-05T10:40:00.897Z"
+  },
   "ogImage": "/og/why-did-hull-mayor-luke-campbell-leave-reform-uk.jpg"
 }

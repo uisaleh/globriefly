@@ -105,6 +105,9 @@
   "publishedAt": "2026-12-05T10:35:52.211Z",
   "updatedAt": "2026-12-05T10:35:52.211Z",
   "readingMinutes": 4,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176144388681745",
+    "sharedAt": "2026-12-05T10:39:39.762Z"
+  },
   "ogImage": "/og/hull-mayor-luke-campbell-leaves-reform-uk-to-serve-as-an-independent.jpg"
 }
