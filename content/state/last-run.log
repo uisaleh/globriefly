@@ -1,30 +1,24 @@
-18:59:13 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-18:59:13 collecting videos…
-18:59:13   video feed BBC News: 15 in feed, 5 kept
-18:59:13   video feed Al Jazeera English: 15 in feed, 5 kept
-18:59:13   video feed DW News: 15 in feed, 5 kept
-18:59:13   video feed FRANCE 24 English: 15 in feed, 5 kept
-18:59:14   video feed Sky News: 15 in feed, 5 kept
-18:59:14   video feed Reuters: 15 in feed, 5 kept
-18:59:14   video feed Associated Press: 15 in feed, 5 kept
-18:59:14 videos: saved 24
-18:59:14 collecting feeds…
-18:59:18 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-18:59:18 903 new items
-18:59:19 675 candidate stories
-18:59:19 categories needing stories: world, business, technology, science, health, sports, politics → reserved world
-18:59:19 writing: Leaflets demanding free elections dropped over Cuba, angering Havana (6 sources)
-18:59:35   source text: 4643 / 4480 / 0 / 1881 chars
-18:59:45   ✓ published: /news/mystery-planes-drop-political-flyers-over-cuban-capital/ [world] image: wikimedia via idea "Havana skyline Cuba"
-18:59:45 writing: Odds that Jensen Huang departs Nvidia again rise after congressional testimony (4 sources)
-18:59:46   source text: 1824 / 2049 / 7000 chars
-18:59:47 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-19:00:06   ✓ published: /news/nvidia-ceo-jensen-huang-faces-tough-congressional-grilling-over-export/ [technology] image: wikimedia via name "Nvidia CEO Jensen Huang"
-19:00:06 done — 2 stories
+01:44:41 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+01:44:41 collecting videos…
+01:44:41   video feed BBC News: 15 in feed, 5 kept
+01:44:42   video feed Al Jazeera English: 15 in feed, 5 kept
+01:44:42   video feed DW News: 15 in feed, 5 kept
+01:44:42   video feed FRANCE 24 English: 15 in feed, 5 kept
+01:44:42   video feed Sky News: 15 in feed, 5 kept
+01:44:42   video feed Reuters: 15 in feed, 5 kept
+01:44:42   video feed Associated Press: 15 in feed, 5 kept
+01:44:42 videos: saved 24
+01:44:42 collecting feeds…
+01:44:46 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+01:44:46 763 new items
+01:44:47 587 candidate stories
+01:44:47 categories needing stories: business, science, health, sports, world, politics, technology → reserved business
+01:44:47 writing: Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer (1 sources)
+01:44:47   source text: 4376 chars
+01:45:00 writer returned unusable output: { "headline": "Nvidia delays financial filing amid internal probes into executives", "standfirst": "Semiconductor giant Nvidia has delayed its quarterly ear
+01:45:00   skipped
+01:45:00 writing: F-16 downed near Strait of Hormuz, pilot rescued (9 sources)
+01:45:00   source text: 2139 / 1695 / 1483 chars
+01:45:11 writer returned unusable output: { "headline": "American F-16 fighter jet crashes near Strait of Hormuz", "standfirst": "An American military pilot was rescued by an unmanned boat after the
+01:45:11   skipped
+01:45:11 done — 0 stories
