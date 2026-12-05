@@ -1,41 +1,23 @@
-10:35:37 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-10:35:37 collecting videos…
-10:35:37   video feed BBC News: 15 in feed, 5 kept
-10:35:37   video feed Al Jazeera English: 15 in feed, 5 kept
-10:35:37   video feed DW News: 15 in feed, 5 kept
-10:35:37   video feed FRANCE 24 English: 15 in feed, 5 kept
-10:35:37   video feed Sky News: 15 in feed, 5 kept
-10:35:37   video feed Reuters: 15 in feed, 5 kept
-10:35:37   video feed Associated Press: 15 in feed, 5 kept
-10:35:37 videos: saved 24
-10:35:37 collecting feeds…
-10:35:40 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-10:35:40 522 new items
-10:35:40 376 candidate stories
-10:35:40 categories needing stories: politics, business, science, health, sports, entertainment, world, technology → reserved politics
-10:35:40 writing: Mayor Luke Campbell quits Reform UK (2 sources)
-10:35:41   source text: 3272 / 3083 / 3083 chars
-10:35:54   ✓ published: /news/hull-mayor-luke-campbell-leaves-reform-uk-to-serve-as-an-independent/ [politics] image: wikimedia via idea "Luke Campbell"
-10:35:54 writing: Trump names Mike Waltz as new White House press secretary (17 sources)
-10:35:54   source text: 2182 / 0 / 3216 / 3673 chars
-10:35:55 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-10:36:07   too close to source wording — rewriting
-10:36:14   skipped
-10:36:14 writing explainer for: Mayor Luke Campbell quits Reform UK
-10:36:15 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-10:36:29   ✓ explainer: /news/why-did-hull-mayor-luke-campbell-leave-reform-uk/
-10:36:29 done — 1 stories
+19:12:55 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+19:12:55 collecting videos…
+19:12:55   video feed BBC News: 15 in feed, 5 kept
+19:12:55   video feed Al Jazeera English: 15 in feed, 5 kept
+19:12:55   video feed DW News: 15 in feed, 5 kept
+19:12:55   video feed FRANCE 24 English: 15 in feed, 5 kept
+19:12:55   video feed Sky News: 15 in feed, 5 kept
+19:12:55   video feed Reuters: 15 in feed, 5 kept
+19:12:55   video feed Associated Press: 15 in feed, 5 kept
+19:12:55 videos: saved 24
+19:12:55 collecting feeds…
+19:12:58 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+19:12:58 578 new items
+19:12:59 451 candidate stories
+19:12:59 categories needing stories: world, business, technology, science, health, sports, entertainment → reserved world
+19:12:59 writing: Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan (5 sources)
+19:12:59   source text: 6903 / 4563 / 2157 chars
+19:13:06   ✓ published: /news/hostages-and-attackers-killed-following-raid-on-mining-camp-in-pakistan/ [world] image: wikimedia via name "Balochistan"
+19:13:06 writing: Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad (4 sources)
+19:13:07   source text: 4050 / 0 / 3904 / 0 / 0 chars
+19:13:12   too close to source wording — rewriting
+19:13:21   ✓ published: /news/us-military-prepares-for-historic-execution-of-fort-hood-shooter/ [politics] image: wikimedia via idea "Fort Hood military base Texas"
+19:13:21 done — 2 stories
