@@ -114,6 +114,9 @@
   "publishedAt": "2026-12-05T19:13:20.901Z",
   "updatedAt": "2026-12-05T19:13:20.901Z",
   "readingMinutes": 4,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176173110681745",
+    "sharedAt": "2026-12-05T19:16:54.372Z"
+  },
   "ogImage": "/og/us-military-prepares-for-historic-execution-of-fort-hood-shooter.jpg"
 }
