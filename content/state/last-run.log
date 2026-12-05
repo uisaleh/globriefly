@@ -1,24 +1,41 @@
-01:44:41 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-01:44:41 collecting videos…
-01:44:41   video feed BBC News: 15 in feed, 5 kept
-01:44:42   video feed Al Jazeera English: 15 in feed, 5 kept
-01:44:42   video feed DW News: 15 in feed, 5 kept
-01:44:42   video feed FRANCE 24 English: 15 in feed, 5 kept
-01:44:42   video feed Sky News: 15 in feed, 5 kept
-01:44:42   video feed Reuters: 15 in feed, 5 kept
-01:44:42   video feed Associated Press: 15 in feed, 5 kept
-01:44:42 videos: saved 24
-01:44:42 collecting feeds…
-01:44:46 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-01:44:46 763 new items
-01:44:47 587 candidate stories
-01:44:47 categories needing stories: business, science, health, sports, world, politics, technology → reserved business
-01:44:47 writing: Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer (1 sources)
-01:44:47   source text: 4376 chars
-01:45:00 writer returned unusable output: { "headline": "Nvidia delays financial filing amid internal probes into executives", "standfirst": "Semiconductor giant Nvidia has delayed its quarterly ear
-01:45:00   skipped
-01:45:00 writing: F-16 downed near Strait of Hormuz, pilot rescued (9 sources)
-01:45:00   source text: 2139 / 1695 / 1483 chars
-01:45:11 writer returned unusable output: { "headline": "American F-16 fighter jet crashes near Strait of Hormuz", "standfirst": "An American military pilot was rescued by an unmanned boat after the
-01:45:11   skipped
-01:45:11 done — 0 stories
+10:35:37 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+10:35:37 collecting videos…
+10:35:37   video feed BBC News: 15 in feed, 5 kept
+10:35:37   video feed Al Jazeera English: 15 in feed, 5 kept
+10:35:37   video feed DW News: 15 in feed, 5 kept
+10:35:37   video feed FRANCE 24 English: 15 in feed, 5 kept
+10:35:37   video feed Sky News: 15 in feed, 5 kept
+10:35:37   video feed Reuters: 15 in feed, 5 kept
+10:35:37   video feed Associated Press: 15 in feed, 5 kept
+10:35:37 videos: saved 24
+10:35:37 collecting feeds…
+10:35:40 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+10:35:40 522 new items
+10:35:40 376 candidate stories
+10:35:40 categories needing stories: politics, business, science, health, sports, entertainment, world, technology → reserved politics
+10:35:40 writing: Mayor Luke Campbell quits Reform UK (2 sources)
+10:35:41   source text: 3272 / 3083 / 3083 chars
+10:35:54   ✓ published: /news/hull-mayor-luke-campbell-leaves-reform-uk-to-serve-as-an-independent/ [politics] image: wikimedia via idea "Luke Campbell"
+10:35:54 writing: Trump names Mike Waltz as new White House press secretary (17 sources)
+10:35:54   source text: 2182 / 0 / 3216 / 3673 chars
+10:35:55 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+10:36:07   too close to source wording — rewriting
+10:36:14   skipped
+10:36:14 writing explainer for: Mayor Luke Campbell quits Reform UK
+10:36:15 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+10:36:29   ✓ explainer: /news/why-did-hull-mayor-luke-campbell-leave-reform-uk/
+10:36:29 done — 1 stories

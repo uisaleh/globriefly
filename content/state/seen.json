@@ -1,12 +1,5 @@
 {
   "urls": {
-    "https://timesofindia.indiatimes.com/world/us/openai-vs-apple-chatgpt-maker-countersues-iphone-maker-for-stealing-trade-secrets/articleshow/136236893.cms": 1795837895179,
-    "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets": 1795837895179,
-    "https://www.aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up?traffic_source=rss": 1795837895179,
-    "https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/": 1795837895179,
-    "https://www.hollywoodreporter.com/tv/tv-news/watch-macys-thanksgiving-day-parade-2026-free-saturday-time-1236764275/": 1795837913964,
-    "https://thehill.com/homenews/state-watch/6245658-macys-thanksgiving-day-parade-weather-delay-hawaii-band/": 1795837913964,
-    "https://www.nytimes.com/2026/11/26/nyregion/macys-thanksgiving-parade-history-timeline.html": 1795837913964,
     "https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list": 1795870476441,
     "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike": 1795870484127,
     "https://www.thehindu.com/news/international/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza/article71754241.ece": 1795870484127,
@@ -154,11 +147,28 @@
     "https://www.japantimes.co.jp/news/2026/12/05/world/us-f-16-fighter-jet-down-iran/": 1796435111748,
     "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss": 1796435111748,
     "https://thehill.com/policy/defense/6260770-us-f16-pilot-rescued-hormuz/": 1796435111748,
-    "https://www.thehindu.com/news/international/tanker-explodes-near-strait-of-hormuz-as-us-strikes-iranian-sea-drone-irgc/article71778821.ece": 1796435111748
+    "https://www.thehindu.com/news/international/tanker-explodes-near-strait-of-hormuz-as-us-strikes-iranian-sea-drone-irgc/article71778821.ece": 1796435111748,
+    "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss": 1796466951022,
+    "https://www.theguardian.com/uk-news/2026/dec/05/reform-mayor-luke-campbell-quits-party-citing-relentless-press-intrusion": 1796466951022,
+    "https://www.euronews.com/2026/12/05/trump-names-mike-waltz-as-new-white-house-press-secretary": 1796466974227,
+    "https://news.sky.com/story/donald-trump-names-mike-waltz-as-white-house-press-secretary-13620169": 1796466974227,
+    "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss": 1796466974227,
+    "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary": 1796466974227,
+    "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-all-1573-rdf": 1796466974227,
+    "https://www.hollywoodreporter.com/news/politics-news/trump-mike-waltz-white-house-press-secretary-1236770049/": 1796466974227,
+    "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html": 1796466974227,
+    "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html": 1796466974227,
+    "https://www.france24.com/en/americas/20261205-trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary": 1796466974227,
+    "https://www.channelnewsasia.com/world/trump-appoints-mike-waltz-un-ambassador-white-house-press-secretary-6606581": 1796466974227,
+    "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss": 1796466974227,
+    "https://www.thehindu.com/news/international/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary/article71780032.ece": 1796466974227,
+    "https://deadline.com/2026/12/trump-mike-waltz-white-house-press-secretary-1237241421/": 1796466974227,
+    "https://www.scmp.com/news/world/united-states-canada/article/3376961/trump-picks-un-envoy-mike-waltz-his-new-white-house-press-secretary": 1796466974227,
+    "https://variety.com/2026/politics/news/trump-names-michael-waltz-white-house-press-secretary-1236966463/": 1796466974227,
+    "https://thehill.com/homenews/administration/6261025-trump-names-waltz-press-secretary/": 1796466974227,
+    "https://www.japantimes.co.jp/news/2026/12/05/world/politics/trump-mike-waltz-white-house-press-secretary/": 1796466974227
   },
   "fps": {
-    "apple-chatgpt-countersues-iphone-maker-openai-secrets-stealing": 1795837895179,
-    "100th-day-delay-historic-macy-parade-stream-thanksgiving": 1795837913964,
     "congress-holiday-list-messaging-politics-pre-thanksgiving-trump": 1795870476441,
     "charity-decins-fronti-gaza-israeli-killed-res-sans": 1795870484127,
     "100-afghanistan-eastern-explosion-injured-killed-least-school": 1795899195107,
@@ -184,6 +194,8 @@
     "angering-cuba-demanding-dropped-elections-free-havana-leaflets": 1796410784211,
     "again-congressional-departs-huang-jensen-nvidia-odds-rise": 1796410804855,
     "chief-customer-delays-investigates-nvidia-relationship-report-sales": 1796435100337,
-    "downed-hormuz-near-pilot-rescued-strait": 1796435111748
+    "downed-hormuz-near-pilot-rescued-strait": 1796435111748,
+    "campbell-luke-mayor-quits-reform": 1796466951022,
+    "house-mike-names-press-secretary-trump-waltz-white": 1796466974227
   }
 }

@@ -1,13 +1,109 @@
 {
-  "updatedAt": "2026-12-05T01:44:42.676Z",
+  "updatedAt": "2026-12-05T10:35:37.401Z",
   "videos": [
     {
-      "id": "4Y2K3dXaVcQ",
-      "title": "What's to become of Warren Buffett's billions?",
+      "id": "UXYzSio3x3Q",
+      "title": "Is NATO ready for a Russian attack on Estonia? Military exercises on the border • FRANCE 24",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-05T10:21:41.000Z",
+      "description": "Earlier this week, Estonia closed its three border crossings with Russia. The country blames Moscow for an attempted attack on a drone manufacturer in the capital and numerous other incidents. Meanwhile, NATO is conducti"
+    },
+    {
+      "id": "ARi-NCiXXGQ",
+      "title": "Is private equity changing the fertility sector?",
       "channel": "DW News",
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-05T01:33:41.000Z",
-      "description": "Warren Buffett built a reputation as one of history's greatest investors, the world's most generous philanthropist, and a vocal advocate for higher taxes on America's wealthiest families. But was Buffett practicing what "
+      "publishedAt": "2026-12-05T10:19:41.000Z",
+      "description": "Surrogacy has become a global industry worth billions. The US has emerged as a key hub. Growing investor interest in the sector has created both opportunities and controversies for the people at the center of it all. "
+    },
+    {
+      "id": "Cpc9e6wevf8",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-05T10:13:34.000Z",
+      "description": "Subscribe to our channel here: https://bbc.in/bbcnews"
+    },
+    {
+      "id": "gzVhgrJebb4",
+      "title": "Mornings with Jones and Melbourne",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-05T10:09:19.000Z",
+      "description": "Coming to you live from the heart of London, Mornings brings you the day's essential stories - and drives the conversation with agenda-setting interviews."
+    },
+    {
+      "id": "6Wnra1bOGcQ",
+      "title": "Hollywood Faces Crisis as California Moves to Save the Global Film Capital",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-05T09:52:05.000Z",
+      "description": "Hollywood’s film production has declined by 52% since 2019 due to the COVID-19 pandemic, writers’ strikes and rising costs. California is stepping up efforts to bring productions back and restore Hollywood’s status as th"
+    },
+    {
+      "id": "6HQ_yj_Ws4s",
+      "title": "Today In History 1205",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-05T08:15:05.000Z",
+      "description": "Today In History 1205\r"
+    },
+    {
+      "id": "0xRhj0gkKpI",
+      "title": "Inside Myanmar's air war",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-05T06:00:17.000Z",
+      "description": "When Poppy McPherson reached a bombed hospital in eastern Myanmar, there was little left of it. She tells Kim Vinnell about the patients who fled into the jungle, the people who couldn't, and why the world is still court"
+    },
+    {
+      "id": "aLGOF-0375U",
+      "title": "EU and UK double down their efforts to curb Russia's 'shadow fleet', used to dodge oil sanctions",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-05T10:17:32.000Z",
+      "description": "France and the UK co-hosted a meeting of top European diplomats Friday aimed at reigning in Russia's so-called \"shadow fleet\". They agreed to further clamp down on the ships that Moscow uses to dodge sanctions and contin"
+    },
+    {
+      "id": "PN3UUo26BrU",
+      "title": "Can Saudi Arabia's sports empire survive a war?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-05T09:17:38.000Z",
+      "description": "Saudi Arabia has invested tens of billions into becoming a sports powerhouse to help diversify its economy and modernize. The Iran War and Houthi conflict have screeched progress to a halt. Can it get back on in the race"
+    },
+    {
+      "id": "uIdD7TL9jmc",
+      "title": "Pilot of F-16 that went down is in 'great shape', Donald Trump says.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-05T09:30:17.000Z",
+      "description": ""
+    },
+    {
+      "id": "SspP9RxRd7s",
+      "title": "MI6 chief Blaise Metreweli says Britain has no desire to inflict 'strategic defeat' on Russia",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-05T09:43:12.000Z",
+      "description": "MI6 head Blaise Metreweli speaks at the Doha Forum, with Russia and AI expected to be on the agenda."
+    },
+    {
+      "id": "3Q8C7qOsaKU",
+      "title": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-05T08:24:12.000Z",
+      "description": "At least 30 miners have reportedly been taken hostage from the Reko Diq mining project in Pakistan’s Balochistan province, operated by Canadian company Barrick Mining. The Balochistan Liberation Front (BLF) has claimed r"
+    },
+    {
+      "id": "7bB61vR8Z6g",
+      "title": "ICE officer shoots a man near a San Antonio strip mall",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-05T06:27:38.000Z",
+      "description": "An ICE officer shot a man in the torso following a traffic stop near a San Antonio strip mall on Friday, amid the Trump administration’s nationwide immigration crackdown. Authorities are yet to clarify the man's conditio"
     },
     {
       "id": "yGIsWWIYEzg",
@@ -18,52 +114,52 @@
       "description": "Hundreds of Cubans flocked this week to a beach west of Havana to collect sweets, canned goods, appliances and other items washed ashore after the containership Halima sank off the island's north coast."
     },
     {
-      "id": "pKmf6ONRpgU",
-      "title": "BREAKING: US jet goes down near Hormuz as Trump says pilot safe, cause unknown",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-05T00:19:00.000Z",
-      "description": "A US fighter jet has gone down near the Strait of Hormuz. US President Donald Trump says the pilot is safe and was rescued by US military personnel. US forces have been operating in the region while enforcing a naval blo"
-    },
-    {
-      "id": "kF_M-6tkl6I",
-      "title": "Student obsessed with 'Dexter' jailed for luring woman to \"kill room\"",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-05T00:02:34.000Z",
-      "description": "A forensics student who was obsessed with US crime drama Dexter has been sentenced to life in prison after murdering a sex worker in a \"kill room\" at an Airbnb in Tividale, West Midlands. "
-    },
-    {
-      "id": "Ci0e-o4wzJs",
-      "title": "AP reporter who witnessed 14 executions explains why AP covers them",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-04T23:59:28.000Z",
-      "description": "The Associated Press aims to attend every execution in the U.S. to give the public an accurate account of what takes place. Because executions are not televised or recorded, media witnesses are among the few people who s"
-    },
-    {
-      "id": "snJ_owZV8MA",
-      "title": "Russian mocked over “fake” claims that UK and France plotting to prolong Ukraine war",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-04T23:55:48.000Z",
-      "description": "The UK and France have issued a joint condemnation of Russia, after it backed claims that the their leaders were plotting to prolong the war in Ukraine, seize the Russian city of Kaliningrad and push Russia eastwards, ou"
-    },
-    {
-      "id": "e0C5zjCisRU",
-      "title": "Return of the Mac(ron)? Handling Putin, A right wing reign in Spain, Beijing’s ‘Dictator Diplomacy’",
+      "id": "SZq0vf1kyis",
+      "title": "UK and France accuse Russia of stooping to 'new low' over fake transcript • FRANCE 24 English",
       "channel": "FRANCE 24 English",
       "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-04T22:14:54.000Z",
-      "description": "In a week of calculation and calibration of NATO members over Russia, with Estonia closing its border and accusing Moscow of sabotage and subterfuge. The Kremlin threatened a response claiming a new iron curtain had been"
+      "publishedAt": "2026-12-05T10:14:10.000Z",
+      "description": "\"Transparent nonsense\" and a \"ridiculous agitation\"... Those are just some of the phrases French and UK officials have used to describe what they say is a fake transcript of an alleged phone call between their leaders. T"
     },
     {
-      "id": "yLrrq8XQOaM",
-      "title": "Why Trump's Russian diesel deal with Putin failed to deliver",
+      "id": "kAIaRwsqQlM",
+      "title": "Pakistan steps into Gulf power games",
       "channel": "DW News",
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-05T01:00:03.000Z",
-      "description": "Donald Trump struck a deal with Vladimir Putin to bring Russian diesel to the United States and ease soaring fuel prices ahead of the US midterm elections. But all three tankers carrying the fuel have now changed course."
+      "publishedAt": "2026-12-05T05:30:06.000Z",
+      "description": "Pakistan sent its latest contingent to Saudi Arabia with great ceremony – making their partnership more public than before. This as Iran-backed Houthis have intensified attacks on Riyadh. Pakistan’s increased visibility "
+    },
+    {
+      "id": "cPjPv7L4mRU",
+      "title": "How Windsor Castle gets decorated for Christmas",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-05T08:04:38.000Z",
+      "description": "Step behind the scenes at Windsor Castle as staff prepare for Christmas, transforming one of the world's most famous royal residences for the festive season. "
+    },
+    {
+      "id": "4neHPmU1Cdw",
+      "title": "Robots are the new frontier of the AI revolution. This Is Why",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-05T09:00:20.000Z",
+      "description": "The androids are coming... and with their human form and AI brains, they’re going to be a big part of our world – much sooner than we might have anticipated. "
+    },
+    {
+      "id": "aKC1ruV7qas",
+      "title": "Qatar’s Prime Minister at the Doha Forum: Trust Is the Foundation of Peace and Stability",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-05T07:55:56.000Z",
+      "description": "Qatar’s PM and FM Sheikh Mohammed bin Abdulrahman bin Jassim Al Thani stressed at the Doha Forum that restoring international trust requires respect for international law and the fulfillment of commitments, emphasising t"
+    },
+    {
+      "id": "oFd6VHl3z14",
+      "title": "Massive fire breaks out at warehouse in St. Louis, Missouri",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-05T05:09:25.000Z",
+      "description": "Massive fire breaks out at warehouse in St. Louis, Missouri\r"
     },
     {
       "id": "bVn-h9IqLE4",
@@ -74,124 +170,28 @@
       "description": "President Trump marked the groundbreaking of the fifth phase of TSMC's sprawling chip production Arizona campus, as CEO C.C. Wei announced the chipmaker will invest an additional $100 billion, taking TSMC's total investm"
     },
     {
-      "id": "tByadiup_0g",
-      "title": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-04T23:44:32.000Z",
-      "description": "Afghanistan’s Foreign Minister has accused Pakistan of harbouring ISIL fighters and allowing their lucrative opium crops to flourish. Amir Khan Muttaqi made the comments at a meeting of the  Economic Cooperation Organiza"
-    },
-    {
-      "id": "HRx7ZfMGXd4",
-      "title": "Why the far-right and Trump will work with Spain's new PM",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-04T22:25:09.000Z",
-      "description": "Donald Trump was quick to celebrate Pedro Sánchez’s election defeat in Spain."
-    },
-    {
-      "id": "BhM4EP2QIAs",
-      "title": "John Bolton is sentenced to 6 months in prison for sharing classified info",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-04T22:51:53.000Z",
-      "description": "Former Trump administration national security adviser John Bolton was sentenced on Friday to six months in federal prison for sending classified information to relatives, a crime prosecutor decried as a reckless threat t"
-    },
-    {
-      "id": "SaIrKsUYL2I",
-      "title": "What we learned from Nvidia CEO Jensen Huang's grilling in the Senate",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-04T23:00:07.000Z",
-      "description": "Nvidia boss Jensen Huang has told US senators he believes the firm's AI chips were smuggled into China, during a fierce three-hour grilling on Capitol Hill. In his first public questioning since he admitted having an aff"
-    },
-    {
-      "id": "CpY4zHsZf84",
-      "title": "Abiy Ahmed set to become president after lawmakers back major constitutional change • FRANCE 24",
+      "id": "e0C5zjCisRU",
+      "title": "Return of the Mac(ron)? Handling Putin, A right wing reign in Spain, Beijing’s ‘Dictator Diplomacy’",
       "channel": "FRANCE 24 English",
       "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-04T22:03:13.000Z",
-      "description": "First, Ethiopian lawmakers change the country's 1995 constitution, moving from a parliamentary system to  presidential one, permitting PM Abiy Ahmed to remain in power as the country's first president. Then, Ugandan huma"
+      "publishedAt": "2026-12-04T22:14:54.000Z",
+      "description": "In a week of calculation and calibration of NATO members over Russia, with Estonia closing its border and accusing Moscow of sabotage and subterfuge. The Kremlin threatened a response claiming a new iron curtain had been"
     },
     {
-      "id": "iIPgaCwGy7E",
-      "title": "Moment man saves unconscious motorcyclist from oncoming train",
+      "id": "ISz4MHK9_8w",
+      "title": "Why is Russia pushing a Macron-Burnham call that never happened?",
       "channel": "DW News",
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-05T00:26:49.000Z",
-      "description": "A motorcyclist was dragged off a railway track in Vietnam a split second before a train sped past. The rider was taken to hospital with three broken ribs."
+      "publishedAt": "2026-12-05T05:00:17.000Z",
+      "description": "The Kremlin summoned the ambassadors of France and the UK after a transcript of an alleged call between Emmanuel Macron and Andy Burnham surfaced online. It discusses launching a nuclear war against Russia, seizing Kalin"
     },
     {
-      "id": "TG3-B-zw1V8",
-      "title": "Brad Pitt returns as Cliff Booth, a character he says is a lot like him",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-04T23:03:22.000Z",
-      "description": "Brad Pitt delighted fans in Paris as he attended the premiere of ‘The Further Mis-Adventures of Cliff Booth,’ reprising his role as the laid-back stuntman from Quentin Tarantino's 2019 film ‘Once Upon a Time in Hollywood"
-    },
-    {
-      "id": "8vjbjHUa0y8",
-      "title": "Iran hosts ECO summit as it looks to offset US blockade",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-04T23:15:23.000Z",
-      "description": "Iranian President Masoud Pezeshkian says his country is ready for talks to resolve the conflict with the United States, but insists Iran has the right to defend itself. He was speaking at the 18th summit of the Economic "
-    },
-    {
-      "id": "uHqt4m_yO_k",
-      "title": "China Shock 2.0",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-04T21:48:44.000Z",
-      "description": "It's been dubbed China Shock 2.0 and is already disrupting industries across Europe. In the UK there are fears that a huge new wave of Chinese car exports could wipe out Britain's automotive sector. "
-    },
-    {
-      "id": "KV9CYK5COPU",
-      "title": "British royals in 2026: Prince Harry and Meghan return to the UK and Catherine reveals documentary",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-04T17:31:23.000Z",
-      "description": "2026 had a lot of surprises in store for the British royal family; while Catherine went on to conquer the Three Peaks Challenge and the King toured the Caribbean, the Sussexes shocked everyone with a return to Britain."
-    },
-    {
-      "id": "RnDb2P5EM0Q",
-      "title": "Ukraine allies agree steps against Russian ’shadow fleet’",
+      "id": "snJ_owZV8MA",
+      "title": "Russian mocked over “fake” claims that UK and France plotting to prolong Ukraine war",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-04T23:00:04.000Z",
-      "description": "Ukraine's allies have agreed to step up co-ordinated action against Russia's 'shadow fleet' of oil tankers."
-    },
-    {
-      "id": "YNihdsnhNwo",
-      "title": "France: Tribute to the victims of the racist attack in the Yvelines • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-04T20:29:33.000Z",
-      "description": "Valérie Bossio, the mother of a black Frenchman killed in a racist shooting in Paris's suburbs, on Friday urged an end to what she called the country's \"two-tier nationality\". \"Being French is not being white,\" she said "
-    },
-    {
-      "id": "Y1ajjjkwKKY",
-      "title": "Winter rains dramatically worsen conditions for displaced Palestinians in Gaza",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-04T18:00:29.000Z",
-      "description": "Gaza's displacement camps are flooding as severe winter storms hit. Tens of thousands of tents have been damaged, and families are bailing out water by hand.  "
-    },
-    {
-      "id": "RZFoZTDAS6k",
-      "title": "Lights illuminate Bondi shooting attack site for first anniversary",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-04T18:21:25.000Z",
-      "description": "Thousands of lights lit up the site of the Bondi Beach shooting as part of a temporary art installation that organizers say is an \"act of reclamation\" for the community, one year on from the attack."
-    },
-    {
-      "id": "jbkcH0WYQSA",
-      "title": "Qatar's emir receives call from Trump to discuss regional tensions and maritime navigation",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-04T22:39:52.000Z",
-      "description": "Qatar’s Emir Sheikh Tamim bin Hamad Al Thani has spoken by phone with US President Donald Trump about the latest regional developments, according to the Qatari emir’s office."
+      "publishedAt": "2026-12-04T23:55:48.000Z",
+      "description": "The UK and France have issued a joint condemnation of Russia, after it backed claims that the their leaders were plotting to prolong the war in Ukraine, seize the Russian city of Kaliningrad and push Russia eastwards, ou"
     }
   ]
 }
