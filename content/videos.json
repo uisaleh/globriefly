@@ -1,45 +1,109 @@
 {
-  "updatedAt": "2026-12-06T01:39:00.775Z",
+  "updatedAt": "2026-12-06T10:14:42.581Z",
   "videos": [
     {
-      "id": "QzwntH1fM5Q",
-      "title": "Republican midterm losses mean new openings and risks for potential 2028 presidential candidates",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-06T01:27:29.000Z",
-      "description": "Vice President JD Vance's recent speech in Alabama highlights his call for Republicans to address economic frustrations but his potential as a frontrunner for the presidency is uncertain after the midterm losses. Politic"
-    },
-    {
-      "id": "rSXnZuS1R8o",
-      "title": "How Chinese EV makers are reshaping Spain's auto industry",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-06T00:33:23.000Z",
-      "description": "In Spain, Chinese automakers are expanding production through partnerships with local manufacturers. The investments could help revive industrial sites and support jobs as Europe's EV transition accelerates."
-    },
-    {
-      "id": "ShfrNskG7RI",
-      "title": "German MP Rottgen says Europe must strengthen Ukraine to reach a political settlement",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-06T00:31:33.000Z",
-      "description": "German Bundestag member Norbert Rottgen tells Al Jazeera at the Doha Forum in Qatar how Europe's approach to resolving the war in Ukraine differs from the United States' approach."
-    },
-    {
-      "id": "G_PklqjWgiQ",
-      "title": "'Closure': Fort Hood survivor on killer's execution",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-05T23:43:00.000Z",
-      "description": "A survivor of the 2009 Fort Hood mass shooting returned 17 years later to watch the man who tried to kill him face his sentence - death by firing squad."
-    },
-    {
-      "id": "sPIQfOWg4kk",
-      "title": "Eight killed, including three foreigners, in separatist attack on Pakistan's Reko Diq mine",
+      "id": "feYCMY8qy6w",
+      "title": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares • FRANCE 24 English",
       "channel": "FRANCE 24 English",
       "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-05T22:02:52.000Z",
-      "description": "#Pakistan #mine #hostages"
+      "publishedAt": "2026-12-06T09:54:59.000Z",
+      "description": "Lebanese President Joseph Aoun on Sunday warned against escalation following clashes between pro-Hezbollah protesters and security forces."
+    },
+    {
+      "id": "1a80Cgc7LOg",
+      "title": "Will Netflix customers have to pay the BBC licence fee?",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-06T09:42:17.000Z",
+      "description": "A decision on how the BBC will be funded is expected \"fairly soon\", Business and Trade Secretary Jonathan Reynolds has told Sky News."
+    },
+    {
+      "id": "MoVRdJrTNYw",
+      "title": "Italian healthcare workers take to streets to call for investment in services ahead of budget",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-06T09:41:47.000Z",
+      "description": "Several thousand Italian healthcare workers took to the streets in Rome on Saturday to call for greater investment in the National Health Service, new recruitment and pay rises, while Parliament is debating next year’s b"
+    },
+    {
+      "id": "e1SUvhvlQIc",
+      "title": "Six killed in Gaza tower attack as Israel targets Hamas leader",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-06T09:32:25.000Z",
+      "description": "Israel says it killed Hamas military wing leader Nafez Sabih in an airstrike on a residential tower in Gaza City, raising the death toll to six, including two children. "
+    },
+    {
+      "id": "YkSK3-855xU",
+      "title": "I let an AI agent run my life for a month",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-06T09:30:10.000Z",
+      "description": "What if you could outsource your entire to-do list to AI?"
+    },
+    {
+      "id": "TU3sEjsevKs",
+      "title": "Are AI Glasses a privacy threat or life-changing tool?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-06T07:00:26.000Z",
+      "description": "Millions of people are discovering the power of AI-powered smart glasses. But while privacy advocates warn about surveillance, facial recognition, and secret recordings, others say the technology is transforming lives. "
+    },
+    {
+      "id": "8O-nlP12McE",
+      "title": "'Ready, aim, fire': Reuters reporter describes seeing Fort Hood execution",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-05T23:25:43.000Z",
+      "description": "A firing squad executed Fort Hood gunman Nidal Hasan on December 5, 2026, for a deadly 2009 shooting rampage, marking the first time the US military has put a soldier to death in 65 years. Reuters National Security Corre"
+    },
+    {
+      "id": "PDC2hVX39eM",
+      "title": "Pakistan says all attackers are dead following a mining camp attack • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-06T09:52:00.000Z",
+      "description": "An Australian and two South Africans were among eight hostages killed in an attack by militants on a copper and gold mining camp in the province of Balochistan in southwestern Pakistan, the government said Saturday. All "
+    },
+    {
+      "id": "GoJbBIM9LUw",
+      "title": "Man Utd co-owner Avram Glazer says he gets fan frustration",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-06T09:15:04.000Z",
+      "description": "Manchester United co-owner Avram Glazer says he understands fan frustration over the club's poor performance."
+    },
+    {
+      "id": "zpNwFNRKSf8",
+      "title": "Haitians dare to dream of new life as forces sharpen attacks on gangs",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-06T09:31:57.000Z",
+      "description": "Haitian forces and international troops are pushing gangs out of areas they have controlled for years, offering some hope of a return to normalcy in Port-au-Prince. But as residents return to destroyed homes and business"
+    },
+    {
+      "id": "arkGSNUXVHA",
+      "title": "Witnesses describe ‘surreal’ near-silent execution of Fort Hood gunman",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-06T09:02:16.000Z",
+      "description": "The two journalists who attended the execution of Fort Hood shooter Nidal Hasan have described it as a ‘surreal’ near-silent event. This was the first US military execution in 65 years."
+    },
+    {
+      "id": "wER-m5NUwKk",
+      "title": "BBC speaks to journalist who witnessed Fort Hood execution by firing squad.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-06T09:30:10.000Z",
+      "description": ""
+    },
+    {
+      "id": "aobG9hfxA2k",
+      "title": "Where have Spain's octopuses gone?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-06T05:30:32.000Z",
+      "description": "Octopus demand is booming from the US through Europe and beyond, but in Spain, catches are falling. From police stakeouts and illegal fishing raids to cutting-edge marine science, we investigate why."
     },
     {
       "id": "QQntqYj04yQ",
@@ -50,92 +114,12 @@
       "description": "Guillermo Quintana, a longtime Cuban inspection officer, helps lead the government's efforts to stop the poaching of endangered sea turtles that forage and migrate in the waters off Cuba. But he has a problem: his patrol"
     },
     {
-      "id": "9XBPzvLOQP8",
-      "title": "Is this Andy Burnham’s first week of wobble?",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-05T18:15:15.000Z",
-      "description": "Today, we look at whether the government is going through its first wobble, with problems mounting in Andy Burnham’s in-tray. Laura and Paddy ask whether the prime minister is willing to make difficult decisions that mig"
-    },
-    {
-      "id": "AsuDcZIX4TU",
-      "title": "Witness says Nidal Hasan didn’t speak in the moments before his execution",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-05T23:42:06.000Z",
-      "description": "Former U.S. Army Maj. Nidal Malik Hasan said nothing before he was executed by firing squad Saturday at Fort Hood. Thirteen Army volunteers in dress uniforms opened fire, fulfilling his punishment for fatally shooting 13"
-    },
-    {
-      "id": "yomL3tmpbao",
-      "title": "Tesla's €3 billion Cybercab bet has one huge problem",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-06T00:00:27.000Z",
-      "description": "Tesla is planning a €3 billion expansion near Berlin to build up to a million Cybercabs a year. The big problem: Europe hasn't approved them yet! "
-    },
-    {
-      "id": "nO5mc7LiPfM",
-      "title": "Cars swept away as floods devastate Portugal’s Azores",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-06T00:20:12.000Z",
-      "description": "Floodwaters swept cars through the streets of Portugal’s Sao Miguel Island after torrential rain battered the Azores. At least five people have been injured and dozens left homeless."
-    },
-    {
-      "id": "Un8Gy2rSQuQ",
-      "title": "World leaders at Doha Forum call for end to the Middle East war",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-05T23:21:47.000Z",
-      "description": "Global leaders, policymakers and experts are attending the Doha Forum which focuses on diplomacy, global governance, and economic resilience."
-    },
-    {
-      "id": "wRf31Y17V28",
-      "title": "US Army firing squad executes Fort Hood shooter Nidal Hasan • FRANCE 24 English",
+      "id": "3gF33SbeRu0",
+      "title": "Iran says war with US remains volatile as leaders attend Doha Forum • FRANCE 24 English",
       "channel": "FRANCE 24 English",
       "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-05T21:56:41.000Z",
-      "description": "A US Army firing squad executed Nidal Hasan, a former Army psychiatrist who killed 13 people in a 2009 terrorist attack at the Fort Hood military base, on Saturday. The execution took place in Texas and was the first car"
-    },
-    {
-      "id": "M3jnpNXo0Yg",
-      "title": "'I don't know how to go on living:' 80-year-old in Kyiv after Russian strike",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-05T17:54:06.000Z",
-      "description": "An 80-year-old woman, whose home was destroyed in a Russian strike on December 5, says she does not know how to carry on after losing her home for a second time."
-    },
-    {
-      "id": "mj8bAWEsiHc",
-      "title": "Why one AI investor fears human extinction 'within years'",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-05T17:30:22.000Z",
-      "description": "A leading investor in Anthropic has said he does not believe any government \"has realised what is actually going to happen in the next few years\" if they do not take steps to regulate AI development."
-    },
-    {
-      "id": "TDyGcatfrbs",
-      "title": "British spy chief issues warnings over Russia and AI at Doha Forum",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-05T17:39:32.000Z",
-      "description": "More than 600,000 Russian troops have been killed in Ukraine since Moscow launched its full-scale invasion nearly five years ago, the head of the U.K.’s foreign intelligence agency said Saturday. Britain's spy chief also"
-    },
-    {
-      "id": "tTaNElbPQqE",
-      "title": "Highway tunnel fire in China kills 26",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-05T21:08:18.000Z",
-      "description": "Chinese state media reports that 26 people were killed in a truck fire in a highway tunnel in the country’s southeast, making it the deadliest road tunnel fire worldwide in years. The driver reportedly detached his burni"
-    },
-    {
-      "id": "Elvs6Y5h8Zk",
-      "title": "The Gambia counts marbles by hand as Barrow seeks third term in presidential vote",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-06T00:17:01.000Z",
-      "description": "Vote counting is underway in The Gambia after a keenly contested presidential election. Incumbent Adama Barrow is seeking a third term and faces six other candidates. Observers say turnout was strong."
+      "publishedAt": "2026-12-06T09:47:28.000Z",
+      "description": "Regional and international leaders voiced concern Saturday over the lack of a clear exit strategy for the U.S.- Iran war, while Iran's top diplomat warned that “it is a fact that at any moment things can go out of contro"
     },
     {
       "id": "3i08nZs6A68",
@@ -146,52 +130,68 @@
       "description": "One arrest was made and two police officers were injured in \"altercations\" outside Manchester United's training ground during a fan protest, police said."
     },
     {
-      "id": "klK95phLMpw",
-      "title": "Food fighters & the French feast police • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-05T19:26:30.000Z",
-      "description": "The “Giant Banquet that makes France Dance” is the strap line of the Canon Francais,  a french touring banquet company that goes up and down the country organising feasts for thousands of people."
-    },
-    {
-      "id": "0xRhj0gkKpI",
-      "title": "Inside Myanmar's air war",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-05T06:00:17.000Z",
-      "description": "When Poppy McPherson reached a bombed hospital in eastern Myanmar, there was little left of it. She tells Kim Vinnell about the patients who fled into the jungle, the people who couldn't, and why the world is still court"
-    },
-    {
-      "id": "iuBVSma2WaE",
-      "title": "Why did the chief of MI6 warn us of the dangers of AI?",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-05T16:52:22.000Z",
-      "description": "The chief of Britain's overseas spy agency, MI6, has warned of a period of 'complex cyber disruption' from potential AI risks."
-    },
-    {
-      "id": "pKuEJbLZ-Rc",
-      "title": "America’s big birthday grows war reenactor ranks",
+      "id": "QzwntH1fM5Q",
+      "title": "Republican midterm losses mean new openings and risks for potential 2028 presidential candidates",
       "channel": "Associated Press",
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-05T16:30:09.000Z",
-      "description": "War reenactors are bringing the American Revolution to life as the country marks its 250th anniversary. They spend thousands on clothes and gear, all to give the public a dynamic history lessons."
+      "publishedAt": "2026-12-06T01:27:29.000Z",
+      "description": "Vice President JD Vance's recent speech in Alabama highlights his call for Republicans to address economic frustrations but his potential as a frontrunner for the presidency is uncertain after the midterm losses. Politic"
     },
     {
-      "id": "KAy3cYv3A3M",
-      "title": "Are the German Greens going all in on capitalism?",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-05T18:20:13.000Z",
-      "description": "The German Greens built their reputation on climate action, regulation and progressive economic ideas. But now the party leadership is pushing a new message: only a more business-friendly approach can ensure prosperity i"
-    },
-    {
-      "id": "FXZDaDqFQkc",
-      "title": "Araghchi: Gulf needs 'new collective security arrangements'",
+      "id": "RyNCwoHuBoE",
+      "title": "Mike Waltz says he’ll be a ‘blocker, tackler, fighter’ as White House press secretary",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-06T00:00:14.000Z",
-      "description": "Iran's Foreign Minister Abbas Araghchi tells Al Jazeera at the Doha Forum 2026 that there is no military or sanctions solution to the standoff with the US, only a negotiated one. "
+      "publishedAt": "2026-12-06T08:05:22.000Z",
+      "description": "Mike Waltz says he will be a ‘blocker, tackler, fighter’ for President Donald Trump as he prepares to become new White House press secretary on January 1. "
+    },
+    {
+      "id": "aQYWVx_qNLs",
+      "title": "I found out I had incurable bowel cancer at 21",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-06T08:40:10.000Z",
+      "description": "Sophie Hoile-Davies has put her life goals on hold since being diagnosed with stage four bowel cancer at 21."
+    },
+    {
+      "id": "7PGLa5HpjGM",
+      "title": "Octopus: A disappearing delicacy?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-06T05:30:09.000Z",
+      "description": "Global demand for octopus is booming, but catches in Spain are declining. Is overfishing or warming seas responsible, or something else? "
+    },
+    {
+      "id": "j91033UOiOo",
+      "title": "Victim's daughter says Fort Hood shooter's execution won't bring father back",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-05T18:21:24.000Z",
+      "description": "Keely Vanacker, the daughter of Fort Hood shooting victim Michael Cahill, said she declined to witness the execution but celebrated her father's memory with family on December 3, the originally scheduled date of Nidal Ha"
+    },
+    {
+      "id": "sPIQfOWg4kk",
+      "title": "Eight killed, including three foreigners, in separatist attack on Pakistan's Reko Diq mine",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-05T22:02:52.000Z",
+      "description": "#Pakistan #mine #hostages"
+    },
+    {
+      "id": "yeXQX-GVUn0",
+      "title": "Sunday Morning with... Ava Santina Evans | Jonathan Reynolds, Robert Jenrick & Sir Ed Davey",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-04T06:35:41.000Z",
+      "description": "Joining Ava Santina Evans on the show is Business and Trade Secretary Jonathan Reynolds, Reform UK economics spokesperson Robert Jenrick, and Liberal Democrat leader Sir Ed Davey."
+    },
+    {
+      "id": "AsuDcZIX4TU",
+      "title": "Witness says Nidal Hasan didn’t speak in the moments before his execution",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-05T23:42:06.000Z",
+      "description": "Former U.S. Army Maj. Nidal Malik Hasan said nothing before he was executed by firing squad Saturday at Fort Hood. Thirteen Army volunteers in dress uniforms opened fire, fulfilling his punishment for fatally shooting 13"
     }
   ]
 }

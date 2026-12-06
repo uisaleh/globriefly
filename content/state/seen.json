@@ -1,11 +1,5 @@
 {
   "urls": {
-    "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories": 1795917582956,
-    "https://www.thehindu.com/news/international/iran-used-starlink-in-attacks-on-us-forces-report/article71756732.ece": 1795917588717,
-    "https://fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/": 1795917588717,
-    "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says": 1795917588717,
-    "https://www.japantimes.co.jp/news/2026/11/29/world/iran-starlink-us-attacks/": 1795917588717,
-    "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/": 1795917588717,
     "https://fortune.com/2026/11/29/millionaire-amman-ahmed-musicforpets-founder-hollywood-still-drives-old-peugeot-frugal-wealth-gen-z-advice/": 1795947312064,
     "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss": 1795947336526,
     "https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85": 1795947336526,
@@ -172,10 +166,16 @@
     "\n                                                https://www.cbssports.com/prediction/news/indiana-vs-ucla-odds-big-ten-championship-picks-time-use-polymarket-promo-code-cbssports-25-bonus/\n                    ": 1796521157462,
     "https://www.rollingstone.com/tv-movies/tv-movie-news/stream-ucla-indiana-big-ten-championship-online-free-2026-1235670384/": 1796521157462,
     "https://www.hollywoodreporter.com/tv/tv-news/watch-ucla-indiana-big-ten-championship-game-2026-free-fox-1236769322/": 1796521157462,
-    "\n                                                https://www.cbssports.com/college-football/news/indiana-ucla-where-to-watch-tv-channel-streaming-kickoff-time-big-ten-championship-game-2026/\n                    ": 1796521157462
+    "\n                                                https://www.cbssports.com/college-football/news/indiana-ucla-where-to-watch-tv-channel-streaming-kickoff-time-big-ten-championship-game-2026/\n                    ": 1796521157462,
+    "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/": 1796552155973,
+    "https://www.politico.eu/article/israel-killed-hamas-military-chief-nafez-sabih-gaza-strike/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": 1796552161879,
+    "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss": 1796552161879,
+    "https://www.channelnewsasia.com/world/israeli-military-says-chief-hamas-armed-wing-killed-in-gaza-strike-6607651": 1796552161879,
+    "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza": 1796552161879,
+    "https://www.thehindu.com/news/international/israel-says-it-killed-hamas-military-chief-in-gaza/article71783252.ece": 1796552161879,
+    "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike": 1796552161879
   },
   "fps": {
-    "attacks-forces-iran-report-starlink-used": 1795917588717,
     "calming-car-collects-coupons-drives-fights-fines-hand": 1795947312064,
     "aged-beach-boys-dies-founder-love-mike": 1795947336526,
     "democrats-everything-healthcare-khanna-should-trump-try-work": 1795979476199,
@@ -203,6 +203,8 @@
     "attack-hostages-insurgents-kill-mining-pakistan-project": 1796497984392,
     "army-execute-firing-fort-hasan-hood-nidal-set": 1796498000567,
     "account-already-back-bank-have-millions-need-one": 1796521148328,
-    "big-championship-indiana-live-score-ten-ucla-updates": 1796521157462
+    "big-championship-indiana-live-score-ten-ucla-updates": 1796521157462,
+    "depot-few-guy-home-pond-questions-retention-snorkeling": 1796552155973,
+    "chief-gaza-hamas-israel-killed-military-strike": 1796552161879
   }
 }
