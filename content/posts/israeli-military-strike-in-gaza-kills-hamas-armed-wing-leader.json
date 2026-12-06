@@ -112,6 +112,9 @@
   "publishedAt": "2026-12-06T10:16:02.143Z",
   "updatedAt": "2026-12-06T10:16:02.143Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176211564681745",
+    "sharedAt": "2026-12-06T10:19:14.032Z"
+  },
   "ogImage": "/og/israeli-military-strike-in-gaza-kills-hamas-armed-wing-leader.jpg"
 }
