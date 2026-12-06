@@ -84,6 +84,9 @@
   "publishedAt": "2026-12-06T01:39:10.149Z",
   "updatedAt": "2026-12-06T01:39:10.149Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176188968681745",
+    "sharedAt": "2026-12-06T01:42:31.916Z"
+  },
   "ogImage": "/og/millions-of-people-adopt-multiple-bank-accounts-for-household-budgeting.jpg"
 }

@@ -99,6 +99,9 @@
   "publishedAt": "2026-12-06T01:39:21.422Z",
   "updatedAt": "2026-12-06T01:39:21.422Z",
   "readingMinutes": 2,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176189280681745",
+    "sharedAt": "2026-12-06T01:43:16.668Z"
+  },
   "ogImage": "/og/why-are-indiana-and-ucla-playing-for-the-big-ten-championship.jpg"
 }

@@ -114,6 +114,9 @@
   "publishedAt": "2026-12-06T01:39:17.952Z",
   "updatedAt": "2026-12-06T01:39:17.952Z",
   "readingMinutes": 4,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176189064681745",
+    "sharedAt": "2026-12-06T01:42:54.257Z"
+  },
   "ogImage": "/og/indiana-and-ucla-clash-in-indianapolis-for-final-big-ten-title-and.jpg"
 }
