@@ -1,12 +1,5 @@
 {
   "urls": {
-    "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html": 1795899166772,
-    "https://www.thehindu.com/news/international/explosion-at-school-in-eastern-afghanistan-kunar-death-toll-injuries/article71755715.ece": 1795899195107,
-    "https://www.channelnewsasia.com/world/explosion-school-in-eastern-afghanistan-kills-10-wounds-110-6589256": 1795899195107,
-    "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan": 1795899195107,
-    "https://www.scmp.com/news/world/russia-central-asia/article/3376136/afghanistan-school-explosion-kills-7-pupils-over-90-injured": 1795899195107,
-    "https://www.thehindu.com/news/international/several-students-reportedly-killed-wounded-in-explosion-at-a-middle-school-in-eastern-afghanistan/article71753929.ece": 1795899195107,
-    "https://abcnews.com/International/wireStory/explosion-middle-school-eastern-afghanistan-kills-wounds-students-138493977": 1795899195107,
     "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories": 1795917582956,
     "https://www.thehindu.com/news/international/iran-used-starlink-in-attacks-on-us-forces-report/article71756732.ece": 1795917588717,
     "https://fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/": 1795917588717,
@@ -170,10 +163,18 @@
     "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html": 1796498000567,
     "https://www.channelnewsasia.com/world/us-nidal-hasan-execution-fort-hood-6606986": 1796498000567,
     "https://thehill.com/homenews/administration/6260956-live-trump-press-secretary-army-execution/": 1796498000567,
-    "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan": 1796498000567
+    "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan": 1796498000567,
+    "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss": 1796521148328,
+    "https://sports.yahoo.com/college-football/articles/indiana-vs-ucla-live-updates-000050933.html": 1796521157462,
+    "https://sports.yahoo.com/college-football/articles/curt-cignetti-gets-real-indiana-011434219.html": 1796521157462,
+    "\n                                                https://www.cbssports.com/college-football/news/indiana-ucla-prediction-pick-odds-spread-where-to-watch-live-big-ten-championship-game-2026/\n                    ": 1796521157462,
+    "\n                                                https://www.cbssports.com/betting/news/indiana-ucla-prediction-odds-line-time-2026-big-ten-championship-game-picks-spread-bets/\n                    ": 1796521157462,
+    "\n                                                https://www.cbssports.com/prediction/news/indiana-vs-ucla-odds-big-ten-championship-picks-time-use-polymarket-promo-code-cbssports-25-bonus/\n                    ": 1796521157462,
+    "https://www.rollingstone.com/tv-movies/tv-movie-news/stream-ucla-indiana-big-ten-championship-online-free-2026-1235670384/": 1796521157462,
+    "https://www.hollywoodreporter.com/tv/tv-news/watch-ucla-indiana-big-ten-championship-game-2026-free-fox-1236769322/": 1796521157462,
+    "\n                                                https://www.cbssports.com/college-football/news/indiana-ucla-where-to-watch-tv-channel-streaming-kickoff-time-big-ten-championship-game-2026/\n                    ": 1796521157462
   },
   "fps": {
-    "100-afghanistan-eastern-explosion-injured-killed-least-school": 1795899195107,
     "attacks-forces-iran-report-starlink-used": 1795917588717,
     "calming-car-collects-coupons-drives-fights-fines-hand": 1795947312064,
     "aged-beach-boys-dies-founder-love-mike": 1795947336526,
@@ -200,6 +201,8 @@
     "campbell-luke-mayor-quits-reform": 1796466951022,
     "house-mike-names-press-secretary-trump-waltz-white": 1796466974227,
     "attack-hostages-insurgents-kill-mining-pakistan-project": 1796497984392,
-    "army-execute-firing-fort-hasan-hood-nidal-set": 1796498000567
+    "army-execute-firing-fort-hasan-hood-nidal-set": 1796498000567,
+    "account-already-back-bank-have-millions-need-one": 1796521148328,
+    "big-championship-indiana-live-score-ten-ucla-updates": 1796521157462
   }
 }
