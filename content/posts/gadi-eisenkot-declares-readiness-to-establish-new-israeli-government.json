@@ -111,6 +111,9 @@
   "publishedAt": "2026-12-07T01:51:21.667Z",
   "updatedAt": "2026-12-07T01:51:21.667Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176257746681745",
+    "sharedAt": "2026-12-07T01:55:24.774Z"
+  },
   "ogImage": "/og/gadi-eisenkot-declares-readiness-to-establish-new-israeli-government.jpg"
 }

@@ -94,6 +94,9 @@
   "publishedAt": "2026-12-07T01:51:12.922Z",
   "updatedAt": "2026-12-07T01:51:12.922Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176257518681745",
+    "sharedAt": "2026-12-07T01:55:02.219Z"
+  },
   "ogImage": "/og/china-faces-multi-trillion-dollar-generational-wealth-transfer-challenge.jpg"
 }
