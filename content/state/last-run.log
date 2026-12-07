@@ -1,23 +1,24 @@
-19:14:34 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-19:14:34 collecting videos…
-19:14:34   video feed BBC News: 15 in feed, 5 kept
-19:14:34   video feed Al Jazeera English: 15 in feed, 5 kept
-19:14:34   video feed DW News: 15 in feed, 5 kept
-19:14:34   video feed FRANCE 24 English: 15 in feed, 5 kept
-19:14:34   video feed Sky News: 15 in feed, 5 kept
-19:14:34   video feed Reuters: 15 in feed, 5 kept
-19:14:34   video feed Associated Press: 15 in feed, 5 kept
-19:14:34 videos: saved 24
-19:14:34 collecting feeds…
-19:14:37 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-19:14:37 586 new items
-19:14:38 443 candidate stories
-19:14:38 categories needing stories: politics, technology, science, health, entertainment, world, business → reserved politics
-19:14:38 writing: For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality (1 sources)
-19:14:38   source text: 0 chars
-19:14:38   skipped: only paywalled sources, not enough readable text
-19:14:38 writing: Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run (8 sources)
-19:14:39   source text: 2509 / 4115 / 1913 chars
-19:14:44   too close to source wording — rewriting
-19:14:52   ✓ published: /news/chuck-schumer-announces-retirement-from-us-senate-ahead-of-final-term/ [politics] image: wikimedia via idea "Chuck Schumer US Capitol"
-19:14:52 done — 1 stories
+01:51:02 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+01:51:02 collecting videos…
+01:51:02   video feed BBC News: 15 in feed, 5 kept
+01:51:02   video feed Al Jazeera English: 15 in feed, 5 kept
+01:51:02   video feed DW News: 15 in feed, 5 kept
+01:51:02   video feed FRANCE 24 English: 15 in feed, 5 kept
+01:51:02   video feed Sky News: 15 in feed, 5 kept
+01:51:02   video feed Reuters: 15 in feed, 5 kept
+01:51:02   video feed Associated Press: 15 in feed, 5 kept
+01:51:02 videos: saved 24
+01:51:02 collecting feeds…
+01:51:06 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+01:51:06 582 new items
+01:51:07 410 candidate stories
+01:51:07 categories needing stories: business, technology, science, health, sports, entertainment, world, politics → reserved business
+01:51:07 writing: China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’ (1 sources)
+01:51:07   source text: 4663 chars
+01:51:15   ✓ published: /news/china-faces-multi-trillion-dollar-generational-wealth-transfer-challenge/ [business] image: wikimedia via idea "Beijing skyline business district"
+01:51:15 writing: Eisenkot says he's ready to form Israeli government (7 sources)
+01:51:15   source text: 5730 / 2587 / 5442 chars
+01:51:22   ✓ published: /news/gadi-eisenkot-declares-readiness-to-establish-new-israeli-government/ [world] image: wikimedia via name "Gadi Eisenkot"
+01:51:22 writing explainer for: Eisenkot says he's ready to form Israeli government
+01:51:27   ✓ explainer: /news/why-is-gadi-eisenkot-ready-to-form-a-new-israeli-government/
+01:51:27 done — 2 stories
