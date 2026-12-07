@@ -1,24 +1,83 @@
-01:51:02 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-01:51:02 collecting videos…
-01:51:02   video feed BBC News: 15 in feed, 5 kept
-01:51:02   video feed Al Jazeera English: 15 in feed, 5 kept
-01:51:02   video feed DW News: 15 in feed, 5 kept
-01:51:02   video feed FRANCE 24 English: 15 in feed, 5 kept
-01:51:02   video feed Sky News: 15 in feed, 5 kept
-01:51:02   video feed Reuters: 15 in feed, 5 kept
-01:51:02   video feed Associated Press: 15 in feed, 5 kept
-01:51:02 videos: saved 24
-01:51:02 collecting feeds…
-01:51:06 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-01:51:06 582 new items
-01:51:07 410 candidate stories
-01:51:07 categories needing stories: business, technology, science, health, sports, entertainment, world, politics → reserved business
-01:51:07 writing: China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’ (1 sources)
-01:51:07   source text: 4663 chars
-01:51:15   ✓ published: /news/china-faces-multi-trillion-dollar-generational-wealth-transfer-challenge/ [business] image: wikimedia via idea "Beijing skyline business district"
-01:51:15 writing: Eisenkot says he's ready to form Israeli government (7 sources)
-01:51:15   source text: 5730 / 2587 / 5442 chars
-01:51:22   ✓ published: /news/gadi-eisenkot-declares-readiness-to-establish-new-israeli-government/ [world] image: wikimedia via name "Gadi Eisenkot"
-01:51:22 writing explainer for: Eisenkot says he's ready to form Israeli government
-01:51:27   ✓ explainer: /news/why-is-gadi-eisenkot-ready-to-form-a-new-israeli-government/
-01:51:27 done — 2 stories
+11:26:50 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+11:26:50 collecting videos…
+11:26:50   video feed BBC News: 15 in feed, 5 kept
+11:26:50   video feed Al Jazeera English: 15 in feed, 5 kept
+11:26:50   video feed DW News: 15 in feed, 5 kept
+11:26:50   video feed FRANCE 24 English: 15 in feed, 5 kept
+11:26:50   video feed Sky News: 15 in feed, 5 kept
+11:26:50   video feed Reuters: 15 in feed, 5 kept
+11:26:50   video feed Associated Press: 15 in feed, 5 kept
+11:26:50 videos: saved 24
+11:26:50 collecting feeds…
+11:26:51 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+11:26:51 615 new items
+11:26:52 480 candidate stories
+11:26:52 categories needing stories: technology, science, health, sports, entertainment, politics, business, world → reserved technology
+11:26:52 writing: The Best Portable CD Players (2026) (2 sources)
+11:26:53   source text: 7000 / 7000 / 0 chars
+11:26:56 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+11:27:04 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+11:28:28   ✓ published: /news/modern-features-fuel-resurgence-of-portable-compact-disc-players/ [technology] image: wikimedia via idea "portable CD player"
+11:28:28 writing: Search for missing flight MH370 resumes (7 sources)
+11:28:29   source text: 310 / 2262 / 940 / 3085 / 0 chars
+11:28:30 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+11:28:37 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+11:29:51   too close to source wording — rewriting
+11:29:52 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+11:30:02 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+11:30:11 gemini gemini-3.6-flash failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+DOMException [TimeoutError]: The operation was aborted due to timeout
+    at node:internal/deps/undici/undici:14976:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async callGemini (file:///home/runner/work/globriefly/globriefly/agent/llm.mjs:65:19)
+    at async generate (file:///home/runner/work/globriefly/globriefly/agent/llm.mjs:132:36)
+    at async main (file:///home/runner/work/globriefly/globriefly/agent/run.mjs:157:17)
