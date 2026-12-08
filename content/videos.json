@@ -1,45 +1,141 @@
 {
-  "updatedAt": "2026-12-07T11:26:50.383Z",
+  "updatedAt": "2026-12-08T01:52:31.980Z",
   "videos": [
     {
-      "id": "257UdbXiPBY",
-      "title": "CIA boss: Putin won't consider peace in Ukraine until after winter",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-07T11:15:36.000Z",
-      "description": "On Monday's Morning Call, Tom Cheshire discusses CIA warnings, Zelenskyy on why the UK \"looms large\" for Russia, and an \"old-school\" IRA threat."
-    },
-    {
-      "id": "7ZK1ba-vbNM",
-      "title": "Search for missing flight MH370 resumes • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-07T11:04:27.000Z",
-      "description": "Malaysia has confirmed that the search for missing flight MH370 has resumed, offering new hope for solving an aviation mystery after more than a decade. France 24's Jan Camenzind Broomby has more as part of this week's A"
-    },
-    {
-      "id": "6JYbBLjAFeM",
-      "title": "Israel’s Eisenkot says he has government and can unseat Netanyahu",
+      "id": "DDr4wJG6Rnc",
+      "title": "Netanyahu is close to losing power. Here's how far Eisenkot has to go.",
       "channel": "Reuters",
       "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-07T10:54:06.000Z",
-      "description": "Israeli opposition leader Gadi Eisenkot says he's formed a government. The NSA weighs sweeping restrictions on AI cryptography research. Separatists detonate a huge car bomb at a Pakistan mine. And Argentina moves to lau"
+      "publishedAt": "2026-12-08T01:38:01.000Z",
+      "description": "Gadi Eisenkot is seeking to unseat Israeli Prime Minister Benjamin Netanyahu, but faces several political hurdles in his bid to end Netanyahu's long tenure. Emily Rose explains."
     },
     {
-      "id": "prwewnU_K9g",
-      "title": "Why doesn’t Europe have its own online shopping giant? I Business Beyond",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-07T10:21:13.000Z",
-      "description": "Europe is one of the world’s biggest online shopping markets, but most of that shopping happens on American and Chinese platforms. That does not mean Europe can’t build a successful e-commerce power of its own. Local com"
-    },
-    {
-      "id": "5GFkqam7i_s",
-      "title": "Driver loses control of bus in Turkiye and veers off road",
+      "id": "ZRQKgqXMAEU",
+      "title": "Germany’s far-right AfD bids to lead Saxony-Anhalt state government",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-07T09:51:37.000Z",
-      "description": "A public bus in Izmir veered off a road, slamming into parked cars, trees and a streetlight as it hurtled towards the edge of a hill. The driver told Turkish authorities he lost control after brakes failed. Two people su"
+      "publishedAt": "2026-12-08T01:15:33.000Z",
+      "description": "Germany may get its first far-right state government since 1932."
+    },
+    {
+      "id": "MOOVyP9d5eY",
+      "title": "Florence Pugh on working with Sir Patrick Stewart on Avengers: Doomsday set.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-08T01:09:30.000Z",
+      "description": ""
+    },
+    {
+      "id": "ONW-gHKxG58",
+      "title": "JD Vance defends using $300M from a TikTok settlement for Trump’s projects",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-08T00:10:54.000Z",
+      "description": "Vice President JD Vance defended the Trump administration's use of $300 million from a TikTok settlement to fund Washington beautification and public safety projects, saying it would spare taxpayers the cost. The White H"
+    },
+    {
+      "id": "f4rZEGasAUY",
+      "title": "Why rights groups are condemning Malaysia's Myanmar deportations",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-07T23:30:05.000Z",
+      "description": "Malaysia says it is returning thousands of Myanmar nationals voluntarily and with guarantees of a \"safe and dignified return.\" Rights groups strongly reject that claim, arguing that people held in immigration detention c"
+    },
+    {
+      "id": "Qneww5qjNuE",
+      "title": "Russell Brand accuser says she was \"gaslit\" by rape myths in court",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-07T23:04:15.000Z",
+      "description": "Saima Afzal, who accused Russell Brand of raping her at a Labour Party conference in 1999, says she was \"gaslit\" by rape myths in court. "
+    },
+    {
+      "id": "pUAZtwghqWA",
+      "title": "What's behind growing warnings about AI and quantum risks? • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-07T22:19:50.000Z",
+      "description": "Over the past week, government agencies and major tech firms have warned that advances in AI and quantum computing could eventually threaten existing encryption systems, urging businesses to immediately adopt “post-quant"
+    },
+    {
+      "id": "9-x9_7pcgzw",
+      "title": "NYC subway riders question safety after fatal Brooklyn station attack",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-08T01:22:31.000Z",
+      "description": "New Yorkers expressed fear and anger over subway safety following the death of 42-year-old chef Liang Jie Cai, who was assaulted at Brooklyn's Fort Hamilton Parkway station."
+    },
+    {
+      "id": "D001moH28IE",
+      "title": "Wall Street enters a new era of 23-hour stock trading",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-07T23:30:04.000Z",
+      "description": "US stock trading entered a new era this week."
+    },
+    {
+      "id": "Ke2Pm1Q28W8",
+      "title": "Disaster areas declared in Gaza as flooding affects thousands of displaced Palestinans",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-07T23:33:30.000Z",
+      "description": "Severe weather and flooding in Gaza has inundated more than a hundreds thousand tents in camps for displaced people.  Local authorities have declared many sites disaster areas, with families homes under water."
+    },
+    {
+      "id": "hKjsntToF-M",
+      "title": "17-year-old indicted on murder charges in chef’s NYC subway beating death",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-07T23:02:44.000Z",
+      "description": "A 17-year-old was indicted on a murder charge in the beating death of a Chinese chef in a New York City subway station and will face trial as an adult, while a second youth accused in the killing appeared Monday in a cou"
+    },
+    {
+      "id": "BW77y0DoYC4",
+      "title": "Israelis uncertain over Eisenkot's 'emergency government'",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-07T22:41:29.000Z",
+      "description": "Israel's parliament is to vote within seven days on whether to approve a government led by opposition leader Gadi Eisenkot. Eisenkot hopes to replace Benjamin Netanyahu, Israel’s longest-serving prime minister, but many "
+    },
+    {
+      "id": "Ud0J3WAIERc",
+      "title": "Who will be the next secretary-general of the UN?",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-07T23:00:26.000Z",
+      "description": "Seven candidates are vying to succeed António Guterres as the United Nations’ tenth leader since 1946. "
+    },
+    {
+      "id": "qhnHdstjHd8",
+      "title": "Military exemptions demand by ultra-Orthodox places Eisenkot in bind • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-07T22:05:55.000Z",
+      "description": "Deeply controversial demands to preserve military service exemptions for Israel's burgeoning ultra-Orthodox Jewish community had for years plagued the government of Benjamin Netanyahu. Now, the man seeking to replace the"
+    },
+    {
+      "id": "iWayyLWRMFE",
+      "title": "US told Nvidia's Huang he is not under investigation, says Vance",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-08T01:02:32.000Z",
+      "description": "Vice President Vance said that the US government told Nvidia CEO Jensen Huang that he was not under investigation, and encouraged Congress to take action against chip smuggling."
+    },
+    {
+      "id": "chL0mi7-Amw",
+      "title": "UK pledges more missiles for Ukraine as Zelenskyy seeks air defence",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-07T22:46:03.000Z",
+      "description": "The UK has pledged to send more weapons to Ukraine. "
+    },
+    {
+      "id": "6ma5OBrZCmg",
+      "title": "UK social media ban for under-16s will start on 26 May.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-07T22:45:24.000Z",
+      "description": ""
     },
     {
       "id": "aywCheLLoI0",
@@ -50,28 +146,28 @@
       "description": "The Colombian government is in a race against time to counter the constant drone attacks by armed groups that are rapidly adopting new technologies, such as 3D printers to manufacture drone components and explosives. (AP"
     },
     {
-      "id": "0MJZoZBy1vc",
-      "title": "Why are energy bills about to rise for millions of households?",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-07T06:00:24.000Z",
-      "description": ""
+      "id": "-Ma-dmuroeg",
+      "title": "German FM says China's trade imbalance 'not sustainable'",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-07T22:30:05.000Z",
+      "description": "German Foreign Minister Johann Wadephul has been in China to discuss the countries’ trade imbalance, electric cars and global conflicts. Germany is suffering amid an ever-growing trade deficit as Chinese goods flood the "
     },
     {
-      "id": "Ah__OOTWGFw",
-      "title": "Emmanuel Macron unveils new stained glasses at Notre Dame Cathedral",
+      "id": "257UdbXiPBY",
+      "title": "CIA boss: Putin won't consider peace in Ukraine until after winter",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-07T10:41:02.000Z",
-      "description": "Watch live from Paris as French President Emmanuel Macron unveils new stained glass windows at Notre Dame Cathedral in the country's capital."
+      "publishedAt": "2026-12-07T11:15:36.000Z",
+      "description": "On Monday's Morning Call, Tom Cheshire discusses CIA warnings, Zelenskyy on why the UK \"looms large\" for Russia, and an \"old-school\" IRA threat."
     },
     {
-      "id": "nbYRQu_YQf8",
-      "title": "Twister tears through Arkansas as US south hit by multiple tornadoes • FRANCE 24 English",
+      "id": "eDOg5TTcAeY",
+      "title": "Zelensky: Russia 'now at its weakest on the battlefield in years' as UK pledges long-range missiles",
       "channel": "FRANCE 24 English",
       "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-07T11:02:01.000Z",
-      "description": "A strong tornado whipped through a small city in northwestern Arkansas early Sunday, tearing apart buildings, knocking down power lines and leaving more than two dozen people injured. The twister was part of an outbreak "
+      "publishedAt": "2026-12-07T21:44:08.000Z",
+      "description": "Ukrainian President Volodymyr Zelensky said in London on Monday that Russia was \"now at its weakest on the battlefield in years\", as he urged the United States to put pressure on Moscow to end the war. UK Prime Minister "
     },
     {
       "id": "vlMNspJlh6s",
@@ -82,116 +178,20 @@
       "description": "Nasdaq launches 23-hours-a-day, five-days-a-week trading in a shift that signals a new era for markets. Meanwhile, Fed week gets an unexpected twist as a surprise payrolls downturn complicates the path for policymakers, "
     },
     {
-      "id": "FgHpvFCqP-s",
-      "title": "Germany cuts long-term care benefits",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-07T09:15:21.000Z",
-      "description": "Rolf has cared for his wife Birgit with dementia for five years. We talked to them ahead of Germany's long-term care reform – which includes budget cuts to family caregivers.  "
-    },
-    {
-      "id": "cGw4Mfthu-U",
-      "title": "Billions vs Brexit: UK MPs clash over Burnham’s new EU deal",
+      "id": "1_-sYzOKZf4",
+      "title": "Lebanese army fires tear gas at Hezbollah supporters",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-07T09:37:12.000Z",
-      "description": "UK MPs battle over Burnham’s EU partnership bill, promising billions in growth but locking UK law to future EU rules, sparking sovereignty fears."
+      "publishedAt": "2026-12-07T21:58:55.000Z",
+      "description": "The Lebanese army fired tear gas at protesters in Martyrs’ Square after they blocked a road in opposition to the government’s decision to refer the Dahr el-Baidar explosives shipment case to the Judicial Council."
     },
     {
-      "id": "Zzk6nshcJe0",
-      "title": "US stock markets launch overnight trading",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-07T08:00:18.000Z",
-      "description": "Major U.S. financial exchanges are extending trading to overnight hours, in a move largely aimed at serving overseas investors. Overnight trading is already available through some brokerages and private venues. However, "
-    },
-    {
-      "id": "yzQ_J3BsU3o",
-      "title": "Top Manchester City bosses approved the club’s sham finances says Premier League report",
+      "id": "-9e1UwjKl-E",
+      "title": "US fighter jet downed near Hormuz was 'friendly fire' incident",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-06T22:52:49.000Z",
-      "description": "The Premier League’s full report into the Manchester City funding scandal says that leading figures at the football club, including the Chairman and Chief Executive, knew and approved the fake funding practices that amou"
-    },
-    {
-      "id": "myhcq5cDrtw",
-      "title": "Volodymyr Zelenskyy speaks at Fifth Parliamentary Summit of the International Crimea Platform",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-07T07:13:32.000Z",
-      "description": "Watch live as Ukrainian President Volodymyr Zelenskyy speaks at the Fifth Parliamentary Summit of the International Crimea Platform in London."
-    },
-    {
-      "id": "x7ZTHpJDP70",
-      "title": "US Senate Democratic leader Chuck Schumer to step down in 2028 • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-07T10:47:04.000Z",
-      "description": "US Senator Chuck Schumer, a New York Democrat, announced on Sunday he will not seek reelection in 2028, ending what will be a nearly five-decade career in Congress and capping it with the next two years as Senate majorit"
-    },
-    {
-      "id": "VySk76Lxxwc",
-      "title": "Deadly mine attack deals blow to Pakistan investment push",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-07T09:24:35.000Z",
-      "description": "A deadly militant attack on Pakistan's flagship Reko Diq mining project has left eight people dead and raised fresh concerns about security in the country's mineral-rich Balochistan province. Ariba Shahid has more."
-    },
-    {
-      "id": "SbV9PxychP8",
-      "title": "This AI wearable hides inside your mouth",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-07T08:15:11.000Z",
-      "description": "A team of international researchers developed InvisiSpeech, a tiny sensor that hides inside your mouth and lets you communicate with AI without making a sound or moving your lips. But what could it be used for? "
-    },
-    {
-      "id": "nTg1DcxewsU",
-      "title": "FIFA facing ‘moral crisis’, says presidential challenger Philippe Diallo",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-07T09:17:03.000Z",
-      "description": "FIFA presidential candidate Philippe Diallo has pledged to restore trust and transparency as he challenges Gianni Infantino for the top job at world football’s governing body."
-    },
-    {
-      "id": "r5yIRD9E_Qs",
-      "title": "Nepal returns remains of 10 flood victims to families after DNA matches",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-07T06:00:23.000Z",
-      "description": "Nepalese authorities on Sunday returned the remains of 10 victims of the devastating August floods to their families in the first such handover following DNA identification. \r"
-    },
-    {
-      "id": "JtuI4tom9vM",
-      "title": "Man-eating tiger escapes Indian zoo, sparking major hunt",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-06T17:01:46.000Z",
-      "description": "Authorities in southern India have deployed armed commandos, thermal drones, and even live goats as bait in an urgent search for an escaped tiger. "
-    },
-    {
-      "id": "pz-C4KppYL4",
-      "title": "'Maybe advertising's the way forward': What people think about BBC licence fee",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-06T21:48:37.000Z",
-      "description": "Reports suggest the BBC licence fee could be extended to include anyone watching online streaming services such as Netflix."
-    },
-    {
-      "id": "OqTRhX9t_l0",
-      "title": "Hezbollah supporters block Beirut airport route amid government clashes • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-07T01:15:03.000Z",
-      "description": "Hezbollah supporters obstructed routes to Lebanon's only international airport on Sunday in a sixth day of protests after authorities referred 13 people accused of smuggling explosives for the Iran-backed group to the Ju"
-    },
-    {
-      "id": "SxElIoxiJrQ",
-      "title": "Round-the-clock trading debuts, bringing headaches and opportunities",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-06T20:20:29.000Z",
-      "description": "With the introduction of extended trading hours, or 23/5 as it is known, Wall Street remains skeptical about how much traction round-the-clock markets will get from institutions."
+      "publishedAt": "2026-12-07T22:15:03.000Z",
+      "description": "A US fighter jet that went down near the Strait of Hormuz on Friday appears to have been targeted by another American aircraft in a so-called friendly fire incident, the US military has said."
     }
   ]
 }
