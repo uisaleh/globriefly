@@ -113,6 +113,9 @@
   "publishedAt": "2026-12-08T13:07:56.062Z",
   "updatedAt": "2026-12-08T13:07:56.062Z",
   "readingMinutes": 2,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176389902681745",
+    "sharedAt": "2026-12-08T13:11:58.302Z"
+  },
   "ogImage": "/og/what-does-a-far-right-state-government-mean-for-germany.jpg"
 }

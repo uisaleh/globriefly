@@ -102,6 +102,9 @@
   "publishedAt": "2026-12-08T13:07:40.760Z",
   "updatedAt": "2026-12-08T13:07:40.760Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176389494681745",
+    "sharedAt": "2026-12-08T13:11:35.541Z"
+  },
   "ogImage": "/og/us-supreme-court-examines-legality-of-arizona-voter-registration-laws.jpg"
 }

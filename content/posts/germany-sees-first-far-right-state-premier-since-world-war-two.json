@@ -115,6 +115,9 @@
   "publishedAt": "2026-12-08T13:07:29.694Z",
   "updatedAt": "2026-12-08T13:07:29.694Z",
   "readingMinutes": 4,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176389290681745",
+    "sharedAt": "2026-12-08T13:11:11.378Z"
+  },
   "ogImage": "/og/germany-sees-first-far-right-state-premier-since-world-war-two.jpg"
 }
