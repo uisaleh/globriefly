@@ -1,21 +1,25 @@
-01:52:31 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-01:52:31 collecting videos…
-01:52:31   video feed BBC News: 15 in feed, 5 kept
-01:52:31   video feed Al Jazeera English: 15 in feed, 5 kept
-01:52:31   video feed DW News: 15 in feed, 5 kept
-01:52:31   video feed FRANCE 24 English: 15 in feed, 5 kept
-01:52:31   video feed Sky News: 15 in feed, 5 kept
-01:52:31   video feed Reuters: 15 in feed, 5 kept
-01:52:31   video feed Associated Press: 15 in feed, 5 kept
-01:52:31 videos: saved 24
-01:52:31 collecting feeds…
-01:52:35 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-01:52:35 767 new items
-01:52:36 600 candidate stories
-01:52:36 categories needing stories: world, politics, business, science, health, sports, entertainment, technology → reserved world
-01:52:36 writing: Belgian murderer escapes prison by swapping clothes with teen daughter (8 sources)
-01:52:37   source text: 2468 / 2740 / 3144 chars
-01:52:38 gemini gemini-3.5-flash-lite failed (503): {
+13:06:55 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+13:06:55 collecting videos…
+13:06:55   video feed BBC News: 15 in feed, 5 kept
+13:06:55   video feed Al Jazeera English: 15 in feed, 5 kept
+13:06:55   video feed DW News: 15 in feed, 5 kept
+13:06:55   video feed FRANCE 24 English: 15 in feed, 5 kept
+13:06:55   video feed Sky News: 15 in feed, 5 kept
+13:06:55   video feed Reuters: 15 in feed, 5 kept
+13:06:55   video feed Associated Press: 15 in feed, 5 kept
+13:06:55 videos: saved 24
+13:06:55 collecting feeds…
+13:06:57 feed failed: Space.com https://www.space.com/feeds/all — Attribute without value
+Line: 13
+Column: 5
+Char: /
+13:06:57 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+13:06:57 717 new items
+13:06:58 574 candidate stories
+13:06:58 categories needing stories: world, politics, business, technology, science, health, sports, entertainment → reserved world
+13:06:58 writing: Far right takes power in German state for first time since World War Two (9 sources)
+13:07:13   source text: 3199 / 7000 / 0 / 2902 chars
+13:07:14 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -23,7 +27,12 @@
   }
 }
 
-01:52:46 gemini gemini-3.5-flash-lite failed (503): {
+13:07:32   ✓ published: /news/germany-sees-first-far-right-state-premier-since-world-war-two/ [world] image: wikimedia via idea "Ulrich Siegmund Saxony Anhalt parliament"
+13:07:32 writing: Supreme court to weigh Republican-backed Arizona voter restrictions – US politics live (3 sources)
+13:07:32   source text: 7000 / 0 / 0 chars
+13:07:41   ✓ published: /news/us-supreme-court-examines-legality-of-arizona-voter-registration-laws/ [politics] image: wikimedia via idea "US Supreme Court building Washington"
+13:07:41 writing explainer for: Far right takes power in German state for first time since World War Two
+13:07:42 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -31,26 +40,5 @@
   }
 }
 
-01:53:28 writer returned unusable output: { "headline": "Belgian convicted murderer escapes Haren Prison by swapping clothes with teenage daughter", "standfirst": "Belgian authorities have launched 
-01:53:28   skipped
-01:53:28 writing: NASA reveals breathtaking first images from Roman Space Telescope (12 sources)
-01:53:28   source text: 4749 / 1481 / 1628 chars
-01:53:29 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-01:53:35 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-01:54:26 writer returned unusable output: { "headline": "NASA unveils breathtaking first images from Roman Space Telescope", "standfirst": "NASA has released the first seven images captured by the N
-01:54:26   skipped
-01:54:26 done — 0 stories
+13:07:56   ✓ explainer: /news/what-does-a-far-right-state-government-mean-for-germany/
+13:07:56 done — 2 stories

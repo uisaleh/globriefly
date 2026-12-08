@@ -1,29 +1,141 @@
 {
-  "updatedAt": "2026-12-08T01:52:31.980Z",
+  "updatedAt": "2026-12-08T13:06:55.203Z",
   "videos": [
     {
-      "id": "DDr4wJG6Rnc",
-      "title": "Netanyahu is close to losing power. Here's how far Eisenkot has to go.",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-08T01:38:01.000Z",
-      "description": "Gadi Eisenkot is seeking to unseat Israeli Prime Minister Benjamin Netanyahu, but faces several political hurdles in his bid to end Netanyahu's long tenure. Emily Rose explains."
+      "id": "vQofOghUfWg",
+      "title": "Alarm interrupts swearing-in of new far-right AfD state premier in Germany",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-08T13:00:05.000Z",
+      "description": "A fire alarm rang out as Ulrich Siegmund from the far-right Alternative for Germany (AfD) was being sworn-in as the new state premier in the east German state of Saxony-Anhalt. He secured victory in a secret parliamentar"
     },
     {
-      "id": "ZRQKgqXMAEU",
-      "title": "Germany’s far-right AfD bids to lead Saxony-Anhalt state government",
+      "id": "fy-nzN1wcks",
+      "title": "Michael Clarke live Q&A",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-08T12:46:28.000Z",
+      "description": "Do you want to attend an evening with Deborah Haynes and Michael Clarke, plus special guests?"
+    },
+    {
+      "id": "2qY6nqEofrw",
+      "title": "NASA’s new telescope captures 300 million stars in an image like never before",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-08T01:15:33.000Z",
-      "description": "Germany may get its first far-right state government since 1932."
+      "publishedAt": "2026-12-08T12:45:15.000Z",
+      "description": "NASA has unveiled the first images from its Nancy Grace Roman Space Telescope, revealing 300 million stars in the heart of our Milky Way and millions more in the spectacular Carina Nebula in more detail than ever before."
     },
     {
-      "id": "MOOVyP9d5eY",
-      "title": "Florence Pugh on working with Sir Patrick Stewart on Avengers: Doomsday set.",
+      "id": "vFWHRDCyTy0",
+      "title": "Ruby Franke faces first parole hearing since child abuse convictions",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-08T12:43:30.000Z",
+      "description": "Ruby Franke, a parenting advice YouTuber convicted of abusing her children, faced her first parole hearing on Monday as her two youngest children urged a Utah parole board to keep their mother behind bars. (AP video by L"
+    },
+    {
+      "id": "2vKTU8ZTAII",
+      "title": "SpaceX and Tesla end merger talks over valuation dispute",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-08T12:39:03.000Z",
+      "description": "Tesla ended merger talks with SpaceX after the companies failed to agree on terms including valuation, potentially dealing a blow to Elon Musk's bid to unify his business empire and fast-track his AI ambitions. Listen to"
+    },
+    {
+      "id": "rGJwj7pNl-Y",
+      "title": "NASA: Stunning first images from Nancy Grace Roman Space Telescope • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-08T11:55:12.000Z",
+      "description": "NASA released the first set of images on Monday from the new $4.3bn Nancy Grace Roman Space Telescope, showing breathtaking cosmic scenes including vast gas clouds, a “ghost galaxy” and the teeming centre of the Milky Wa"
+    },
+    {
+      "id": "TNbWJy9WAsw",
+      "title": "We won't 'penalise' families and children over social ban, Lisa Nandy says.",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-08T01:09:30.000Z",
-      "description": ""
+      "publishedAt": "2026-12-08T10:14:40.000Z",
+      "description": "Subscribe to our channel here: https://bbc.in/bbcnews"
+    },
+    {
+      "id": "gITHaKIWRjU",
+      "title": "Google's $15 billion data center puts an Indian coastal city on edge",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-08T12:06:11.000Z",
+      "description": "Google is investing billions in a new AI data center hub in southern India. While officials promise growth and jobs, many residents fear losing land, water, and their livelihoods."
+    },
+    {
+      "id": "U5q6Jsk-Yss",
+      "title": "Protesters gather after far-right party to govern German state for first time since Second World War",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-08T12:20:27.000Z",
+      "description": "A far-right party has taken charge of a German state for the first time since 1945 and the collapse of the Nazis."
+    },
+    {
+      "id": "U8Ce3UIX1zw",
+      "title": "Iran sets conditions for reopening Strait of Hormuz amid US standoff",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-08T12:16:42.000Z",
+      "description": "Iran says the Strait of Hormuz will remain under its control until Washington meets a list of seven demands, including lifting its naval blockade. Meanwhile, Iranian officials are pursuing regional diplomatic efforts as "
+    },
+    {
+      "id": "U7g2eY-i8uE",
+      "title": "New York grocery store gunman faces death penalty trial in killing of 10 Black people",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-08T11:58:14.000Z",
+      "description": "The federal trial for a white supremacist who killed 10 Black people at a New York grocery store in 2022 started Monday. Payton Gendron, 23, is charged with federal hate crimes and, if convicted, he could get the death p"
+    },
+    {
+      "id": "jNc4R3x_3cA",
+      "title": "China debuts humanoid military robot at Zhuhai air show",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-08T12:18:54.000Z",
+      "description": "An armor-clad humanoid military robot drew crowds at China’s largest air show in Zhuhai. State-backed weapons giant Norinco debuted the military robot at the event as China showcases sweeping technological advances in it"
+    },
+    {
+      "id": "7dPrJElJRRM",
+      "title": "Grieving South Koreans find comfort in AI 'resurrections' of the deceased • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-08T11:30:33.000Z",
+      "description": "In South Korea, where technological progress has witnessed a recent boom, a new industry is emerging: grief counselling using artificial intelligence. Some businesses propose to bring the deceased \"back to life\" in virtu"
+    },
+    {
+      "id": "GJPcw-kRKFA",
+      "title": "Syria is free. So why are people still suffering?",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-08T10:14:16.000Z",
+      "description": "Two years after the fall of Bashar al-Assad and the end of more than five decades of his family's rule, many Syrians are still waiting for life to improve."
+    },
+    {
+      "id": "Au_3M1isxqQ",
+      "title": "French billionaire slapped before corruption trial",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-08T03:42:14.000Z",
+      "description": "French media mogul Vincent Bollore was slapped by a man outside a Paris court. The assailant accused Bollore of cheating Michel Rocard, who was France's prime minister from 1988 to 1991, in a business deal. Bollore denie"
+    },
+    {
+      "id": "4Vhf6rZtUaU",
+      "title": "Students protest in Albania to call for PM's resignation",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-08T10:29:02.000Z",
+      "description": "Live coverage of a student protest in Tirana, calling for the resignation of Prime Minister Edi Rama."
+    },
+    {
+      "id": "_RkKZumC1Ws",
+      "title": "Wall Street extends trading hours in appeal to international investors",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-08T09:16:52.000Z",
+      "description": "Five US stock exchanges are moving towards 23-hour-a-day trading, five days a week, to make US shares more accessible to global investors and compete with trading apps and cryptocurrency markets. Al Jazeera’s Kristen Sal"
     },
     {
       "id": "ONW-gHKxG58",
@@ -32,6 +144,30 @@
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
       "publishedAt": "2026-12-08T00:10:54.000Z",
       "description": "Vice President JD Vance defended the Trump administration's use of $300 million from a TikTok settlement to fund Washington beautification and public safety projects, saying it would spare taxpayers the cost. The White H"
+    },
+    {
+      "id": "9FfbP0_wx3E",
+      "title": "Tech Weekly: SpaceX and Tesla call it off; Nvidia misses a deadline",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-08T11:55:28.000Z",
+      "description": "From SpaceX and Tesla calling off merger talks to Nvidia worrying markets again, we round up the week's biggest stories in tech. Francis Maguire reports."
+    },
+    {
+      "id": "jDLomYaaFYg",
+      "title": "Unprecedented AfD electoral success in Saxony-Anhalt: ‘We haven't seen anything like it since 1945’",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-08T11:10:39.000Z",
+      "description": "Eve Irvine is pleased to welcome Dr Jan Eichhorn, research director at the Berlin-based think tank DGAP and senior lecturer in social policy at the University of Edinburgh. “We haven't seen anything like it since 1945,” "
+    },
+    {
+      "id": "LuRjJYCKVIo",
+      "title": "Can a £20m project protect a village from the sea?",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-08T06:00:08.000Z",
+      "description": "Communities across England are under pressure from flooding as the number of properties at risk increases. "
     },
     {
       "id": "f4rZEGasAUY",
@@ -50,148 +186,12 @@
       "description": "Saima Afzal, who accused Russell Brand of raping her at a Labour Party conference in 1999, says she was \"gaslit\" by rape myths in court. "
     },
     {
-      "id": "pUAZtwghqWA",
-      "title": "What's behind growing warnings about AI and quantum risks? • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-07T22:19:50.000Z",
-      "description": "Over the past week, government agencies and major tech firms have warned that advances in AI and quantum computing could eventually threaten existing encryption systems, urging businesses to immediately adopt “post-quant"
-    },
-    {
-      "id": "9-x9_7pcgzw",
-      "title": "NYC subway riders question safety after fatal Brooklyn station attack",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-08T01:22:31.000Z",
-      "description": "New Yorkers expressed fear and anger over subway safety following the death of 42-year-old chef Liang Jie Cai, who was assaulted at Brooklyn's Fort Hamilton Parkway station."
-    },
-    {
-      "id": "D001moH28IE",
-      "title": "Wall Street enters a new era of 23-hour stock trading",
+      "id": "VoOd7TOoUG0",
+      "title": "The Lasting Impacts of Gukurahundi",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-07T23:30:04.000Z",
-      "description": "US stock trading entered a new era this week."
-    },
-    {
-      "id": "Ke2Pm1Q28W8",
-      "title": "Disaster areas declared in Gaza as flooding affects thousands of displaced Palestinans",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-07T23:33:30.000Z",
-      "description": "Severe weather and flooding in Gaza has inundated more than a hundreds thousand tents in camps for displaced people.  Local authorities have declared many sites disaster areas, with families homes under water."
-    },
-    {
-      "id": "hKjsntToF-M",
-      "title": "17-year-old indicted on murder charges in chef’s NYC subway beating death",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-07T23:02:44.000Z",
-      "description": "A 17-year-old was indicted on a murder charge in the beating death of a Chinese chef in a New York City subway station and will face trial as an adult, while a second youth accused in the killing appeared Monday in a cou"
-    },
-    {
-      "id": "BW77y0DoYC4",
-      "title": "Israelis uncertain over Eisenkot's 'emergency government'",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-07T22:41:29.000Z",
-      "description": "Israel's parliament is to vote within seven days on whether to approve a government led by opposition leader Gadi Eisenkot. Eisenkot hopes to replace Benjamin Netanyahu, Israel’s longest-serving prime minister, but many "
-    },
-    {
-      "id": "Ud0J3WAIERc",
-      "title": "Who will be the next secretary-general of the UN?",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-07T23:00:26.000Z",
-      "description": "Seven candidates are vying to succeed António Guterres as the United Nations’ tenth leader since 1946. "
-    },
-    {
-      "id": "qhnHdstjHd8",
-      "title": "Military exemptions demand by ultra-Orthodox places Eisenkot in bind • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-07T22:05:55.000Z",
-      "description": "Deeply controversial demands to preserve military service exemptions for Israel's burgeoning ultra-Orthodox Jewish community had for years plagued the government of Benjamin Netanyahu. Now, the man seeking to replace the"
-    },
-    {
-      "id": "iWayyLWRMFE",
-      "title": "US told Nvidia's Huang he is not under investigation, says Vance",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-08T01:02:32.000Z",
-      "description": "Vice President Vance said that the US government told Nvidia CEO Jensen Huang that he was not under investigation, and encouraged Congress to take action against chip smuggling."
-    },
-    {
-      "id": "chL0mi7-Amw",
-      "title": "UK pledges more missiles for Ukraine as Zelenskyy seeks air defence",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-07T22:46:03.000Z",
-      "description": "The UK has pledged to send more weapons to Ukraine. "
-    },
-    {
-      "id": "6ma5OBrZCmg",
-      "title": "UK social media ban for under-16s will start on 26 May.",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-07T22:45:24.000Z",
-      "description": ""
-    },
-    {
-      "id": "aywCheLLoI0",
-      "title": "Colombia races to counter a surge in drone bomb attacks by armed groups",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-07T09:32:24.000Z",
-      "description": "The Colombian government is in a race against time to counter the constant drone attacks by armed groups that are rapidly adopting new technologies, such as 3D printers to manufacture drone components and explosives. (AP"
-    },
-    {
-      "id": "-Ma-dmuroeg",
-      "title": "German FM says China's trade imbalance 'not sustainable'",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-07T22:30:05.000Z",
-      "description": "German Foreign Minister Johann Wadephul has been in China to discuss the countries’ trade imbalance, electric cars and global conflicts. Germany is suffering amid an ever-growing trade deficit as Chinese goods flood the "
-    },
-    {
-      "id": "257UdbXiPBY",
-      "title": "CIA boss: Putin won't consider peace in Ukraine until after winter",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-07T11:15:36.000Z",
-      "description": "On Monday's Morning Call, Tom Cheshire discusses CIA warnings, Zelenskyy on why the UK \"looms large\" for Russia, and an \"old-school\" IRA threat."
-    },
-    {
-      "id": "eDOg5TTcAeY",
-      "title": "Zelensky: Russia 'now at its weakest on the battlefield in years' as UK pledges long-range missiles",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-07T21:44:08.000Z",
-      "description": "Ukrainian President Volodymyr Zelensky said in London on Monday that Russia was \"now at its weakest on the battlefield in years\", as he urged the United States to put pressure on Moscow to end the war. UK Prime Minister "
-    },
-    {
-      "id": "vlMNspJlh6s",
-      "title": "Nasdaq unveils 23-hour trading in major market shift",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-07T10:16:24.000Z",
-      "description": "Nasdaq launches 23-hours-a-day, five-days-a-week trading in a shift that signals a new era for markets. Meanwhile, Fed week gets an unexpected twist as a surprise payrolls downturn complicates the path for policymakers, "
-    },
-    {
-      "id": "1_-sYzOKZf4",
-      "title": "Lebanese army fires tear gas at Hezbollah supporters",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-07T21:58:55.000Z",
-      "description": "The Lebanese army fired tear gas at protesters in Martyrs’ Square after they blocked a road in opposition to the government’s decision to refer the Dahr el-Baidar explosives shipment case to the Judicial Council."
-    },
-    {
-      "id": "-9e1UwjKl-E",
-      "title": "US fighter jet downed near Hormuz was 'friendly fire' incident",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-07T22:15:03.000Z",
-      "description": "A US fighter jet that went down near the Strait of Hormuz on Friday appears to have been targeted by another American aircraft in a so-called friendly fire incident, the US military has said."
+      "publishedAt": "2026-12-08T09:05:41.000Z",
+      "description": "Zimbabweans in Matabeleland are still healing from Operation Gukurahundi, a campaign that started in 1983 under former President Robert Mugabe and led to the killings of thousands of Zimbabweans."
     }
   ]
 }
