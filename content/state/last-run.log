@@ -1,25 +1,22 @@
-00:05:06 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-00:05:06 collecting videos…
-00:05:06   video feed BBC News: 15 in feed, 5 kept
-00:05:06   video feed Al Jazeera English: 15 in feed, 5 kept
-00:05:06   video feed DW News: 15 in feed, 5 kept
-00:05:06   video feed FRANCE 24 English: 15 in feed, 5 kept
-00:05:06   video feed Sky News: 15 in feed, 5 kept
-00:05:06   video feed Reuters: 15 in feed, 5 kept
-00:05:07   video feed Associated Press: 15 in feed, 5 kept
-00:05:07 videos: saved 24
-00:05:07 collecting feeds…
-00:05:13 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-00:05:13 857 new items
-00:05:14 700 candidate stories
-00:05:14 categories needing stories: business, technology, science, health, sports, entertainment, politics, world → reserved business
-00:05:14 writing: Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation (2 sources)
-00:05:19   source text: 4997 / 4046 chars
-00:05:26   ✓ published: /news/microsoft-urges-us-congress-to-pass-strict-artificial-intelligence/ [business] image: wikimedia via idea "Microsoft Brad Smith AI"
-00:05:26 writing: Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died (6 sources)
-00:05:27   source text: 1827 / 5613 / 5613 chars
-00:05:32   too close to source wording — rewriting
-00:05:41   ✓ published: /news/comic-book-visionary-frank-miller-passes-away-at-the-age-of-69/ [entertainment] image: wikimedia via name "Frank Miller"
-00:05:41 writing explainer for: Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died
-00:05:46   ✓ explainer: /news/how-did-frank-miller-transform-the-comic-book-world/
-00:05:46 done — 2 stories
+11:11:12 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+11:11:12 collecting videos…
+11:11:12   video feed BBC News: 15 in feed, 5 kept
+11:11:12   video feed Al Jazeera English: 15 in feed, 5 kept
+11:11:12   video feed DW News: 15 in feed, 5 kept
+11:11:12   video feed FRANCE 24 English: 15 in feed, 5 kept
+11:11:12   video feed Sky News: 15 in feed, 5 kept
+11:11:12   video feed Reuters: 15 in feed, 5 kept
+11:11:12   video feed Associated Press: 15 in feed, 5 kept
+11:11:12 videos: saved 24
+11:11:12 collecting feeds…
+11:11:16 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+11:11:16 668 new items
+11:11:17 555 candidate stories
+11:11:17 categories needing stories: technology, science, health, sports, politics, business, world → reserved technology
+11:11:17 writing: Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard of (1 sources)
+11:11:17   source text: 7000 chars
+11:11:25   ✓ published: /news/federal-terrorism-case-against-obscure-leftist-group-sparks-internet/ [technology] image: wikimedia via idea "Federal Bureau of Investigation building"
+11:11:25 writing: Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack (7 sources)
+11:11:25   source text: 339 / 2294 / 2471 / 2763 chars
+11:11:30   ✓ published: /news/kingdom-tower-in-riyadh-damaged-following-overnight-houthi-missile/ [world] image: wikimedia via idea "Kingdom Tower Riyadh"
+11:11:30 done — 2 stories
