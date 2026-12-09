@@ -113,6 +113,9 @@
   "publishedAt": "2026-12-09T00:05:41.017Z",
   "updatedAt": "2026-12-09T00:05:41.017Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176436534681745",
+    "sharedAt": "2026-12-09T00:09:22.634Z"
+  },
   "ogImage": "/og/comic-book-visionary-frank-miller-passes-away-at-the-age-of-69.jpg"
 }

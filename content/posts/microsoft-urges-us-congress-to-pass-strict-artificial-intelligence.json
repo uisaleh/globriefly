@@ -99,6 +99,9 @@
   "publishedAt": "2026-12-09T00:05:24.638Z",
   "updatedAt": "2026-12-09T00:05:24.638Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176436354681745",
+    "sharedAt": "2026-12-09T00:08:56.558Z"
+  },
   "ogImage": "/og/microsoft-urges-us-congress-to-pass-strict-artificial-intelligence.jpg"
 }
