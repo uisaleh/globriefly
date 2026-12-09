@@ -1,44 +1,25 @@
-13:06:55 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-13:06:55 collecting videos…
-13:06:55   video feed BBC News: 15 in feed, 5 kept
-13:06:55   video feed Al Jazeera English: 15 in feed, 5 kept
-13:06:55   video feed DW News: 15 in feed, 5 kept
-13:06:55   video feed FRANCE 24 English: 15 in feed, 5 kept
-13:06:55   video feed Sky News: 15 in feed, 5 kept
-13:06:55   video feed Reuters: 15 in feed, 5 kept
-13:06:55   video feed Associated Press: 15 in feed, 5 kept
-13:06:55 videos: saved 24
-13:06:55 collecting feeds…
-13:06:57 feed failed: Space.com https://www.space.com/feeds/all — Attribute without value
-Line: 13
-Column: 5
-Char: /
-13:06:57 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-13:06:57 717 new items
-13:06:58 574 candidate stories
-13:06:58 categories needing stories: world, politics, business, technology, science, health, sports, entertainment → reserved world
-13:06:58 writing: Far right takes power in German state for first time since World War Two (9 sources)
-13:07:13   source text: 3199 / 7000 / 0 / 2902 chars
-13:07:14 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-13:07:32   ✓ published: /news/germany-sees-first-far-right-state-premier-since-world-war-two/ [world] image: wikimedia via idea "Ulrich Siegmund Saxony Anhalt parliament"
-13:07:32 writing: Supreme court to weigh Republican-backed Arizona voter restrictions – US politics live (3 sources)
-13:07:32   source text: 7000 / 0 / 0 chars
-13:07:41   ✓ published: /news/us-supreme-court-examines-legality-of-arizona-voter-registration-laws/ [politics] image: wikimedia via idea "US Supreme Court building Washington"
-13:07:41 writing explainer for: Far right takes power in German state for first time since World War Two
-13:07:42 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-13:07:56   ✓ explainer: /news/what-does-a-far-right-state-government-mean-for-germany/
-13:07:56 done — 2 stories
+00:05:06 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+00:05:06 collecting videos…
+00:05:06   video feed BBC News: 15 in feed, 5 kept
+00:05:06   video feed Al Jazeera English: 15 in feed, 5 kept
+00:05:06   video feed DW News: 15 in feed, 5 kept
+00:05:06   video feed FRANCE 24 English: 15 in feed, 5 kept
+00:05:06   video feed Sky News: 15 in feed, 5 kept
+00:05:06   video feed Reuters: 15 in feed, 5 kept
+00:05:07   video feed Associated Press: 15 in feed, 5 kept
+00:05:07 videos: saved 24
+00:05:07 collecting feeds…
+00:05:13 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+00:05:13 857 new items
+00:05:14 700 candidate stories
+00:05:14 categories needing stories: business, technology, science, health, sports, entertainment, politics, world → reserved business
+00:05:14 writing: Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation (2 sources)
+00:05:19   source text: 4997 / 4046 chars
+00:05:26   ✓ published: /news/microsoft-urges-us-congress-to-pass-strict-artificial-intelligence/ [business] image: wikimedia via idea "Microsoft Brad Smith AI"
+00:05:26 writing: Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died (6 sources)
+00:05:27   source text: 1827 / 5613 / 5613 chars
+00:05:32   too close to source wording — rewriting
+00:05:41   ✓ published: /news/comic-book-visionary-frank-miller-passes-away-at-the-age-of-69/ [entertainment] image: wikimedia via name "Frank Miller"
+00:05:41 writing explainer for: Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died
+00:05:46   ✓ explainer: /news/how-did-frank-miller-transform-the-comic-book-world/
+00:05:46 done — 2 stories

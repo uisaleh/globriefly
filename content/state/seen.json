@@ -1,17 +1,5 @@
 {
   "urls": {
-    "https://www.nytimes.com/2026/12/01/arts/music/amplifier-newsletter-bonnie-raitt-beyonce-40.html": 1796152057695,
-    "https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c?mod=mw_rss_topstories": 1796152057695,
-    "https://www.bbc.co.uk/sounds/play/w3ct990r?at_medium=RSS&at_campaign=rss": 1796152057695,
-    "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/": 1796152067646,
-    "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss": 1796152067646,
-    "https://www.aljazeera.com/video/newsfeed/2026/12/1/un-israel-committed-war-crimes-in-lebanon?traffic_source=rss": 1796152067646,
-    "https://www.france24.com/en/video/20261201-un-says-israel-likely-committed-war-crimes-in-lebanon": 1796152067646,
-    "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html": 1796152067646,
-    "https://www.channelnewsasia.com/world/israel-lebanon-war-crimes-un-investigation-6595631": 1796152067646,
-    "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights": 1796152067646,
-    "https://www.euronews.com/2026/12/01/un-accuses-israel-of-likely-crimes-against-humanity-in-lebanon": 1796152067646,
-    "https://news.sky.com/story/israel-committed-war-crimes-in-lebanon-un-report-suggests-13618662": 1796152067646,
     "https://www.theverge.com/gadgets/1048676/ipad-pro-air-mini-deal-sale-apple": 1796227467833,
     "https://www.nytimes.com/live/2026/12/02/us/faa-ground-stop-sean-duffy/heres-the-latest": 1796227467833,
     "https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15/heres-the-latest": 1796227467833,
@@ -162,11 +150,17 @@
     "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html": 1796735249185,
     "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates": 1796735260142,
     "https://thehill.com/homenews/campaign/6264741-supreme-court-arizona-voting-laws-citizenship/": 1796735260142,
-    "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html": 1796735260142
+    "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html": 1796735260142,
+    "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html": 1796774724197,
+    "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith": 1796774724197,
+    "https://www.nytimes.com/2026/12/08/books/frank-miller-dead.html": 1796774739564,
+    "https://www.engadget.com/2340010/comic-book-legend-frank-miller-has-died/": 1796774739564,
+    "https://www.scmp.com/news/world/united-states-canada/article/3377351/frank-miller-comics-icon-behind-batman-dark-knight-returns-and-sin-city-dies-69": 1796774739564,
+    "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss": 1796774739564,
+    "https://www.france24.com/en/culture/20261208-prolific-comic-book-artist-and-filmmaker-frank-miller-dies-age-69": 1796774739564,
+    "https://www.theguardian.com/culture/2026/dec/08/frank-miller-comic-books-daredevil-batman-sin-city-dies": 1796774739564
   },
   "fps": {
-    "like-sounds-turning-what": 1796152057695,
-    "accuses-committing-crimes-israel-lebanon-nations-united-war": 1796152067646,
     "deals-erased-have-increases-ipads-latest-price": 1796227467833,
     "countries-other-risks-rubio-spreading-ukraine-war-warns": 1796227529539,
     "grilling-heated-huang-senate": 1796321177623,
@@ -191,6 +185,8 @@
     "belgian-clothes-daughter-escapes-murderer-prison-swapping-teen": 1796694808128,
     "breathtaking-first-images-nasa-reveals-roman-space-telescope": 1796694866053,
     "far-first-german-power-right-since-state-takes": 1796735249185,
-    "arizona-backed-court-live-politics-republican-restrictions-supreme": 1796735260142
+    "arizona-backed-court-live-politics-republican-restrictions-supreme": 1796735260142,
+    "beyond-calls-control-microsoft-our-president-regulation-safety": 1796774724197,
+    "batman-behind-book-city-comic-died-force-frank": 1796774739564
   }
 }

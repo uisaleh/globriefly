@@ -1,29 +1,173 @@
 {
-  "updatedAt": "2026-12-08T13:06:55.203Z",
+  "updatedAt": "2026-12-09T00:05:07.052Z",
   "videos": [
     {
-      "id": "vQofOghUfWg",
-      "title": "Alarm interrupts swearing-in of new far-right AfD state premier in Germany",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-08T13:00:05.000Z",
-      "description": "A fire alarm rang out as Ulrich Siegmund from the far-right Alternative for Germany (AfD) was being sworn-in as the new state premier in the east German state of Saxony-Anhalt. He secured victory in a secret parliamentar"
+      "id": "VqaAXrrRla8",
+      "title": "The Supreme Court debates a Trump-backed push for voters to prove citizenship",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-09T00:02:59.000Z",
+      "description": "The Supreme Court is considering a strict Arizona law requiring proof of citizenship for voter registration and regular voter-roll purges aimed at noncitizens.On Tuesday, the justices heard arguments in an appeal from th"
     },
     {
-      "id": "fy-nzN1wcks",
-      "title": "Michael Clarke live Q&A",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-08T12:46:28.000Z",
-      "description": "Do you want to attend an evening with Deborah Haynes and Michael Clarke, plus special guests?"
-    },
-    {
-      "id": "2qY6nqEofrw",
-      "title": "NASA’s new telescope captures 300 million stars in an image like never before",
+      "id": "atxF5etHvpU",
+      "title": "EU to unveil China trade package with ‘kill switch’ to counter economic coercion",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-08T12:45:15.000Z",
-      "description": "NASA has unveiled the first images from its Nancy Grace Roman Space Telescope, revealing 300 million stars in the heart of our Milky Way and millions more in the spectacular Carina Nebula in more detail than ever before."
+      "publishedAt": "2026-12-08T23:30:15.000Z",
+      "description": "The European Commission will unveil a trade package on Wednesday, aimed at cutting the EU’s supply chain dependence on China."
+    },
+    {
+      "id": "i9IvUhJCE-g",
+      "title": "Far right take power in German state for first time since Nazi era",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-08T23:25:58.000Z",
+      "description": "Germany’s extreme right-wing AfD party has gained power in the eastern state of Saxony-Anhalt, the first time the far right has won control of a regional government since the Second World War."
+    },
+    {
+      "id": "lU9pboYjucg",
+      "title": "Merz calls AfD government a \"profound turning point\" for Germany",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-08T23:15:08.000Z",
+      "description": "German Chancellor Friedrich Merz has reacted to the election of an AfD-led government in Saxony-Anhalt, calling it a \"profound turning point\" for Germany. The far-right party's state branch is classified as a confirmed r"
+    },
+    {
+      "id": "zvpdMToz4Nc",
+      "title": "'Shakespeare spelt things wrong!': Morpurgo on spelling tests",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-08T23:01:26.000Z",
+      "description": "'Does it matter?'"
+    },
+    {
+      "id": "oTu_TD6PGZg",
+      "title": "Germans hold nationwide protests after election of far-right state premier",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-08T23:00:11.000Z",
+      "description": "Thousands of demonstrators took to the streets across Germany after the anti-immigrant Alternative for Germany (AfD) party took power in the eastern state of Saxony-Anhalt, marking the first time a far-right party has ga"
+    },
+    {
+      "id": "C4CC0eCJpV8",
+      "title": "Plateau attack victims say security forces didn't help • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-08T22:28:54.000Z",
+      "description": "In tonight's programme, Nigeria's plateau state struggles to come to terms with the dozens of lives lost in a brutal attack on farming communities. Also, another high-achieving East African sportswoman has been killed in"
+    },
+    {
+      "id": "qTvhJJytCmY",
+      "title": "Schumer praises Rep. Ocasio-Cortez after she announced her run for Senate Democratic leadership",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-08T23:55:43.000Z",
+      "description": "Senate Minority Leader Chuck Schumer on Tuesday said Democratic colleague and New York Rep. Alexandria Ocasio-Cortez would make a great Senator following her announcement to run for Senate leader in 2028."
+    },
+    {
+      "id": "Dhv8047UWQQ",
+      "title": "Polish PM Donald Tusk urges China to press Russia for Ukraine peace talks",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-08T22:45:04.000Z",
+      "description": "Polish Prime Minister Donald Tusk is on a three-day visit to China for talks on trade and Russia’s war in Ukraine."
+    },
+    {
+      "id": "_GMBu78IVIQ",
+      "title": "The UK social media ban: will it actually work?",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-08T22:15:39.000Z",
+      "description": "Today, the culture secretary confirmed that it will ban under-16s from accessing social media apps from May next year. Lisa Nandy outlined to parliament which platforms would be affected and what further restrictions the"
+    },
+    {
+      "id": "M206Ly4nG-g",
+      "title": "Can anyone rein in Elon Musk after the Tesla-SpaceX talks failed?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-08T22:00:13.000Z",
+      "description": "Elon Musk leads both Tesla and SpaceX. So who had the power to say no to him by calling off the Tesla-SpaceX merger talks? The talks ended after negotiators failed to agree on terms, including how much the companies are "
+    },
+    {
+      "id": "G5N91SNBUJI",
+      "title": "NCA operation to tackle drug-facilitated sex assaults",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-08T23:00:50.000Z",
+      "description": "Join Anna Botting on The Wrap as she dissects today's top stories, including a major National Crime Agency investigation that has uncovered hundreds of online networks where men share tips on drugging and raping women."
+    },
+    {
+      "id": "ftGdIzWx0us",
+      "title": "Melania Trump visits Children's National Hospital",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-08T22:12:42.000Z",
+      "description": "First lady Melania Trump visited Children's National Hospital to celebrate the Christmas season with hospital patients, families and staff."
+    },
+    {
+      "id": "ZRdkDst0iAI",
+      "title": "US indicts Chinese man for diverting Nvidia chips to China on behalf of Megaspeed • FRANCE 24",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-08T22:00:01.000Z",
+      "description": "US authorities have indicted a Chinese tech executive for illegally shipping Nvidia's advanced AI chips to China on behalf of Megaspeed, a Singaporian data firm previously run by Alice Huang, a suspected Chinese spy with"
+    },
+    {
+      "id": "2KGMeMqrDFQ",
+      "title": "Frank Miller, creator of ‘Sin City’ and ‘300,' dies at 69",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-08T23:23:36.000Z",
+      "description": "Frank Miller, the prolific and influential comic book artist and filmmaker who was a creative force behind such hard-edged favorites as “300,” “Sin City” and “Batman: The Dark Knight Returns,” has died at age 69. Miller "
+    },
+    {
+      "id": "6zo-2F-6Ins",
+      "title": "Pro-Palestine activist smashes windows at UK factory supplying arms to Israel",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-08T22:23:33.000Z",
+      "description": "An activist from People Against Genocide used a hammer on a rope to smash the windows of the London factory for Industrial Gas Springs, which data shows ships military aircraft parts to Israel's biggest arms firm, Elbit "
+    },
+    {
+      "id": "FEeT8tDgUIE",
+      "title": "US expands sanctions targeting Iranian oil",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-08T21:30:00.000Z",
+      "description": "The United States has announced fresh sanctions targeting a major network, facilitating the export of Iranian oil."
+    },
+    {
+      "id": "JcV5vA6oZuc",
+      "title": "What does Saxony-Anhalt think of its AfD leader?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-08T21:05:08.000Z",
+      "description": "What do people in Saxony-Anhalt think about their new state premier? The AfD's Ulrich Siegmund has been elected as the first far-right leader of a German state since the Second World War. Anti-AfD protests were held in t"
+    },
+    {
+      "id": "lOGt2Ezm9Ms",
+      "title": "What does a new press secretary mean for Trump's presidency",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-08T22:48:24.000Z",
+      "description": "How should we view the appointment of Mike Waltz as Donald Trump's new press secretary?"
+    },
+    {
+      "id": "Zm4iKRd7iHE",
+      "title": "AOC Senate bid, Germany's far right, Trump's arch plan (Updated)",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-08T21:56:10.000Z",
+      "description": "Alexandria Ocasio-Cortez announces 2028 bid for Chuck Schumer's Senate seat, while Germany's AfD secures its first far-right state government since World War Two. The Pentagon weighs cuts to Ukraine aid amid a budget sta"
+    },
+    {
+      "id": "E4_zx1InxHc",
+      "title": "'A test of the health and of the resilience of German democracy' • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-08T21:51:39.000Z",
+      "description": "Germany's anti-immigration AfD won a vote Tuesday to make its rising star Ulrich Siegmund premier of a small eastern state, the first time since World War II the far right has taken power in Germany. FRANCE 24's Sharon G"
     },
     {
       "id": "vFWHRDCyTy0",
@@ -34,164 +178,20 @@
       "description": "Ruby Franke, a parenting advice YouTuber convicted of abusing her children, faced her first parole hearing on Monday as her two youngest children urged a Utah parole board to keep their mother behind bars. (AP video by L"
     },
     {
-      "id": "2vKTU8ZTAII",
-      "title": "SpaceX and Tesla end merger talks over valuation dispute",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-08T12:39:03.000Z",
-      "description": "Tesla ended merger talks with SpaceX after the companies failed to agree on terms including valuation, potentially dealing a blow to Elon Musk's bid to unify his business empire and fast-track his AI ambitions. Listen to"
-    },
-    {
-      "id": "rGJwj7pNl-Y",
-      "title": "NASA: Stunning first images from Nancy Grace Roman Space Telescope • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-08T11:55:12.000Z",
-      "description": "NASA released the first set of images on Monday from the new $4.3bn Nancy Grace Roman Space Telescope, showing breathtaking cosmic scenes including vast gas clouds, a “ghost galaxy” and the teeming centre of the Milky Wa"
-    },
-    {
-      "id": "TNbWJy9WAsw",
-      "title": "We won't 'penalise' families and children over social ban, Lisa Nandy says.",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-08T10:14:40.000Z",
-      "description": "Subscribe to our channel here: https://bbc.in/bbcnews"
-    },
-    {
-      "id": "gITHaKIWRjU",
-      "title": "Google's $15 billion data center puts an Indian coastal city on edge",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-08T12:06:11.000Z",
-      "description": "Google is investing billions in a new AI data center hub in southern India. While officials promise growth and jobs, many residents fear losing land, water, and their livelihoods."
-    },
-    {
-      "id": "U5q6Jsk-Yss",
-      "title": "Protesters gather after far-right party to govern German state for first time since Second World War",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-08T12:20:27.000Z",
-      "description": "A far-right party has taken charge of a German state for the first time since 1945 and the collapse of the Nazis."
-    },
-    {
-      "id": "U8Ce3UIX1zw",
-      "title": "Iran sets conditions for reopening Strait of Hormuz amid US standoff",
+      "id": "ohTaZ6X3ZJ8",
+      "title": "New US sanctions on Iran: Bessent announces new phase of ‘Operation Economic Outcast’",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-08T12:16:42.000Z",
-      "description": "Iran says the Strait of Hormuz will remain under its control until Washington meets a list of seven demands, including lifting its naval blockade. Meanwhile, Iranian officials are pursuing regional diplomatic efforts as "
+      "publishedAt": "2026-12-08T21:45:47.000Z",
+      "description": "US Treasury Secretary Scott Bessent on Tuesday announced a new round of Iran sanctions on individuals and companies around the world, claiming that \"Operation Economic Outcast\" is successfully undermining Tehran’s abilit"
     },
     {
-      "id": "U7g2eY-i8uE",
-      "title": "New York grocery store gunman faces death penalty trial in killing of 10 Black people",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-08T11:58:14.000Z",
-      "description": "The federal trial for a white supremacist who killed 10 Black people at a New York grocery store in 2022 started Monday. Payton Gendron, 23, is charged with federal hate crimes and, if convicted, he could get the death p"
-    },
-    {
-      "id": "jNc4R3x_3cA",
-      "title": "China debuts humanoid military robot at Zhuhai air show",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-08T12:18:54.000Z",
-      "description": "An armor-clad humanoid military robot drew crowds at China’s largest air show in Zhuhai. State-backed weapons giant Norinco debuted the military robot at the event as China showcases sweeping technological advances in it"
-    },
-    {
-      "id": "7dPrJElJRRM",
-      "title": "Grieving South Koreans find comfort in AI 'resurrections' of the deceased • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-08T11:30:33.000Z",
-      "description": "In South Korea, where technological progress has witnessed a recent boom, a new industry is emerging: grief counselling using artificial intelligence. Some businesses propose to bring the deceased \"back to life\" in virtu"
-    },
-    {
-      "id": "GJPcw-kRKFA",
-      "title": "Syria is free. So why are people still suffering?",
+      "id": "CSnD8BKeYTk",
+      "title": "Microsoft boss warns 'we're living on borrowed time' with AI.",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-08T10:14:16.000Z",
-      "description": "Two years after the fall of Bashar al-Assad and the end of more than five decades of his family's rule, many Syrians are still waiting for life to improve."
-    },
-    {
-      "id": "Au_3M1isxqQ",
-      "title": "French billionaire slapped before corruption trial",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-08T03:42:14.000Z",
-      "description": "French media mogul Vincent Bollore was slapped by a man outside a Paris court. The assailant accused Bollore of cheating Michel Rocard, who was France's prime minister from 1988 to 1991, in a business deal. Bollore denie"
-    },
-    {
-      "id": "4Vhf6rZtUaU",
-      "title": "Students protest in Albania to call for PM's resignation",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-08T10:29:02.000Z",
-      "description": "Live coverage of a student protest in Tirana, calling for the resignation of Prime Minister Edi Rama."
-    },
-    {
-      "id": "_RkKZumC1Ws",
-      "title": "Wall Street extends trading hours in appeal to international investors",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-08T09:16:52.000Z",
-      "description": "Five US stock exchanges are moving towards 23-hour-a-day trading, five days a week, to make US shares more accessible to global investors and compete with trading apps and cryptocurrency markets. Al Jazeera’s Kristen Sal"
-    },
-    {
-      "id": "ONW-gHKxG58",
-      "title": "JD Vance defends using $300M from a TikTok settlement for Trump’s projects",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-08T00:10:54.000Z",
-      "description": "Vice President JD Vance defended the Trump administration's use of $300 million from a TikTok settlement to fund Washington beautification and public safety projects, saying it would spare taxpayers the cost. The White H"
-    },
-    {
-      "id": "9FfbP0_wx3E",
-      "title": "Tech Weekly: SpaceX and Tesla call it off; Nvidia misses a deadline",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-08T11:55:28.000Z",
-      "description": "From SpaceX and Tesla calling off merger talks to Nvidia worrying markets again, we round up the week's biggest stories in tech. Francis Maguire reports."
-    },
-    {
-      "id": "jDLomYaaFYg",
-      "title": "Unprecedented AfD electoral success in Saxony-Anhalt: ‘We haven't seen anything like it since 1945’",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-08T11:10:39.000Z",
-      "description": "Eve Irvine is pleased to welcome Dr Jan Eichhorn, research director at the Berlin-based think tank DGAP and senior lecturer in social policy at the University of Edinburgh. “We haven't seen anything like it since 1945,” "
-    },
-    {
-      "id": "LuRjJYCKVIo",
-      "title": "Can a £20m project protect a village from the sea?",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-08T06:00:08.000Z",
-      "description": "Communities across England are under pressure from flooding as the number of properties at risk increases. "
-    },
-    {
-      "id": "f4rZEGasAUY",
-      "title": "Why rights groups are condemning Malaysia's Myanmar deportations",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-07T23:30:05.000Z",
-      "description": "Malaysia says it is returning thousands of Myanmar nationals voluntarily and with guarantees of a \"safe and dignified return.\" Rights groups strongly reject that claim, arguing that people held in immigration detention c"
-    },
-    {
-      "id": "Qneww5qjNuE",
-      "title": "Russell Brand accuser says she was \"gaslit\" by rape myths in court",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-07T23:04:15.000Z",
-      "description": "Saima Afzal, who accused Russell Brand of raping her at a Labour Party conference in 1999, says she was \"gaslit\" by rape myths in court. "
-    },
-    {
-      "id": "VoOd7TOoUG0",
-      "title": "The Lasting Impacts of Gukurahundi",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-08T09:05:41.000Z",
-      "description": "Zimbabweans in Matabeleland are still healing from Operation Gukurahundi, a campaign that started in 1983 under former President Robert Mugabe and led to the killings of thousands of Zimbabweans."
+      "publishedAt": "2026-12-08T21:00:25.000Z",
+      "description": ""
     }
   ]
 }

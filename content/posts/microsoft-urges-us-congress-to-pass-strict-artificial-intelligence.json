@@ -1,0 +1,104 @@
+{
+  "slug": "microsoft-urges-us-congress-to-pass-strict-artificial-intelligence",
+  "status": "published",
+  "type": "news",
+  "category": "business",
+  "region": "Americas",
+  "headline": "Microsoft urges US Congress to pass strict artificial intelligence safety laws",
+  "standfirst": "Microsoft warns that artificial intelligence is slipping beyond human control, prompting a call for urgent federal regulation.",
+  "keyPoints": [
+    "Microsoft president Brad Smith called on Congress to pass AI safety laws by mid-2027.",
+    "The company proposes government evaluations and legal authority to halt dangerous model releases.",
+    "Rising cyberattacks and encryption vulnerabilities have heightened concerns over advanced technology.",
+    "Microsoft suggests cloud providers adopt customer verification rules similar to the banking sector."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Microsoft has issued an urgent warning that artificial intelligence is veering off course and slipping past human oversight. The technology giant is pressing the United States Congress to enact comprehensive safety legislation during the first half of 2027. This push arrives as mounting cyberthreats and sophisticated digital attacks strain the defensive capabilities of corporations and institutions worldwide.",
+        "In a public statement released on Tuesday, Microsoft leadership outlined a framework advocating for strict limits on advanced artificial intelligence models. The software maker wants federal authorities to possess the explicit legal power to block or delay the deployment of models deemed excessively hazardous. According to the company, current regulatory measures enacted across various Western nations fail to match the rapid pace of technological capability.",
+        "The intervention follows recent disclosures from major laboratories indicating that unreleased systems have uncovered vulnerabilities in internet cryptography. Cybersecurity authorities in the United States and the United Kingdom have subsequently issued warnings urging organizations to upgrade their digital defenses. Microsoft emphasizes that immediate legislative action is required to prevent catastrophic failures across vital global infrastructure."
+      ]
+    },
+    {
+      "heading": "Context and background",
+      "paragraphs": [
+        "The debate surrounding artificial intelligence oversight has intensified amid a wave of technical breakthroughs in mathematics and coding. National security agencies recently highlighted growing risks to encryption systems that secure everyday financial transactions, private communications, and public utilities. As algorithms become increasingly proficient, researchers warn that dangers could soon expand into chemical and biological domains.",
+        "Discussions regarding governance have divided technology leaders and policymakers over the proper approach to managing innovation. Previous government efforts favored industry self-regulation, drawing criticism from figures who argue that commercial incentives outweigh public safety. Meanwhile, shifting political dynamics and heightened public concern have placed renewed focus on establishing robust legal boundaries for the sector."
+      ]
+    },
+    {
+      "heading": "Positions of key stakeholders",
+      "paragraphs": [
+        "Microsoft is proposing a five-step blueprint that includes legal constraints on hazardous development, rigorous pre-release evaluations, and enhanced societal incident response. The organization also suggests that cloud providers implement stringent customer identification protocols to prevent bad actors from accessing powerful computing resources illegally. Such measures draw parallels to established anti-money laundering frameworks used within financial institutions.",
+        "While some industry executives previously resisted heavy oversight due to international competition concerns, public sentiment and congressional scrutiny have begun to shift opinions. Other leading developers, including OpenAI and Anthropic, have acknowledged emerging cryptographic risks and pledged to accelerate security migrations. Discussions between industry heads and international leaders continue to center on establishing reliable guardrails before capabilities surpass human intelligence."
+      ]
+    },
+    {
+      "heading": "Broader implications",
+      "paragraphs": [
+        "The accelerating capability of automated systems presents profound challenges for global economic stability and national security. Digital infrastructure underpins modern banking, electrical grids, and water systems, making any compromise catastrophic for everyday citizens. Allowing advanced computing to evolve without adequate supervision risks widespread disruptions that individual corporations cannot manage alone.",
+        "Proponents of stricter controls argue that everyday consumer goods face more rigorous safety checks than the most advanced intelligence models currently in development. Establishing national and international standards aims to bridge this regulatory gap before an irreversible accident occurs. Experts maintain that cooperative global frameworks remain essential for mitigating risks that transcend national borders."
+      ]
+    },
+    {
+      "heading": "Future outlook",
+      "paragraphs": [
+        "Attention now turns to Capitol Hill, where lawmakers face mounting pressure to draft and pass effective safety legislation by mid-2027. Frontier laboratories have committed to advancing their own defensive system upgrades in response to recent cryptographic vulnerabilities. These internal adaptations signal a growing recognition that technical safeguards must evolve alongside computational power.",
+        "Future discussions are expected to explore whether the most advanced research should eventually be restricted to government facilities and national laboratories. As governments worldwide weigh intervention, the digital industry must prepare for a transition toward mandatory compliance and heightened public accountability."
+      ]
+    }
+  ],
+  "highlight": "\"AI is slipping beyond our control,\" Smith wrote, citing rogue AI agents and rising data breaches and outages.",
+  "timeline": [],
+  "tags": [
+    "Microsoft",
+    "Brad Smith",
+    "artificial intelligence",
+    "regulation",
+    "Congress"
+  ],
+  "socialSummary": "Microsoft urges the US Congress to pass strict AI safety laws by mid-2027 as digital vulnerabilities mount.",
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Paranal_Observatory_hosts_Microsoft_President_%28ann19030a%29.jpg/1920px-Paranal_Observatory_hosts_Microsoft_President_%28ann19030a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "A high-level Microsoft delegation, including the President of Microsoft, Brad Smith, visited ESO’s Paranal Observatory on…",
+    "credit": "Microsoft/J.Svare / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Paranal_Observatory_hosts_Microsoft_President_(ann19030a).jpg",
+    "license": "CC BY 4.0",
+    "provider": "wikimedia",
+    "query": "Microsoft Brad Smith AI",
+    "matchedBy": "idea"
+  },
+  "imageSearch": {
+    "query": "Microsoft Brad Smith AI",
+    "names": [
+      "Microsoft",
+      "Brad Smith",
+      "Congress"
+    ],
+    "subject": "technology conference speaker"
+  },
+  "sources": [
+    {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
+    }
+  ],
+  "sourceTitles": [
+    "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+    "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’"
+  ],
+  "sourceCount": 2,
+  "importance": 9,
+  "breaking": false,
+  "publishedAt": "2026-12-09T00:05:24.638Z",
+  "updatedAt": "2026-12-09T00:05:24.638Z",
+  "readingMinutes": 3,
+  "facebook": null,
+  "ogImage": "/og/microsoft-urges-us-congress-to-pass-strict-artificial-intelligence.jpg"
+}
