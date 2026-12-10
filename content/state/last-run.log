@@ -1,25 +1,48 @@
-02:55:30 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-02:55:30 collecting videos…
-02:55:30   video feed BBC News: 15 in feed, 5 kept
-02:55:31   video feed Al Jazeera English: 15 in feed, 5 kept
-02:55:31   video feed DW News: 15 in feed, 5 kept
-02:55:31   video feed FRANCE 24 English: 15 in feed, 5 kept
-02:55:31   video feed Sky News: 15 in feed, 5 kept
-02:55:31   video feed Reuters: 15 in feed, 5 kept
-02:55:31   video feed Associated Press: 15 in feed, 5 kept
-02:55:31 videos: saved 24
-02:55:31 collecting feeds…
-02:55:35 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-02:55:35 842 new items
-02:55:36 665 candidate stories
-02:55:36 categories needing stories: politics, business, science, health, sports, entertainment, world, technology → reserved politics
-02:55:36 writing: Nvidia board reduced Huang's base salary to $1 after reinstatement (2 sources)
-02:55:36   source text: 0 / 1163 chars
-02:55:43   ✓ published: /news/nvidia-cuts-jensen-huangs-base-salary-to-one-dollar/ [politics] image: wikimedia via idea "Jensen Huang Nvidia"
-02:55:43 writing: Colombia deploys troops after president says drone targeted his helicopter (5 sources)
-02:55:44   source text: 3244 / 3218 / 2761 chars
-02:55:48   too close to source wording — rewriting
-02:55:57   ✓ published: /news/colombian-leader-survives-apparent-drone-strike-that-kills-bystander/ [world] image: wikimedia via idea "Abelardo de la Espriella"
-02:55:57 writing explainer for: Colombia deploys troops after president says drone targeted his helicopter
-02:56:01   ✓ explainer: /news/why-did-a-drone-attack-target-colombias-president/
-02:56:01 done — 2 stories
+17:58:54 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+17:58:54 collecting videos…
+17:58:54   video feed BBC News: 15 in feed, 5 kept
+17:58:54   video feed Al Jazeera English: 15 in feed, 5 kept
+17:58:54   video feed DW News: 15 in feed, 5 kept
+17:58:54   video feed FRANCE 24 English: 15 in feed, 5 kept
+17:58:54   video feed Sky News: 15 in feed, 5 kept
+17:58:54   video feed Reuters: 15 in feed, 5 kept
+17:58:54   video feed Associated Press: 15 in feed, 5 kept
+17:58:54 videos: saved 24
+17:58:54 collecting feeds…
+17:59:00 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+17:59:00 944 new items
+17:59:02 744 candidate stories
+17:59:02 categories needing stories: business, technology, science, health, sports, entertainment, politics, world → reserved business
+17:59:02 writing: Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’ (2 sources)
+17:59:02   source text: 2317 / 0 chars
+17:59:03 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+17:59:16   ✓ published: /news/trump-criticises-federal-reserve-board-following-latest-interest-rate/ [business] image: wikimedia via idea "Donald Trump White House"
+17:59:16 writing: South Africa's Navi Pillay receives 2026 Nobel Peace Prize in Oslo (6 sources)
+17:59:16   source text: 1063 / 1292 / 672 / 2125 chars
+17:59:19 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+17:59:37   too close to source wording — rewriting
+17:59:38 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+17:59:55 writer returned unusable output: { "headline": "South African jurist Navi Pillay accepts the 2026 Nobel Peace Prize in Oslo", "standfirst": "Navi Pillay received the 2026 Nobel Peace Prize 
+17:59:55   skipped
+17:59:55 done — 1 stories

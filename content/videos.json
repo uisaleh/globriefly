@@ -1,6 +1,182 @@
 {
-  "updatedAt": "2026-12-10T02:55:31.510Z",
+  "updatedAt": "2026-12-10T17:58:54.752Z",
   "videos": [
+    {
+      "id": "PBV4jYMQ47A",
+      "title": "Jerusalem Daily: Eisenkot faces confidence vote",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-10T17:48:02.000Z",
+      "description": "Israel's parliament votes on Gadi Eisenkot's government later today, a vote that could end Netanyahu's time in power. In Gaza, rain brings down homes as an Israeli strike kills a young girl. In the occupied West Bank, Is"
+    },
+    {
+      "id": "wcYPbyVa88s",
+      "title": "Trump says Warsh 'doesn't want to take on' the Fed board",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-10T17:42:51.000Z",
+      "description": "President Donald Trump said Federal Reserve Chair Kevin Warsh does not have the courage to take on his colleagues and lead them to cut interest rates, a day after the central bank raised rates, in his most direct critici"
+    },
+    {
+      "id": "lIESiRzpCDg",
+      "title": "Rams' Davante Adams on pursuing a Super Bowl ring and playing with Aaron Rodgers for Mike McCarthy",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-10T17:30:17.000Z",
+      "description": "Los Angeles Rams receiver Davante Adams talks about the pursuit of a Super Bowl ring, playing with Aaron Rodgers for Mike McCarthy, his relationship with Puka Nacua and more. Host Rob Maaddi breaks down wide receivers in"
+    },
+    {
+      "id": "FBi4S_IihSk",
+      "title": "Singapore Changi airport hack sees data of 1.7 million passengers stolen.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-10T17:08:35.000Z",
+      "description": ""
+    },
+    {
+      "id": "TT1ffWElrwY",
+      "title": "REPLAY: Israel’s Eisenkot addresses Knesset ahead of vote on new govt • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-10T16:55:40.000Z",
+      "description": "Israeli lawmakers expressed sharply contrasting views in the Knesset on Thursday, December 10, as parliament prepared to vote on a new government led by Gadi Eisenkot, with supporters expressing optimism about a change i"
+    },
+    {
+      "id": "dCE9zOKWGwg",
+      "title": "Where have Nigeria's young voters gone?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-10T16:33:22.000Z",
+      "description": "Young Nigerians helped transform the 2023 election campaign. Now, with familiar political heavyweights back in the race, many seem to have lost their enthusiasm. What changed? DW's Amaka Okoye investigates."
+    },
+    {
+      "id": "VUt9budTgns",
+      "title": "The two words that 'blew a hole' in Burnham's BBC plans",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-09T23:15:08.000Z",
+      "description": "Ex-culture secretary Lord Vaizey and ex-shadow culture secretary Baroness Debonnaire debate the future of the BBC."
+    },
+    {
+      "id": "X6mzpkUpifM",
+      "title": "Taiz fighting escalates after heavy air strikes across Yemen",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-10T17:31:11.000Z",
+      "description": "Subscribe to our channel: http://bit.ly/AJSubscribe"
+    },
+    {
+      "id": "8xXGmQrlOug",
+      "title": "Luigi Mangione reacts as judge rules he will face state murder trial",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-10T17:37:58.000Z",
+      "description": "A New York state judge ruled that Luigi Mangione's murder case may proceed despite his guilty plea to separate federal charges stemming from the killing of a health insurance executive on a Manhattan sidewalk."
+    },
+    {
+      "id": "agq4jzvMDvE",
+      "title": "Navi Pillay receives 2026 Nobel Peace Prize",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-10T17:15:24.000Z",
+      "description": "South African human rights lawyer and former U.N. human rights chief Navi Pillay received the 2026 Nobel Peace Prize at a ceremony in Oslo, Norway, on December 10. Nobel Committee Chair Jørgen Watne Frydnes presented the"
+    },
+    {
+      "id": "LwLRUeIWzP0",
+      "title": "The Apprentice star making ‘millions’ from unproven wellness techniques",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-10T16:18:11.000Z",
+      "description": "Selling the power of positive thinking. Reporter Dan O’Donoghue investigates wellness business Belief Coding, the creation of former BBC Apprentice candidate Jessica Cunningham. "
+    },
+    {
+      "id": "SScuVwlD_OE",
+      "title": "Artificial Intelligence: World entering ‘new age’ of warfare, says Macron • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-10T16:12:19.000Z",
+      "description": "Artificial intelligence and other technological advances are “transforming the art of war” and France must evolve to keep up, French president Emmanuel Macron warned Thursday as he gave a speech at Paris's École de guerr"
+    },
+    {
+      "id": "nTh1o9o6-B8",
+      "title": "Putin warns Russia will deploy military to defend Kaliningrad region",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-10T14:08:00.000Z",
+      "description": "Vladimir Putin says Moscow will bolster its military presence in Kaliningrad - a Russian region bordering NATO members Poland and Lithuania. He says the move is in response to what he calls threats to the region's securi"
+    },
+    {
+      "id": "H07Ao7uebnI",
+      "title": "Govt unveils £70m package to improve maternity care",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-09T22:59:29.000Z",
+      "description": "The Wrap will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight."
+    },
+    {
+      "id": "So3kLRHcPPI",
+      "title": "What's the impact of renewed violence in Somalia?",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-10T17:30:36.000Z",
+      "description": "Days of heavy fighting between Somali government troops and forces loyal to an ousted regional leader. "
+    },
+    {
+      "id": "5QfSXU6StB0",
+      "title": "Honda's youth movement? Strained auto giant names new young leader",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-10T17:21:59.000Z",
+      "description": "Honda named 49-year-old Mahito Shikama as its youngest president in more than half a century as the Japanese automaker tries to keep pace with ‌faster-moving Chinese rivals"
+    },
+    {
+      "id": "bF4QOvtv070",
+      "title": "UK police tell pro-Palestinian demonstrator to add a period to her sign to avoid arrest",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-10T16:30:31.000Z",
+      "description": "A police officer came to the rescue of a pro-Palestinian demonstrator at the weekend, helping her avoid being arrested for her support for Palestine Action, a group deemed a terrorist organization by the UK government. I"
+    },
+    {
+      "id": "IYC0HV5_kj4",
+      "title": "GTA 6 has taken over French retirement home.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-10T16:00:31.000Z",
+      "description": ""
+    },
+    {
+      "id": "3Rw21FjrzRc",
+      "title": "Diana's 'revenge dress' sells for record $5.8 mn at New York auction • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-09T22:30:52.000Z",
+      "description": "Princess Diana's famous \"revenge dress\" that she wore on the evening that then-Prince Charles made a public admission of adultery sold for $5.8 million Wednesday at a New York auction. Diana wore the daring off-the-shoul"
+    },
+    {
+      "id": "DMyQUrfCVEg",
+      "title": "India tiger hunt enters sixth day after animal escapes zoo",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-10T13:47:50.000Z",
+      "description": "Indian authorities have deployed commandos, trained elephants and drones as the search intensifies for T37, a 12-year-old tiger that escaped from a zoo in Tamil Nadu on December 5. CCTV footage captured the big cat near "
+    },
+    {
+      "id": "UuZJuOGr5Sk",
+      "title": "Will new £70m maternity plan make childbirth safer?",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-09T22:49:45.000Z",
+      "description": "The government has unveiled a £70m plan to improve maternity care in England, following years of scandals and serious failings."
+    },
+    {
+      "id": "DO9p8_dAk-0",
+      "title": "Iran shuts government offices nationwide amid fuel shortages",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-10T01:45:08.000Z",
+      "description": "As tensions with Washington persist, Iranians are caught between the risk of renewed confrontation and mounting economic pressures at home. "
+    },
     {
       "id": "ImAYMXknD-k",
       "title": "Fed raises rates, sees potential for more 2027 hikes than expected",
@@ -16,182 +192,6 @@
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
       "publishedAt": "2026-12-10T01:48:56.000Z",
       "description": "A lawyer for Gabby Petito’s parents urged the Utah Supreme Court on Wednesday to revive their wrongful death case against police, which alleged officers could have prevented her killing if they had responded differently "
-    },
-    {
-      "id": "DO9p8_dAk-0",
-      "title": "Iran shuts government offices nationwide amid fuel shortages",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-10T01:45:08.000Z",
-      "description": "As tensions with Washington persist, Iranians are caught between the risk of renewed confrontation and mounting economic pressures at home. "
-    },
-    {
-      "id": "P7YituoG-18",
-      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-10T01:35:53.000Z",
-      "description": "Nvidia has cut Jensen Huang's salary to $1 after reinstating him as chief executive and warned it may face large fines for potential breaches of US export restrictions, a new filing shows."
-    },
-    {
-      "id": "mZEdU67HZ2w",
-      "title": "Federal Reserve defies Trump’s demands for rate cut",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-10T01:07:35.000Z",
-      "description": "Despite pressure from US President Donald Trump, the Federal Reserve has opted to raise interest rates again. As policymakers signal more hikes are likely to be needed to battle persistent inflation, could a bust-up with"
-    },
-    {
-      "id": "VUt9budTgns",
-      "title": "The two words that 'blew a hole' in Burnham's BBC plans",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-09T23:15:08.000Z",
-      "description": "Ex-culture secretary Lord Vaizey and ex-shadow culture secretary Baroness Debonnaire debate the future of the BBC."
-    },
-    {
-      "id": "3Rw21FjrzRc",
-      "title": "Diana's 'revenge dress' sells for record $5.8 mn at New York auction • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-09T22:30:52.000Z",
-      "description": "Princess Diana's famous \"revenge dress\" that she wore on the evening that then-Prince Charles made a public admission of adultery sold for $5.8 million Wednesday at a New York auction. Diana wore the daring off-the-shoul"
-    },
-    {
-      "id": "Fb84GD7HtOU",
-      "title": "Robert Pattinson laughs off social media memes",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-09T22:25:08.000Z",
-      "description": "Actor Robert Pattinson laughed off social media memes joking that he was being cast in every major Hollywood project and taking everyone else's work. \"I didn't even take that many jobs. It's only small parts,\" Pattinson "
-    },
-    {
-      "id": "GOSIzVa9LTI",
-      "title": "Marco Rubio sidesteps 2028 speculation and says he 'loves' his job",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-10T00:45:14.000Z",
-      "description": "U.S. Secretary of State Marco Rubio offered no clues about his 2028 political ambitions Wednesday, sidestepping questions about his future while saying he loves his jobs in the Trump administration and has \"no plans\" to "
-    },
-    {
-      "id": "9pfCNs-Zb28",
-      "title": "Hezbollah supporters clash with riot police on ninth day of protests",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-10T01:40:59.000Z",
-      "description": "Hezbollah supporters clashed overnight with riot police near Beirut's Grand Serail, the official headquarters of Lebanon's Prime Minister. Police have arrested 77 people over the nine days of protests. On Wednesday, Dece"
-    },
-    {
-      "id": "3DvWO-M62gw",
-      "title": "Can Iran survive the winter?",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-09T22:00:02.000Z",
-      "description": "Iran is facing a major energy crisis, with severe natural gas shortages forcing the government to shut down schools, universities, public facilities and government offices. Officials say US sanctions and attacks on energ"
-    },
-    {
-      "id": "sfZFeJtky5g",
-      "title": "“Russians are nowhere near city of Zaporizhzhia,” analyst tells DW",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-09T23:05:26.000Z",
-      "description": "Russia says its forces are preparing to storm the southeastern Ukrainian city of Zaporizhzhia, as President Vladimir Putin reiterates his ambition to fully capture the region. Defense analyst Konrad Muzyka tells DW that "
-    },
-    {
-      "id": "H07Ao7uebnI",
-      "title": "Govt unveils £70m package to improve maternity care",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-09T22:59:29.000Z",
-      "description": "The Wrap will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight."
-    },
-    {
-      "id": "Cu1YbOUi8OU",
-      "title": "AI tools driving explosive growth of child sexual abuse material online, NGO warns • FRANCE 24",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-09T22:00:27.000Z",
-      "description": "The use of artificial intelligence to generate images of child sexual abuse is continuing to increase in scale, sophistication and accessibility. That's according to the Internet Watch Foundation, which in 2025 identifie"
-    },
-    {
-      "id": "95xZUBfNsQ8",
-      "title": "Fed rates, Nvidia earning and Anthropic's AI crackdown",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-09T11:00:31.000Z",
-      "description": "The Federal Reserve is expected to raise rates by 25 basis points, but markets are focused on how Fed chair Kevin Warsh signals the path ahead. Investors await Nvidia's delayed quarterly filing as scrutiny of the AI gian"
-    },
-    {
-      "id": "HcrWVVzcVGE",
-      "title": "Supreme Court seems unlikely to stop Trump's deportations to third countries",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-09T23:51:52.000Z",
-      "description": "The Supreme Court on Wednesday seemed unlikely to block the Trump administration from deporting immigrants to countries where they have no ties, though some justices sharply questioned how the policy is being carried out"
-    },
-    {
-      "id": "QU44PyUGjm8",
-      "title": "Israeli opposition leader Eisenkot faces Knesset vote on Thursday",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-10T00:58:37.000Z",
-      "description": "Israel's parliament is set to vote on a new government led by Prime Minister-designate Gadi Eisenkot."
-    },
-    {
-      "id": "bj6oEMgozC0",
-      "title": "Is there really 'nothing we can do' about the incoming AI security catastrophe?",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-09T21:00:04.000Z",
-      "description": "Anthropic and OpenAI have clarified that they have “found weaknesses in some of the cryptography that protects the internet” after they issued a joint statement last week alongside six other major tech companies urging o"
-    },
-    {
-      "id": "i6aNTBhrIaM",
-      "title": "Historian breaks down Alice Weidel's historical references and statements",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-09T22:46:55.000Z",
-      "description": "DW asked historian Stephan Lehnstaedt to put the historical references and statements made by Alice Weidel, co-leader of the far-right AfD, into context. Weidel made the remarks at a press conference after Ulrich Siegmun"
-    },
-    {
-      "id": "UuZJuOGr5Sk",
-      "title": "Will new £70m maternity plan make childbirth safer?",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-09T22:49:45.000Z",
-      "description": "The government has unveiled a £70m plan to improve maternity care in England, following years of scandals and serious failings."
-    },
-    {
-      "id": "B1ItpaXFU0Y",
-      "title": "Comic book icon Frank Miller, creator of 'Sin City' and '300', dies at 69 • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-09T11:01:20.000Z",
-      "description": "Frank Miller, the prolific and influential comic book artist and filmmaker who was a creative force behind such hard-edged favorites as “300,” “Sin City” and “Batman: The Dark Knight Returns,” has died at age 69. Miller "
-    },
-    {
-      "id": "HCqLWZytTHw",
-      "title": "The Exchange: Why cheaper coffee won't reach your cup",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-09T10:41:18.000Z",
-      "description": "Coffee bean prices could be heading down, as a bumper harvest threatens to flood the market. But Jeff Weniger from Corgi Asset Management told Peter Devlin, don’t expect your latte to get cheaper anytime soon."
-    },
-    {
-      "id": "TVJWJSHj0OY",
-      "title": "'Remember the why': Former House Speaker Nancy Pelosi delivers farewell address",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-09T10:00:29.000Z",
-      "description": "Former House Speaker Emerita Nancy Pelosi delivered an emotional farewell address Tuesday evening from the House chamber, which she called the “heart of American democracy.”\r"
-    },
-    {
-      "id": "rjJHrQrFmjE",
-      "title": "Serbia’s students pick medical doctor as PM candidate",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-10T00:43:15.000Z",
-      "description": "Serbia’s students have picked 48-year-old doctor and first-time MP Jugoslav Gasic as their PM nominee. Student List lawmakers still need to endorse the choice before he can be formally nominated. Student-led protests end"
     }
   ]
 }
