@@ -1,0 +1,109 @@
+{
+  "slug": "why-did-a-drone-attack-target-colombias-president",
+  "status": "published",
+  "type": "explainer",
+  "category": "world",
+  "region": "Americas",
+  "headline": "Why did a drone attack target Colombia's president?",
+  "standfirst": "Colombian President Abelardo de la Espriella survived a failed drone attack in Pasto that tragically killed a civilian, escalating tensions with armed dissident groups.",
+  "keyPoints": [
+    "Colombian President Abelardo de la Espriella survived an apparent drone attack on his helicopter in Pasto.",
+    "The drone missed its target and struck a nearby house, killing one woman and critically injuring another person.",
+    "President De la Espriella blamed a FARC dissident faction and vowed an uncompromising military response.",
+    "The incident highlights a sharp rise in drone attacks and ongoing violence involving armed groups in Colombia."
+  ],
+  "sections": [
+    {
+      "heading": "What happened during the drone strike?",
+      "paragraphs": [
+        "Colombian President Abelardo de la Espriella announced that his helicopter had been the target of a failed drone attack while visiting the southwestern department of Nariño. The incident occurred in the city of Pasto near the border with Ecuador, a region heavily affected by ongoing violence and criminal activity.",
+        "According to the president, the explosive-laden drone missed the landing zone and crashed into a residential house a few blocks away. The blast tragically killed a woman working in a local craft workshop and left another person in critical condition."
+      ]
+    },
+    {
+      "heading": "Who is suspected of carrying out the attack?",
+      "paragraphs": [
+        "President De la Espriella attributed the strike to FARC dissident factions, specifically pointing toward a rebel group operating in the area. These armed splinter groups have rejected historical peace accords and continue to battle for control of lucrative drug trafficking, illegal mining, and extortion networks.",
+        "The attack underscores a broader regional trend involving the increasing use of commercial drones packed with explosives by armed factions. Security analysts note that such tactics have multiplied significantly across Colombia over recent years."
+      ]
+    },
+    {
+      "heading": "How is the government responding?",
+      "paragraphs": [
+        "In the wake of the explosion, President De la Espriella announced the immediate deployment of hundreds of military police units to secure the municipality through continuous patrols. He adopted a defiant stance, stating that terrorism would not deter his administration's security objectives.",
+        "Elected earlier in the year on a strict law-and-order platform, the right-wing leader has rejected peace talks in favor of full-scale military confrontation. The U.S. government condemned the attempted strike, offering strong support for Colombian counter-narcotics and security efforts."
+      ]
+    }
+  ],
+  "highlight": "The attack appears to mark a significant escalation in the war between armed groups and the right-wing leader's government.",
+  "timeline": [
+    {
+      "when": "June 2026",
+      "what": "Abelardo de la Espriella wins election as president of Colombia on a strict security platform."
+    },
+    {
+      "when": "December 9, 2026",
+      "what": "A drone targeting the president's helicopter misses its mark and strikes a house in Pasto, killing a civilian."
+    }
+  ],
+  "tags": [
+    "Colombia",
+    "Abelardo de la Espriella",
+    "Pasto",
+    "FARC dissidents",
+    "drone attack"
+  ],
+  "socialSummary": "Colombia's president survives a drone attack in Pasto that tragically kills a civilian, prompting a major military deployment.",
+  "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Abelardo_de_la_Espriella_Entrevista_Interview_candidato_candidate_Colombia_president.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Abelardo de la Espriella Giving a candid interview as a candidate for the colombian presidential elections",
+    "credit": "Abelardo de la Espriella / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Abelardo_de_la_Espriella_Entrevista_Interview_candidato_candidate_Colombia_president.jpg",
+    "license": "CC0",
+    "provider": "wikimedia",
+    "query": "Abelardo de la Espriella Colombia",
+    "matchedBy": "idea"
+  },
+  "imageSearch": {
+    "query": "Abelardo de la Espriella Colombia",
+    "names": [
+      "Abelardo de la Espriella",
+      "Colombia",
+      "Pasto"
+    ],
+    "subject": "military helicopter on helipad"
+  },
+  "sources": [
+    {
+      "name": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/americas/article/3377507/colombia-deploys-troops-after-president-says-drone-targeted-his-helicopter"
+    },
+    {
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/news/colombian-president-chopper-targeted-drone-strike-abelardo-de-la-espriella/"
+    },
+    {
+      "name": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html"
+    },
+    {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/colombian-president-says-his-helicopter-targeted-by-drone-strike-one-dead/article71798146.ece"
+    }
+  ],
+  "sourceTitles": [
+    "Colombia deploys troops after president says drone targeted his helicopter",
+    "Colombian president says his chopper was targeted by drone strike",
+    "Colombia’s President Says He Was Targeted in a Drone Attack",
+    "Colombian President says his helicopter targeted by drone strike, one dead",
+    "Colombia president says his helicopter targeted in drone attack"
+  ],
+  "sourceCount": 5,
+  "importance": 8,
+  "breaking": false,
+  "publishedAt": "2026-12-10T02:56:01.502Z",
+  "updatedAt": "2026-12-10T02:56:01.502Z",
+  "readingMinutes": 2,
+  "facebook": null,
+  "ogImage": "/og/why-did-a-drone-attack-target-colombias-president.jpg"
+}

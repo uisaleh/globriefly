@@ -1,22 +1,25 @@
-11:11:12 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-11:11:12 collecting videos…
-11:11:12   video feed BBC News: 15 in feed, 5 kept
-11:11:12   video feed Al Jazeera English: 15 in feed, 5 kept
-11:11:12   video feed DW News: 15 in feed, 5 kept
-11:11:12   video feed FRANCE 24 English: 15 in feed, 5 kept
-11:11:12   video feed Sky News: 15 in feed, 5 kept
-11:11:12   video feed Reuters: 15 in feed, 5 kept
-11:11:12   video feed Associated Press: 15 in feed, 5 kept
-11:11:12 videos: saved 24
-11:11:12 collecting feeds…
-11:11:16 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-11:11:16 668 new items
-11:11:17 555 candidate stories
-11:11:17 categories needing stories: technology, science, health, sports, politics, business, world → reserved technology
-11:11:17 writing: Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard of (1 sources)
-11:11:17   source text: 7000 chars
-11:11:25   ✓ published: /news/federal-terrorism-case-against-obscure-leftist-group-sparks-internet/ [technology] image: wikimedia via idea "Federal Bureau of Investigation building"
-11:11:25 writing: Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack (7 sources)
-11:11:25   source text: 339 / 2294 / 2471 / 2763 chars
-11:11:30   ✓ published: /news/kingdom-tower-in-riyadh-damaged-following-overnight-houthi-missile/ [world] image: wikimedia via idea "Kingdom Tower Riyadh"
-11:11:30 done — 2 stories
+02:55:30 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+02:55:30 collecting videos…
+02:55:30   video feed BBC News: 15 in feed, 5 kept
+02:55:31   video feed Al Jazeera English: 15 in feed, 5 kept
+02:55:31   video feed DW News: 15 in feed, 5 kept
+02:55:31   video feed FRANCE 24 English: 15 in feed, 5 kept
+02:55:31   video feed Sky News: 15 in feed, 5 kept
+02:55:31   video feed Reuters: 15 in feed, 5 kept
+02:55:31   video feed Associated Press: 15 in feed, 5 kept
+02:55:31 videos: saved 24
+02:55:31 collecting feeds…
+02:55:35 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+02:55:35 842 new items
+02:55:36 665 candidate stories
+02:55:36 categories needing stories: politics, business, science, health, sports, entertainment, world, technology → reserved politics
+02:55:36 writing: Nvidia board reduced Huang's base salary to $1 after reinstatement (2 sources)
+02:55:36   source text: 0 / 1163 chars
+02:55:43   ✓ published: /news/nvidia-cuts-jensen-huangs-base-salary-to-one-dollar/ [politics] image: wikimedia via idea "Jensen Huang Nvidia"
+02:55:43 writing: Colombia deploys troops after president says drone targeted his helicopter (5 sources)
+02:55:44   source text: 3244 / 3218 / 2761 chars
+02:55:48   too close to source wording — rewriting
+02:55:57   ✓ published: /news/colombian-leader-survives-apparent-drone-strike-that-kills-bystander/ [world] image: wikimedia via idea "Abelardo de la Espriella"
+02:55:57 writing explainer for: Colombia deploys troops after president says drone targeted his helicopter
+02:56:01   ✓ explainer: /news/why-did-a-drone-attack-target-colombias-president/
+02:56:01 done — 2 stories

@@ -1,13 +1,5 @@
 {
   "urls": {
-    "https://www.theverge.com/gadgets/1048676/ipad-pro-air-mini-deal-sale-apple": 1796227467833,
-    "https://www.nytimes.com/live/2026/12/02/us/faa-ground-stop-sean-duffy/heres-the-latest": 1796227467833,
-    "https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15/heres-the-latest": 1796227467833,
-    "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss": 1796227529539,
-    "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html": 1796227529539,
-    "https://www.france24.com/en/europe/20261202-rubio-warns-ukraine-war-could-spread-beyond-borders-as-poland-seeks-missile-shootdowns-at-nato": 1796227529539,
-    "https://www.thehindu.com/news/international/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over/article71768534.ece": 1796227529539,
-    "https://www.scmp.com/news/world/united-states-canada/article/3376598/rubio-warns-growing-risk-ukraine-war-spilling-over-nato-soil": 1796227529539,
     "https://thehill.com/newsletters/1230-report/6257204-huang-nvidia-senate-hegseth-nsa-for-seo/": 1796321177623,
     "https://thehill.com/homenews/administration/6257172-trump-defends-nvidia-ceo-huang-hearing/": 1796321177623,
     "https://www.france24.com/en/video/20261203-nvidia-scandal-ceo-jensen-huang-questioned-at-senate-hearing": 1796321177623,
@@ -166,11 +158,16 @@
     "https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13": 1796814690158,
     "https://www.japantimes.co.jp/news/2026/12/09/world/politics/houthis-saudi-landmark-warning/": 1796814690158,
     "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/": 1796814690158,
-    "https://www.channelnewsasia.com/world/saudi-kingdom-tower-houthi-attack-riyadh-6642056": 1796814690158
+    "https://www.channelnewsasia.com/world/saudi-kingdom-tower-houthi-attack-riyadh-6642056": 1796814690158,
+    "https://thehill.com/business/6270606-nvidia-cuts-jensen-huang-pay/": 1796871342467,
+    "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/": 1796871342467,
+    "https://www.scmp.com/news/world/americas/article/3377507/colombia-deploys-troops-after-president-says-drone-targeted-his-helicopter": 1796871356145,
+    "https://www.cbsnews.com/news/colombian-president-chopper-targeted-drone-strike-abelardo-de-la-espriella/": 1796871356145,
+    "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html": 1796871356145,
+    "https://www.thehindu.com/news/international/colombian-president-says-his-helicopter-targeted-by-drone-strike-one-dead/article71798146.ece": 1796871356145,
+    "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack": 1796871356145
   },
   "fps": {
-    "deals-erased-have-increases-ipads-latest-price": 1796227467833,
-    "countries-other-risks-rubio-spreading-ukraine-war-warns": 1796227529539,
     "grilling-heated-huang-senate": 1796321177623,
     "2026-best-movies": 1796321200443,
     "boycott-election-party-presidential-serbia": 1796377180514,
@@ -197,6 +194,8 @@
     "beyond-calls-control-microsoft-our-president-regulation-safety": 1796774724197,
     "batman-behind-book-city-comic-died-force-frank": 1796774739564,
     "alleged-group-has-heard-left-meet-one-terror": 1796814683720,
-    "arabia-attack-damage-houthi-kingdom-saudi-seen-tower": 1796814690158
+    "arabia-attack-damage-houthi-kingdom-saudi-seen-tower": 1796814690158,
+    "base-board-huang-nvidia-reduced-reinstatement-salary": 1796871342467,
+    "colombia-deploys-drone-helicopter-president-targeted-troops": 1796871356145
   }
 }
