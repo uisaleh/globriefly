@@ -109,6 +109,9 @@
   "publishedAt": "2026-12-10T02:55:56.506Z",
   "updatedAt": "2026-12-10T02:55:56.506Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176548524681745",
+    "sharedAt": "2026-12-10T02:59:35.928Z"
+  },
   "ogImage": "/og/colombian-leader-survives-apparent-drone-strike-that-kills-bystander.jpg"
 }
