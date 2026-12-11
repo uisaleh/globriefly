@@ -1,21 +1,24 @@
-17:58:54 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-17:58:54 collecting videos…
-17:58:54   video feed BBC News: 15 in feed, 5 kept
-17:58:54   video feed Al Jazeera English: 15 in feed, 5 kept
-17:58:54   video feed DW News: 15 in feed, 5 kept
-17:58:54   video feed FRANCE 24 English: 15 in feed, 5 kept
-17:58:54   video feed Sky News: 15 in feed, 5 kept
-17:58:54   video feed Reuters: 15 in feed, 5 kept
-17:58:54   video feed Associated Press: 15 in feed, 5 kept
-17:58:54 videos: saved 24
-17:58:54 collecting feeds…
-17:59:00 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-17:59:00 944 new items
-17:59:02 744 candidate stories
-17:59:02 categories needing stories: business, technology, science, health, sports, entertainment, politics, world → reserved business
-17:59:02 writing: Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’ (2 sources)
-17:59:02   source text: 2317 / 0 chars
-17:59:03 gemini gemini-3.5-flash-lite failed (503): {
+09:09:01 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+09:09:01 collecting videos…
+09:09:01   video feed BBC News: 15 in feed, 5 kept
+09:09:02   video feed Al Jazeera English: 15 in feed, 5 kept
+09:09:02   video feed DW News: 15 in feed, 5 kept
+09:09:02   video feed FRANCE 24 English: 15 in feed, 5 kept
+09:09:02   video feed Sky News: 15 in feed, 5 kept
+09:09:02   video feed Reuters: 15 in feed, 5 kept
+09:09:02   video feed Associated Press: 15 in feed, 5 kept
+09:09:02 videos: saved 24
+09:09:02 collecting feeds…
+09:09:07 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+09:09:07 728 new items
+09:09:08 568 candidate stories
+09:09:08 categories needing stories: world, politics, technology, science, health, sports, entertainment, business → reserved world
+09:09:08 writing: Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister (9 sources)
+09:09:09   source text: 4490 / 1265 / 3265 chars
+09:09:17   ✓ published: /news/gadi-eisenkot-sworn-in-as-israels-prime-minister-ending-netanyahu-era/ [world] image: wikimedia via idea "Gadi Eisenkot Israel prime minister"
+09:09:17 writing: ‘Grand Theft Auto VI’ Floored It at 2026 Game Awards: Full Winners List (4 sources)
+09:09:17   source text: 3642 / 2074 / 7000 chars
+09:09:18 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -23,10 +26,7 @@
   }
 }
 
-17:59:16   ✓ published: /news/trump-criticises-federal-reserve-board-following-latest-interest-rate/ [business] image: wikimedia via idea "Donald Trump White House"
-17:59:16 writing: South Africa's Navi Pillay receives 2026 Nobel Peace Prize in Oslo (6 sources)
-17:59:16   source text: 1063 / 1292 / 672 / 2125 chars
-17:59:19 gemini gemini-3.5-flash-lite failed (503): {
+09:09:25 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -34,8 +34,7 @@
   }
 }
 
-17:59:37   too close to source wording — rewriting
-17:59:38 gemini gemini-3.5-flash-lite failed (503): {
+09:09:31 gemini gemini-3.6-flash failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -43,6 +42,8 @@
   }
 }
 
-17:59:55 writer returned unusable output: { "headline": "South African jurist Navi Pillay accepts the 2026 Nobel Peace Prize in Oslo", "standfirst": "Navi Pillay received the 2026 Nobel Peace Prize 
-17:59:55   skipped
-17:59:55 done — 1 stories
+09:10:16   too close to source wording — rewriting
+09:10:22   ✓ published: /news/grand-theft-auto-vi-dominates-the-2026-game-awards-with-eight-trophies/ [entertainment] image: wikimedia via idea "Peacock Theater Los Angeles"
+09:10:22 writing explainer for: Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister
+09:10:30   ✓ explainer: /news/who-is-gadi-eisenkot-israels-new-prime-minister/
+09:10:30 done — 2 stories
