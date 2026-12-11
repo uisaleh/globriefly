@@ -116,6 +116,9 @@
   "publishedAt": "2026-12-11T09:09:16.323Z",
   "updatedAt": "2026-12-11T09:09:16.323Z",
   "readingMinutes": 4,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176679426681745",
+    "sharedAt": "2026-12-11T09:13:41.941Z"
+  },
   "ogImage": "/og/gadi-eisenkot-sworn-in-as-israels-prime-minister-ending-netanyahu-era.jpg"
 }

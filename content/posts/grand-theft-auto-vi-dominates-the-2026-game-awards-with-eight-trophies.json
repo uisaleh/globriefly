@@ -109,6 +109,9 @@
   "publishedAt": "2026-12-11T09:10:21.497Z",
   "updatedAt": "2026-12-11T09:10:21.497Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176679618681745",
+    "sharedAt": "2026-12-11T09:14:05.304Z"
+  },
   "ogImage": "/og/grand-theft-auto-vi-dominates-the-2026-game-awards-with-eight-trophies.jpg"
 }
