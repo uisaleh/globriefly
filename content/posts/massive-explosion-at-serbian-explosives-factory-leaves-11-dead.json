@@ -112,6 +112,9 @@
   "publishedAt": "2026-12-12T19:30:41.609Z",
   "updatedAt": "2026-12-12T19:30:41.609Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176832936681745",
+    "sharedAt": "2026-12-12T19:34:09.971Z"
+  },
   "ogImage": "/og/massive-explosion-at-serbian-explosives-factory-leaves-11-dead.jpg"
 }
