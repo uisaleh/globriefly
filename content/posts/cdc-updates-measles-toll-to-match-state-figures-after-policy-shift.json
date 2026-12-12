@@ -103,6 +103,9 @@
   "publishedAt": "2026-12-12T03:17:43.340Z",
   "updatedAt": "2026-12-12T03:17:43.340Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176755014681745",
+    "sharedAt": "2026-12-12T03:21:14.983Z"
+  },
   "ogImage": "/og/cdc-updates-measles-toll-to-match-state-figures-after-policy-shift.jpg"
 }

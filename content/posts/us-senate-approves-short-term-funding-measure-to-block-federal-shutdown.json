@@ -115,6 +115,9 @@
   "publishedAt": "2026-12-12T03:17:57.642Z",
   "updatedAt": "2026-12-12T03:17:57.642Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176755128681745",
+    "sharedAt": "2026-12-12T03:21:38.130Z"
+  },
   "ogImage": "/og/us-senate-approves-short-term-funding-measure-to-block-federal-shutdown.jpg"
 }
