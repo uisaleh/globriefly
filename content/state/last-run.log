@@ -1,49 +1,26 @@
-09:09:01 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-09:09:01 collecting videos…
-09:09:01   video feed BBC News: 15 in feed, 5 kept
-09:09:02   video feed Al Jazeera English: 15 in feed, 5 kept
-09:09:02   video feed DW News: 15 in feed, 5 kept
-09:09:02   video feed FRANCE 24 English: 15 in feed, 5 kept
-09:09:02   video feed Sky News: 15 in feed, 5 kept
-09:09:02   video feed Reuters: 15 in feed, 5 kept
-09:09:02   video feed Associated Press: 15 in feed, 5 kept
-09:09:02 videos: saved 24
-09:09:02 collecting feeds…
-09:09:07 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-09:09:07 728 new items
-09:09:08 568 candidate stories
-09:09:08 categories needing stories: world, politics, technology, science, health, sports, entertainment, business → reserved world
-09:09:08 writing: Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister (9 sources)
-09:09:09   source text: 4490 / 1265 / 3265 chars
-09:09:17   ✓ published: /news/gadi-eisenkot-sworn-in-as-israels-prime-minister-ending-netanyahu-era/ [world] image: wikimedia via idea "Gadi Eisenkot Israel prime minister"
-09:09:17 writing: ‘Grand Theft Auto VI’ Floored It at 2026 Game Awards: Full Winners List (4 sources)
-09:09:17   source text: 3642 / 2074 / 7000 chars
-09:09:18 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-09:09:25 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-09:09:31 gemini gemini-3.6-flash failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-09:10:16   too close to source wording — rewriting
-09:10:22   ✓ published: /news/grand-theft-auto-vi-dominates-the-2026-game-awards-with-eight-trophies/ [entertainment] image: wikimedia via idea "Peacock Theater Los Angeles"
-09:10:22 writing explainer for: Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister
-09:10:30   ✓ explainer: /news/who-is-gadi-eisenkot-israels-new-prime-minister/
-09:10:30 done — 2 stories
+03:17:25 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+03:17:25 collecting videos…
+03:17:25   video feed BBC News: 15 in feed, 5 kept
+03:17:25   video feed Al Jazeera English: 15 in feed, 5 kept
+03:17:25   video feed DW News: 15 in feed, 5 kept
+03:17:25   video feed FRANCE 24 English: 15 in feed, 5 kept
+03:17:25   video feed Sky News: 15 in feed, 5 kept
+03:17:25   video feed Reuters: 15 in feed, 5 kept
+03:17:25   video feed Associated Press: 15 in feed, 5 kept
+03:17:25 videos: saved 24
+03:17:25 collecting feeds…
+03:17:29 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+03:17:29 712 new items
+03:17:30 556 candidate stories
+03:17:30 categories needing stories: politics, business, technology, science, health, sports, world → reserved politics
+03:17:30 writing: CDC updates measles death count to 17, matches state reporting (3 sources)
+03:17:30   source text: 0 / 1375 / 6981 chars
+03:17:35   too close to source wording — rewriting
+03:17:44   ✓ published: /news/cdc-updates-measles-toll-to-match-state-figures-after-policy-shift/ [politics] image: wikimedia via name "Centers for Disease Control and Prevention"
+03:17:44 writing: Senate passes short-term spending bill to avert government shutdown – as it happened (7 sources)
+03:17:44   source text: 7000 / 2524 / 4720 chars
+03:17:50   too close to source wording — rewriting
+03:17:58   ✓ published: /news/us-senate-approves-short-term-funding-measure-to-block-federal-shutdown/ [politics] image: wikimedia via idea "US Capitol building Washington DC"
+03:17:58 writing explainer for: Senate passes short-term spending bill to avert government shutdown – as it happened
+03:18:02   ✓ explainer: /news/how-congress-narrowly-averted-a-us-government-shutdown/
+03:18:02 done — 2 stories
