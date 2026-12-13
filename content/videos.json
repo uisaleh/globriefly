@@ -1,37 +1,101 @@
 {
-  "updatedAt": "2026-12-12T19:30:31.872Z",
+  "updatedAt": "2026-12-13T08:31:19.615Z",
   "videos": [
     {
-      "id": "U6QwiOi9ZoY",
-      "title": "The Women's World Cup draw is in, but equal pay questions simmer",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-12T19:04:56.000Z",
-      "description": "The 2027 Women's World Cup is due to showcase one of the fastest-growing sports in the world – women’s soccer. There are record ticket sales ahead of the tournament, and a streaming deal with Netflix, but will the event "
-    },
-    {
-      "id": "jBejQissTDs",
-      "title": "Catalan separatist leader back in Spain after nine years in exile",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-12T19:00:12.000Z",
-      "description": "Catalan separatist leader Carles Puigdemont has returned to Spain. He went into exile in 2017 to avoid arrest after his regional government organized an independence referendum. What does his comeback mean for the separa"
-    },
-    {
-      "id": "huL5xPTcIkA",
-      "title": "Iran’s gas supply fears grow as colder weather sets in",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-12T18:58:41.000Z",
-      "description": "Iran has announced its second nationwide public holiday in a week, closing government offices to curb energy use and prevent disruptions to gas supplies as temperatures fall. Some shops and cafes remain open, but are qui"
-    },
-    {
-      "id": "bu0FfIfFwyE",
-      "title": "What we know about the Serbia factory explosion",
+      "id": "DrB6Ib6-SkM",
+      "title": "\"I had my bag packed, ready to go to prison\"",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-12T18:54:37.000Z",
-      "description": "At least 11 people have been killed and more than 1,770 injured after powerful explosions at an explosives factory in Baric, near Serbia's capital Belgrade."
+      "publishedAt": "2026-12-13T07:06:04.000Z",
+      "description": "\"I had my bag packed, ready to go to prison.\""
+    },
+    {
+      "id": "CRd2HXvlMTU",
+      "title": "Why is everybody so worked up about tofu?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-13T07:00:07.000Z",
+      "description": "Tofu is booming, and not just in Germany. But the soy product is dividing opinions. Why this plant-based protein source has become the symbol of a new food debate. "
+    },
+    {
+      "id": "bNkKbmEgZq0",
+      "title": "Prva Iskra explosives factory plays strategic role in Serbia's defence industry • FRANCE 24",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-13T06:41:11.000Z",
+      "description": "Serbian explosives factory Prva Iskra, the site of a deadly blast, plays a strategic role in the country's defence industry. Prva Iskra translates to \"first spark,\" and the factory has seen several deadly blasts over its"
+    },
+    {
+      "id": "5w1ZUpYcs_Q",
+      "title": "US Senator displays bomb casing decorated for Christmas",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-13T06:33:11.000Z",
+      "description": "Republican Senator James Lankford of Oklahoma is facing backlash over displaying a reportedly 500-pound bomb casing decorated with Christmas lights in his Washington DC office. "
+    },
+    {
+      "id": "kxLcYyihkpE",
+      "title": "Doctors deliver a baby whose mother was killed in an Israel strike in Gaza",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-13T02:00:00.000Z",
+      "description": "A Palestinian newborn was in critical condition with shrapnel near his heart after doctors performed an emergency delivery operation on his mother, who was killed along with her husband in an Israeli strike in Gaza early"
+    },
+    {
+      "id": "mQWmU6uUPf0",
+      "title": "Where do stray kids see themselves in their forties?",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-12T23:00:11.000Z",
+      "description": ""
+    },
+    {
+      "id": "IjXQ56QLErs",
+      "title": "Survivors describe Serbian explosives factory blasts hitting their homes",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-12T20:30:18.000Z",
+      "description": "Survivors in Serbia's Belgrade described the chaos as a series of blasts at an explosives factory hit their homes, shattering windows, ripping roofs off houses and throwing people across their rooms."
+    },
+    {
+      "id": "EGK3OVMA2Xs",
+      "title": "Soaring demand for drone defences in Russia",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-13T07:00:11.000Z",
+      "description": "Sky's Ivor Bennett examines how companies across Russia are having to pay for anti-drone defences as Ukraine continues to reach deep into the country with strikes."
+    },
+    {
+      "id": "Erq97of5i0M",
+      "title": "She's challenging misogyny in Taiwan's rap scene",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-13T06:00:39.000Z",
+      "description": "In early 2025, Taiwanese rapper Yang Shu-ya released a track that challenged misogyny in Taiwan's hip-hop scene. The track went viral and sparked a fierce backlash. But even though she was targeted with abuse and harassm"
+    },
+    {
+      "id": "1U6cz9hQ5A8",
+      "title": "Serbia begins three days of national mourning after deadly explosives plant blast • FRANCE 24",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-13T06:36:22.000Z",
+      "description": "Serbia on Sunday began three days of national mourning for the victims of a massive blast at an explosives factory near Belgrade that killed 11 people and injured nearly 1,800. A police officer and a firefighter were amo"
+    },
+    {
+      "id": "h6m_Xz-IE7Q",
+      "title": "Hezbollah supporters protest in Lebanon for 12th straight day",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-13T06:23:58.000Z",
+      "description": "Hezbollah supporters staged protests in Lebanon for a 12th consecutive day, clashing with security forces. The protests began after the government decided to refer a truck explosives case to a special criminal court."
+    },
+    {
+      "id": "Ed-Iw8g8jdQ",
+      "title": "Aerial video shows damage in Serbia after an explosion kills at least 11",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-12T22:38:32.000Z",
+      "description": "A series of early-morning blasts tore through an explosives factory near the Serbian capital on Saturday, killing at least 11 people and injuring about 1,700 others."
     },
     {
       "id": "mIQkt2VfZsw",
@@ -42,44 +106,12 @@
       "description": ""
     },
     {
-      "id": "keJRRVSSzuw",
-      "title": "Puigdemont returns to Catolonia after nine-year exile • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-12T17:40:23.000Z",
-      "description": "After nearly a decade in exile following Catalonia’s failed bid for independence, separatist leader Carles Puigdemont has returned to Spain on Saturday. [[OOV]] The 63-year-old had been facing an arrest warrant, which wa"
-    },
-    {
-      "id": "8m88OkEO7Go",
-      "title": "Wisdom, believed to be the world's oldest wild bird, is spotted on a Hawaiian island",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-12T03:00:20.000Z",
-      "description": "Wisdom, a Laysan albatross believed to be the world's oldest wild bird, was spotted this week on the far northern end of the Hawaiian archipelago where scientists hope she will lay an egg. "
-    },
-    {
-      "id": "U7AVC8dt_jw",
-      "title": "🎭 Broadway's 'Mix and Master' spins tale of Bronx record shop's fate",
+      "id": "1SE0IVDwPNQ",
+      "title": "Catalan separatist leader Puigdemont returns from nine-year exile",
       "channel": "Reuters",
       "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-12T19:00:01.000Z",
-      "description": "“Mix and Master,” a new play by two-time Tony nominee Dominique Morisseau, explores the struggle to preserve a community’s cultural heritage through the story of two generations of DJs and the last record shop in the Bro"
-    },
-    {
-      "id": "XbCIy8ljQf4",
-      "title": "India's Gen Z girls are going the extra mile for education",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-12T18:40:48.000Z",
-      "description": "Missing the bus could mean missing college for the day. But Meenakshi Kataria isn't turning back. Across rural India, young women like her are overcoming distance, tradition and expectations to pursue an education. "
-    },
-    {
-      "id": "j5-IhFII14o",
-      "title": "Gaza doctors deliver injured baby after Israeli air strike kills pregnant mother",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-12T18:45:39.000Z",
-      "description": "Doctors at Nasser Hospital in southern Gaza delivered a baby boy by emergency caesarean section after an overnight Israeli air strike killed both his parents. "
+      "publishedAt": "2026-12-12T19:44:27.000Z",
+      "description": "Carles Puigdemont, who led Catalonia's failed bid for independence in 2017, returned to Spain after nine years of exile, promising to reinvigorate the separatist movement as a right-wing government takes shape in Madrid."
     },
     {
       "id": "tvJkM6wUQj0",
@@ -90,12 +122,12 @@
       "description": "US President Donald Trump departs the White House en route to East Rutherford, New Jersey."
     },
     {
-      "id": "BHQjdPkhnwA",
-      "title": "'Children started screaming'",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-12T17:30:05.000Z",
-      "description": ""
+      "id": "-urhJ0GJwW0",
+      "title": "AI hacking tools fuel cyberattacks on essential services: Can governments keep up?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-13T05:30:00.000Z",
+      "description": "A series of cyber incidents over the past week has exposed the vulnerability of the digital infrastructure on which modern societies depend. "
     },
     {
       "id": "0IP6goOWyyQ",
@@ -106,36 +138,36 @@
       "description": "Belgium’s government has collapsed after Prime Minister Bart De Wever submitted his resignation to the King on Saturday, according to the Royal Palace. The move follows weeks of disagreements within the five-party coalit"
     },
     {
-      "id": "1AzfzFOA2z4",
-      "title": "Mississippi approves new House and Senate maps to boost Republican seats",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-12T01:46:10.000Z",
-      "description": "Republicans notched a strategic win in a national redistricting battle Friday, as Mississippi lawmakers approved new state House and Senate districts intended to help the party gain several additional seats in next year'"
-    },
-    {
-      "id": "gBO-wHXcYXA",
-      "title": "All I want for Christmas is an F1 car (engine not included)",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-12T15:41:42.000Z",
-      "description": "Memento Exclusive, owned by former F1 mechanic Barry Gough, is a business which has found a way to serve Formula One fans with 'show cars'."
-    },
-    {
-      "id": "59Hw8aSY6-k",
-      "title": "Rallies in over 40 German cities against far-right-led state government",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-12T16:45:21.000Z",
-      "description": "Opponents of the far-right AfD have taken to the streets in Germany after the party took power in a state for the first time. Demonstrators are also renewing calls for the AfD to be banned. DW Political Correspondent Shr"
-    },
-    {
-      "id": "paUo2iN-ZL4",
-      "title": "Who should be responsible for ISIL-linked detainees?",
+      "id": "AP6ha5H0PBk",
+      "title": "Why Rwanda agreed to a new EU migrant return hub",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-12T18:18:13.000Z",
-      "description": "They left their homes in countries around the world to fight for ISIL in Syria and Iraq.  "
+      "publishedAt": "2026-12-13T06:05:58.000Z",
+      "description": "Five EU countries have signed a plan to open a migrant return hub in Rwanda. Foreign Minister Olivier Nduhungirehe says Rwanda agreed to the partnership because of its own history of displacement."
+    },
+    {
+      "id": "2Olivz2lkG4",
+      "title": "Trump says the person who shot the Milwaukee mosque gunman 'did a very good job'",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-12T21:34:42.000Z",
+      "description": "US President Donald Trump on Saturday said “we’re learning more,” after what police say was a “targeted attack” on a mosque in Milwaukee. The gunman killed one person and wounded another. Trump also welcomed the passing "
+    },
+    {
+      "id": "BHQjdPkhnwA",
+      "title": "'Children started screaming'",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-12T17:30:05.000Z",
+      "description": ""
+    },
+    {
+      "id": "U6QwiOi9ZoY",
+      "title": "The Women's World Cup draw is in, but equal pay questions simmer",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-12T19:04:56.000Z",
+      "description": "The 2027 Women's World Cup is due to showcase one of the fastest-growing sports in the world – women’s soccer. There are record ticket sales ahead of the tournament, and a streaming deal with Netflix, but will the event "
     },
     {
       "id": "gV6z2BPUiqo",
@@ -146,12 +178,12 @@
       "description": "Volodymyr Zelenskyy has told Sky News he supports a ceasefire with Russia over Christmas and New Year.⁠"
     },
     {
-      "id": "hW128Szl-ME",
-      "title": "What is the Geminid meteor shower peaking this weekend?",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-12T17:00:07.000Z",
-      "description": ""
+      "id": "3rP_-eUPujU",
+      "title": "Why mathematics still needs humans",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-13T05:00:31.000Z",
+      "description": "AI is getting remarkably good at mathematics. Some researchers now believe it can prove certain kinds of mathematical conjectures better than any living mathematician. So is this the beginning of the end for human maths?"
     },
     {
       "id": "EYvkZ_mhC64",
@@ -160,38 +192,6 @@
       "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
       "publishedAt": "2026-12-11T21:21:00.000Z",
       "description": "First, the shelling of two towns in Tigray by the Ethiopian army in September left at least 62 civilians dead or wounded. Then, Nairobian residents urged to reduce water consumption or risk seeing the Kenyan capital run "
-    },
-    {
-      "id": "XLGpcvliLek",
-      "title": "19-year-old man kills 1 person in a shooting outside a Milwaukee mosque",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-12T00:26:24.000Z",
-      "description": "A 19-year-old man armed with multiple weapons and wearing ballistic armor with a swastika on it shot and killed one person and injured a second outside of a Milwaukee mosque in a “targeted attack” on the Muslim community"
-    },
-    {
-      "id": "wmiKhEa5XFQ",
-      "title": "CBD users stock up as US hemp industry faces uncertain future",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-12T01:18:52.000Z",
-      "description": "Americans are stockpiling hemp-derived CBD products ahead of a federal ban, fearing they will become unavailable despite relying on them for medical conditions."
-    },
-    {
-      "id": "9NG2HusBtBA",
-      "title": "G20 at Trump's Doral golf resort: Stress testing allegiance?",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-12T16:30:06.000Z",
-      "description": "The US is hosting this year's G20 on summit on December 14 and 15 at the Trump National Doral golf resort in Miami and the question of staying at the venue or not has become political for world leaders in attendance. Whi"
-    },
-    {
-      "id": "PxwQ8pQrfv8",
-      "title": "Iran shuts down schools, offices as energy shortage bites",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-12T17:01:51.000Z",
-      "description": "Authorities in Iran closed schools and government offices for the second time in a week, as the country battles energy shortages worsened by the US-Israel war. The government aims to conserve energy amid a harsh winter s"
     }
   ]
 }

@@ -1,23 +1,24 @@
-19:30:31 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-19:30:31 collecting videos…
-19:30:31   video feed BBC News: 15 in feed, 5 kept
-19:30:31   video feed Al Jazeera English: 15 in feed, 5 kept
-19:30:31   video feed DW News: 15 in feed, 5 kept
-19:30:31   video feed FRANCE 24 English: 15 in feed, 5 kept
-19:30:31   video feed Sky News: 15 in feed, 5 kept
-19:30:31   video feed Reuters: 15 in feed, 5 kept
-19:30:31   video feed Associated Press: 15 in feed, 5 kept
-19:30:31 videos: saved 24
-19:30:31 collecting feeds…
-19:30:34 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-19:30:34 572 new items
-19:30:35 444 candidate stories
-19:30:35 categories needing stories: world, business, technology, science, health, sports, entertainment → reserved world
-19:30:35 writing: Blast at Serbia explosives factory kills 11 and injures more than 1,700 (7 sources)
-19:30:36   source text: 4637 / 4074 / 4451 chars
-19:30:43   ✓ published: /news/massive-explosion-at-serbian-explosives-factory-leaves-11-dead/ [world] image: wikimedia via idea "Prva Iskra explosives factory Baric"
-19:30:43 writing: Where to Stream UFC 335: Oliveira vs. Lopes (5 sources)
-19:30:44   source text: 4504 / 7000 / 3330 chars
-19:30:49   too close to source wording — rewriting
-19:30:58   ✓ published: /news/ufc-335-concludes-2026-fight-calendar-with-oliveira-and-lopes-in-las/ [sports] image: wikimedia via name "Charles Oliveira"
-19:30:58 done — 2 stories
+08:31:19 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+08:31:19 collecting videos…
+08:31:19   video feed BBC News: 15 in feed, 5 kept
+08:31:19   video feed Al Jazeera English: 15 in feed, 5 kept
+08:31:19   video feed DW News: 15 in feed, 5 kept
+08:31:19   video feed FRANCE 24 English: 15 in feed, 5 kept
+08:31:19   video feed Sky News: 15 in feed, 5 kept
+08:31:19   video feed Reuters: 15 in feed, 5 kept
+08:31:19   video feed Associated Press: 15 in feed, 5 kept
+08:31:19 videos: saved 24
+08:31:19 collecting feeds…
+08:31:23 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+08:31:23 463 new items
+08:31:24 366 candidate stories
+08:31:24 categories needing stories: politics, business, technology, science, health, entertainment, world, sports → reserved politics
+08:31:24 writing: Midterms End With Republican Victories in Louisiana House Runoffs (1 sources)
+08:31:24   source text: 0 / 0 chars
+08:31:24   skipped: only paywalled sources, not enough readable text
+08:31:24 writing: Trump says Putin will join G20 summit virtually, rules out Zelenskyy's participation (5 sources)
+08:31:24   source text: 1951 / 4222 / 4442 chars
+08:31:31   ✓ published: /news/trump-confirms-putin-will-join-florida-g20-summit-virtually-via-video/ [world] image: wikimedia via name "Donald Trump"
+08:31:31 writing explainer for: Trump says Putin will join G20 summit virtually, rules out Zelenskyy's participation
+08:31:35   ✓ explainer: /news/why-is-vladimir-putin-joining-the-florida-g20-summit-via-video-call/
+08:31:35 done — 1 stories
