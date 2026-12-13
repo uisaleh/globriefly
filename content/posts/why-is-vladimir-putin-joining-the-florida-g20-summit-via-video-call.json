@@ -108,6 +108,9 @@
   "publishedAt": "2026-12-13T08:31:35.481Z",
   "updatedAt": "2026-12-13T08:31:35.481Z",
   "readingMinutes": 2,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176891256681745",
+    "sharedAt": "2026-12-13T08:35:09.633Z"
+  },
   "ogImage": "/og/why-is-vladimir-putin-joining-the-florida-g20-summit-via-video-call.jpg"
 }
