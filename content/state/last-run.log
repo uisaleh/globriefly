@@ -1,24 +1,42 @@
-08:31:19 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-08:31:19 collecting videos…
-08:31:19   video feed BBC News: 15 in feed, 5 kept
-08:31:19   video feed Al Jazeera English: 15 in feed, 5 kept
-08:31:19   video feed DW News: 15 in feed, 5 kept
-08:31:19   video feed FRANCE 24 English: 15 in feed, 5 kept
-08:31:19   video feed Sky News: 15 in feed, 5 kept
-08:31:19   video feed Reuters: 15 in feed, 5 kept
-08:31:19   video feed Associated Press: 15 in feed, 5 kept
-08:31:19 videos: saved 24
-08:31:19 collecting feeds…
-08:31:23 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-08:31:23 463 new items
-08:31:24 366 candidate stories
-08:31:24 categories needing stories: politics, business, technology, science, health, entertainment, world, sports → reserved politics
-08:31:24 writing: Midterms End With Republican Victories in Louisiana House Runoffs (1 sources)
-08:31:24   source text: 0 / 0 chars
-08:31:24   skipped: only paywalled sources, not enough readable text
-08:31:24 writing: Trump says Putin will join G20 summit virtually, rules out Zelenskyy's participation (5 sources)
-08:31:24   source text: 1951 / 4222 / 4442 chars
-08:31:31   ✓ published: /news/trump-confirms-putin-will-join-florida-g20-summit-virtually-via-video/ [world] image: wikimedia via name "Donald Trump"
-08:31:31 writing explainer for: Trump says Putin will join G20 summit virtually, rules out Zelenskyy's participation
-08:31:35   ✓ explainer: /news/why-is-vladimir-putin-joining-the-florida-g20-summit-via-video-call/
-08:31:35 done — 1 stories
+00:47:20 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+00:47:20 collecting videos…
+00:47:20   video feed BBC News: 15 in feed, 5 kept
+00:47:20   video feed Al Jazeera English: 15 in feed, 5 kept
+00:47:21   video feed DW News: 15 in feed, 5 kept
+00:47:21   video feed FRANCE 24 English: 15 in feed, 5 kept
+00:47:21   video feed Sky News: 15 in feed, 5 kept
+00:47:21   video feed Reuters: 15 in feed, 5 kept
+00:47:21   video feed Associated Press: 15 in feed, 5 kept
+00:47:21 videos: saved 24
+00:47:21 collecting feeds…
+00:47:25 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+00:47:25 606 new items
+00:47:25 454 candidate stories
+00:47:25 categories needing stories: politics, business, technology, science, health, sports, entertainment, world → reserved politics
+00:47:25 writing: Democrats choose Philadelphia to host the party's 2028 national convention (4 sources)
+00:47:26   source text: 2495 / 0 / 0 / 0 chars
+00:47:29 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+00:47:35 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+00:48:04   too close to source wording — rewriting
+00:48:11   ✓ published: /news/philadelphia-selected-to-host-the-2028-democratic-national-convention/ [politics] image: wikimedia via idea "Xfinity Mobile Arena Philadelphia"
+00:48:11 writing: When Lee Majors’s ‘Six Million Dollar Man’ Battled Bigfoot (8 sources)
+00:48:12   source text: 1808 / 3774 / 2862 chars
+00:48:18   too close to source wording — rewriting
+00:48:26   ✓ published: /news/lee-majors-iconic-star-of-1970s-television-hits-passes-away-at-87/ [entertainment] image: wikimedia via idea "Lee Majors"
+00:48:26 writing explainer for: When Lee Majors’s ‘Six Million Dollar Man’ Battled Bigfoot
+00:48:36   ✓ explainer: /news/why-did-lee-majors-become-an-unforgettable-television-icon/
+00:48:36 done — 2 stories

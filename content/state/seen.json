@@ -1,21 +1,5 @@
 {
   "urls": {
-    "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/": 1796552155973,
-    "https://www.politico.eu/article/israel-killed-hamas-military-chief-nafez-sabih-gaza-strike/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": 1796552161879,
-    "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss": 1796552161879,
-    "https://www.channelnewsasia.com/world/israeli-military-says-chief-hamas-armed-wing-killed-in-gaza-strike-6607651": 1796552161879,
-    "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza": 1796552161879,
-    "https://www.thehindu.com/news/international/israel-says-it-killed-hamas-military-chief-in-gaza/article71783252.ece": 1796552161879,
-    "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike": 1796552161879,
-    "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html": 1796584478279,
-    "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html": 1796584491665,
-    "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss": 1796584491665,
-    "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html": 1796584491665,
-    "https://www.scmp.com/news/world/united-states-canada/article/3377039/us-senate-democratic-leader-chuck-schumer-retire-2028": 1796584491665,
-    "https://www.dw.com/en/chuck-schumer-to-retire-from-us-senate-in-2029/a-80153184?maca=en-rss-en-all-1573-rdf": 1796584491665,
-    "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader": 1796584491665,
-    "https://www.japantimes.co.jp/news/2026/12/06/world/politics/chuck-schumer-to-retire/": 1796584491665,
-    "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028": 1796584491665,
     "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html": 1796608272324,
     "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss": 1796608280644,
     "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html": 1796608280644,
@@ -149,12 +133,23 @@
     "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss": 1797150689260,
     "https://www.thehindu.com/news/international/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi/article71810040.ece": 1797150689260,
     "https://www.scmp.com/news/us/article/3377869/xi-leaves-miami-g20-summit-while-trump-says-putin-will-join-zoom": 1797150689260,
-    "https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/": 1797150689260
+    "https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/": 1797150689260,
+    "https://www.theguardian.com/us-news/2026/dec/13/philadelphia-democratic-national-convention-2028": 1797209289392,
+    "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html": 1797209289392,
+    "https://thehill.com/policy/6277857-philadelphia-to-host-2028-dnc/": 1797209289392,
+    "https://www.politico.com/news/2026/12/13/democratic-2028-convention-philadelphia-dnc-01209114": 1797209289392,
+    "https://www.nytimes.com/2026/12/13/arts/television/lee-majors-six-million-dollar-man-bigfoot.html": 1797209305064,
+    "https://deadline.com/2026/12/lee-majors-tribute-bionic-woman-lindsay-wagner-1237249192/": 1797209305064,
+    "https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html": 1797209305064,
+    "https://www.billboard.com/culture/tv-film/lee-majors-death-six-million-dollar-man-star-dies-obituary-1236405168/": 1797209305064,
+    "https://www.channelnewsasia.com/lifestyle/entertainment/lee-majors-dies-six-million-dollar-man-fall-guy-actor-6713541": 1797209305064,
+    "https://www.rnz.co.nz/life/people/celebrity/six-million-dollar-man-star-lee-majors-dies": 1797209305064,
+    "https://www.rollingstone.com/tv-movies/tv-movie-news/lee-majors-six-million-dollar-man-fall-guy-actor-dead-obit-1235675336/": 1797209305064,
+    "https://www.scmp.com/news/world/united-states-canada/article/3377912/lee-majors-star-six-million-dollar-man-and-fall-guy-dies-87": 1797209305064,
+    "https://deadline.com/2026/12/lee-majors-dead-the-six-million-dollar-man-the-fall-guy-1237249099/": 1797209305064,
+    "https://www.hollywoodreporter.com/tv/tv-news/lee-majors-dead-six-million-dollar-man-fall-guy-1236775554/": 1797209305064
   },
   "fps": {
-    "depot-few-guy-home-pond-questions-retention-snorkeling": 1796552155973,
-    "chief-gaza-hamas-israel-killed-military-strike": 1796552161879,
-    "2028-century-chuck-democratic-ending-half-leader-nearly": 1796584491665,
     "beijing-china-common-planning-prosperity-succession-test-trillion": 1796608272325,
     "eisenkot-form-government-israeli-ready": 1796608280644,
     "belgian-clothes-daughter-escapes-murderer-prison-swapping-teen": 1796694808128,
@@ -175,6 +170,8 @@
     "avert-bill-government-happened-passes-senate-short-shutdown": 1797045477205,
     "700-blast-explosives-factory-injures-kills-serbia": 1797103841112,
     "335-lopes-oliveira-stream-ufc-where": 1797103856277,
-    "g20-join-participation-putin-rules-summit-trump-virtually": 1797150689260
+    "g20-join-participation-putin-rules-summit-trump-virtually": 1797150689260,
+    "2028-choose-convention-democrats-host-national-party-philadelphia": 1797209289392,
+    "battled-bigfoot-dollar-lee-majors-man-million-six": 1797209305064
   }
 }
