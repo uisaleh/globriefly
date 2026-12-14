@@ -1,29 +1,165 @@
 {
-  "updatedAt": "2026-12-14T00:47:21.804Z",
+  "updatedAt": "2026-12-14T15:33:26.561Z",
   "videos": [
     {
-      "id": "uBHa2rO6GTw",
-      "title": "Satellite images show devastation of Serbia blast",
+      "id": "QBNhto4wJP4",
+      "title": "Excluded from G20, is Ukraine on the diplomatic back foot?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-14T15:22:42.000Z",
+      "description": "Ukraine isn't at the table as G20 leaders gather in Miami. But Russia is. Russia is a G20 member, while Ukraine isn't. Yet Ukrainian President Volodymyr Zelenskyy has been invited to previous summits. So why not this tim"
+    },
+    {
+      "id": "RFdOPooGhnQ",
+      "title": "Modi's much-memed temple visit",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-14T00:23:07.000Z",
-      "description": "Satellite images show the devastation around a Serbian explosives factory before and after deadly blasts rocked the town of Baric. At least 14 people were killed and more than 1,700 injured, with homes destroyed and resi"
+      "publishedAt": "2026-12-14T15:20:33.000Z",
+      "description": "Narendra Modi’s visit to a temple in South India was part pilgrimage, part production and the internet responded in kind. "
     },
     {
-      "id": "bmXiudbNuaw",
-      "title": "Rescuers capture an escaped tiger after an 8-day search in India",
+      "id": "dxdgEgLtmuU",
+      "title": "Rising French right-wing hopeful rallies 15,000 supporters at Lyon rally • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-14T15:05:34.000Z",
+      "description": "French presidential candidate ⁠David Lisnard, ​the conservative mayor of Cannes who wants to cut regulation and shrink the ​state, drew a crowd of some 15,000 people in Lyon on Sunday – marking the largest rally for a co"
+    },
+    {
+      "id": "iQONcLebIqc",
+      "title": "Aerials show extent of damage following huge Serbia explosives factory blast",
       "channel": "Associated Press",
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-13T23:51:50.000Z",
-      "description": "A tiger that escaped from a wildlife center and eluded rescuers for eight days was finally caught Sunday in the capital of India’s southern Tamil Nadu state."
+      "publishedAt": "2026-12-14T14:56:06.000Z",
+      "description": "A huge blast early Saturday at an explosives factory about 18 miles (29 kilometers) from the Serbian capital caused fatalities, injured hundreds, damaged houses and forced evacuations, officials said. Luka Causic, head o"
     },
     {
-      "id": "6pfTbxz2r-k",
-      "title": "Burnham says he's prepared to be 'unpopular' over BBC future as he arrives at G20 summit",
+      "id": "FXRl1n5s_RI",
+      "title": "Israelis rally for and against Eisenkot's new government",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-14T14:52:33.000Z",
+      "description": "Israelis gathered in Tel Aviv to rally for and against Prime Minister Gadi Eisenkot's newly formed government, with some demonstrators accusing it of breaking campaign promises."
+    },
+    {
+      "id": "lX77BN1E_DQ",
+      "title": "'I'd rather say things directly': Burnham on seeing Putin during G20 summit",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-13T23:10:01.000Z",
-      "description": "Sky News's brand new late-night show The Wrap will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight."
+      "publishedAt": "2026-12-14T14:39:20.000Z",
+      "description": "Prime Minister Andy Burnham speaks ahead of the G20 summit in Miami, addressing Russia's cyber attack on UK energy infrastructure, the war in Ukraine and AI safety talks with China's President Xi."
+    },
+    {
+      "id": "GA38VaxswrE",
+      "title": "Europe’s new race to space",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-14T14:30:19.000Z",
+      "description": "The head of the European Space Agency (ESA) has told BBC News that Europe should have its own independent capability to send astronauts into space without having to rely on Nasa or Elon Musk's SpaceX. "
+    },
+    {
+      "id": "JJS2mnmr2MI",
+      "title": "Deadly earthquake hits northwest China",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-14T12:06:20.000Z",
+      "description": "Chinese state media said at least 61 people were killed and another 88 were injured by a magnitude 5.8 earthquake in the northwest Gansu province."
+    },
+    {
+      "id": "osaeY8ToenU",
+      "title": "Can AI make biological weapons easier to create?",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-14T15:16:34.000Z",
+      "description": "Artificial intelligence is opening new possibilities in medicine, but experts warn it could also make biological weapons easier to develop and misuse."
+    },
+    {
+      "id": "NHyQuYbuA9A",
+      "title": "Serbia: Barić residents return to homes devastated by factory explosions • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-14T15:01:50.000Z",
+      "description": "Locals are beginning to return home to Barić, in the suburbs of Belgrade, after a series of deadly blasts at a nearby explosives factory killed at least 14 people, injured more than 1,700 and displaced thousands. The bla"
+    },
+    {
+      "id": "VFnk6t2nzqQ",
+      "title": "Muslim community leaders react after deadly ‘targeted attack’ at Milwaukee mosque",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-14T14:37:18.000Z",
+      "description": "Muslim community leaders reacted on Friday to a deadly shooting outside a Milwaukee mosque, describing the \"devastating impact\"  it has had on the community. A 19-year-old man armed with multiple weapons and wearing ball"
+    },
+    {
+      "id": "RioLy7QVT20",
+      "title": "Trump and Xi to meet at G20 despite strain over tech trade and Nvidia",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-14T13:50:32.000Z",
+      "description": "Trump and Xi are set to meet over dinner at the G20 summit in Florida. Mike Dolan says it's largely about showing the leaders have a relationship, despite tensions over tech trade and Nvidia."
+    },
+    {
+      "id": "Y8QPsxULRKU",
+      "title": "Is John Healey trying to rewrite the rules on NATO defence spending?",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-14T14:30:53.000Z",
+      "description": "In the latest episode, Sam Coates and Anne McElvoy look at why the former defence secretary wants the change and why allies might not play along."
+    },
+    {
+      "id": "HoZg2yqGY8w",
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-14T11:15:04.000Z",
+      "description": "The death toll from a blast at an explosives factory in Serbia has risen to 14 people, as more than 6,000 residents remain displaced from their homes, officials say."
+    },
+    {
+      "id": "IKdBByW_vfo",
+      "title": "Can the AfD Deliver on Its Promises?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-14T10:16:45.000Z",
+      "description": "The AfD has won power in a German state for the first time. Saxony-Anhalt's new premier Ulrich Siegmund has promised mass deportations, sweeping changes to schools, and a challenge to Germany's political establishment. B"
+    },
+    {
+      "id": "njxoObrJGHA",
+      "title": "Yemen: Houthi shelling damages hospital in besieged Taiz",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-14T14:48:51.000Z",
+      "description": "Houthi mortar shelling has severely damaged the Prosthetic Limbs and Physiotherapy Center in Taiz, Yemen, putting patients at risk and further straining an already collapsing healthcare system."
+    },
+    {
+      "id": "dUjH_Rp5z1o",
+      "title": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-14T14:53:16.000Z",
+      "description": "China's Xi Jinping and other world leaders began arriving in Florida Sunday for the G20 summit hosted by Donald Trump, with simmering trade tensions and the intractable Ukraine conflict likely to top the agenda. Weakened"
+    },
+    {
+      "id": "T4_SkxTFVls",
+      "title": "Everything you can expect from the G20 Summit in Florida",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-14T13:00:15.000Z",
+      "description": "World leaders are gathering Monday at President Donald Trump's swanky Miami-area golf club for the start of two days of talks that are expected to touch on governance of artificial intelligence, trade and the war in Ukra"
+    },
+    {
+      "id": "vlERvoaeD3o",
+      "title": "AI Weekly: Elon peers into the singularity, DeepSeek makes plans",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-14T12:38:01.000Z",
+      "description": "Elon Musk said the world has entered an era where AI is rapidly surpassing human capabilities, while DeepSeek plans to brave jittery markets. Here is the latest news on the AI revolution."
+    },
+    {
+      "id": "K5A9zGpx_D4",
+      "title": "'My show is a little funnier': Samuel L Jackson's Tulsa King spin-off",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-14T14:12:21.000Z",
+      "description": "Samuel L. Jackson leads Frisco King, the spin-off of Sylvester Stallone's Tulsa King, both from Yellowstone creator Taylor Sheridan."
     },
     {
       "id": "nNqHRxTPSOc",
@@ -34,28 +170,12 @@
       "description": "Serbia’s government has stepped up security at military and defence industry facilities, as it investigates whether sabotage caused the devastating explosion at a munitions factory that killed 14 people, injured more tha"
     },
     {
-      "id": "i2dPK0f-YLU",
-      "title": "Saudi-backed Yemeni government forces clash with Houthis in Taiz",
+      "id": "_C6N-Nq-1CI",
+      "title": "Deadly mine collapse traps workers in eastern India",
       "channel": "DW News",
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-13T22:45:28.000Z",
-      "description": "Saudi-backed Yemeni forces said they repelled a fresh Houthi offensive aimed at advancing towards the western city of Taiz. Fighting between Iran-backed Houthi rebels and Yemen’s internationally recognized government, ba"
-    },
-    {
-      "id": "E0v5m2xMSSs",
-      "title": "Silence after the disaster: Looking for clues • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-13T19:16:33.000Z",
-      "description": "Details cannot be disclosed. The response of Serbia's interim president when asked whether security services were warned of any threat before the blast at an explosive munitions factory, which has killed 13 people and in"
-    },
-    {
-      "id": "eXKyJHsT9mo",
-      "title": "Vance tells CEOs the 'era of globalism is over'",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-13T18:29:07.000Z",
-      "description": "JD Vance told CEOs gathered in Florida the ‘era of globalism is over’ and warned against rising worker discontent. His statements come ahead of the G20 leaders’ summit next week."
+      "publishedAt": "2026-12-14T08:00:29.000Z",
+      "description": "An explosion in a coal mine in the Indian state of West Bengal triggered a collapse that killed at least two people and trapped over 50 others on Sunday, officials said. Rescue operations are ongoing."
     },
     {
       "id": "CqtwygJ7-gM",
@@ -66,132 +186,12 @@
       "description": "A seven-year-old has recounted what it was like locked up in an ICE detention facility for 73 days. Yeshua, who was detained with his mother and brothers, described poor food, dirty water and mistreatment at the Texas Di"
     },
     {
-      "id": "40F8PZz-Wbc",
-      "title": "Man shot by the Milwaukee shooting gunman says he 'dropped down like I was dead'",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-13T21:50:13.000Z",
-      "description": "A man wounded in a shooting outside a Milwaukee mosque recalled the terrifying moment a gunman opened fire, killing a 21-year-old volunteer security guard and injuring him. The victim's family and mosque leaders remember"
-    },
-    {
-      "id": "JUX2HGU3O6E",
-      "title": "Cross-party MPs urge home secretary to intervene over Prince Harry's security",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-13T21:12:08.000Z",
-      "description": "A cross-party group of MPs and peers, including Reform UK leader Nigel Farage, are calling on the home secretary to intervene over Prince Harry’s security arrangements."
-    },
-    {
-      "id": "wvVbE36B9Wo",
-      "title": "Should everyone pay for the BBC?",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-13T18:00:35.000Z",
-      "description": "Today, we look at the continuing discussion of how to fund the BBC after director general of the BBC Matt Brittin sat down with Laura."
-    },
-    {
-      "id": "vHJEvcXrcZ0",
-      "title": "Germany's F-35 pilots take flight amid concerns over US dependence",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-13T22:00:16.000Z",
-      "description": "Germany's first F-35 pilots are taking to the skies in the US, marking a major step in modernizing the Luftwaffe. The American-made stealth fighters will strengthen Germany's role in NATO, but also raise new questions ab"
-    },
-    {
-      "id": "W4nFXYtzEr0",
-      "title": "A leg-acy: Digging up William the Conqueror • FRANCE 24 English",
+      "id": "E0v5m2xMSSs",
+      "title": "Silence after the disaster: Looking for clues • FRANCE 24 English",
       "channel": "FRANCE 24 English",
       "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-13T18:28:25.000Z",
-      "description": "Name a famous date in British history and chances are you might say 1066: the Battle of Hastings. William the Conqueror, Guillaume le Conquérant! A story taught in classrooms for generations in the UK: the king who chang"
-    },
-    {
-      "id": "C061Aa9q8B4",
-      "title": "Israeli police blast water cannon at protesters blocking Tel Aviv highway",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-13T17:47:46.000Z",
-      "description": "Thousands of right-wing demonstrators rallied in Tel Aviv against Israel's new government and dozens were arrested as they blocked a highway after former prime minister Benjamin Netanyahu urged protests. "
-    },
-    {
-      "id": "2MOC9LzTjYY",
-      "title": "Israeli forces kill 7-year-old girl as deadly attacks continue in Gaza",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-13T23:45:38.000Z",
-      "description": "Israeli military launches series of attacks across the Gaza Strip killing at least nine Palestinians including a seven-year-old girl on Sunday"
-    },
-    {
-      "id": "WLt3eO1g4E0",
-      "title": "Artisans hope shoppers will choose handmade gifts this Christmas",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-13T13:11:03.000Z",
-      "description": "With less than a month until Christmas, shoppers are trying to find the perfect gift for the big day."
-    },
-    {
-      "id": "DrB6Ib6-SkM",
-      "title": "\"I had my bag packed, ready to go to prison\"",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-13T07:06:04.000Z",
-      "description": "\"I had my bag packed, ready to go to prison.\""
-    },
-    {
-      "id": "mQWmU6uUPf0",
-      "title": "Where do stray kids see themselves in their forties?",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-12T23:00:11.000Z",
-      "description": ""
-    },
-    {
-      "id": "PKyCyBHuROg",
-      "title": "Deadly factory blast prompts tighter security at Serbia's defense sites",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-13T21:06:27.000Z",
-      "description": "Serbia has tightened security at key defense facilities after devastating blasts at an explosives factory near Belgrade killed at least 14 people and injured more than 1,700. As investigators search for answers, we ask w"
-    },
-    {
-      "id": "lUldsOChT5s",
-      "title": "Lisnard slams France's high taxes and blasts \"bureaucratic madness\" • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-13T17:08:38.000Z",
-      "description": "David Lisnard, the liberal mayor of Cannes shaking up the 2027 French presidential race, held his first major campaign rally in Lyon on Sunday, calling for a \"spirit of independence\" in front of 15,000 supporters. The ri"
-    },
-    {
-      "id": "DXZWxjy7M08",
-      "title": "Pope Leo to appoint his first cardinals, including New York's archbishop",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-13T17:37:16.000Z",
-      "description": "Pope Leo said he will appoint new Catholic cardinals for the first time in his papacy, naming seven clerics, including New York Archbishop Ronald Hicks, to join the powerful churchmen who one day will choose his successo"
-    },
-    {
-      "id": "vPCj7OqbXak",
-      "title": "Israel’s Yair Lapid vows to curb settler violence but rules out Palestinian statehood",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-13T23:07:03.000Z",
-      "description": "Israel's new foreign minister has described the suffering of people in Gaza as a \"human tragedy.\""
-    },
-    {
-      "id": "Ed-Iw8g8jdQ",
-      "title": "Aerial video shows damage in Serbia after an explosion kills at least 11",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-12T22:38:32.000Z",
-      "description": "A series of early-morning blasts tore through an explosives factory near the Serbian capital on Saturday, killing at least 11 people and injuring about 1,700 others."
-    },
-    {
-      "id": "EGK3OVMA2Xs",
-      "title": "Soaring demand for drone defences in Russia",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-13T07:00:11.000Z",
-      "description": "Sky's Ivor Bennett examines how companies across Russia are having to pay for anti-drone defences as Ukraine continues to reach deep into the country with strikes."
+      "publishedAt": "2026-12-13T19:16:33.000Z",
+      "description": "Details cannot be disclosed. The response of Serbia's interim president when asked whether security services were warned of any threat before the blast at an explosive munitions factory, which has killed 13 people and in"
     }
   ]
 }

@@ -1,14 +1,5 @@
 {
   "urls": {
-    "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html": 1796608272324,
-    "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss": 1796608280644,
-    "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html": 1796608280644,
-    "https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece": 1796608280644,
-    "https://abcnews.com/International/wireStory/israeli-opposition-leader-gadi-eisenkot-formed-new-government-138700480": 1796608280644,
-    "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss": 1796608280644,
-    "https://www.dw.com/en/israel-gadi-eisenkot-tells-president-he-can-form-government/a-80110414?maca=en-rss-en-all-1573-rdf": 1796608280644,
-    "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html": 1796608280644,
-    "https://www.france24.com/en/eisenkot-faces-deadline-to-form-a-new-israeli-government-and-unseat-netanyahu": 1796608280644,
     "https://www.dw.com/en/belgian-murderer-escapes-prison-by-swapping-clothes-with-teen-daughter/a-80163475?maca=en-rss-en-all-1573-rdf": 1796694808128,
     "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html": 1796694808128,
     "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss": 1796694808128,
@@ -147,11 +138,21 @@
     "https://www.rollingstone.com/tv-movies/tv-movie-news/lee-majors-six-million-dollar-man-fall-guy-actor-dead-obit-1235675336/": 1797209305064,
     "https://www.scmp.com/news/world/united-states-canada/article/3377912/lee-majors-star-six-million-dollar-man-and-fall-guy-dies-87": 1797209305064,
     "https://deadline.com/2026/12/lee-majors-dead-the-six-million-dollar-man-the-fall-guy-1237249099/": 1797209305064,
-    "https://www.hollywoodreporter.com/tv/tv-news/lee-majors-dead-six-million-dollar-man-fall-guy-1236775554/": 1797209305064
+    "https://www.hollywoodreporter.com/tv/tv-news/lee-majors-dead-six-million-dollar-man-fall-guy-1236775554/": 1797209305064,
+    "https://www.cbsnews.com/news/eisenkot-prime-minister-israel-inquiry-october-7-attack/": 1797262445633,
+    "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss": 1797262445633,
+    "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks": 1797262445633,
+    "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry": 1797262445633,
+    "https://www.channelnewsasia.com/world/new-israel-government-approves-state-inquiry-oct-7-failures-6715096": 1797262445633,
+    "https://www.france24.com/en/video/20261214-israel-s-new-government-approves-long-awaited-october-7-inquiry": 1797262445633,
+    "https://www.rollingstone.com/tv-movies/tv-movie-lists/best-tv-performances-of-2026-1235663643/": 1797262463498,
+    "https://www.theguardian.com/music/2026/dec/14/the-50-best-albums-of-2026-no-5-charli-xcx-music-fashion-film": 1797262463498,
+    "https://www.theguardian.com/film/2026/dec/14/best-movies-of-2026-in-the-us-no-5-two-prosecutors": 1797262463498,
+    "https://www.theverge.com/entertainment/1048609/best-games-2026": 1797262463498,
+    "https://www.nytimes.com/2026/12/14/arts/music/best-pop-songs.html": 1797262463498,
+    "https://www.hollywoodreporter.com/movies/movie-news/toronto-film-critics-association-2-1236775806/": 1797262463498
   },
   "fps": {
-    "beijing-china-common-planning-prosperity-succession-test-trillion": 1796608272325,
-    "eisenkot-form-government-israeli-ready": 1796608280644,
     "belgian-clothes-daughter-escapes-murderer-prison-swapping-teen": 1796694808128,
     "breathtaking-first-images-nasa-reveals-roman-space-telescope": 1796694866053,
     "far-first-german-power-right-since-state-takes": 1796735249185,
@@ -172,6 +173,8 @@
     "335-lopes-oliveira-stream-ufc-where": 1797103856277,
     "g20-join-participation-putin-rules-summit-trump-virtually": 1797150689260,
     "2028-choose-convention-democrats-host-national-party-philadelphia": 1797209289392,
-    "battled-bigfoot-dollar-lee-majors-man-million-six": 1797209305064
+    "battled-bigfoot-dollar-lee-majors-man-million-six": 1797209305064,
+    "approves-attack-government-inquiry-israel-oct-official": 1797262445633,
+    "2026-best-performances": 1797262463498
   }
 }

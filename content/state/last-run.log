@@ -1,21 +1,21 @@
-00:47:20 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-00:47:20 collecting videos…
-00:47:20   video feed BBC News: 15 in feed, 5 kept
-00:47:20   video feed Al Jazeera English: 15 in feed, 5 kept
-00:47:21   video feed DW News: 15 in feed, 5 kept
-00:47:21   video feed FRANCE 24 English: 15 in feed, 5 kept
-00:47:21   video feed Sky News: 15 in feed, 5 kept
-00:47:21   video feed Reuters: 15 in feed, 5 kept
-00:47:21   video feed Associated Press: 15 in feed, 5 kept
-00:47:21 videos: saved 24
-00:47:21 collecting feeds…
-00:47:25 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-00:47:25 606 new items
-00:47:25 454 candidate stories
-00:47:25 categories needing stories: politics, business, technology, science, health, sports, entertainment, world → reserved politics
-00:47:25 writing: Democrats choose Philadelphia to host the party's 2028 national convention (4 sources)
-00:47:26   source text: 2495 / 0 / 0 / 0 chars
-00:47:29 gemini gemini-3.5-flash-lite failed (503): {
+15:33:26 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+15:33:26 collecting videos…
+15:33:26   video feed BBC News: 15 in feed, 5 kept
+15:33:26   video feed Al Jazeera English: 15 in feed, 5 kept
+15:33:26   video feed DW News: 15 in feed, 5 kept
+15:33:26   video feed FRANCE 24 English: 15 in feed, 5 kept
+15:33:26   video feed Sky News: 15 in feed, 5 kept
+15:33:26   video feed Reuters: 15 in feed, 5 kept
+15:33:26   video feed Associated Press: 14 in feed, 5 kept
+15:33:26 videos: saved 24
+15:33:26 collecting feeds…
+15:33:31 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+15:33:31 798 new items
+15:33:33 639 candidate stories
+15:33:33 categories needing stories: world, business, technology, science, health, sports, politics → reserved world
+15:33:33 writing: Israel's new government approves official inquiry to Oct. 7 attack (6 sources)
+15:33:33   source text: 3381 / 5077 / 2685 chars
+15:33:34 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -23,7 +23,8 @@
   }
 }
 
-00:47:35 gemini gemini-3.5-flash-lite failed (503): {
+15:33:51   too close to source wording — rewriting
+15:33:52 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -31,12 +32,8 @@
   }
 }
 
-00:48:04   too close to source wording — rewriting
-00:48:11   ✓ published: /news/philadelphia-selected-to-host-the-2028-democratic-national-convention/ [politics] image: wikimedia via idea "Xfinity Mobile Arena Philadelphia"
-00:48:11 writing: When Lee Majors’s ‘Six Million Dollar Man’ Battled Bigfoot (8 sources)
-00:48:12   source text: 1808 / 3774 / 2862 chars
-00:48:18   too close to source wording — rewriting
-00:48:26   ✓ published: /news/lee-majors-iconic-star-of-1970s-television-hits-passes-away-at-87/ [entertainment] image: wikimedia via idea "Lee Majors"
-00:48:26 writing explainer for: When Lee Majors’s ‘Six Million Dollar Man’ Battled Bigfoot
-00:48:36   ✓ explainer: /news/why-did-lee-majors-become-an-unforgettable-television-icon/
-00:48:36 done — 2 stories
+15:34:15   ✓ published: /news/israeli-cabinet-greenlights-official-probe-into-2023-attack-failures/ [world] image: wikimedia via name "Gadi Eisenkot"
+15:34:15 writing: The Best TV Performances of 2026 (5 sources)
+15:34:15   source text: 4041 / 3274 / 7000 chars
+15:34:24   ✓ published: /news/a-look-back-at-the-standout-cultural-and-gaming-moments-of-2026/ [entertainment] image: wikimedia via idea "Grand Theft Auto VI"
+15:34:24 done — 2 stories
