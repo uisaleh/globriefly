@@ -101,6 +101,9 @@
   "publishedAt": "2026-12-14T00:48:36.091Z",
   "updatedAt": "2026-12-14T00:48:36.091Z",
   "readingMinutes": 2,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122176969154681745",
+    "sharedAt": "2026-12-14T00:52:33.863Z"
+  },
   "ogImage": "/og/why-did-lee-majors-become-an-unforgettable-television-icon.jpg"
 }
