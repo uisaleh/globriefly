@@ -109,6 +109,9 @@
   "publishedAt": "2026-12-15T12:37:35.890Z",
   "updatedAt": "2026-12-15T12:37:35.890Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177150438681745",
+    "sharedAt": "2026-12-15T12:41:22.990Z"
+  },
   "ogImage": "/og/north-korea-plans-major-nuclear-buildup-citing-increased-allied-threats.jpg"
 }

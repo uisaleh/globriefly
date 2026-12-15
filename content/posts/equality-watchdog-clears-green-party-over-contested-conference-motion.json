@@ -99,6 +99,9 @@
   "publishedAt": "2026-12-15T12:37:24.972Z",
   "updatedAt": "2026-12-15T12:37:24.972Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177150318681745",
+    "sharedAt": "2026-12-15T12:41:00.122Z"
+  },
   "ogImage": "/og/equality-watchdog-clears-green-party-over-contested-conference-motion.jpg"
 }
