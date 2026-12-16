@@ -1,21 +1,25 @@
-12:36:50 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-12:36:50 collecting videos…
-12:36:50   video feed BBC News: 15 in feed, 5 kept
-12:36:51   video feed Al Jazeera English: 15 in feed, 5 kept
-12:36:51   video feed DW News: 15 in feed, 5 kept
-12:36:51   video feed FRANCE 24 English: 15 in feed, 5 kept
-12:36:51   video feed Sky News: 15 in feed, 5 kept
-12:36:51   video feed Reuters: 15 in feed, 5 kept
-12:36:51   video feed Associated Press: 15 in feed, 5 kept
-12:36:51 videos: saved 24
-12:36:51 collecting feeds…
-12:36:54 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-12:36:54 677 new items
-12:36:55 551 candidate stories
-12:36:55 categories needing stories: politics, business, technology, science, health, sports, world → reserved politics
-12:36:55 writing: Equality body says it will not take action against Greens over 'Zionism is racism' motion (2 sources)
-12:36:55   source text: 3209 / 3765 chars
-12:36:58 gemini gemini-3.5-flash-lite failed (503): {
+06:30:01 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+06:30:01 collecting videos…
+06:30:02   video feed BBC News: 15 in feed, 5 kept
+06:30:02   video feed Al Jazeera English: 15 in feed, 5 kept
+06:30:05   video feed DW News: 15 in feed, 5 kept
+06:30:05   video feed FRANCE 24 English: 15 in feed, 5 kept
+06:30:05   video feed Sky News: 15 in feed, 5 kept
+06:30:05   video feed Reuters: 15 in feed, 5 kept
+06:30:05   video feed Associated Press: 15 in feed, 5 kept
+06:30:05 videos: saved 24
+06:30:05 collecting feeds…
+06:30:07 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+06:30:07 678 new items
+06:30:08 531 candidate stories
+06:30:08 categories needing stories: business, technology, science, health, sports, entertainment, world, politics → reserved business
+06:30:08 writing: Trump to Be Deposed in BBC Case in January (2 sources)
+06:30:23   source text: 0 / 0 chars
+06:30:32   ✓ published: /news/trump-set-to-give-deposition-in-bbc-defamation-lawsuit/ [business] image: wikimedia via idea "Donald Trump"
+06:30:32 writing: US: ICE agent who killed Alex Pretti charged with murder (6 sources)
+06:30:34   source text: 2528 / 285 / 4242 / 2688 chars
+06:30:41   too close to source wording — rewriting
+06:30:42 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -23,12 +27,7 @@
   }
 }
 
-12:37:28   ✓ published: /news/equality-watchdog-clears-green-party-over-contested-conference-motion/ [politics] image: wikimedia via name "Campaign Against Antisemitism"
-12:37:28 writing: North Korea vows to bolster nuclear forces (4 sources)
-12:37:29   source text: 3336 / 2549 / 3162 chars
-12:37:36   ✓ published: /news/north-korea-plans-major-nuclear-buildup-citing-increased-allied-threats/ [world] image: wikimedia via idea "North Korea nuclear weapons base"
-12:37:36 writing explainer for: North Korea vows to bolster nuclear forces
-12:37:38 gemini gemini-3.5-flash-lite failed (503): {
+06:30:49 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -36,5 +35,7 @@
   }
 }
 
-12:37:48 writer returned unusable output: { "headline": "Why is North Korea vowing to expand its nuclear arsenal now?", "standfirst": "North Korea has announced plans to strengthen its nuclear capab
-12:37:48 done — 2 stories
+06:31:26   skipped
+06:31:26 writing explainer for: Trump to Be Deposed in BBC Case in January
+06:31:32   ✓ explainer: /news/why-is-donald-trump-facing-a-deposition-in-a-bbc-defamation-case/
+06:31:32 done — 1 stories
