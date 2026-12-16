@@ -101,6 +101,9 @@
   "publishedAt": "2026-12-16T06:30:29.306Z",
   "updatedAt": "2026-12-16T06:30:29.306Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177219066681745",
+    "sharedAt": "2026-12-16T06:34:43.509Z"
+  },
   "ogImage": "/og/trump-set-to-give-deposition-in-bbc-defamation-lawsuit.jpg"
 }
