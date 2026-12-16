@@ -1,13 +1,101 @@
 {
-  "updatedAt": "2026-12-16T17:54:59.873Z",
+  "updatedAt": "2026-12-16T23:58:18.457Z",
   "videos": [
     {
-      "id": "TO3m6nWRoeE",
-      "title": "Palestinian content creator reacts to TikTok ban",
+      "id": "fj4kQrHmOk8",
+      "title": "Israeli forces kill UN peacekeepers",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-16T23:45:32.000Z",
+      "description": "The Israeli military has fired a shell into a UN facility, killing at least four peacekeepers and injuring many others. Israel voiced its regret, saying it was an unintended strike. Syria says it \"comes in the context of"
+    },
+    {
+      "id": "0cZlw69cJSM",
+      "title": "India and EU sign historic 'mother of all' trade deals in Brussels",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-16T17:35:23.000Z",
-      "description": "Subscribe to our channel: http://bit.ly/AJSubscribe"
+      "publishedAt": "2026-12-16T23:45:21.000Z",
+      "description": "India and the European Union have signed a historic free-trade deal in Brussels."
+    },
+    {
+      "id": "ULNy_F9_aIc",
+      "title": "Departing UN chief Guterres blames big powers for war-ridden world",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-16T23:31:20.000Z",
+      "description": "Outgoing UN chief Antonio Guterres defended his record, blaming major powers for fuelling conflicts and rejecting what he called transactional peace deals."
+    },
+    {
+      "id": "g-ZwWS8NrTE",
+      "title": "Two US air traffic controllers fired for leaving early before deadly LaGuardia crash.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-16T23:30:03.000Z",
+      "description": ""
+    },
+    {
+      "id": "JrKS4lYd9gs",
+      "title": "ICE officers claimed they had warrants and made other false claims, judges find",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-16T23:25:10.000Z",
+      "description": "In the last two years, federal judges have ruled dozens of times that immigration enforcement officers have made false statements as they pursued the Trump administration’s campaign to deport millions of people."
+    },
+    {
+      "id": "RGkpZUOoLsU",
+      "title": "Former chairman defends BBC funding plan | The UK Tonight with Sarah-Jane Mee",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-16T22:27:29.000Z",
+      "description": "Lord Grade has defended the new £150 household levy to fund the BBC, telling Sky's Sarah-Jane Mee that the corporation is 'the cornerstone of the creative industries'."
+    },
+    {
+      "id": "PuIPO-z2Xzg",
+      "title": "Uganda arrests former army chief on subversion charges • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-16T21:33:56.000Z",
+      "description": "In tonight's edition, Uganda arrests a former army chief turned opposition figure on subversion charges. Also, in DRC, rebels from the FRN group,   formerly known as the M23, have advanced to within a few kilometers of t"
+    },
+    {
+      "id": "sYs78xBQYBw",
+      "title": "Dow and Nasdaq erase 2026 gains. Is the AI boom in trouble?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-16T22:40:14.000Z",
+      "description": "The Dow and Nasdaq have wiped out their gains for 2026. Investors are getting nervous about the AI boom, stubborn inflation and the possibility of higher interest rates. Markets elsewhere are feeling the pressure too. So"
+    },
+    {
+      "id": "5BfN5-qQEjg",
+      "title": "Russia, Ukraine hold largest prisoner swap of war as US envoys look on",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-16T23:00:26.000Z",
+      "description": "Russia and Ukraine are carrying out their largest prisoner exchange since the start of the war."
+    },
+    {
+      "id": "rc7L2E1RKfc",
+      "title": "Trans rights supporters protest 'Harry Potter' TV series premiere in London",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-16T23:13:40.000Z",
+      "description": "“Harry Potter and the Philosopher’s Stone” cast members Janet McTeer and Warwick Davis offered praise for author JK Rowling's books at the TV show's London premiere, where protesters waved transgender flags and banners r"
+    },
+    {
+      "id": "MaxgXLAQYJA",
+      "title": "Florida couple charged after pet raccoon kills baby at nursery.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-16T23:03:01.000Z",
+      "description": ""
+    },
+    {
+      "id": "dLiScEIOYsE",
+      "title": "Airport staff goes the 'extra mile' to reunite a girl with her stuffed otter",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-16T22:47:01.000Z",
+      "description": "When a stuffed otter named Pinky Galaxy was found outside a North Dakota airport, employees decided to make the unexpected layover special for the toy. Instead of leaving her at lost and found, airport mechanic Kolton Re"
     },
     {
       "id": "7oQkZ_WtEwQ",
@@ -18,52 +106,52 @@
       "description": "Ilyas Akhtar, 22, from Slough, has been jailed for 20 years over plans to carry out a series of terror attacks in the UK - including on British soldiers."
     },
     {
-      "id": "lpLXRoYJeVE",
-      "title": "\"There is no democracy without free, independent, verified and balanced information\" • FRANCE 24",
+      "id": "QGFaIka96RI",
+      "title": "Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says",
       "channel": "FRANCE 24 English",
       "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-16T17:21:27.000Z",
-      "description": "\"There is no democracy without free, independent, verified and balanced information\""
+      "publishedAt": "2026-12-16T20:52:43.000Z",
+      "description": "Speaking with FRANCE 24's Monte Francis, Sean Wiswesser, Former CIA Chief of Station and Author of “Tradecraft, Tactics, and Dirty Tricks: Russian Intelligence and Putin’s Secret War”, says that Russia \"is capable of abs"
     },
     {
-      "id": "2rR3-6L_X5c",
-      "title": "Ukraine divides G20",
+      "id": "gBs8kpktXNc",
+      "title": "Algerian boxer Khelif wins on pro debut",
       "channel": "DW News",
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-16T17:08:45.000Z",
-      "description": "US President Donald Trump on Tuesday accused Ukraine's Volodymyr Zelenskyy of scorning a peace deal and defended his relationship with Russia's Vladimir Putin at a G20 summit in Miami that deepened fears of a split with "
+      "publishedAt": "2026-12-16T21:50:49.000Z",
+      "description": "Algerian boxer Imane Khelif returned to the ring for the first time since her controversial gold medal at the 2024 Paris Olympics. Khelif won on her professional debut, also in Paris, but continues to face questions over"
     },
     {
-      "id": "bZC6EmFVI38",
-      "title": "Tesco to test drone grocery delivery in northwest England",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-16T16:59:43.000Z",
-      "description": "Tesco, Britain's biggest food retailer, plans to trial drone deliveries of groceries to customers' homes in northwest England."
-    },
-    {
-      "id": "RIOS65owhtI",
-      "title": "How much is the new BBC licence fee and who has to pay?",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-16T16:38:38.000Z",
-      "description": "The government has announced their new funding plan for the BBC. "
-    },
-    {
-      "id": "-X76rUuWk6k",
-      "title": "Do you have to tell HR who you’re dating?",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-16T16:17:26.000Z",
-      "description": "Do you have to tell HR who you’re dating? Nvidia CEO Jensen Huang’s acknowledgment of an affair with a company executive has raised questions about workplace romances and power dynamics. From disclosure policies to so-ca"
-    },
-    {
-      "id": "ZgV49ITXWpM",
-      "title": "Ukrainians react to G20 summit",
+      "id": "jzTvGkQ72-A",
+      "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-16T17:05:36.000Z",
-      "description": "Subscribe to our channel: http://bit.ly/AJSubscribe"
+      "publishedAt": "2026-12-16T22:28:36.000Z",
+      "description": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to the Costa Brava landfill. The blockade comes amid protests over a government decision to refer an explosives-s"
+    },
+    {
+      "id": "Y9R-CZF11LE",
+      "title": "⭐️ Robert Downey Jr. gets his Hollywood star",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-16T23:06:59.000Z",
+      "description": "On the cusp of his villainous appearance as Doctor Doom in \"Avengers: Doomsday,” actor Robert Downey Jr. received his own star on the Hollywood Walk of Fame."
+    },
+    {
+      "id": "b6xLqkOy_S4",
+      "title": "Justin Timberlake documentary director addresses criticism.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-16T22:30:08.000Z",
+      "description": ""
+    },
+    {
+      "id": "6ScVkpOtoe4",
+      "title": "World leaders are warning about 'dangerous' and 'catastrophic' AI incidents",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-16T21:23:50.000Z",
+      "description": "Trump insists the United States lead in the AI race, something he sees as a national security and economic imperative. He sees efforts to regulate only slowing down that push. But other countries are trying to move the f"
     },
     {
       "id": "shwi1tleepA",
@@ -74,124 +162,36 @@
       "description": "⚠️ WARNING: This live stream includes graphic descriptions of sexual assault and violence - as well as strong and offensive language."
     },
     {
-      "id": "Hp8UkTKA9L8",
-      "title": "\"People need reliable information to make their own opinion based on facts\" • FRANCE 24 English",
+      "id": "lpLXRoYJeVE",
+      "title": "\"There is no democracy without free, independent, verified and balanced information\" • FRANCE 24",
       "channel": "FRANCE 24 English",
       "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-16T17:20:01.000Z",
-      "description": "\"People need reliable information to make their own opinion based on facts\""
+      "publishedAt": "2026-12-16T17:21:27.000Z",
+      "description": "\"There is no democracy without free, independent, verified and balanced information\""
     },
     {
-      "id": "nJ0HSYaWtEM",
-      "title": "How far can US-China cooperation on AI chips go?",
+      "id": "K8VTnvMcE1Q",
+      "title": "Behind the scenes as Germany's far right took power",
       "channel": "DW News",
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-16T16:50:29.000Z",
-      "description": "The US and China are the world's biggest AI powers and rivals. But is competition giving way to cooperation on some level? The Chinese foreign ministry says Donald Trump is willing to export more chips to China – a state"
+      "publishedAt": "2026-12-16T21:35:12.000Z",
+      "description": "A historic victory for Germany's far right, amid extraordinary scenes in parliament. Secret ballots, suspected defections, protesters, disruptions and even a fire alarm. DW was inside as the AfD won control of a German s"
     },
     {
-      "id": "yiuitu_hZJY",
-      "title": "M&S hungry for bigger slice of Britain's weekly food shop",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-16T16:40:54.000Z",
-      "description": "Best known for lunchtime sandwiches, premium-ready meals and indulgent treats, Marks & Spencer is looking to build on its recent success in food by challenging Britain's biggest supermarkets for a larger share of the wee"
-    },
-    {
-      "id": "nmrjE7i1rdg",
-      "title": "Justin Timberlake director responds to documentary backlash",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-16T15:30:11.000Z",
-      "description": "Fisher Stevens, director of Timberlake - the new Justin Timberlake documentary series - has spoken to BBC News about the backlash to the show's opening episodes. "
-    },
-    {
-      "id": "k7qdz5kK2go",
-      "title": "Venezuela prisoners reunite with their families after presidential pardons",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-16T16:00:00.000Z",
-      "description": "Venezuelan prisoners continued to regain their freedom Wednesday, reuniting with relatives and calling for justice a day after acting President Delcy Rodríguez granted presidential pardons to more than 1,000 people. (AP "
-    },
-    {
-      "id": "KK3_JjCEPUo",
-      "title": "The 1980s in the Arab World - Ep 2: A decade of oil wealth & economic crises",
+      "id": "TO3m6nWRoeE",
+      "title": "Palestinian content creator reacts to TikTok ban",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-16T17:00:29.000Z",
-      "description": "A pivotal decade: war, emerging Islamic movements, social change, Gulf oil wealth, and economic crises and civil unrest."
+      "publishedAt": "2026-12-16T17:35:23.000Z",
+      "description": "Subscribe to our channel: http://bit.ly/AJSubscribe"
     },
     {
-      "id": "xnFnixdxTqM",
-      "title": "£150 levy for every UK household is 'price of saving the BBC'",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-16T16:43:35.000Z",
-      "description": "Culture Secretary has confirmed a new £150 household levy to fund the BBC - replacing the current £180 licence fee. "
-    },
-    {
-      "id": "Gds2nGLn_l0",
-      "title": "\"Our media are under attack, especially when our brands are impersonated by fake identities\"",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-16T17:19:45.000Z",
-      "description": "\"Our media are under attack, especially when our brands are impersonated by fake identities\""
-    },
-    {
-      "id": "1IhTeTHvmJ8",
-      "title": "German Chancellor replies to Russia's Lavrov",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-16T16:15:52.000Z",
-      "description": "German Chancellor Friedrich Merz has reiterated his defense of Ukraine after Russia's Foreign Minister Sergey Lavrov accused Ukraine's President Volodymyr Zelenskyy of heading a \"Nazi regime\" in Kyiv. Responding to a que"
-    },
-    {
-      "id": "zuYIZ8eBfyY",
-      "title": "Tech Weekly: cyberattacks everywhere, but Dario Amodei's TIME has come",
+      "id": "bZC6EmFVI38",
+      "title": "Tesco to test drone grocery delivery in northwest England",
       "channel": "Reuters",
       "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-16T05:55:26.000Z",
-      "description": "US government agencies including NASA were hit by a series of AI-powered hacks, and TIME named Anthropic CEO Dario Amodei the 'Person of the Year' for his historic decisions on AI. Here are the biggest headlines from the"
-    },
-    {
-      "id": "4qnQt5OWVOI",
-      "title": "BBC to 'curb excessive pay' under new funding plan, culture secretary says.",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-16T14:10:02.000Z",
-      "description": ""
-    },
-    {
-      "id": "L_qT66pOfEQ",
-      "title": "Immigration officer charged with murder for shooting Alex Pretti in Minneapolis",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-16T04:30:14.000Z",
-      "description": "A U.S. Border Patrol agent was charged with murder Tuesday for shooting Alex Pretti during protests against the Trump administration's aggressive immigration crackdown in Minneapolis. (AP Video by Mark Vancleave)"
-    },
-    {
-      "id": "a7U8omf5ISo",
-      "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-16T16:14:55.000Z",
-      "description": "An Israeli strike hit a charity kitchen right outside a girls’ school in Gaza and other attacks in the Strip killed one Palestinian and wounded many others. "
-    },
-    {
-      "id": "tJ2Jp6aoj3g",
-      "title": "'He wasn't breathing': Family's heartbreak as newborn dies during Gaza’s unforgiving winter",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-16T06:00:35.000Z",
-      "description": "Majdi was just six days old when he died in a freezing tent in Gaza. His devastated family describe their desperate attempts to keep him warm, as heavy rain and flooding leave countless displaced Palestinians struggling "
-    },
-    {
-      "id": "6TJ9MLLuftE",
-      "title": "South Africa's ambassador to US fields fallout from G20 mineral deal pitch • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-15T21:23:53.000Z",
-      "description": "In tonight's edition, South Africa's ambassador to the US faces blowback over reportedly pitching a 31 billion dollar critical mineral deal to Washington. Also, concerns in Nigeria that thousands of Mahamid Arabs have fl"
+      "publishedAt": "2026-12-16T16:59:43.000Z",
+      "description": "Tesco, Britain's biggest food retailer, plans to trial drone deliveries of groceries to customers' homes in northwest England."
     }
   ]
 }

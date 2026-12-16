@@ -1,13 +1,5 @@
 {
   "urls": {
-    "https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot/": 1796814683720,
-    "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss": 1796814690158,
-    "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html": 1796814690158,
-    "https://www.thehindu.com/news/international/yemens-houthis-struck-a-tower-in-riyadh/article71794095.ece": 1796814690158,
-    "https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13": 1796814690158,
-    "https://www.japantimes.co.jp/news/2026/12/09/world/politics/houthis-saudi-landmark-warning/": 1796814690158,
-    "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/": 1796814690158,
-    "https://www.channelnewsasia.com/world/saudi-kingdom-tower-houthi-attack-riyadh-6642056": 1796814690158,
     "https://thehill.com/business/6270606-nvidia-cuts-jensen-huang-pay/": 1796871342467,
     "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/": 1796871342467,
     "https://www.scmp.com/news/world/americas/article/3377507/colombia-deploys-troops-after-president-says-drone-targeted-his-helicopter": 1796871356145,
@@ -121,11 +113,21 @@
     "https://timesofindia.indiatimes.com/world/us/us-border-patrol-agent-charged-with-murder-over-fatal-shooting-of-nurse-during-anti-ice-protests-in-minneapolis/articleshow/136775356.cms": 1797402686573,
     "https://www.channelnewsasia.com/world/us-border-patrol-agent-charged-murder-in-alex-pretti-killing-6718671": 1797402686573,
     "https://www.rollingstone.com/politics/politics-news/border-patrol-agent-charged-murder-alex-pretti-killing-1235676592/": 1797402686573,
-    "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/": 1797402686573
+    "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/": 1797402686573,
+    "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html": 1797465513779,
+    "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss": 1797465513779,
+    "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria": 1797465513779,
+    "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers": 1797465513779,
+    "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss": 1797465513779,
+    "https://www.channelnewsasia.com/world/israel-un-post-syria-hit-four-peacekeepers-killed-nepal-6721311": 1797465513779,
+    "https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth": 1797465513779,
+    "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss": 1797465513779,
+    "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html": 1797465529023,
+    "https://www.scmp.com/news/world/united-states-canada/article/3378383/us-police-chase-uncovers-us200-million-worth-stolen-nvidia-chips": 1797465529023,
+    "https://www.thehindu.com/news/international/two-indians-arrested-with-nvidia-chips-worth-over-200-million-in-stolen-trucks/article71824488.ece": 1797465529023,
+    "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california": 1797465529023
   },
   "fps": {
-    "alleged-group-has-heard-left-meet-one-terror": 1796814683720,
-    "arabia-attack-damage-houthi-kingdom-saudi-seen-tower": 1796814690158,
     "base-board-huang-nvidia-reduced-reinstatement-salary": 1796871342467,
     "colombia-deploys-drone-helicopter-president-targeted-troops": 1796871356145,
     "board-chairman-doesn-fed-take-trump-want-warsh": 1796925554493,
@@ -144,6 +146,8 @@
     "action-body-equality-greens-motion-racism-take-zionism": 1797338232282,
     "bolster-forces-korea-north-nuclear-vows": 1797338255221,
     "bbc-case-deposed-january-trump": 1797402628626,
-    "agent-alex-charged-ice-killed-murder-pretti-who": 1797402686573
+    "agent-alex-charged-ice-killed-murder-pretti-who": 1797402686573,
+    "fire-four-israeli-kills-peacekeepers-southern-syria": 1797465513779,
+    "200-california-chips-found-million-nvidia-stolen-tractor": 1797465529023
   }
 }
