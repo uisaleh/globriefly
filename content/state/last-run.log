@@ -1,33 +1,23 @@
-18:21:52 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-18:21:52 collecting videos…
-18:21:52   video feed BBC News: 15 in feed, 5 kept
-18:21:53   video feed Al Jazeera English: 15 in feed, 5 kept
-18:21:53   video feed DW News: 15 in feed, 5 kept
-18:21:53   video feed FRANCE 24 English: 15 in feed, 5 kept
-18:21:53   video feed Sky News: 15 in feed, 5 kept
-18:21:53   video feed Reuters: 15 in feed, 5 kept
-18:21:53   video feed Associated Press: 15 in feed, 5 kept
-18:21:53 videos: saved 24
-18:21:53 collecting feeds…
-18:21:57 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-18:21:57 945 new items
-18:21:58 740 candidate stories
-18:21:58 categories needing stories: science, health, sports, entertainment, politics, business, technology, world → reserved science
-18:21:58 writing: Five countries first to receive cash from UN loss and damage climate fund (2 sources)
-18:21:59   source text: 3345 / 3345 / 3345 chars
-18:21:59 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-18:22:12   too close to source wording — rewriting
-18:22:27   ✓ published: /news/un-climate-disaster-fund-distributes-first-grants-to-five-vulnerable/ [science] image: wikimedia via idea "United Nations climate conference"
-18:22:27 writing: TikTok Hit With Record Fine From EU Commission for App’s ‘Addictive Design’ (11 sources)
-18:22:29   source text: 2949 / 4217 / 2423 chars
-18:22:38   ✓ published: /news/european-union-penalises-tiktok-with-record-fine-over-addictive-app/ [business] image: wikimedia via name "European Commission"
-18:22:38 writing explainer for: TikTok Hit With Record Fine From EU Commission for App’s ‘Addictive Design’
-18:22:45   ✓ explainer: /news/why-did-the-european-union-hit-tiktok-with-a-record-2-billion-fine/
-18:22:45 done — 2 stories
+22:45:33 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+22:45:33 collecting videos…
+22:45:33   video feed BBC News: 15 in feed, 5 kept
+22:45:33   video feed Al Jazeera English: 15 in feed, 5 kept
+22:45:33   video feed DW News: 15 in feed, 5 kept
+22:45:33   video feed FRANCE 24 English: 15 in feed, 5 kept
+22:45:33   video feed Sky News: 15 in feed, 5 kept
+22:45:33   video feed Reuters: 15 in feed, 5 kept
+22:45:33   video feed Associated Press: 15 in feed, 5 kept
+22:45:33 videos: saved 24
+22:45:33 collecting feeds…
+22:45:38 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+22:45:38 908 new items
+22:45:40 708 candidate stories
+22:45:40 categories needing stories: health, sports, entertainment, politics, technology, world → reserved health
+22:45:40 writing: How does endometriosis affect fertility? (1 sources)
+22:45:40   source text: 5041 chars
+22:45:48   ✓ published: /news/understanding-the-connection-between-endometriosis-and-fertility/ [health] image: wikimedia via subject "medical ultrasound scan"
+22:45:48 writing: New Epstein files bill becomes law after US Congress overrides Trump veto (11 sources)
+22:45:49   source text: 4516 / 7000 / 322 / 0 / 5244 chars
+22:45:55 writer returned unusable output: { "headline": "US Congress overrides presidential veto to enact new Epstein transparency law", "standfirst": "Lawmakers overwhelmingly rejected a presidenti
+22:45:55   skipped
+22:45:55 done — 1 stories

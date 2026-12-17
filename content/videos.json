@@ -1,13 +1,93 @@
 {
-  "updatedAt": "2026-12-17T18:21:53.464Z",
+  "updatedAt": "2026-12-17T22:45:33.884Z",
   "videos": [
     {
-      "id": "A_TVEl_WXLo",
-      "title": "Why did Donald Trump veto the Epstein files transparency bill?",
+      "id": "_8FIsC3V4cI",
+      "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-17T18:09:02.000Z",
-      "description": "Donald Trump has vetoed a bill that would have forced his administration to release more Jeffrey Epstein files, sparking outrage among Democrats and Republicans. What is still being withheld from the public and why? Al J"
+      "publishedAt": "2026-12-17T22:29:07.000Z",
+      "description": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024, has been shortlisted for an Academy Award. The film, Close Your Eyes Hind, was co-produced by Al Jazeera. It recounts"
+    },
+    {
+      "id": "5T08DE5N4Bo",
+      "title": "Lutnick grilled in US Senate over Nvidia scandal • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-17T22:16:24.000Z",
+      "description": "US Commerce Secretary Howard Lutnick faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump off"
+    },
+    {
+      "id": "oJvv1s7jO_E",
+      "title": "US Commerce Secretary Howard Lutnick faces questions from Senate banking committee.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-17T22:15:27.000Z",
+      "description": ""
+    },
+    {
+      "id": "imAegXtMcnI",
+      "title": "Trump faces rare revolt over Epstein files as Congress overrides his veto",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-17T22:15:15.000Z",
+      "description": "Donald Trump is facing a rebellion from within his own party over the Epstein files. The Congress has voted overwhelmingly to override his veto of legislation demanding the release of more documents.  How damaging could "
+    },
+    {
+      "id": "7kvRdw8RapQ",
+      "title": "'The truth will prevail': Giuffre’s family react to landmark vote",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-17T21:59:00.000Z",
+      "description": "Congress has overturned Donald Trump's veto of a bill requiring further disclosure of Jeffrey Epstein files. Virginia Giuffre's family welcomes the decision and calls for justice."
+    },
+    {
+      "id": "dEyHJHWxdNo",
+      "title": "FBI arrests a pastor for allegedly using $2M in church funds for Tesla cars and home",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-17T21:35:57.000Z",
+      "description": "A Southern California church leader who called himself a “New Age Moses” was arrested for allegedly using $2 million solicited from congregants and ministry donors to rent a beachfront home and finance luxury vehicles, L"
+    },
+    {
+      "id": "8T842M9XYYk",
+      "title": "Israeli police blast water to disperse anti-government protesters",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-17T20:55:20.000Z",
+      "description": "Israeli police used a water cannon to disperse anti-government protesters blocking roads in Jerusalem as demonstrators rallied against the country's new government."
+    },
+    {
+      "id": "9aYByBMlpXE",
+      "title": "Philippine Senate votes to impeach Vice President Sara Duterte",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-17T21:47:44.000Z",
+      "description": "The Philippine Senate has removed Vice President Sara Duterte from office, after a months-long impeachment trial."
+    },
+    {
+      "id": "MQ1a5tQQTFA",
+      "title": "Tunisians mark uprising's anniversary with protests over deteriorating conditions • FRANCE 24",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-17T21:24:56.000Z",
+      "description": "In tonight's edition, thousands of Tunisians protest against their country's economic stagnation as they also mark the 16th anniversary of the start of the Arab Spring. Also, lawmakers have called for an audit of Chinese"
+    },
+    {
+      "id": "94Kmc5zCQ10",
+      "title": "Andy Burnham's 10-year plan to 'turn Britain around'",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-17T21:45:06.000Z",
+      "description": "Andy Burnham has promised to abolish the House of Lords and replace it with a senate of nations and regions, as part of a wide-ranging 10-year plan he claims will \"turn Britain round\"."
+    },
+    {
+      "id": "IMeRrWz7noc",
+      "title": "Germany welcoming the Taliban?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-17T20:00:21.000Z",
+      "description": "Germany insists it does not recognize the Taliban as Afghanistan's legitimate government. But in practice, it is relying on the Taliban's cooperation for deportations and allowing Taliban-appointed officials to play a ro"
     },
     {
       "id": "vMCxNRVIKoQ",
@@ -18,30 +98,6 @@
       "description": "Two Iranian nationals who arrived in the UK illegally before spying for their country's security service have been jailed."
     },
     {
-      "id": "QPQj06jx_Qk",
-      "title": "EU leaders embrace Zelenskyy after G20 snub",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-17T18:00:08.000Z",
-      "description": "Leaders of the European Union have rallied behind Ukraine's President Volodymyr Zelenskyy after Donald Trump excluded him from the G20 meeting in Miami. The EU adopted a 22nd package of sanctions against Russia and signe"
-    },
-    {
-      "id": "6MVFd1ccYEg",
-      "title": "Bank of England wrong-foots investors by holding rates",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-17T17:42:16.000Z",
-      "description": "The Bank of England unexpectedly kept interest rates unchanged, wrong-footing many investors who had bet on a hike, but it said an increase might come at its next meeting in February if inflation pressures build."
-    },
-    {
-      "id": "zTgqcOSEov4",
-      "title": "Banksy: New artwork unveiled in Wales • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-17T17:03:31.000Z",
-      "description": "A new artwork by British street artist Banksy has appeared on the wall of a mobile phone and smoking accessories shop in the city of Newport in Wales. Called \"The office party\", it depicts a yellow hot-air balloon with a"
-    },
-    {
       "id": "9rCOMLf6U-s",
       "title": "Is your NeeDoh a fake? Here's how to avoid holiday toy scams",
       "channel": "Associated Press",
@@ -50,12 +106,12 @@
       "description": "Holiday shopping warning: Not every viral toy is what it claims to be. "
     },
     {
-      "id": "7u-T1lCDzPo",
-      "title": "TikTok fined €1.9bn by European Union and told to stop 'addictive features'.",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-17T15:45:38.000Z",
-      "description": ""
+      "id": "vmzn2AksNHc",
+      "title": "Can 'Avengers: Doomsday' save superhero movies?",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-17T20:04:33.000Z",
+      "description": "Superhero films face growing audience fatigue despite billions in box-office earnings, with 'Avengers: Doomsday' set to test whether the genre can regain its appeal."
     },
     {
       "id": "oLLMIY5Y6ho",
@@ -66,36 +122,36 @@
       "description": "When Narendra Modi and Ursula von der Leyen signed the Free Trade Agreement between the European Union and India, it marked the end of 20 years of fraught negotiations."
     },
     {
+      "id": "zTgqcOSEov4",
+      "title": "Banksy: New artwork unveiled in Wales • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-17T17:03:31.000Z",
+      "description": "A new artwork by British street artist Banksy has appeared on the wall of a mobile phone and smoking accessories shop in the city of Newport in Wales. Called \"The office party\", it depicts a yellow hot-air balloon with a"
+    },
+    {
+      "id": "UrzDTAh15Qc",
+      "title": "It's time to bring Epstein survivors justice, US Representative says.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-17T21:30:39.000Z",
+      "description": ""
+    },
+    {
+      "id": "SAGnUPKlh4g",
+      "title": "Philippines: Unexplained millions spell the end of a presidential favorite?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-17T19:42:28.000Z",
+      "description": "Sara Duterte was the early favorite to follow her father's footsteps to become the next president of the Philippines. But senators found the evidence against her too overwhelming and her explanations insufficient to acqu"
+    },
+    {
       "id": "FpS29lr39W4",
       "title": "How will the UK and EU benefit from entering into the space race?",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
       "publishedAt": "2026-12-17T17:57:37.000Z",
       "description": "How will the UK and EU benefit from entering into the space race?"
-    },
-    {
-      "id": "dtjXhhtG6Fo",
-      "title": "EU hits TikTok with record €1.9 billion fine over addictive design",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-17T17:29:22.000Z",
-      "description": "TikTok has been hit with a record €1.9 billion EU fine over features regulators say are designed to keep users hooked, especially children. Brussels wants an end to endless scrolling and autoplay, but TikTok is fighting "
-    },
-    {
-      "id": "1q8OYntPUoM",
-      "title": "India coal mine rescue grows grimmer; mine safety concerns rise",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-17T17:40:33.000Z",
-      "description": "Indian rescue teams battled toxic gases and crumbling debris in a desperate hunt for nearly 30 miners trapped underground after a weekend coal mine blast killed 33 people, as hopes of finding survivors faded."
-    },
-    {
-      "id": "CAp9bmNR7ko",
-      "title": "Au revoir, Emily in Paris! The series' economic and cultural impact on France • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-17T16:39:06.000Z",
-      "description": "Emily, the most American Parisienne, is back for a sixth and final season. Since it was first aired in October 2020, the series has become a global phenomenon. Behind the clichés and colourful outfits, the Netflix hit ha"
     },
     {
       "id": "nImJlFmIRhM",
@@ -106,12 +162,12 @@
       "description": "Luigi Mangione is set to be sentenced in federal court for the killing of UnitedHealthcare CEO Brian Thompson, more than two years after the fatal shooting in Manhattan. Prosecutors are seeking life in prison, while the "
     },
     {
-      "id": "OLh7vqZxKVQ",
-      "title": "Burnham plans to scrap House of Lords and wants young people to feel 'Britain is back'.",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-17T14:45:20.000Z",
-      "description": "Subscribe to our channel here: https://bbc.in/bbcnews"
+      "id": "6MVFd1ccYEg",
+      "title": "Bank of England wrong-foots investors by holding rates",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-17T17:42:16.000Z",
+      "description": "The Bank of England unexpectedly kept interest rates unchanged, wrong-footing many investors who had bet on a hike, but it said an increase might come at its next meeting in February if inflation pressures build."
     },
     {
       "id": "5MSeRpONQwA",
@@ -122,76 +178,20 @@
       "description": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions over Israel's expanding military presence there. The strike came less than a week after Israel’s new Prime Minister Gadi Eisenkot "
     },
     {
-      "id": "5P0xewsEqq8",
-      "title": "Ed Conway reacts to interest rate decision",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-17T12:33:58.000Z",
-      "description": "Sky's Economics and Data Editor Ed Conway provides analysis of the latest interest rate decision. The Bank of England has held the UK interest rate at 4%, defying market expectations."
-    },
-    {
-      "id": "Oz5VPaheWWM",
-      "title": "Australian supermarket shelves empty ahead of Christmas after cyberattack hits Woolworths",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-17T16:38:17.000Z",
-      "description": "Australians are finding some grocery shelves bare during the busiest shopping time of the year after cyberattacks targeted Woolworths, the nation's largest supermarket chain."
-    },
-    {
-      "id": "eOlEVIyTrmg",
-      "title": "Macro Matters: Bank of England chooses to wait and see",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-17T17:40:25.000Z",
-      "description": "The Bank of England surprised markets by keeping rates steady in a close 5-4 vote. Economist Hetal Mehta of St James's Place tells Reuters that a rate rise was likely punted to the next meeting in February."
-    },
-    {
-      "id": "DqJ6nIAfW08",
-      "title": "France ends legal obligation for married couples to have sex • FRANCE 24 English",
+      "id": "CAp9bmNR7ko",
+      "title": "Au revoir, Emily in Paris! The series' economic and cultural impact on France • FRANCE 24 English",
       "channel": "FRANCE 24 English",
       "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-17T15:56:51.000Z",
-      "description": "France has voted to abolish the centuries-old legal doctrine of \"conjugal duty\", amending its Civil Code to explicitly state that marriage does not create an obligation for spouses to engage in sexual relations. The legi"
+      "publishedAt": "2026-12-17T16:39:06.000Z",
+      "description": "Emily, the most American Parisienne, is back for a sixth and final season. Since it was first aired in October 2020, the series has become a global phenomenon. Behind the clichés and colourful outfits, the Netflix hit ha"
     },
     {
-      "id": "VrpAGJLrAs0",
-      "title": "Zelenskyy attends EU summit after the largest Russia-Ukraine prisoner swap of the war",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-17T12:00:27.000Z",
-      "description": "Ukrainian President Zelenskyy attends EU summit following Russia-Ukraine prisoner swap."
-    },
-    {
-      "id": "fUIJgnj1bBE",
-      "title": "2026 will be UK’s hottest year on record, Met Office data says.",
+      "id": "1Vjdoi-S0fI",
+      "title": "One blood test, 100 cancers: Hype or hope?",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-17T08:46:53.000Z",
-      "description": "Subscribe to our channel here: https://bbc.in/bbcnews"
-    },
-    {
-      "id": "17w2vfaCPpE",
-      "title": "UNIFIL: Why is the UN peacekeeping mission ending in Lebanon?",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-17T17:12:31.000Z",
-      "description": "The United Nations Interim Force in Lebanon (UNIFIL) is approaching the end of its decades-long peacekeeping mission in southern Lebanon, following a UN Security Council decision to establish a timetable for its withdraw"
-    },
-    {
-      "id": "1GRQZ854HP4",
-      "title": "Burnham and Badenoch clash after PM's 10-year plan revealed",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-17T09:54:43.000Z",
-      "description": "Watch live from the Commons as Prime Minister Andy Burnham announces his 10-year plan."
-    },
-    {
-      "id": "HNlBy5F2d20",
-      "title": "How a deadlock over a new UN boss is a sign of our times",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-17T15:46:59.000Z",
-      "description": "In just two weeks, the UN could be without a leader. Secretary General Antonio Guterres leaves on December 31st, and the world was supposed to find out latest this week who comes next. But the UN Security Council is dead"
+      "publishedAt": "2026-12-17T21:00:02.000Z",
+      "description": "Imagine being able to detect dozens of types of cancer with a single blood test, potentially before you even have symptoms. That is the promise of Galleri, a test developed by the American company Grail. This week, it re"
     }
   ]
 }
