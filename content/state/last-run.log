@@ -1,25 +1,21 @@
-12:52:50 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-12:52:50 collecting videos…
-12:52:50   video feed BBC News: 15 in feed, 5 kept
-12:52:50   video feed Al Jazeera English: 15 in feed, 5 kept
-12:52:50   video feed DW News: 15 in feed, 5 kept
-12:52:50   video feed FRANCE 24 English: 15 in feed, 5 kept
-12:52:50   video feed Sky News: 15 in feed, 5 kept
-12:52:50   video feed Reuters: 15 in feed, 5 kept
-12:52:50   video feed Associated Press: 14 in feed, 5 kept
-12:52:50 videos: saved 24
-12:52:50 collecting feeds…
-12:52:52 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-12:52:52 751 new items
-12:52:53 588 candidate stories
-12:52:53 categories needing stories: technology, science, health, sports, entertainment, world, politics, business → reserved technology
-12:52:53 writing: Open models had a moment this year: Here's what you need to know about them. (3 sources)
-12:52:54   source text: 7000 / 4063 / 804 chars
-12:53:14   ✓ published: /news/open-source-ai-faces-economic-reality-as-companies-rethink-workflows/ [technology] image: openverse via name "Red Hat"
-12:53:14 writing: Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid (7 sources)
-12:53:14   source text: 4648 / 4840 / 5624 chars
-12:53:21   too close to source wording — rewriting
-12:53:22 gemini gemini-3.5-flash-lite failed (503): {
+18:21:52 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+18:21:52 collecting videos…
+18:21:52   video feed BBC News: 15 in feed, 5 kept
+18:21:53   video feed Al Jazeera English: 15 in feed, 5 kept
+18:21:53   video feed DW News: 15 in feed, 5 kept
+18:21:53   video feed FRANCE 24 English: 15 in feed, 5 kept
+18:21:53   video feed Sky News: 15 in feed, 5 kept
+18:21:53   video feed Reuters: 15 in feed, 5 kept
+18:21:53   video feed Associated Press: 15 in feed, 5 kept
+18:21:53 videos: saved 24
+18:21:53 collecting feeds…
+18:21:57 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+18:21:57 945 new items
+18:21:58 740 candidate stories
+18:21:58 categories needing stories: science, health, sports, entertainment, politics, business, technology, world → reserved science
+18:21:58 writing: Five countries first to receive cash from UN loss and damage climate fund (2 sources)
+18:21:59   source text: 3345 / 3345 / 3345 chars
+18:21:59 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -27,7 +23,11 @@
   }
 }
 
-12:53:40   ✓ published: /news/philippine-senators-convict-vice-president-and-block-presidential/ [world] image: wikimedia via name "Ferdinand Marcos Jr"
-12:53:40 writing explainer for: Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid
-12:53:48 writer returned unusable output: { "headline": "Why was Sara Duterte convicted and banned from politics?", "standfirst": "Philippine Vice-President Sara Duterte was convicted in a historic 
-12:53:48 done — 2 stories
+18:22:12   too close to source wording — rewriting
+18:22:27   ✓ published: /news/un-climate-disaster-fund-distributes-first-grants-to-five-vulnerable/ [science] image: wikimedia via idea "United Nations climate conference"
+18:22:27 writing: TikTok Hit With Record Fine From EU Commission for App’s ‘Addictive Design’ (11 sources)
+18:22:29   source text: 2949 / 4217 / 2423 chars
+18:22:38   ✓ published: /news/european-union-penalises-tiktok-with-record-fine-over-addictive-app/ [business] image: wikimedia via name "European Commission"
+18:22:38 writing explainer for: TikTok Hit With Record Fine From EU Commission for App’s ‘Addictive Design’
+18:22:45   ✓ explainer: /news/why-did-the-european-union-hit-tiktok-with-a-record-2-billion-fine/
+18:22:45 done — 2 stories

@@ -1,17 +1,5 @@
 {
   "urls": {
-    "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html": 1796925554493,
-    "https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html": 1796925554493,
-    "http://www.africanews.com/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo/": 1796925595070,
-    "https://www.euronews.com/video/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo": 1796925595070,
-    "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html": 1796925595070,
-    "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-navi-pillay-nobel-peace-prize?traffic_source=rss": 1796925595070,
-    "http://www.africanews.com/2026/12/10/nobel-peace-laureate-navi-pillay-receives-prize-in-oslo-ceremony/": 1796925595070,
-    "http://www.africanews.com/2026/12/10/pix-of-the-day-10th-december-2026-nobel-peace-prize-winner-navi-pillay-defends-icc/": 1796925595070,
-    "https://www.france24.com/en/video/20261210-replay-s-african-judge-navi-pillay-receives-nobel-peace-prize-in-oslo": 1796925595070,
-    "http://www.africanews.com/2026/12/09/icc-is-not-going-away-says-nobel-peace-prize-winner-pillay/": 1796925595070,
-    "https://www.thehindu.com/news/international/navanethem-navi-pillay-facts-about-2026-nobel-peace-prize-winner/article71564112.ece": 1796925595070,
-    "https://www.thehindu.com/news/international/navi-pillay-the-jurist-and-a-redemption/article71569258.ece": 1796925595070,
     "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html": 1796980155640,
     "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece": 1796980155640,
     "https://www.thehindu.com/news/international/eisenkot-ousts-netanyahu-as-israels-pm-but-challenges-await/article71802736.ece": 1796980155640,
@@ -129,11 +117,22 @@
     "https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305?maca=en-rss-en-all-1573-rdf": 1797512017525,
     "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss": 1797512017525,
     "https://www.scmp.com/news/asia/southeast-asia/article/3378457/first-vote-goes-against-sara-duterte-philippine-senate-decides-impeachment-fate": 1797512017525,
-    "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/politics/philippine-senate-vp-duterte-impeachment/": 1797512017525
+    "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/politics/philippine-senate-vp-duterte-impeachment/": 1797512017525,
+    "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss": 1797531740848,
+    "https://phys.org/news/2026-12-climate-loss-fund-historic-payments.html": 1797531740848,
+    "https://www.billboard.com/pro/tiktok-european-commission-fine/": 1797531755922,
+    "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html": 1797531755922,
+    "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/": 1797531755922,
+    "https://abcnews.com/International/wireStory/eu-hits-tiktok-hit-record-19-billion-euro-138999375": 1797531755922,
+    "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-all-1573-rdf": 1797531755922,
+    "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss": 1797531755922,
+    "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission": 1797531755922,
+    "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/": 1797531755922,
+    "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features": 1797531755922,
+    "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html": 1797531755922,
+    "https://www.politico.eu/article/eu-slaps-e1-9-billion-fine-on-tiktok-over-addictive-design/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": 1797531755922
   },
   "fps": {
-    "board-chairman-doesn-fed-take-trump-want-warsh": 1796925554493,
-    "2026-africa-navi-nobel-oslo-peace-pillay-prize": 1796925595070,
     "benjamin-eisenkot-gadi-israel-minister-netanyahu-prime-replaces": 1796980155640,
     "2026-auto-awards-floored-full-game-grand-list": 1796980220917,
     "cdc-count-death-matches-measles-reporting-state-updates": 1797045461975,
@@ -152,6 +151,8 @@
     "fire-four-israeli-kills-peacekeepers-southern-syria": 1797465513779,
     "200-california-chips-found-million-nvidia-stolen-tractor": 1797465529023,
     "had-here-know-models-moment-need-open-them": 1797511986012,
-    "2028-bid-convicts-duterte-ends-move-philippine-presidential": 1797512017525
+    "2028-bid-convicts-duterte-ends-move-philippine-presidential": 1797512017525,
+    "cash-climate-countries-damage-first-five-fund-loss": 1797531740848,
+    "addictive-app-commission-design-fine-hit-record-tiktok": 1797531755922
   }
 }

@@ -1,21 +1,101 @@
 {
-  "updatedAt": "2026-12-17T12:52:50.812Z",
+  "updatedAt": "2026-12-17T18:21:53.464Z",
   "videos": [
     {
-      "id": "34m_t1MvWgU",
-      "title": "Ginette Kolinka: Macron leads tribute to Holocaust survivor • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-17T12:35:55.000Z",
-      "description": "French President Emmanuel Macron lead a national tribute on Thursday to Holocaust survivor anti-discrimination campaigner Ginette Kolinka, who died earlier this month at the age of 101. \"She knew how to put words to the "
+      "id": "A_TVEl_WXLo",
+      "title": "Why did Donald Trump veto the Epstein files transparency bill?",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-17T18:09:02.000Z",
+      "description": "Donald Trump has vetoed a bill that would have forced his administration to release more Jeffrey Epstein files, sparking outrage among Democrats and Republicans. What is still being withheld from the public and why? Al J"
     },
     {
-      "id": "5P0xewsEqq8",
-      "title": "Ed Conway reacts to interest rate decision",
+      "id": "vMCxNRVIKoQ",
+      "title": "How two asylum seekers came to the UK illegally to spy for Iran",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-17T12:33:58.000Z",
-      "description": "Sky's Economics and Data Editor Ed Conway provides analysis of the latest interest rate decision. The Bank of England has held the UK interest rate at 4%, defying market expectations."
+      "publishedAt": "2026-12-17T18:00:32.000Z",
+      "description": "Two Iranian nationals who arrived in the UK illegally before spying for their country's security service have been jailed."
+    },
+    {
+      "id": "QPQj06jx_Qk",
+      "title": "EU leaders embrace Zelenskyy after G20 snub",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-17T18:00:08.000Z",
+      "description": "Leaders of the European Union have rallied behind Ukraine's President Volodymyr Zelenskyy after Donald Trump excluded him from the G20 meeting in Miami. The EU adopted a 22nd package of sanctions against Russia and signe"
+    },
+    {
+      "id": "6MVFd1ccYEg",
+      "title": "Bank of England wrong-foots investors by holding rates",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-17T17:42:16.000Z",
+      "description": "The Bank of England unexpectedly kept interest rates unchanged, wrong-footing many investors who had bet on a hike, but it said an increase might come at its next meeting in February if inflation pressures build."
+    },
+    {
+      "id": "zTgqcOSEov4",
+      "title": "Banksy: New artwork unveiled in Wales • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-17T17:03:31.000Z",
+      "description": "A new artwork by British street artist Banksy has appeared on the wall of a mobile phone and smoking accessories shop in the city of Newport in Wales. Called \"The office party\", it depicts a yellow hot-air balloon with a"
+    },
+    {
+      "id": "9rCOMLf6U-s",
+      "title": "Is your NeeDoh a fake? Here's how to avoid holiday toy scams",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-17T16:37:46.000Z",
+      "description": "Holiday shopping warning: Not every viral toy is what it claims to be. "
+    },
+    {
+      "id": "7u-T1lCDzPo",
+      "title": "TikTok fined €1.9bn by European Union and told to stop 'addictive features'.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-17T15:45:38.000Z",
+      "description": ""
+    },
+    {
+      "id": "oLLMIY5Y6ho",
+      "title": "India and the EU sign huge Free Trade Agreement",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-17T18:00:28.000Z",
+      "description": "When Narendra Modi and Ursula von der Leyen signed the Free Trade Agreement between the European Union and India, it marked the end of 20 years of fraught negotiations."
+    },
+    {
+      "id": "FpS29lr39W4",
+      "title": "How will the UK and EU benefit from entering into the space race?",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-17T17:57:37.000Z",
+      "description": "How will the UK and EU benefit from entering into the space race?"
+    },
+    {
+      "id": "dtjXhhtG6Fo",
+      "title": "EU hits TikTok with record €1.9 billion fine over addictive design",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-17T17:29:22.000Z",
+      "description": "TikTok has been hit with a record €1.9 billion EU fine over features regulators say are designed to keep users hooked, especially children. Brussels wants an end to endless scrolling and autoplay, but TikTok is fighting "
+    },
+    {
+      "id": "1q8OYntPUoM",
+      "title": "India coal mine rescue grows grimmer; mine safety concerns rise",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-17T17:40:33.000Z",
+      "description": "Indian rescue teams battled toxic gases and crumbling debris in a desperate hunt for nearly 30 miners trapped underground after a weekend coal mine blast killed 33 people, as hopes of finding survivors faded."
+    },
+    {
+      "id": "CAp9bmNR7ko",
+      "title": "Au revoir, Emily in Paris! The series' economic and cultural impact on France • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-17T16:39:06.000Z",
+      "description": "Emily, the most American Parisienne, is back for a sixth and final season. Since it was first aired in October 2020, the series has become a global phenomenon. Behind the clichés and colourful outfits, the Netflix hit ha"
     },
     {
       "id": "nImJlFmIRhM",
@@ -26,52 +106,52 @@
       "description": "Luigi Mangione is set to be sentenced in federal court for the killing of UnitedHealthcare CEO Brian Thompson, more than two years after the fatal shooting in Manhattan. Prosecutors are seeking life in prison, while the "
     },
     {
-      "id": "K9JhJ83ZjQM",
-      "title": "Protesters celebrate Philippine Vice President Sara Duterte's conviction",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-17T12:24:26.000Z",
-      "description": "Protesters celebrated at a rally in Manila after Philippine Vice President Sara Duterte’s conviction was announced in a verdict on her impeachment."
-    },
-    {
-      "id": "jcbVXB2fl6A",
-      "title": "New euro design just dropped",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-17T12:21:23.000Z",
-      "description": "Euro banknotes are getting a makeover with birds and rivers. Here’s what inspired the new design."
-    },
-    {
-      "id": "HQ-uyJaszaU",
-      "title": "Moment Donald Trump's Epstein files veto comes minutes before deadline.",
+      "id": "OLh7vqZxKVQ",
+      "title": "Burnham plans to scrap House of Lords and wants young people to feel 'Britain is back'.",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-17T12:02:59.000Z",
-      "description": ""
+      "publishedAt": "2026-12-17T14:45:20.000Z",
+      "description": "Subscribe to our channel here: https://bbc.in/bbcnews"
     },
     {
-      "id": "SFbbjYXcLpY",
-      "title": "How can we make informed choices about a technology we still don’t fully understand?",
+      "id": "5MSeRpONQwA",
+      "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-17T11:20:10.000Z",
-      "description": "How can we make informed choices about a technology we still don’t fully understand?"
+      "publishedAt": "2026-12-17T17:28:05.000Z",
+      "description": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions over Israel's expanding military presence there. The strike came less than a week after Israel’s new Prime Minister Gadi Eisenkot "
     },
     {
-      "id": "aXO2JoFHMlc",
-      "title": "Surrogacy in the Philippines: Lack of legal framework leaves women vulnerable • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-17T12:14:23.000Z",
-      "description": "In April of this year, Philippine authorities detained a woman suspected to be the victim of an illegal surrogacy abroad. The broader issue came into light back in 2024, when the Cambodian authorities arrested 20 pregnan"
-    },
-    {
-      "id": "1GRQZ854HP4",
-      "title": "Burnham and Badenoch clash after PM's 10-year plan revealed",
+      "id": "5P0xewsEqq8",
+      "title": "Ed Conway reacts to interest rate decision",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-17T09:54:43.000Z",
-      "description": "Watch live from the Commons as Prime Minister Andy Burnham announces his 10-year plan."
+      "publishedAt": "2026-12-17T12:33:58.000Z",
+      "description": "Sky's Economics and Data Editor Ed Conway provides analysis of the latest interest rate decision. The Bank of England has held the UK interest rate at 4%, defying market expectations."
+    },
+    {
+      "id": "Oz5VPaheWWM",
+      "title": "Australian supermarket shelves empty ahead of Christmas after cyberattack hits Woolworths",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-17T16:38:17.000Z",
+      "description": "Australians are finding some grocery shelves bare during the busiest shopping time of the year after cyberattacks targeted Woolworths, the nation's largest supermarket chain."
+    },
+    {
+      "id": "eOlEVIyTrmg",
+      "title": "Macro Matters: Bank of England chooses to wait and see",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-17T17:40:25.000Z",
+      "description": "The Bank of England surprised markets by keeping rates steady in a close 5-4 vote. Economist Hetal Mehta of St James's Place tells Reuters that a rate rise was likely punted to the next meeting in February."
+    },
+    {
+      "id": "DqJ6nIAfW08",
+      "title": "France ends legal obligation for married couples to have sex • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-17T15:56:51.000Z",
+      "description": "France has voted to abolish the centuries-old legal doctrine of \"conjugal duty\", amending its Civil Code to explicitly state that marriage does not create an obligation for spouses to engage in sexual relations. The legi"
     },
     {
       "id": "VrpAGJLrAs0",
@@ -82,22 +162,6 @@
       "description": "Ukrainian President Zelenskyy attends EU summit following Russia-Ukraine prisoner swap."
     },
     {
-      "id": "8OQZ7z3R0r8",
-      "title": "Market Talk: 'Not time to buy more'",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-17T12:14:57.000Z",
-      "description": "Bullish, bearish, or somewhere in between? What's the play for Wall Street in 2027? Lisa Wang of Franklin Templeton explains why the emerging outlook for the upcoming year is one of cautious optimism."
-    },
-    {
-      "id": "3odK7siHx7g",
-      "title": "Why is Russia reinforcing Kaliningrad?",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-17T10:08:10.000Z",
-      "description": "Russia is threatening to reinforce its troops in the Baltic Sea exclave Kaliningrad. Here's why the exclave is so important. "
-    },
-    {
       "id": "fUIJgnj1bBE",
       "title": "2026 will be UK’s hottest year on record, Met Office data says.",
       "channel": "BBC News",
@@ -106,92 +170,28 @@
       "description": "Subscribe to our channel here: https://bbc.in/bbcnews"
     },
     {
-      "id": "8F9VvGXLrQw",
-      "title": "Is Israel losing the West?",
+      "id": "17w2vfaCPpE",
+      "title": "UNIFIL: Why is the UN peacekeeping mission ending in Lebanon?",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-17T11:00:12.000Z",
-      "description": "After Israel’s genocidal war on Gaza, calling critics antisemitic doesn’t work like it used to, says Hasan Piker. He argues Israel has switched tactics, playing on Islamophobia and turning the West’s attention towards Mu"
+      "publishedAt": "2026-12-17T17:12:31.000Z",
+      "description": "The United Nations Interim Force in Lebanon (UNIFIL) is approaching the end of its decades-long peacekeeping mission in southern Lebanon, following a UN Security Council decision to establish a timetable for its withdraw"
     },
     {
-      "id": "pLWYKd2N8V4",
-      "title": "EU, India sign 'mother of all trade deals' • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-16T21:57:42.000Z",
-      "description": "The EU and India have signed what they've dubbed 'the mother of all trade deals.' The pact has been two decades in the making, but took on new urgency as both sides try to reduce their dependence on the US and China. The"
-    },
-    {
-      "id": "9OZtk4fRud8",
-      "title": "Day four",
+      "id": "1GRQZ854HP4",
+      "title": "Burnham and Badenoch clash after PM's 10-year plan revealed",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-17T08:43:54.000Z",
-      "description": "⚠️ WARNING: This live stream includes graphic descriptions of sexual assault and violence - as well as strong and offensive language."
+      "publishedAt": "2026-12-17T09:54:43.000Z",
+      "description": "Watch live from the Commons as Prime Minister Andy Burnham announces his 10-year plan."
     },
     {
-      "id": "6oH3652W2Nc",
-      "title": "AP photographer shares how he captured a wounded veteran in Ukraine",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-17T11:09:36.000Z",
-      "description": "Efrem Lukatsky, an AP photographer based in Kyiv, shares the story behind his photographs of Oleksandr “Sasha” Pylypets, a Ukrainian veteran who lost both eyes, both hands and much of his face when a Russian drone struck"
-    },
-    {
-      "id": "mT9uX1P_W44",
-      "title": "Police recover $200 million in stolen Nvidia chips",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-17T04:23:12.000Z",
-      "description": "Police near Los Angeles have recovered more than $200 million worth of stolen Nvidia microchips after intercepting a stolen truck trailer and locating a second stolen trailer, authorities said."
-    },
-    {
-      "id": "aiwpyXQmO_E",
-      "title": "Embedded with the Black Tigers: The Hunt for IS Sleeper Cells in Iraq",
+      "id": "HNlBy5F2d20",
+      "title": "How a deadlock over a new UN boss is a sign of our times",
       "channel": "DW News",
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-17T08:41:55.000Z",
-      "description": "Since the last U.S. troops left Iraq in September 2026, the country's future has been uncertain. Prime Minister Ali al-Zaidi has promised to bring all armed groups under government control, but Iran-backed militias like "
-    },
-    {
-      "id": "mDmetGGlRQg",
-      "title": "Microsoft president issues warning over increased cyber-attacks",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-17T04:14:48.000Z",
-      "description": "Microsoft is calling for urgent global action to reduce the risks posed by AI, warning the BBC that, unchecked, the tech could cause problems such as a cyber-attack on a city's water supply."
-    },
-    {
-      "id": "kQROE9hgXvU",
-      "title": "Filipino senator casts decisive vote in Sara Duterte impeachment",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-17T10:22:50.000Z",
-      "description": "Filipino senator Juan Miguel Zubiri delivered an impassioned speech before casting the decisive 14th vote to impeach Vice President Sara Duterte over alleged unexplained wealth. The conviction bars her from running for p"
-    },
-    {
-      "id": "PuIPO-z2Xzg",
-      "title": "Uganda arrests former army chief on subversion charges • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-16T21:33:56.000Z",
-      "description": "In tonight's edition, Uganda arrests a former army chief turned opposition figure on subversion charges. Also, in DRC, rebels from the FRN group,   formerly known as the M23, have advanced to within a few kilometers of t"
-    },
-    {
-      "id": "AMQUZQwlwMs",
-      "title": "Here's what more than a decade of 'prepping' looks like",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-16T23:44:08.000Z",
-      "description": "The government has advised households to stockpile enough food and water to last three days in the event of an emergency. "
-    },
-    {
-      "id": "myOP_jKeNMk",
-      "title": "Mitch McConnell and other outgoing senators give farewell speeches in the Senate",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-17T04:40:28.000Z",
-      "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans prepare to relinquish their majority. Senators leaving office are reflecting on their careers and urging their successors to work in a bipartisan manner"
+      "publishedAt": "2026-12-17T15:46:59.000Z",
+      "description": "In just two weeks, the UN could be without a leader. Secretary General Antonio Guterres leaves on December 31st, and the world was supposed to find out latest this week who comes next. But the UN Security Council is dead"
     }
   ]
 }

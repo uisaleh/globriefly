@@ -1,0 +1,115 @@
+{
+  "slug": "european-union-penalises-tiktok-with-record-fine-over-addictive-app",
+  "status": "published",
+  "type": "news",
+  "category": "business",
+  "region": "Europe",
+  "headline": "European Union penalises TikTok with record fine over addictive app design",
+  "standfirst": "The European Commission has hit video-sharing platform TikTok with a historic $2 billion penalty, ordering significant feature overhauls to protect young users.",
+  "keyPoints": [
+    "The European Union fined TikTok €1.91 billion for addictive app design features.",
+    "Regulators ordered the removal of infinite scrolling and autoplay, alongside nighttime restrictions for minors.",
+    "TikTok strongly disagreed with the penalty and plans to appeal the decision in EU courts.",
+    "The penalty is the largest issued under the bloc's Digital Services Act to date."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "European Union digital regulators have penalised the popular video-sharing platform TikTok with a record-breaking fine of €1.91 billion, equivalent to approximately $2 billion. Announced on Thursday, the penalty targets the application's compulsive design elements, which authorities claim encourage excessive usage among the bloc's 189 million users. The enforcement action represents a major milestone under the region's sweeping digital rulebook.",
+        "The European Commission launched its investigation two years ago, focusing heavily on how features like continuous content streams impact younger demographics and vulnerable adults. Regulators determined that the company neglected to adequately evaluate or mitigate the severe risks associated with its continuous engagement mechanisms. Publicly available metrics highlighted by officials indicate that a significant proportion of minors spend multiple hours daily browsing the service.",
+        "In response to the findings, the governing body has mandated substantial structural alterations to the application interface. Required modifications include disabling endless video feeds, implementing mandatory screen-time interruptions, and blocking minors from accessing the service during overnight hours. The company has been instructed to submit a comprehensive compliance plan by the end of May next year."
+      ]
+    },
+    {
+      "heading": "Regulatory crackdown and digital rules",
+      "paragraphs": [
+        "The financial penalty is the largest ever levied under the Digital Services Act, a comprehensive regulatory framework that took effect across the trading bloc in 2023. This landmark rulebook compels major technology companies to rigorously protect consumers from harmful digital environments or face severe fiscal consequences. Previous enforcement actions under the legislation include a notable fine issued against another major online marketplace earlier in the year.",
+        "Governments worldwide are increasingly scrutinising the psychological toll that modern digital platforms inflict on children and adolescents. Studies cited by authorities connect prolonged platform engagement to reduced attention spans, diminished self-control, and widespread sleep deprivation. Consequently, several nations have begun implementing or proposing strict age-based limits on social media access."
+      ]
+    },
+    {
+      "heading": "Corporate response and defence",
+      "paragraphs": [
+        "Representatives for the video platform expressed profound disagreement with the regulatory ruling and confirmed intentions to challenge the decision in court. Management argued that the organisation had negotiated transparently and provided constructive solutions throughout the multi-year inquiry. According to corporate statements, the enforcement action was driven by political motivations rather than impartial investigative evidence.",
+        "Furthermore, the company maintained that it had fully satisfied its statutory obligations under the digital legislation by conducting thorough risk assessments and introducing existing safeguards. Officials from the platform contend that current tools, including optional usage timers, represent sufficient efforts to help individuals manage their screen time responsibly."
+      ]
+    },
+    {
+      "heading": "Broader industry implications",
+      "paragraphs": [
+        "The historic penalty highlights an intensifying global movement to hold technology corporations accountable for user welfare and mental health. Similar regulatory investigations and legal challenges are currently targeting other major social media conglomerates operating within international markets. Jurisdictions globally are contemplating or enacting legislation that ranges from heavy financial sanctions to complete account bans for younger demographics.",
+        "As enforcement intensifies, digital platforms face mounting pressure to fundamentally alter their core business models and recommendation algorithms. The outcome of the upcoming legal appeals will likely establish a critical precedent for how regulatory authorities oversee digital engagement tools moving forward."
+      ]
+    },
+    {
+      "heading": "Next steps and compliance",
+      "paragraphs": [
+        "The platform must finalise and present its detailed adaptation strategy to European regulators before the final deadline at the end of May. Failure to submit an acceptable blueprint or refusal to implement the mandated interface changes could trigger additional periodic financial penalties. Meanwhile, separate ongoing investigations concerning child privacy practices and recommendation algorithms continue to progress.",
+        "Legal experts anticipate that the forthcoming court battles will take considerable time to resolve as both sides present evidence regarding user safety and corporate responsibility. The enforcement action ultimately signals a permanent shift in the regulatory landscape governing digital services across the continent."
+      ]
+    }
+  ],
+  "highlight": "The app functions like a slot machine that even minors can access 24/7.",
+  "timeline": [],
+  "tags": [
+    "TikTok",
+    "European Commission",
+    "Digital Services Act",
+    "tech regulation",
+    "social media"
+  ],
+  "socialSummary": "The EU has fined TikTok a record $2 billion over addictive design features, ordering the company to remove infinite scroll and autoplay.",
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1920px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Belgium - Brussels - Schuman - Berlaymont - Seat of the European Commission",
+    "credit": "EmDee / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "provider": "wikimedia",
+    "query": "European Commission",
+    "matchedBy": "name"
+  },
+  "imageSearch": {
+    "query": "TikTok app interface smartphone",
+    "names": [
+      "TikTok",
+      "European Commission"
+    ],
+    "subject": "smartphone displaying social media app"
+  },
+  "sources": [
+    {
+      "name": "Billboard",
+      "url": "https://www.billboard.com/pro/tiktok-european-commission-fine/"
+    },
+    {
+      "name": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/"
+    },
+    {
+      "name": "ABC News",
+      "url": "https://abcnews.com/International/wireStory/eu-hits-tiktok-hit-record-19-billion-euro-138999375"
+    }
+  ],
+  "sourceTitles": [
+    "TikTok Hit With Record Fine From EU Commission for App’s ‘Addictive Design’",
+    "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’",
+    "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
+    "EU hits TikTok hit with record 1.9 billion euro fine for breaching its digital rules",
+    "EU hits TikTok with record fine over addictive design",
+    "EU announces record $2bn fine against TikTok for ‘addictive design’"
+  ],
+  "sourceCount": 11,
+  "importance": 9,
+  "breaking": false,
+  "publishedAt": "2026-12-17T18:22:37.550Z",
+  "updatedAt": "2026-12-17T18:22:37.550Z",
+  "readingMinutes": 3,
+  "facebook": null,
+  "ogImage": "/og/european-union-penalises-tiktok-with-record-fine-over-addictive-app.jpg"
+}
