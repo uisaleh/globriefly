@@ -1,53 +1,117 @@
 {
-  "updatedAt": "2026-12-17T05:41:42.017Z",
+  "updatedAt": "2026-12-17T12:52:50.812Z",
   "videos": [
     {
-      "id": "myOP_jKeNMk",
-      "title": "Mitch McConnell and other outgoing senators give farewell speeches in the Senate",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-17T04:40:28.000Z",
-      "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans prepare to relinquish their majority. Senators leaving office are reflecting on their careers and urging their successors to work in a bipartisan manner"
+      "id": "34m_t1MvWgU",
+      "title": "Ginette Kolinka: Macron leads tribute to Holocaust survivor • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-17T12:35:55.000Z",
+      "description": "French President Emmanuel Macron lead a national tribute on Thursday to Holocaust survivor anti-discrimination campaigner Ginette Kolinka, who died earlier this month at the age of 101. \"She knew how to put words to the "
     },
     {
-      "id": "mT9uX1P_W44",
-      "title": "Police recover $200 million in stolen Nvidia chips",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-17T04:23:12.000Z",
-      "description": "Police near Los Angeles have recovered more than $200 million worth of stolen Nvidia microchips after intercepting a stolen truck trailer and locating a second stolen trailer, authorities said."
-    },
-    {
-      "id": "zjoiwwsEN7Y",
-      "title": "Arabs bear the brunt of anti-govt protests in Israel",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-17T04:17:39.000Z",
-      "description": "Arab citizens in Israel are increasingly facing attacks, threats and racist abuse amid ongoing right-wing demonstrations against Prime Minister Gadi Eisenkot, whose political camp has received support from Arab lawmakers"
-    },
-    {
-      "id": "mDmetGGlRQg",
-      "title": "Microsoft president issues warning over increased cyber-attacks",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-17T04:14:48.000Z",
-      "description": "Microsoft is calling for urgent global action to reduce the risks posed by AI, warning the BBC that, unchecked, the tech could cause problems such as a cyber-attack on a city's water supply."
-    },
-    {
-      "id": "khAybGDuKng",
-      "title": "Are water restrictions being used to displace Palestinians in the West Bank?",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-17T04:00:04.000Z",
-      "description": "In the occupied West Bank, Israeli military restrictions have left Palestinian villagers struggling to get water, forcing some to leave their homes. Israel cites security concerns, while activists accuse it of trying to "
-    },
-    {
-      "id": "Z6Ox3znVGik",
-      "title": "Burnham promises new direction for Britain in ten-year plan",
+      "id": "5P0xewsEqq8",
+      "title": "Ed Conway reacts to interest rate decision",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-17T00:01:08.000Z",
-      "description": "On his way home from the G20 summit in Miami, Prime Minister Andy Burnham was asked by journalists if - with his 10-year plan coming tomorrow - he wants to be in Downing Street that long."
+      "publishedAt": "2026-12-17T12:33:58.000Z",
+      "description": "Sky's Economics and Data Editor Ed Conway provides analysis of the latest interest rate decision. The Bank of England has held the UK interest rate at 4%, defying market expectations."
+    },
+    {
+      "id": "nImJlFmIRhM",
+      "title": "What to expect from Luigi Mangione's federal sentencing on Friday",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-17T12:32:32.000Z",
+      "description": "Luigi Mangione is set to be sentenced in federal court for the killing of UnitedHealthcare CEO Brian Thompson, more than two years after the fatal shooting in Manhattan. Prosecutors are seeking life in prison, while the "
+    },
+    {
+      "id": "K9JhJ83ZjQM",
+      "title": "Protesters celebrate Philippine Vice President Sara Duterte's conviction",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-17T12:24:26.000Z",
+      "description": "Protesters celebrated at a rally in Manila after Philippine Vice President Sara Duterte’s conviction was announced in a verdict on her impeachment."
+    },
+    {
+      "id": "jcbVXB2fl6A",
+      "title": "New euro design just dropped",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-17T12:21:23.000Z",
+      "description": "Euro banknotes are getting a makeover with birds and rivers. Here’s what inspired the new design."
+    },
+    {
+      "id": "HQ-uyJaszaU",
+      "title": "Moment Donald Trump's Epstein files veto comes minutes before deadline.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-17T12:02:59.000Z",
+      "description": ""
+    },
+    {
+      "id": "SFbbjYXcLpY",
+      "title": "How can we make informed choices about a technology we still don’t fully understand?",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-17T11:20:10.000Z",
+      "description": "How can we make informed choices about a technology we still don’t fully understand?"
+    },
+    {
+      "id": "aXO2JoFHMlc",
+      "title": "Surrogacy in the Philippines: Lack of legal framework leaves women vulnerable • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-17T12:14:23.000Z",
+      "description": "In April of this year, Philippine authorities detained a woman suspected to be the victim of an illegal surrogacy abroad. The broader issue came into light back in 2024, when the Cambodian authorities arrested 20 pregnan"
+    },
+    {
+      "id": "1GRQZ854HP4",
+      "title": "Burnham and Badenoch clash after PM's 10-year plan revealed",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-17T09:54:43.000Z",
+      "description": "Watch live from the Commons as Prime Minister Andy Burnham announces his 10-year plan."
+    },
+    {
+      "id": "VrpAGJLrAs0",
+      "title": "Zelenskyy attends EU summit after the largest Russia-Ukraine prisoner swap of the war",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-17T12:00:27.000Z",
+      "description": "Ukrainian President Zelenskyy attends EU summit following Russia-Ukraine prisoner swap."
+    },
+    {
+      "id": "8OQZ7z3R0r8",
+      "title": "Market Talk: 'Not time to buy more'",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-17T12:14:57.000Z",
+      "description": "Bullish, bearish, or somewhere in between? What's the play for Wall Street in 2027? Lisa Wang of Franklin Templeton explains why the emerging outlook for the upcoming year is one of cautious optimism."
+    },
+    {
+      "id": "3odK7siHx7g",
+      "title": "Why is Russia reinforcing Kaliningrad?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-17T10:08:10.000Z",
+      "description": "Russia is threatening to reinforce its troops in the Baltic Sea exclave Kaliningrad. Here's why the exclave is so important. "
+    },
+    {
+      "id": "fUIJgnj1bBE",
+      "title": "2026 will be UK’s hottest year on record, Met Office data says.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-17T08:46:53.000Z",
+      "description": "Subscribe to our channel here: https://bbc.in/bbcnews"
+    },
+    {
+      "id": "8F9VvGXLrQw",
+      "title": "Is Israel losing the West?",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-17T11:00:12.000Z",
+      "description": "After Israel’s genocidal war on Gaza, calling critics antisemitic doesn’t work like it used to, says Hasan Piker. He argues Israel has switched tactics, playing on Islamophobia and turning the West’s attention towards Mu"
     },
     {
       "id": "pLWYKd2N8V4",
@@ -58,52 +122,52 @@
       "description": "The EU and India have signed what they've dubbed 'the mother of all trade deals.' The pact has been two decades in the making, but took on new urgency as both sides try to reduce their dependence on the US and China. The"
     },
     {
-      "id": "iWqZzqfd2sQ",
-      "title": "Trump attends Optum Golf Channel Games at his golf club in Florida",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-17T02:50:25.000Z",
-      "description": "U.S. President Donald Trump chatted with professional golfers as they hit practice shots ahead of the Optum Golf Channel Games at his golf club in Jupiter, Florida, on Wednesday. Trump also presided over the coin toss. "
-    },
-    {
-      "id": "Q2CY0I0vIi8",
-      "title": "Bush honors retiring Senator McConnell at portrait unveiling",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-17T02:22:28.000Z",
-      "description": "Former US President George W. Bush joined a host of well-known political figures to honor outgoing Republican Senator Mitch McConnell as his portrait was unveiled."
-    },
-    {
-      "id": "tbu2MWyQYiI",
-      "title": "Pushing boundaries in Indian comedy",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-17T04:01:08.000Z",
-      "description": "Comedians in India are facing increasing scrutiny as Prime Minister Narendra Modi’s government cracks down on freedom of speech. "
-    },
-    {
-      "id": "EdySKfwgXMs",
-      "title": "Philippine VP Sara Duterte faces impeachment vote in political saga.",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-17T01:30:39.000Z",
-      "description": ""
-    },
-    {
-      "id": "SeJV146M0io",
-      "title": "Massive fire at Texas chemical plant",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-17T03:15:33.000Z",
-      "description": "Thick black smoke billowed from a petrochemical plant east of Houston in the US state of Texas on Wednesday, prompting school closures and a shelter-in-place order. No injuries were reported, according to local media."
-    },
-    {
-      "id": "AMQUZQwlwMs",
-      "title": "Here's what more than a decade of 'prepping' looks like",
+      "id": "9OZtk4fRud8",
+      "title": "Day four",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-16T23:44:08.000Z",
-      "description": "The government has advised households to stockpile enough food and water to last three days in the event of an emergency. "
+      "publishedAt": "2026-12-17T08:43:54.000Z",
+      "description": "⚠️ WARNING: This live stream includes graphic descriptions of sexual assault and violence - as well as strong and offensive language."
+    },
+    {
+      "id": "6oH3652W2Nc",
+      "title": "AP photographer shares how he captured a wounded veteran in Ukraine",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-17T11:09:36.000Z",
+      "description": "Efrem Lukatsky, an AP photographer based in Kyiv, shares the story behind his photographs of Oleksandr “Sasha” Pylypets, a Ukrainian veteran who lost both eyes, both hands and much of his face when a Russian drone struck"
+    },
+    {
+      "id": "mT9uX1P_W44",
+      "title": "Police recover $200 million in stolen Nvidia chips",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-17T04:23:12.000Z",
+      "description": "Police near Los Angeles have recovered more than $200 million worth of stolen Nvidia microchips after intercepting a stolen truck trailer and locating a second stolen trailer, authorities said."
+    },
+    {
+      "id": "aiwpyXQmO_E",
+      "title": "Embedded with the Black Tigers: The Hunt for IS Sleeper Cells in Iraq",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-17T08:41:55.000Z",
+      "description": "Since the last U.S. troops left Iraq in September 2026, the country's future has been uncertain. Prime Minister Ali al-Zaidi has promised to bring all armed groups under government control, but Iran-backed militias like "
+    },
+    {
+      "id": "mDmetGGlRQg",
+      "title": "Microsoft president issues warning over increased cyber-attacks",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-17T04:14:48.000Z",
+      "description": "Microsoft is calling for urgent global action to reduce the risks posed by AI, warning the BBC that, unchecked, the tech could cause problems such as a cyber-attack on a city's water supply."
+    },
+    {
+      "id": "kQROE9hgXvU",
+      "title": "Filipino senator casts decisive vote in Sara Duterte impeachment",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-17T10:22:50.000Z",
+      "description": "Filipino senator Juan Miguel Zubiri delivered an impassioned speech before casting the decisive 14th vote to impeach Vice President Sara Duterte over alleged unexplained wealth. The conviction bars her from running for p"
     },
     {
       "id": "PuIPO-z2Xzg",
@@ -114,84 +178,20 @@
       "description": "In tonight's edition, Uganda arrests a former army chief turned opposition figure on subversion charges. Also, in DRC, rebels from the FRN group,   formerly known as the M23, have advanced to within a few kilometers of t"
     },
     {
-      "id": "JrKS4lYd9gs",
-      "title": "ICE officers claimed they had warrants and made other false claims, judges find",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-16T23:25:10.000Z",
-      "description": "In the last two years, federal judges have ruled dozens of times that immigration enforcement officers have made false statements as they pursued the Trump administration’s campaign to deport millions of people."
-    },
-    {
-      "id": "gW7x5jWb3jI",
-      "title": "NYC safety bill could disrupt Amazon's low-cost delivery model",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-17T01:07:29.000Z",
-      "description": "New York City lawmakers are close to passing a delivery driver safety bill that could disrupt Amazon's subcontractor system. The company says any higher costs from the bill could be passed on to shoppers."
-    },
-    {
-      "id": "XTtGj5lQM0w",
-      "title": "PSG beat Sundowns to retain Intercontinental Cup title",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-17T03:46:11.000Z",
-      "description": "Paris Saint Germain have defended their FIFA Intercontinental Cup title with a comfortable 2-0 win against South African side Mamelodi Sundowns in Doha."
-    },
-    {
-      "id": "VHTXE3dcAcI",
-      "title": "Why Canada is suddenly building its own spy agency",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-17T01:00:03.000Z",
-      "description": "For decades, Canada has been the only G7 country without a dedicated foreign human-intelligence agency. Instead it has relied on its 'Five Eyes' allies – particularly the American CIA and British MI6 – for its foreign sp"
-    },
-    {
-      "id": "w8TtuLc-DEk",
-      "title": "Why is Modi finally embracing free trade?",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-17T02:00:37.000Z",
-      "description": "India’s Prime Minister Narendra Modi has ditched his protectionist ways, overseeing the signing of a historic free trade deal with the EU. It was touted as the “Mother of all deals” by European Commission President Ursul"
-    },
-    {
-      "id": "RGkpZUOoLsU",
-      "title": "Former chairman defends BBC funding plan | The UK Tonight with Sarah-Jane Mee",
+      "id": "AMQUZQwlwMs",
+      "title": "Here's what more than a decade of 'prepping' looks like",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-16T22:27:29.000Z",
-      "description": "Lord Grade has defended the new £150 household levy to fund the BBC, telling Sky's Sarah-Jane Mee that the corporation is 'the cornerstone of the creative industries'."
+      "publishedAt": "2026-12-16T23:44:08.000Z",
+      "description": "The government has advised households to stockpile enough food and water to last three days in the event of an emergency. "
     },
     {
-      "id": "QGFaIka96RI",
-      "title": "Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-16T20:52:43.000Z",
-      "description": "Speaking with FRANCE 24's Monte Francis, Sean Wiswesser, Former CIA Chief of Station and Author of “Tradecraft, Tactics, and Dirty Tricks: Russian Intelligence and Putin’s Secret War”, says that Russia \"is capable of abs"
-    },
-    {
-      "id": "dLiScEIOYsE",
-      "title": "Airport staff goes the 'extra mile' to reunite a girl with her stuffed otter",
+      "id": "myOP_jKeNMk",
+      "title": "Mitch McConnell and other outgoing senators give farewell speeches in the Senate",
       "channel": "Associated Press",
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-16T22:47:01.000Z",
-      "description": "When a stuffed otter named Pinky Galaxy was found outside a North Dakota airport, employees decided to make the unexpected layover special for the toy. Instead of leaving her at lost and found, airport mechanic Kolton Re"
-    },
-    {
-      "id": "ULNy_F9_aIc",
-      "title": "Departing UN chief Guterres blames big powers for war-ridden world",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-16T23:31:20.000Z",
-      "description": "Outgoing UN chief Antonio Guterres defended his record, blaming major powers for fuelling conflicts and rejecting what he called transactional peace deals."
-    },
-    {
-      "id": "5BfN5-qQEjg",
-      "title": "Russia, Ukraine hold largest prisoner swap of war as US envoys look on",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-16T23:00:26.000Z",
-      "description": "Russia and Ukraine are carrying out their largest prisoner exchange since the start of the war."
+      "publishedAt": "2026-12-17T04:40:28.000Z",
+      "description": "Tearful farewells are ringing out in the U.S. Senate as Republicans prepare to relinquish their majority. Senators leaving office are reflecting on their careers and urging their successors to work in a bipartisan manner"
     }
   ]
 }

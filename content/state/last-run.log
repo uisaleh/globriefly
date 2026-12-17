@@ -1,24 +1,25 @@
-05:41:41 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-05:41:41 collecting videos…
-05:41:41   video feed BBC News: 15 in feed, 5 kept
-05:41:41   video feed Al Jazeera English: 15 in feed, 5 kept
-05:41:41   video feed DW News: 15 in feed, 5 kept
-05:41:41   video feed FRANCE 24 English: 15 in feed, 5 kept
-05:41:41   video feed Sky News: 15 in feed, 5 kept
-05:41:41   video feed Reuters: 15 in feed, 5 kept
-05:41:42   video feed Associated Press: 15 in feed, 5 kept
-05:41:42 videos: saved 24
-05:41:42 collecting feeds…
-05:41:45 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-05:41:45 714 new items
-05:41:46 591 candidate stories
-05:41:46 categories needing stories: politics, technology, science, health, sports, entertainment, world → reserved politics
-05:41:46 writing: PM Burnham to unveil 10-year plan ‘to reset’ Britain (4 sources)
-05:41:47   source text: 4668 / 4720 / 4720 chars
-05:41:54   ✓ published: /news/prime-minister-unveils-ten-year-plan-to-reshape-british-state/ [politics] image: wikimedia via idea "Andy Burnham UK prime minister"
-05:41:54 writing: Trump vetoes second Epstein transparency bill (8 sources)
-05:42:10   source text: 0 / 3636 / 855 / 3291 / 2874 chars
-05:42:13 gemini gemini-3.5-flash-lite failed (503): {
+12:52:50 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+12:52:50 collecting videos…
+12:52:50   video feed BBC News: 15 in feed, 5 kept
+12:52:50   video feed Al Jazeera English: 15 in feed, 5 kept
+12:52:50   video feed DW News: 15 in feed, 5 kept
+12:52:50   video feed FRANCE 24 English: 15 in feed, 5 kept
+12:52:50   video feed Sky News: 15 in feed, 5 kept
+12:52:50   video feed Reuters: 15 in feed, 5 kept
+12:52:50   video feed Associated Press: 14 in feed, 5 kept
+12:52:50 videos: saved 24
+12:52:50 collecting feeds…
+12:52:52 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+12:52:52 751 new items
+12:52:53 588 candidate stories
+12:52:53 categories needing stories: technology, science, health, sports, entertainment, world, politics, business → reserved technology
+12:52:53 writing: Open models had a moment this year: Here's what you need to know about them. (3 sources)
+12:52:54   source text: 7000 / 4063 / 804 chars
+12:53:14   ✓ published: /news/open-source-ai-faces-economic-reality-as-companies-rethink-workflows/ [technology] image: openverse via name "Red Hat"
+12:53:14 writing: Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid (7 sources)
+12:53:14   source text: 4648 / 4840 / 5624 chars
+12:53:21   too close to source wording — rewriting
+12:53:22 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -26,17 +27,7 @@
   }
 }
 
-05:42:22 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-DOMException [TimeoutError]: The operation was aborted due to timeout
-    at node:internal/deps/undici/undici:14976:13
-    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
-    at async callGemini (file:///home/runner/work/globriefly/globriefly/agent/llm.mjs:65:19)
-    at async generate (file:///home/runner/work/globriefly/globriefly/agent/llm.mjs:132:36)
-    at async main (file:///home/runner/work/globriefly/globriefly/agent/run.mjs:154:19)
+12:53:40   ✓ published: /news/philippine-senators-convict-vice-president-and-block-presidential/ [world] image: wikimedia via name "Ferdinand Marcos Jr"
+12:53:40 writing explainer for: Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid
+12:53:48 writer returned unusable output: { "headline": "Why was Sara Duterte convicted and banned from politics?", "standfirst": "Philippine Vice-President Sara Duterte was convicted in a historic 
+12:53:48 done — 2 stories
