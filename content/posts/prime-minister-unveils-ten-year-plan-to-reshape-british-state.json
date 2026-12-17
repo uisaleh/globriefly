@@ -110,6 +110,9 @@
   "publishedAt": "2026-12-17T05:41:53.107Z",
   "updatedAt": "2026-12-17T05:41:53.107Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177352488681745",
+    "sharedAt": "2026-12-17T12:57:00.198Z"
+  },
   "ogImage": "/og/prime-minister-unveils-ten-year-plan-to-reshape-british-state.jpg"
 }

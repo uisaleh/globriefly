@@ -108,6 +108,9 @@
   "publishedAt": "2026-12-17T12:53:11.386Z",
   "updatedAt": "2026-12-17T12:53:11.386Z",
   "readingMinutes": 5,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177352698681745",
+    "sharedAt": "2026-12-17T12:57:23.163Z"
+  },
   "ogImage": "/og/open-source-ai-faces-economic-reality-as-companies-rethink-workflows.jpg"
 }
