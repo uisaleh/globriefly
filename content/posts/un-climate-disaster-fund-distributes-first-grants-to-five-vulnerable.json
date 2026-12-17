@@ -97,6 +97,9 @@
   "publishedAt": "2026-12-17T18:22:21.921Z",
   "updatedAt": "2026-12-17T18:22:21.921Z",
   "readingMinutes": 2,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177384030681745",
+    "sharedAt": "2026-12-17T18:25:59.427Z"
+  },
   "ogImage": "/og/un-climate-disaster-fund-distributes-first-grants-to-five-vulnerable.jpg"
 }
