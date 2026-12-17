@@ -1,24 +1,42 @@
-23:58:18 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-23:58:18 collecting videos…
-23:58:18   video feed BBC News: 15 in feed, 5 kept
-23:58:18   video feed Al Jazeera English: 15 in feed, 5 kept
-23:58:18   video feed DW News: 15 in feed, 5 kept
-23:58:18   video feed FRANCE 24 English: 15 in feed, 5 kept
-23:58:18   video feed Sky News: 15 in feed, 5 kept
-23:58:18   video feed Reuters: 15 in feed, 5 kept
-23:58:18   video feed Associated Press: 15 in feed, 5 kept
-23:58:18 videos: saved 24
-23:58:18 collecting feeds…
-23:58:20 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-23:58:20 859 new items
-23:58:21 699 candidate stories
-23:58:21 categories needing stories: world, politics, technology, science, health, sports, entertainment → reserved world
-23:58:21 writing: Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says (7 sources)
-23:58:21   source text: 4260 / 3669 / 4984 chars
-23:58:26   too close to source wording — rewriting
-23:58:37   ✓ published: /news/israeli-artillery-strike-kills-four-un-peacekeepers-in-southern-syria/ [world] image: openverse via idea "Mount Hermon Golan Heights"
-23:58:37 writing: $200 million worth of Nvidia chips found in stolen tractor-trailers in California (4 sources)
-23:58:37   source text: 3001 / 2363 / 2679 chars
-23:58:42   too close to source wording — rewriting
-23:58:50   ✓ published: /news/california-police-intercept-stolen-trucks-carrying-massive-nvidia-chip/ [business] image: wikimedia via name "Amrinder Singh"
-23:58:50 done — 2 stories
+05:41:41 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+05:41:41 collecting videos…
+05:41:41   video feed BBC News: 15 in feed, 5 kept
+05:41:41   video feed Al Jazeera English: 15 in feed, 5 kept
+05:41:41   video feed DW News: 15 in feed, 5 kept
+05:41:41   video feed FRANCE 24 English: 15 in feed, 5 kept
+05:41:41   video feed Sky News: 15 in feed, 5 kept
+05:41:41   video feed Reuters: 15 in feed, 5 kept
+05:41:42   video feed Associated Press: 15 in feed, 5 kept
+05:41:42 videos: saved 24
+05:41:42 collecting feeds…
+05:41:45 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+05:41:45 714 new items
+05:41:46 591 candidate stories
+05:41:46 categories needing stories: politics, technology, science, health, sports, entertainment, world → reserved politics
+05:41:46 writing: PM Burnham to unveil 10-year plan ‘to reset’ Britain (4 sources)
+05:41:47   source text: 4668 / 4720 / 4720 chars
+05:41:54   ✓ published: /news/prime-minister-unveils-ten-year-plan-to-reshape-british-state/ [politics] image: wikimedia via idea "Andy Burnham UK prime minister"
+05:41:54 writing: Trump vetoes second Epstein transparency bill (8 sources)
+05:42:10   source text: 0 / 3636 / 855 / 3291 / 2874 chars
+05:42:13 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+05:42:22 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+DOMException [TimeoutError]: The operation was aborted due to timeout
+    at node:internal/deps/undici/undici:14976:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async callGemini (file:///home/runner/work/globriefly/globriefly/agent/llm.mjs:65:19)
+    at async generate (file:///home/runner/work/globriefly/globriefly/agent/llm.mjs:132:36)
+    at async main (file:///home/runner/work/globriefly/globriefly/agent/run.mjs:154:19)
