@@ -112,6 +112,9 @@
   "publishedAt": "2026-12-16T23:58:34.219Z",
   "updatedAt": "2026-12-16T23:58:34.219Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177298152681745",
+    "sharedAt": "2026-12-17T00:02:02.198Z"
+  },
   "ogImage": "/og/israeli-artillery-strike-kills-four-un-peacekeepers-in-southern-syria.jpg"
 }
