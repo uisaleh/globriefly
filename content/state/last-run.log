@@ -1,21 +1,25 @@
-16:12:05 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-16:12:05 collecting videos…
-16:12:05   video feed BBC News: 15 in feed, 5 kept
-16:12:05   video feed Al Jazeera English: 15 in feed, 5 kept
-16:12:05   video feed DW News: 15 in feed, 5 kept
-16:12:05   video feed FRANCE 24 English: 15 in feed, 5 kept
-16:12:05   video feed Sky News: 15 in feed, 5 kept
-16:12:05   video feed Reuters: 15 in feed, 5 kept
-16:12:05   video feed Associated Press: 15 in feed, 5 kept
-16:12:05 videos: saved 24
-16:12:05 collecting feeds…
-16:12:12 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-16:12:12 834 new items
-16:12:13 681 candidate stories
-16:12:13 categories needing stories: technology, entertainment, world, sports → reserved technology
-16:12:13 writing: 007 First Light is getting a sequel (3 sources)
-16:12:14   source text: 1775 / 4596 / 2316 chars
-16:12:16 gemini gemini-3.5-flash-lite failed (503): {
+21:05:49 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+21:05:49 collecting videos…
+21:05:49   video feed BBC News: 15 in feed, 5 kept
+21:05:49   video feed Al Jazeera English: 15 in feed, 5 kept
+21:05:49   video feed DW News: 15 in feed, 5 kept
+21:05:49   video feed FRANCE 24 English: 15 in feed, 5 kept
+21:05:49   video feed Sky News: 15 in feed, 5 kept
+21:05:50   video feed Reuters: 15 in feed, 5 kept
+21:05:50   video feed Associated Press: 15 in feed, 5 kept
+21:05:50 videos: saved 24
+21:05:50 collecting feeds…
+21:05:53 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+21:05:53 853 new items
+21:05:55 702 candidate stories
+21:05:55 categories needing stories: business, technology, science, entertainment, world, sports → reserved business
+21:05:55 writing: Sportsbooks took in a record $16.96 billion last year. The bill for America’s gambling addicts is landing on your health plan (2 sources)
+21:05:56   source text: 1258 / 5455 chars
+21:06:02   too close to source wording — rewriting
+21:06:15   ✓ published: /news/as-sports-betting-revenues-surge-treatment-costs-shift-to-health-plans/ [business] image: none
+21:06:15 writing: Ukraine hits Crimea bridge to Russia with fresh strike (7 sources)
+21:06:15   source text: 4194 / 3246 / 3248 chars
+21:06:22 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -23,7 +27,7 @@
   }
 }
 
-16:12:24 gemini gemini-3.5-flash-lite failed (503): {
+21:06:31 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
