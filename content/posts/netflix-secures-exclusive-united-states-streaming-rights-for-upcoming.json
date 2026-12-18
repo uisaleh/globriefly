@@ -109,6 +109,9 @@
   "publishedAt": "2026-12-18T02:11:14.959Z",
   "updatedAt": "2026-12-18T02:11:14.959Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177419490681745",
+    "sharedAt": "2026-12-18T02:15:01.034Z"
+  },
   "ogImage": "/og/netflix-secures-exclusive-united-states-streaming-rights-for-upcoming.jpg"
 }
