@@ -1,0 +1,101 @@
+{
+  "slug": "why-did-congress-override-donald-trumps-veto-on-the-epstein-files",
+  "status": "published",
+  "type": "explainer",
+  "category": "politics",
+  "region": "Americas",
+  "headline": "Why did Congress override Donald Trump's veto on the Epstein files?",
+  "standfirst": "Lawmakers from both parties joined forces to overturn Donald Trump's veto, forcing the government to release more documents related to Jeffrey Epstein.",
+  "keyPoints": [
+    "Congress voted overwhelmingly to override Donald Trump's veto of the Epstein Files Transparency Act II.",
+    "The bipartisan vote marked the first veto override of Trump's second term.",
+    "Trump defended his veto by citing constitutional concerns and privacy protections for victims, while insisting he has nothing to hide.",
+    "The legislation requires the Department of Justice to release additional government files regarding the late sex offender Jeffrey Epstein."
+  ],
+  "sections": [
+    {
+      "heading": "What is the Epstein Files Transparency Act II?",
+      "paragraphs": [
+        "In a rare display of bipartisan unity, US lawmakers voted to overturn a presidential veto, dealing a major blow to Donald Trump. The legislative battle centers on the Epstein Files Transparency Act II, a bill designed to force the Department of Justice to release a trove of government documents related to the late financier and convicted sex offender Jeffrey Epstein. Epstein died in a New York jail cell in 2019 while awaiting trial on federal sex trafficking charges.",
+        "While millions of pages of documents have previously been made public, public dissatisfaction has remained high. Many critics and victims' advocates point to heavy redactions, withheld names, and a lack of subsequent legal proceedings against other powerful individuals mentioned in the files. The new law strips the executive branch of the power to block the release of these remaining government records, compelling federal agencies to bring them to light."
+      ]
+    },
+    {
+      "heading": "Why did the president try to block the bill?",
+      "paragraphs": [
+        "President Trump vetoed the legislation just moments before it was scheduled to become law, arguing that it posed constitutional problems. Defending his decision from a business forum in Miami, Trump claimed the bill would threaten the privacy of abuse survivors and innocent witnesses. He also argued that it would unfairly overwhelm the Department of Justice by forcing them to sift through millions of complex documents yet again.",
+        "Despite his objections, the pushback was immediate and fierce. The House of Representatives voted 415-5 to override the veto, and the Senate followed with a 98-1 vote, easily clearing the two-thirds majority required under the US Constitution. It marked the first time Congress successfully overrode one of Trump's vetoes during his second term in office, highlighting a diminished political standing following midterm election losses."
+      ]
+    },
+    {
+      "heading": "What has been the political fallout?",
+      "paragraphs": [
+        "Following the vote, Trump insisted he had nothing to hide, asserting that lawmakers only supported the override because they were afraid of facing political backlash from voters demanding full transparency. However, the move has caused visible fractures within his own political base and party, with numerous prominent figures speaking out in favor of the document release and urging complete openness from the government.",
+        "Supporters of the legislation, including both Democrats and allied Republicans who championed the bill, celebrated the outcome as a victory for public accountability and the victims of Epstein's crimes. With the veto officially overturned, the Department of Justice faces mounting pressure to comply with the mandate and provide the American public with unredacted answers regarding the decades-long scandal."
+      ]
+    }
+  ],
+  "highlight": "The bipartisan vote marked the first veto override of Trump's second term, underscoring his changing political reality.",
+  "timeline": [],
+  "tags": [
+    "Donald Trump",
+    "Jeffrey Epstein",
+    "US Congress",
+    "politics",
+    "transparency"
+  ],
+  "socialSummary": "Congress overrides Donald Trump's veto to force the release of more government files concerning Jeffrey Epstein.",
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Capitol_at_Dusk_2.jpg/1920px-Capitol_at_Dusk_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "US Capitol at dusk as seen from the eastern side",
+    "credit": "Martin Falbisoner / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg",
+    "license": "CC BY-SA 3.0",
+    "provider": "wikimedia",
+    "query": "US Capitol building Washington DC",
+    "matchedBy": "idea"
+  },
+  "imageSearch": {
+    "query": "US Capitol building Washington DC",
+    "names": [
+      "Donald Trump",
+      "Jeffrey Epstein",
+      "US Congress"
+    ],
+    "subject": "US Capitol building exterior"
+  },
+  "sources": [
+    {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6082804/congress-overrides-trumps-veto-over-epstein-bill"
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss"
+    },
+    {
+      "name": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/18/arts/television/late-night-trump-epstein-files.html"
+    },
+    {
+      "name": "Euronews",
+      "url": "https://www.euronews.com/2026/12/18/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto"
+    }
+  ],
+  "sourceTitles": [
+    "Congress overrides Trump's veto over Epstein bill",
+    "Expert picks apart Trump’s defence of Epstein files veto",
+    "Late Night Blasts Trump’s ‘Donny De-Veto’ on Releasing More Epstein Files",
+    "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+    "US Congress almost unanimously overrides Trump's presidential veto to block release of remaining Epstein files",
+    "Defying Trump, Republican Congress quickly overrides his Epstein veto"
+  ],
+  "sourceCount": 6,
+  "importance": 8,
+  "breaking": false,
+  "publishedAt": "2026-12-18T09:28:22.450Z",
+  "updatedAt": "2026-12-18T09:28:22.450Z",
+  "readingMinutes": 2,
+  "facebook": null,
+  "ogImage": "/og/why-did-congress-override-donald-trumps-veto-on-the-epstein-files.jpg"
+}

@@ -1,26 +1,5 @@
 {
   "urls": {
-    "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html": 1796980155640,
-    "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece": 1796980155640,
-    "https://www.thehindu.com/news/international/eisenkot-ousts-netanyahu-as-israels-pm-but-challenges-await/article71802736.ece": 1796980155640,
-    "https://www.thehindu.com/news/international/gadi-eisenkotisraelprime-minister-whoare-ministers-in-new-government/article71803014.ece": 1796980155640,
-    "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/": 1796980155640,
-    "http://www.africanews.com/2026/12/11/gadi-eisenkot-becomes-israels-prime-minister-after-narrow-confidence-vote/": 1796980155640,
-    "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece": 1796980155640,
-    "https://www.thehindu.com/news/national/modi-congratulates-israels-new-prime-minister-eisenkot-hails-indias-enduring-friendship/article71801664.ece": 1796980155640,
-    "https://www.thehindu.com/news/international/eisenkot-on-course-to-become-israel-pm-ousting-netanyahu/article71799726.ece": 1796980155640,
-    "https://www.channelnewsasia.com/world/israel-gadi-eisenkot-new-prime-minister-next-test-6709206": 1796980155640,
-    "https://www.cbsnews.com/video/eisenkot-promises-new-chapter-israel-after-netanyahus-ouster/": 1796980155640,
-    "https://www.japantimes.co.jp/news/2026/12/11/world/politics/eisenkot-challenges/": 1796980155640,
-    "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss": 1796980155640,
-    "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-rdf": 1796980155640,
-    "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu": 1796980155640,
-    "https://www.nytimes.com/2026/12/10/us/politics/israel-eisenkot-netanyahu-democrats.html": 1796980155640,
-    "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html": 1796980155640,
-    "https://www.billboard.com/music/awards/2026-game-awards-full-nominations-list-winners-list-1236402883/": 1796980220917,
-    "https://www.channelnewsasia.com/lifestyle/living/grand-theft-auto-6-gta-game-year-winner-6709701": 1796980220917,
-    "https://www.nytimes.com/2026/12/10/arts/game-awards-winners-list-nominees.html": 1796980220917,
-    "https://variety.com/2026/gaming/awards/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111/": 1796980220917,
     "https://thehill.com/policy/healthcare/6275932-cdc-updates-measles-death-tally/": 1797045461975,
     "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss": 1797045461975,
     "https://www.wired.com/story/what-counts-as-a-measles-death/": 1797045461975,
@@ -154,11 +133,20 @@
     "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss": 1797559894513,
     "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss": 1797559894513,
     "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump": 1797559894513,
-    "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html": 1797559894513
+    "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html": 1797559894513,
+    "https://www.npr.org/2026/12/18/nx-s1-6084106/commerce-secretary-lutnick-faced-tough-questions-in-senate-over-nvidia-chips": 1797586051936,
+    "https://thehill.com/newsletters/technology/6289464-lutnick-spars-with-senate-panel/": 1797586051936,
+    "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal": 1797586051936,
+    "https://www.npr.org/2026/12/18/nx-s1-6082804/congress-overrides-trumps-veto-over-epstein-bill": 1797586090108,
+    "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss": 1797586090108,
+    "https://www.nytimes.com/2026/12/18/arts/television/late-night-trump-epstein-files.html": 1797586090108,
+    "https://www.euronews.com/2026/12/18/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto": 1797586090108,
+    "https://www.euronews.com/2026/12/18/us-congress-almost-unanimously-overrides-trumps-presidential-veto-to-block-release-of-rema": 1797586090108,
+    "https://www.japantimes.co.jp/news/2026/12/18/world/politics/congress-overrides-epstein-veto/": 1797586090108,
+    "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html": 1797586090108,
+    "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill": 1797586090108
   },
   "fps": {
-    "benjamin-eisenkot-gadi-israel-minister-netanyahu-prime-replaces": 1796980155640,
-    "2026-auto-awards-floored-full-game-grand-list": 1796980220917,
     "cdc-count-death-matches-measles-reporting-state-updates": 1797045461975,
     "avert-bill-government-happened-passes-senate-short-shutdown": 1797045477205,
     "700-blast-explosives-factory-injures-kills-serbia": 1797103841112,
@@ -181,6 +169,8 @@
     "affect-does-endometriosis-fertility-how": 1797547546239,
     "becomes-bill-congress-epstein-files-law-overrides-trump": 1797547555139,
     "2030-2034-cups-netflix-rights-wins-world": 1797559874537,
-    "board-cairo-deal-egypt-force-gaza-peace-police": 1797559894513
+    "board-cairo-deal-egypt-force-gaza-peace-police": 1797559894513,
+    "chips-commerce-faced-lutnick-nvidia-questions-secretary-senate": 1797586051936,
+    "bill-congress-epstein-overrides-trump-veto": 1797586090108
   }
 }

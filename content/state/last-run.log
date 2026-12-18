@@ -1,34 +1,25 @@
-02:10:56 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-02:10:56 collecting videos…
-02:10:56   video feed BBC News: 15 in feed, 5 kept
-02:10:56   video feed Al Jazeera English: 15 in feed, 5 kept
-02:10:56   video feed DW News: 15 in feed, 5 kept
-02:10:56   video feed FRANCE 24 English: 15 in feed, 5 kept
-02:10:56   video feed Sky News: 15 in feed, 5 kept
-02:10:56   video feed Reuters: 15 in feed, 5 kept
-02:10:56   video feed Associated Press: 15 in feed, 5 kept
-02:10:56 videos: saved 24
-02:10:56 collecting feeds…
-02:11:01 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-02:11:01 777 new items
-02:11:02 620 candidate stories
-02:11:02 categories needing stories: sports, entertainment, world, politics, technology → reserved sports
-02:11:02 writing: Netflix wins US rights for 2030 & 2034 World Cups (4 sources)
-02:11:03   source text: 1754 / 1754 / 1512 chars
-02:11:08   too close to source wording — rewriting
-02:11:15   ✓ published: /news/netflix-secures-exclusive-united-states-streaming-rights-for-upcoming/ [sports] image: wikimedia via idea "Netflix logo sign"
-02:11:15 writing: Board of Peace and Cairo sign deal to train new Gaza police force in Egypt (4 sources)
-02:11:15   source text: 3381 / 2953 / 2804 chars
-02:11:23   too close to source wording — rewriting
-02:11:38   ✓ published: /news/egypt-and-board-of-peace-pact-aims-to-train-civilian-police-for-gaza/ [world] image: openverse via name "Cairo"
-02:11:38 writing explainer for: Netflix wins US rights for 2030 & 2034 World Cups
-02:11:39 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-02:11:47 writer returned unusable output: { "headline": "Why are fans upset about Netflix streaming the World Cup?", "standfirst": "Netflix has secured exclusive US broadcast rights for the 2030 and
-02:11:47 done — 2 stories
+09:27:00 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+09:27:00 collecting videos…
+09:27:00   video feed BBC News: 15 in feed, 5 kept
+09:27:00   video feed Al Jazeera English: 15 in feed, 5 kept
+09:27:00   video feed DW News: 15 in feed, 5 kept
+09:27:00   video feed FRANCE 24 English: 15 in feed, 5 kept
+09:27:01   video feed Sky News: 15 in feed, 5 kept
+09:27:01   video feed Reuters: 15 in feed, 5 kept
+09:27:01   video feed Associated Press: 15 in feed, 5 kept
+09:27:01 videos: saved 24
+09:27:01 collecting feeds…
+09:27:06 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+09:27:06 621 new items
+09:27:07 513 candidate stories
+09:27:07 categories needing stories: politics, entertainment, technology, sports, world → reserved politics
+09:27:07 writing: Commerce Secretary Lutnick faced tough questions in Senate over Nvidia chips (3 sources)
+09:27:23   source text: 0 / 0 / 854 chars
+09:27:34   ✓ published: /news/us-commerce-secretary-questioned-over-exported-chips/ [politics] image: wikimedia via idea "Howard Lutnick"
+09:27:34 writing: Congress overrides Trump's veto over Epstein bill (6 sources)
+09:27:50   source text: 0 / 326 / 725 / 5633 / 1243 chars
+09:28:01   too close to source wording — rewriting
+09:28:15   ✓ published: /news/congress-rejects-presidential-veto-to-mandate-epstein-file-disclosures/ [politics] image: openverse via idea "United States Capitol building Washington"
+09:28:15 writing explainer for: Congress overrides Trump's veto over Epstein bill
+09:28:23   ✓ explainer: /news/why-did-congress-override-donald-trumps-veto-on-the-epstein-files/
+09:28:23 done — 2 stories
