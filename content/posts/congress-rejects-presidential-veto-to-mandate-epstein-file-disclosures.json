@@ -110,6 +110,9 @@
   "publishedAt": "2026-12-18T09:28:10.769Z",
   "updatedAt": "2026-12-18T09:28:10.769Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177444882681745",
+    "sharedAt": "2026-12-18T09:32:01.648Z"
+  },
   "ogImage": "/og/congress-rejects-presidential-veto-to-mandate-epstein-file-disclosures.jpg"
 }
