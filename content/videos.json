@@ -1,13 +1,45 @@
 {
-  "updatedAt": "2026-12-17T22:45:33.884Z",
+  "updatedAt": "2026-12-18T02:10:56.938Z",
   "videos": [
     {
-      "id": "_8FIsC3V4cI",
-      "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+      "id": "uzj5hxUVa3M",
+      "title": "How the US and China pushed Europe towards India",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-18T01:15:00.000Z",
+      "description": "The EU and India are calling their landmark trade agreement the \"mother of all deals.\" After two decades of negotiations, the agreement promises new economic opportunities for both sides. But it's about much more than tr"
+    },
+    {
+      "id": "Wa8Bk4vSNEM",
+      "title": "Republicans defy Trump and override veto to release Epstein files",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-17T22:29:07.000Z",
-      "description": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024, has been shortlisted for an Academy Award. The film, Close Your Eyes Hind, was co-produced by Al Jazeera. It recounts"
+      "publishedAt": "2026-12-18T01:00:55.000Z",
+      "description": "Republican lawmakers have joined Democrats to override Donald Trump's veto of a law forcing the release of more files on the late convicted sex offender, Jeffrey Epstein. The 415-5 House vote and 98-1 Senate vote mark a "
+    },
+    {
+      "id": "vph9xSFcQmQ",
+      "title": "EU regulators fine TikTok $2 billion for its addictive design",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-18T01:00:04.000Z",
+      "description": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) on Thursday for the platform's addictive design and demanded changes such as removing infinite scroll and autoplay that pr"
+    },
+    {
+      "id": "3G1EdYpVth4",
+      "title": "What has happened in the Iran war this year, and what might 2027 bring?",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-17T23:59:22.000Z",
+      "description": "Our BBC correspondents look back over events since the start of the US-Israel war with Iran and asking what next for 2027? In this special edition of Iran War Today.  "
+    },
+    {
+      "id": "9s1m6xs1oaM",
+      "title": "'Virginia is dancing': Giuffre family on Epstein files bill becoming law",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-17T23:08:34.000Z",
+      "description": "The family of Epstein victim Virginia Giuffre slammed Trump's comments that releasing more files would harm survivors."
     },
     {
       "id": "5T08DE5N4Bo",
@@ -18,38 +50,6 @@
       "description": "US Commerce Secretary Howard Lutnick faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump off"
     },
     {
-      "id": "oJvv1s7jO_E",
-      "title": "US Commerce Secretary Howard Lutnick faces questions from Senate banking committee.",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-17T22:15:27.000Z",
-      "description": ""
-    },
-    {
-      "id": "imAegXtMcnI",
-      "title": "Trump faces rare revolt over Epstein files as Congress overrides his veto",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-17T22:15:15.000Z",
-      "description": "Donald Trump is facing a rebellion from within his own party over the Epstein files. The Congress has voted overwhelmingly to override his veto of legislation demanding the release of more documents.  How damaging could "
-    },
-    {
-      "id": "7kvRdw8RapQ",
-      "title": "'The truth will prevail': Giuffre’s family react to landmark vote",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-17T21:59:00.000Z",
-      "description": "Congress has overturned Donald Trump's veto of a bill requiring further disclosure of Jeffrey Epstein files. Virginia Giuffre's family welcomes the decision and calls for justice."
-    },
-    {
-      "id": "dEyHJHWxdNo",
-      "title": "FBI arrests a pastor for allegedly using $2M in church funds for Tesla cars and home",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-17T21:35:57.000Z",
-      "description": "A Southern California church leader who called himself a “New Age Moses” was arrested for allegedly using $2 million solicited from congregants and ministry donors to rent a beachfront home and finance luxury vehicles, L"
-    },
-    {
       "id": "8T842M9XYYk",
       "title": "Israeli police blast water to disperse anti-government protesters",
       "channel": "Reuters",
@@ -58,20 +58,28 @@
       "description": "Israeli police used a water cannon to disperse anti-government protesters blocking roads in Jerusalem as demonstrators rallied against the country's new government."
     },
     {
-      "id": "9aYByBMlpXE",
-      "title": "Philippine Senate votes to impeach Vice President Sara Duterte",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-17T21:47:44.000Z",
-      "description": "The Philippine Senate has removed Vice President Sara Duterte from office, after a months-long impeachment trial."
+      "id": "062trecpJwM",
+      "title": "US states take AI giants to court over safety fears as US and China race for AI dominance",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-18T00:13:11.000Z",
+      "description": "Four US states are taking major American and Chinese AI companies to court. They want to stop the development and release of AI systems they say pose serious risks to children and public safety. But President Donald Trum"
     },
     {
-      "id": "MQ1a5tQQTFA",
-      "title": "Tunisians mark uprising's anniversary with protests over deteriorating conditions • FRANCE 24",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-17T21:24:56.000Z",
-      "description": "In tonight's edition, thousands of Tunisians protest against their country's economic stagnation as they also mark the 16th anniversary of the start of the Arab Spring. Also, lawmakers have called for an audit of Chinese"
+      "id": "IO3seLUdiqY",
+      "title": "Death toll rises to 33 in India coal mine explosion as families seek answers",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-18T00:00:14.000Z",
+      "description": "Rescue teams in India's West Bengal state have recovered the bodies of 15 more miners, bringing the death toll from Sunday's explosion to 33. "
+    },
+    {
+      "id": "z26gyekHu8w",
+      "title": "AP reporter describes Howard Lutnick as 'defensive' in Senate hearing",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-17T23:57:18.000Z",
+      "description": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on Thursday, and AP reporter Steven Sloan describes Lutnick as \"extremely defensive\" throughout the hearing. (AP video/River Zhang)"
     },
     {
       "id": "94Kmc5zCQ10",
@@ -82,28 +90,20 @@
       "description": "Andy Burnham has promised to abolish the House of Lords and replace it with a senate of nations and regions, as part of a wide-ranging 10-year plan he claims will \"turn Britain round\"."
     },
     {
-      "id": "IMeRrWz7noc",
-      "title": "Germany welcoming the Taliban?",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-17T20:00:21.000Z",
-      "description": "Germany insists it does not recognize the Taliban as Afghanistan's legitimate government. But in practice, it is relying on the Taliban's cooperation for deportations and allowing Taliban-appointed officials to play a ro"
-    },
-    {
-      "id": "vMCxNRVIKoQ",
-      "title": "How two asylum seekers came to the UK illegally to spy for Iran",
+      "id": "i4WTbuWGdyQ",
+      "title": "Harriet Harman: The palace 'should be happy' with Lords reform",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-17T18:00:32.000Z",
-      "description": "Two Iranian nationals who arrived in the UK illegally before spying for their country's security service have been jailed."
+      "publishedAt": "2026-12-17T23:06:29.000Z",
+      "description": "'It is just indefensible': On Electoral Dysfunction, Baroness Harriet Harman questions why Buckingham Palace are questioning plans to abolish the House of Lords. "
     },
     {
-      "id": "9rCOMLf6U-s",
-      "title": "Is your NeeDoh a fake? Here's how to avoid holiday toy scams",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-17T16:37:46.000Z",
-      "description": "Holiday shopping warning: Not every viral toy is what it claims to be. "
+      "id": "h_gohGqc7Bk",
+      "title": "US Congress overrides Epstein bill veto • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-17T21:55:44.000Z",
+      "description": "It's a stunning rebuke of Donald Trump by the US Congress, which is currently controlled by his own party. Both the House of Representatives and the Senate voted to override President Trump's veto of a bill requiring the"
     },
     {
       "id": "vmzn2AksNHc",
@@ -114,20 +114,28 @@
       "description": "Superhero films face growing audience fatigue despite billions in box-office earnings, with 'Avengers: Doomsday' set to test whether the genre can regain its appeal."
     },
     {
-      "id": "oLLMIY5Y6ho",
-      "title": "India and the EU sign huge Free Trade Agreement",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-17T18:00:28.000Z",
-      "description": "When Narendra Modi and Ursula von der Leyen signed the Free Trade Agreement between the European Union and India, it marked the end of 20 years of fraught negotiations."
+      "id": "uKlbwLxZvTk",
+      "title": "EU rallies behind Zelenskyy after Trump criticism",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-17T23:15:30.000Z",
+      "description": "EU leaders have welcomed Ukrainian President Volodymyr Zelenskyy to Brussels in a show of support after US President Donald Trump criticized him at the G20 summit, which Zelenskyy was not invited to. Trump questioned his"
     },
     {
-      "id": "zTgqcOSEov4",
-      "title": "Banksy: New artwork unveiled in Wales • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-17T17:03:31.000Z",
-      "description": "A new artwork by British street artist Banksy has appeared on the wall of a mobile phone and smoking accessories shop in the city of Newport in Wales. Called \"The office party\", it depicts a yellow hot-air balloon with a"
+      "id": "_8FIsC3V4cI",
+      "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-17T22:29:07.000Z",
+      "description": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024, has been shortlisted for an Academy Award. The film, Close Your Eyes Hind, was co-produced by Al Jazeera. It recounts"
+    },
+    {
+      "id": "QRjmuANbxf0",
+      "title": "Eisenkot has already reversed some Netanyahu policies in his first week",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-17T23:02:14.000Z",
+      "description": "A week after being sworn in, Israel's new government has already reversed some of former Prime Minister Benjamin Netanyahu's most divisive policies, hoping to heal the country's bitter divides and restore its internation"
     },
     {
       "id": "UrzDTAh15Qc",
@@ -138,28 +146,20 @@
       "description": ""
     },
     {
-      "id": "SAGnUPKlh4g",
-      "title": "Philippines: Unexplained millions spell the end of a presidential favorite?",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-17T19:42:28.000Z",
-      "description": "Sara Duterte was the early favorite to follow her father's footsteps to become the next president of the Philippines. But senators found the evidence against her too overwhelming and her explanations insufficient to acqu"
-    },
-    {
-      "id": "FpS29lr39W4",
-      "title": "How will the UK and EU benefit from entering into the space race?",
+      "id": "4CEdnpDR-Rg",
+      "title": "King Charles hits out at Andy Burnham in a constitutional clash",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-17T17:57:37.000Z",
-      "description": "How will the UK and EU benefit from entering into the space race?"
+      "publishedAt": "2026-12-17T23:04:45.000Z",
+      "description": "Andy Burnham has unveiled his 10-year plan to MPs - including proposals to scrap the Lords and replace it with an elected Senate. "
     },
     {
-      "id": "nImJlFmIRhM",
-      "title": "What to expect from Luigi Mangione's federal sentencing on Friday",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-17T12:32:32.000Z",
-      "description": "Luigi Mangione is set to be sentenced in federal court for the killing of UnitedHealthcare CEO Brian Thompson, more than two years after the fatal shooting in Manhattan. Prosecutors are seeking life in prison, while the "
+      "id": "MQ1a5tQQTFA",
+      "title": "Tunisians mark uprising's anniversary with protests over deteriorating conditions • FRANCE 24",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-17T21:24:56.000Z",
+      "description": "In tonight's edition, thousands of Tunisians protest against their country's economic stagnation as they also mark the 16th anniversary of the start of the Arab Spring. Also, lawmakers have called for an audit of Chinese"
     },
     {
       "id": "6MVFd1ccYEg",
@@ -170,28 +170,28 @@
       "description": "The Bank of England unexpectedly kept interest rates unchanged, wrong-footing many investors who had bet on a hike, but it said an increase might come at its next meeting in February if inflation pressures build."
     },
     {
-      "id": "5MSeRpONQwA",
-      "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+      "id": "IMeRrWz7noc",
+      "title": "Germany welcoming the Taliban?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-17T20:00:21.000Z",
+      "description": "Germany insists it does not recognize the Taliban as Afghanistan's legitimate government. But in practice, it is relying on the Taliban's cooperation for deportations and allowing Taliban-appointed officials to play a ro"
+    },
+    {
+      "id": "9aYByBMlpXE",
+      "title": "Philippine Senate votes to impeach Vice President Sara Duterte",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-17T17:28:05.000Z",
-      "description": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions over Israel's expanding military presence there. The strike came less than a week after Israel’s new Prime Minister Gadi Eisenkot "
+      "publishedAt": "2026-12-17T21:47:44.000Z",
+      "description": "The Philippine Senate has removed Vice President Sara Duterte from office, after a months-long impeachment trial."
     },
     {
-      "id": "CAp9bmNR7ko",
-      "title": "Au revoir, Emily in Paris! The series' economic and cultural impact on France • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-17T16:39:06.000Z",
-      "description": "Emily, the most American Parisienne, is back for a sixth and final season. Since it was first aired in October 2020, the series has become a global phenomenon. Behind the clichés and colourful outfits, the Netflix hit ha"
-    },
-    {
-      "id": "1Vjdoi-S0fI",
-      "title": "One blood test, 100 cancers: Hype or hope?",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-17T21:00:02.000Z",
-      "description": "Imagine being able to detect dozens of types of cancer with a single blood test, potentially before you even have symptoms. That is the promise of Galleri, a test developed by the American company Grail. This week, it re"
+      "id": "dEyHJHWxdNo",
+      "title": "FBI arrests a pastor for allegedly using $2M in church funds for Tesla cars and home",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-17T21:35:57.000Z",
+      "description": "A Southern California church leader who called himself a “New Age Moses” was arrested for allegedly using $2 million solicited from congregants and ministry donors to rent a beachfront home and finance luxury vehicles, L"
     }
   ]
 }

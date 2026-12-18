@@ -1,23 +1,34 @@
-22:45:33 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-22:45:33 collecting videos…
-22:45:33   video feed BBC News: 15 in feed, 5 kept
-22:45:33   video feed Al Jazeera English: 15 in feed, 5 kept
-22:45:33   video feed DW News: 15 in feed, 5 kept
-22:45:33   video feed FRANCE 24 English: 15 in feed, 5 kept
-22:45:33   video feed Sky News: 15 in feed, 5 kept
-22:45:33   video feed Reuters: 15 in feed, 5 kept
-22:45:33   video feed Associated Press: 15 in feed, 5 kept
-22:45:33 videos: saved 24
-22:45:33 collecting feeds…
-22:45:38 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-22:45:38 908 new items
-22:45:40 708 candidate stories
-22:45:40 categories needing stories: health, sports, entertainment, politics, technology, world → reserved health
-22:45:40 writing: How does endometriosis affect fertility? (1 sources)
-22:45:40   source text: 5041 chars
-22:45:48   ✓ published: /news/understanding-the-connection-between-endometriosis-and-fertility/ [health] image: wikimedia via subject "medical ultrasound scan"
-22:45:48 writing: New Epstein files bill becomes law after US Congress overrides Trump veto (11 sources)
-22:45:49   source text: 4516 / 7000 / 322 / 0 / 5244 chars
-22:45:55 writer returned unusable output: { "headline": "US Congress overrides presidential veto to enact new Epstein transparency law", "standfirst": "Lawmakers overwhelmingly rejected a presidenti
-22:45:55   skipped
-22:45:55 done — 1 stories
+02:10:56 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+02:10:56 collecting videos…
+02:10:56   video feed BBC News: 15 in feed, 5 kept
+02:10:56   video feed Al Jazeera English: 15 in feed, 5 kept
+02:10:56   video feed DW News: 15 in feed, 5 kept
+02:10:56   video feed FRANCE 24 English: 15 in feed, 5 kept
+02:10:56   video feed Sky News: 15 in feed, 5 kept
+02:10:56   video feed Reuters: 15 in feed, 5 kept
+02:10:56   video feed Associated Press: 15 in feed, 5 kept
+02:10:56 videos: saved 24
+02:10:56 collecting feeds…
+02:11:01 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+02:11:01 777 new items
+02:11:02 620 candidate stories
+02:11:02 categories needing stories: sports, entertainment, world, politics, technology → reserved sports
+02:11:02 writing: Netflix wins US rights for 2030 & 2034 World Cups (4 sources)
+02:11:03   source text: 1754 / 1754 / 1512 chars
+02:11:08   too close to source wording — rewriting
+02:11:15   ✓ published: /news/netflix-secures-exclusive-united-states-streaming-rights-for-upcoming/ [sports] image: wikimedia via idea "Netflix logo sign"
+02:11:15 writing: Board of Peace and Cairo sign deal to train new Gaza police force in Egypt (4 sources)
+02:11:15   source text: 3381 / 2953 / 2804 chars
+02:11:23   too close to source wording — rewriting
+02:11:38   ✓ published: /news/egypt-and-board-of-peace-pact-aims-to-train-civilian-police-for-gaza/ [world] image: openverse via name "Cairo"
+02:11:38 writing explainer for: Netflix wins US rights for 2030 & 2034 World Cups
+02:11:39 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+02:11:47 writer returned unusable output: { "headline": "Why are fans upset about Netflix streaming the World Cup?", "standfirst": "Netflix has secured exclusive US broadcast rights for the 2030 and
+02:11:47 done — 2 stories
