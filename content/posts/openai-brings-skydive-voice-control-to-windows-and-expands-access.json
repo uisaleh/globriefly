@@ -1,0 +1,104 @@
+{
+  "slug": "openai-brings-skydive-voice-control-to-windows-and-expands-access",
+  "status": "published",
+  "type": "news",
+  "category": "technology",
+  "region": "Global",
+  "headline": "OpenAI brings Skydive voice control to Windows and expands access",
+  "standfirst": "OpenAI has expanded its computer use tool to Windows and introduced a live video update for voice mode.",
+  "keyPoints": [
+    "OpenAI released its Skydive computer use tool for Windows following its macOS launch.",
+    "Skydive is temporarily available to ChatGPT Plus and Business Standard subscribers until January 2nd.",
+    "The new GPT-Live-1.2 model enables live video capabilities and multi-modal voice processing.",
+    "Fifteen new voices have been added, bringing the total to 41 options across 11 languages."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Artificial intelligence developer OpenAI has rolled out its rapid computer use tool, known as Skydive, to the Windows desktop application for ChatGPT. This expansion follows the initial launch of the voice-controlled automation feature on macOS earlier in the same week. The technology allows users to operate their personal computers through verbal commands issued directly to the software interface. The deployment on Windows makes the capability accessible to a much broader demographic of desktop computer users worldwide.",
+        "Alongside the desktop integration, the organisation has temporarily broadened access to the feature for lower-priced subscription tiers. When Skydive first debuted, it was restricted exclusively to high-cost Pro and Business Premium accounts. However, until January second, users on the ChatGPT Plus and Business Standard tiers can trial the technology for a limited duration of one hour per week. This move allows a wider audience to experience the tool without immediately committing to the most expensive corporate packages.",
+        "In a related development, the company updated its voice capabilities with the release of the GPT-Live-1.2 model across multiple platforms. This new model allows the chatbot system to process audio and live video input simultaneously during active conversations. Users can share their screens or cameras to receive real-time guidance or translation assistance from the artificial intelligence. The update also introduces fifteen new voices, expanding the total selection to forty-one distinct voice options across eleven different languages."
+      ]
+    },
+    {
+      "heading": "Background and context of the updates",
+      "paragraphs": [
+        "The introduction of Skydive and the GPT-Live-1.2 model represents a significant evolution in how humans interact with digital assistants. Earlier iterations of voice technology relied on sequential turn-taking, where the system waited for a user to finish speaking before generating a reply. Recent architectural shifts toward duplex processing have enabled much more fluid, conversational exchanges by handling speech generation and input simultaneously. The integration of live video handling builds directly upon these advancements to create a more immersive multi-modal experience.",
+        "These rapid product rollouts highlight an intensely competitive landscape within the artificial intelligence sector. Similar live visual capabilities are offered by established technology giants through competing products such as Google Lens and Apple Visual Intelligence. Furthermore, rival artificial intelligence research firms like Anthropic continue to update their own conversational audio features in parallel. The market is thus driven by a continuous cycle of feature releases aimed at capturing user engagement across various operating systems."
+      ]
+    },
+    {
+      "heading": "Perspectives and objectives of the developer",
+      "paragraphs": [
+        "Representatives for the organisation have highlighted the remarkable swiftness of the newly introduced Skydive computer control tool. Testing conducted by technology analysts has described the performance as remarkably responsive and efficient during typical computer operations. To utilise the functionality, users must grant explicit permission for the software to record audio and monitor screen contents. The developer has formally stated that it does not permanently retain these captured audio files or screen images.",
+        "Regarding the GPT-Live-1.2 rollout, the creators intend for the live video functionality to serve practical everyday needs. The system is specifically marketed as a useful aid for tasks involving written text translation or step-by-step instructional guidance. The firm has emphasised that camera activation is entirely optional and will never turn on automatically when launching a voice session. This new model has now been established as the default setting for all standard, professional, and enterprise subscribers."
+      ]
+    },
+    {
+      "heading": "Wider industry impact and significance",
+      "paragraphs": [
+        "The convergence of voice command capabilities and computer automation tools marks a major milestone for personal computing interfaces. By allowing software to interpret visual data from screens and cameras in real-time, digital assistants transition from passive search engines into active workspace participants. This shift promises to redefine productivity standards for professionals who rely on multi-application environments for daily tasks. Streamlining complex workflows through simple spoken instructions could eventually alter how people navigate operating systems altogether.",
+        "Nevertheless, the expansion of such powerful tools raises important considerations regarding digital privacy and data security. Granting an artificial intelligence application continuous access to screen contents and audio streams requires robust safeguarding mechanisms to maintain user trust. As these features become standard across major desktop platforms, regulatory scrutiny and user demand for transparent data handling will undoubtedly intensify. The success of these deployments depends heavily on how securely the underlying systems manage sensitive visual and auditory information."
+      ]
+    },
+    {
+      "heading": "Future outlook and upcoming deadlines",
+      "paragraphs": [
+        "Users wishing to test the Skydive feature on standard subscription tiers must take note of the upcoming promotional expiration date. The complimentary one-hour weekly access window for Plus and Business Standard subscribers is scheduled to close on January second. After this deadline, access terms for the automation tool may revert or require higher-tier subscriptions depending on future corporate decisions. Observers will be monitoring whether the temporary trial successfully converts casual users into long-term subscribers for the premium plans.",
+        "Looking ahead, the artificial intelligence industry is expected to pursue even deeper integration between voice models and desktop environments. Competitors will likely respond with their own advanced computer use features to match the rapid pace set by recent product launches. As underlying models continue to process live video and audio streams with greater efficiency, desktop operating systems will likely incorporate native artificial intelligence controls more deeply. Further updates from major developers are anticipated as the race to dominate multi-modal computing accelerates."
+      ]
+    }
+  ],
+  "highlight": "The technology allows users to operate their personal computers through verbal commands issued directly to the software interface.",
+  "timeline": [],
+  "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "Windows",
+    "macOS",
+    "Artificial Intelligence"
+  ],
+  "socialSummary": "OpenAI brings its Skydive voice control tool to Windows and updates ChatGPT voice mode with live video capabilities.",
+  "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Hand_holding_smartphone_with_ChatGPT_and_OpenAI_text_%2852917312010%29.jpg",
+    "alt": "Hand holding smartphone with ChatGPT and OpenAI text (52917312010)",
+    "credit": "Jernej Furman from Slovenia / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/w/index.php?curid=134006175",
+    "license": "CC BY 2.0",
+    "provider": "openverse",
+    "query": "OpenAI",
+    "matchedBy": "name"
+  },
+  "imageSearch": {
+    "query": "ChatGPT desktop app Windows",
+    "names": [
+      "OpenAI",
+      "ChatGPT",
+      "Windows"
+    ],
+    "subject": "computer screen showing chatbot application"
+  },
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    },
+    {
+      "name": "Engadget",
+      "url": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/"
+    }
+  ],
+  "sourceTitles": [
+    "ChatGPT’s Skydive voice control is now on Windows",
+    "ChatGPT's voice mode can see now too"
+  ],
+  "sourceCount": 2,
+  "importance": 8,
+  "breaking": false,
+  "publishedAt": "2026-12-19T00:27:05.337Z",
+  "updatedAt": "2026-12-19T00:27:05.337Z",
+  "readingMinutes": 4,
+  "facebook": null,
+  "ogImage": "/og/openai-brings-skydive-voice-control-to-windows-and-expands-access.jpg"
+}

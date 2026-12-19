@@ -1,43 +1,25 @@
-21:05:49 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-21:05:49 collecting videos…
-21:05:49   video feed BBC News: 15 in feed, 5 kept
-21:05:49   video feed Al Jazeera English: 15 in feed, 5 kept
-21:05:49   video feed DW News: 15 in feed, 5 kept
-21:05:49   video feed FRANCE 24 English: 15 in feed, 5 kept
-21:05:49   video feed Sky News: 15 in feed, 5 kept
-21:05:50   video feed Reuters: 15 in feed, 5 kept
-21:05:50   video feed Associated Press: 15 in feed, 5 kept
-21:05:50 videos: saved 24
-21:05:50 collecting feeds…
-21:05:53 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-21:05:53 853 new items
-21:05:55 702 candidate stories
-21:05:55 categories needing stories: business, technology, science, entertainment, world, sports → reserved business
-21:05:55 writing: Sportsbooks took in a record $16.96 billion last year. The bill for America’s gambling addicts is landing on your health plan (2 sources)
-21:05:56   source text: 1258 / 5455 chars
-21:06:02   too close to source wording — rewriting
-21:06:15   ✓ published: /news/as-sports-betting-revenues-surge-treatment-costs-shift-to-health-plans/ [business] image: none
-21:06:15 writing: Ukraine hits Crimea bridge to Russia with fresh strike (7 sources)
-21:06:15   source text: 4194 / 3246 / 3248 chars
-21:06:22 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-21:06:31 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-DOMException [TimeoutError]: The operation was aborted due to timeout
-    at node:internal/deps/undici/undici:14976:13
-    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
-    at async callGemini (file:///home/runner/work/globriefly/globriefly/agent/llm.mjs:65:19)
-    at async generate (file:///home/runner/work/globriefly/globriefly/agent/llm.mjs:132:36)
-    at async main (file:///home/runner/work/globriefly/globriefly/agent/run.mjs:154:19)
+00:26:53 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+00:26:53 collecting videos…
+00:26:53   video feed BBC News: 15 in feed, 5 kept
+00:26:53   video feed Al Jazeera English: 15 in feed, 5 kept
+00:26:53   video feed DW News: 15 in feed, 5 kept
+00:26:53   video feed FRANCE 24 English: 15 in feed, 5 kept
+00:26:53   video feed Sky News: 15 in feed, 5 kept
+00:26:53   video feed Reuters: 15 in feed, 5 kept
+00:26:53   video feed Associated Press: 15 in feed, 5 kept
+00:26:53 videos: saved 24
+00:26:53 collecting feeds…
+00:26:57 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+00:26:57 767 new items
+00:26:58 631 candidate stories
+00:26:58 categories needing stories: technology, science, health, entertainment, world, business, sports → reserved technology
+00:26:58 writing: ChatGPT’s Skydive voice control is now on Windows (2 sources)
+00:26:58   source text: 1603 / 1600 chars
+00:27:06   ✓ published: /news/openai-brings-skydive-voice-control-to-windows-and-expands-access/ [technology] image: openverse via name "OpenAI"
+00:27:06 writing: Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO (10 sources)
+00:27:07   source text: 6435 / 3886 / 7000 chars
+00:27:12   too close to source wording — rewriting
+00:27:20   ✓ published: /news/luigi-mangione-receives-prison-term-exceeding-35-years-for-executive/ [world] image: wikimedia via name "Luigi Mangione"
+00:27:20 writing explainer for: Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
+00:27:25 writer returned unusable output: { "headline": "Why was Luigi Mangione sentenced to 35 years in prison?", "standfirst": "Luigi Mangione has received a federal prison sentence of over 35 yea
+00:27:25 done — 2 stories
