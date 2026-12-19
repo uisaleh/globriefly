@@ -1,13 +1,93 @@
 {
-  "updatedAt": "2026-12-19T06:07:38.215Z",
+  "updatedAt": "2026-12-19T12:01:50.147Z",
   "videos": [
     {
-      "id": "efuuhVQIxEs",
-      "title": "Hegseth casts himself apart from ‘boring’ conservatives",
+      "id": "737O26J768k",
+      "title": "French parliament passes 2027 budget as no-confidence measures fail • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-19T11:42:39.000Z",
+      "description": "France's parliament late Friday completed passage of the 2027 state budget, after four no-confidence motions from the far left failed to garner enough support. The minority government had used a special provision in the "
+    },
+    {
+      "id": "EldZJfDAGJw",
+      "title": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-19T05:19:56.000Z",
-      "description": "US Defense Secretary Pete Hegseth delivered a campaign-style speech at Turning Point USA’s AmericaFest, urging conservatives to fight what he called radical ideologies. Turning Point USA is a conservative group establish"
+      "publishedAt": "2026-12-19T11:19:42.000Z",
+      "description": "UNIFIL, established in 1978, is set to withdraw from Lebanon after almost 50 years. It has suffered the highest fatalities of any UN peacekeeping mission, losing nearly 350 personnel. Al Jazeera revisits some of the dead"
+    },
+    {
+      "id": "Vh0FrEhHeZQ",
+      "title": "'Bibles, babies, borders and bullets': Hegseth's campaign-style speech at AmericaFest",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-19T11:05:53.000Z",
+      "description": "Pete Hegseth took the stage at AmericaFest with a fiery speech, focusing on his vision for the country rather than his role as defense secretary. That vision, he told the crowd, can be summed up with an alliteration: “Bi"
+    },
+    {
+      "id": "kmrLnER1erQ",
+      "title": "Mum reveals images of son's tragic accident in warning over deadly e-scooters",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-19T11:05:14.000Z",
+      "description": "Parents are being warned against buying e-bikes and e-scooters for children this Christmas because of growing concerns over serious accidents, illegal speed modifications and potentially deadly fires caused by tampered l"
+    },
+    {
+      "id": "byFZWeySc-I",
+      "title": "Modi's India: Friends with everyone, allies with no one?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-19T11:00:13.000Z",
+      "description": "India buys weapons from Europe while maintaining close ties with Russia. What's behind Narendra Modi's strategy of keeping all options open?  "
+    },
+    {
+      "id": "f7GHDXd9RV4",
+      "title": "Why have all these cyber attacks been happening?",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-19T10:31:53.000Z",
+      "description": "Subscribe to our channel here: https://bbc.in/bbcnews"
+    },
+    {
+      "id": "QnhH19LcDSw",
+      "title": "Mangione sentenced, Chef 'Jacky' funeral, 'Dunesday'",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-19T01:48:20.000Z",
+      "description": "Luigi Mangione has been sentenced to more than 35 years in federal prison. Mourners gather to remember Jie Cai Liang, who died after an assault in a New York Subway station. A day of Republican defiance exposes the limit"
+    },
+    {
+      "id": "d6zUMOG8v9w",
+      "title": "Foreign fighters in the Russia-Ukraine war: Colombian soldiers train in Ukraine • FRANCE 24",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-19T11:10:29.000Z",
+      "description": "Many Colombian soldiers are now fighting in Ukraine, lured by the comparatively high salaries, but also by a sense of adventure and of helping a good cause."
+    },
+    {
+      "id": "cgnt3Q1jQto",
+      "title": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-19T11:08:19.000Z",
+      "description": "Israel has launched a major military operation across the occupied West Bank, deploying additional forces and closing more than 50 checkpoints and several entrances. Political analyst Xavier Abu Eid is on the outskirts o"
+    },
+    {
+      "id": "8XKRs28gz0E",
+      "title": "AP Top Stories December 19",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-19T11:00:50.000Z",
+      "description": "Here’s the latest for Saturday, December 19th: U.S. Defense Secretary Pete Hegseth delivers a campaign-style speech at Turning Point USA’s AmericaFest in Phoenix; second Google engineer resigns over concerns about AI saf"
+    },
+    {
+      "id": "f2cNA8M6oos",
+      "title": "Luigi Mangione jailed for more than 35 years over healthcare boss killing",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-19T10:03:52.000Z",
+      "description": "Coming to you live from the heart of London, Mornings brings you the day's essential stories - and drives the conversation with agenda-setting interviews."
     },
     {
       "id": "VlcIHTekuNo",
@@ -18,20 +98,12 @@
       "description": "Lawmakers in Germany's upper house of parliament, the Bundesrat, have voted to setup a commission to examine whether the far-right Alternative for Germany party is unconstitutional. The expert panel has until November 20"
     },
     {
-      "id": "ly0HV03VB20",
-      "title": "Man who spent 23 years in jail is one of 17 who say a detective framed them. They will get $260M",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-19T04:45:07.000Z",
-      "description": "Antonio Spraggs is one of dozens who accused retired Chicago police detective Reynaldo Guevara of framing them for murder. He and 16 others will receive more than $260 million from the city to settle lawsuits against Gue"
-    },
-    {
-      "id": "ZBSjuW46_Ic",
-      "title": "Why Donald Trump wants to scrap Daylight Saving Time",
+      "id": "N3JAWt1Es6A",
+      "title": "Impressive Christmas light show in London is AI-generated.",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-19T01:30:33.000Z",
-      "description": "President Donald Trump has voiced his support for a bill going through Congress which aims to move the United States to Daylight Saving Time permanently and abolish changing the clocks bi-annually."
+      "publishedAt": "2026-12-19T09:55:57.000Z",
+      "description": "Subscribe to our channel here: https://bbc.in/bbcnews"
     },
     {
       "id": "K_EcmPpjzEs",
@@ -42,14 +114,6 @@
       "description": "Miniature therapy horses and Santa Claus brought Christmas cheer to young patients in the paediatric ward at Athens' Onassis Hospital, visiting children being treated for congenital heart conditions."
     },
     {
-      "id": "ErppFsq7uLw",
-      "title": "Luigi Mangione sentenced to more than 35 years",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-18T23:05:34.000Z",
-      "description": "Two years after killing health insurance boss Brian Thompson, Luigi Mangione has been sentenced to more than 35 years in prison on federal stalking charges. "
-    },
-    {
       "id": "DmfLBssXaok",
       "title": "UK PM wants to replace the unelected chamber with an elected Senate • FRANCE 24 English",
       "channel": "FRANCE 24 English",
@@ -58,12 +122,28 @@
       "description": "Britain cannot be a museum state. Prime minister Andy Burnham defends his plan to scrap one the country's oldest institutions, the House of Lords in a ten year plan. The King has intervened, with Buckingham Palace issuin"
     },
     {
-      "id": "qONYq1KtD_k",
-      "title": "Hezbollah supporters launch fireworks toward govt headquarters",
+      "id": "Jpuzb1DjUgg",
+      "title": "Nepal Seeks Justice for Fallen UN Peacekeepers in Syria",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-19T04:01:42.000Z",
-      "description": "Pro-Hezbollah protesters fired fireworks at security forces near the Grand Serail, Lebanon’s government headquarters. The group’s supporters have staged weeks of demonstrations over the government’s decision to prosecute"
+      "publishedAt": "2026-12-19T10:55:18.000Z",
+      "description": "Nepal’s foreign minister has travelled to Syria and Israel to demand clarification over the killing of four Nepali UN peacekeepers in an Israeli airstrike in southern Syria, as Kathmandu calls for an independent investig"
+    },
+    {
+      "id": "ezPaMuu-XDM",
+      "title": "Slovenian cave best known for its baby dragons transformed into living Nativity",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-19T10:27:44.000Z",
+      "description": "Slovenia's Postojna Cave has been transformed into an underground stage for its annual Living Nativity, featuring more than 100 performers bringing 18 biblical scenes to life. The festive production takes visitors throug"
+    },
+    {
+      "id": "6xA-e1-Pmi8",
+      "title": "The Wrap",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-19T09:25:42.000Z",
+      "description": "The Wrap will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight."
     },
     {
       "id": "NjF8jNsuCS8",
@@ -74,20 +154,12 @@
       "description": "Defense spending in Japan is set to surge. It's cabinet has approved a 66.3 trillion yen (€383 billion) five-year defense budget. Prime Minister Sanae Takaichi says the big boost is urgent and necessary to safeguard Japa"
     },
     {
-      "id": "xQA0AdAeyMU",
-      "title": "Broken water main causes a large sinkhole in Brooklyn",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-19T03:52:50.000Z",
-      "description": "A 20-inch water main break caused a large sinkhole in Brooklyn’s Sunset Park neighborhood early Friday, prompting evacuations from four buildings and suspending R train service in both directions. Officials said the inte"
-    },
-    {
-      "id": "dfWbOfLL5wc",
-      "title": "Republicans defy Trump over the Epstein Files",
+      "id": "5aox63nexrY",
+      "title": "Young Africans hired to play video games for Chinese players.",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-19T00:45:14.000Z",
-      "description": "President Trump’s last minute attempt to stop the release of more Epstein files has been overwhelmingly rejected by Congress."
+      "publishedAt": "2026-12-19T08:54:41.000Z",
+      "description": "Subscribe to our channel here: https://bbc.in/bbcnews"
     },
     {
       "id": "9LI6puTmq5Y",
@@ -98,100 +170,28 @@
       "description": "Actors Dwayne Johnson, Kevin Hart, Jack Black and Karen Gillan walked the red carpet ahead of the Hollywood premiere for \"Jumanji: Open World\" at the TCL Chinese Theatre on December 16."
     },
     {
+      "id": "kIuNyDsYhRk",
+      "title": "India’s food safety crisis: A growing threat to public health",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-19T09:00:06.000Z",
+      "description": "India feeds 1.4 billion people daily."
+    },
+    {
+      "id": "ly0HV03VB20",
+      "title": "Man who spent 23 years in jail is one of 17 who say a detective framed them. They will get $260M",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-19T04:45:07.000Z",
+      "description": "Antonio Spraggs is one of dozens who accused retired Chicago police detective Reynaldo Guevara of framing them for murder. He and 16 others will receive more than $260 million from the city to settle lawsuits against Gue"
+    },
+    {
       "id": "ryiRRP86wtg",
       "title": "Why is there so little political opposition to Putin in Russia?",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
       "publishedAt": "2026-12-18T20:39:36.000Z",
       "description": "Why is there so little political opposition to Putin in Russia?"
-    },
-    {
-      "id": "inV89Iyz7zc",
-      "title": "The World This Year. 2026 Wrapped. 2027 Foretold. • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-18T21:20:17.000Z",
-      "description": "Gavin Lee presents the end of year Season Finale of The World This Week. 2026: Through the Looking Glass, and asks the panel of journalistic ‘fates’ for predictions in 2027. He is joined by Vivienne Walt, Paris Correspon"
-    },
-    {
-      "id": "JI181McMJZ0",
-      "title": "Bolivian teachers clash with police at rally against education reforms",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-19T03:12:08.000Z",
-      "description": "Rural and urban teachers faced tear gas as they protested against reforms that would weaken controls over Bolivia’s technical and professional training schools. A 6-month state of emergency had ended one day earlier, fir"
-    },
-    {
-      "id": "EIfjavTIrfk",
-      "title": "India mine blast toll rises above 40",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-19T01:30:05.000Z",
-      "description": "The death toll after Sunday's blast at a coal mine in India's West Bengal has passed 40, with hopes of finding survivors fading. Rescue operations were suspended for several hours on Friday after a ventilation fan broke "
-    },
-    {
-      "id": "2b3l7diICJo",
-      "title": "Man who had 3 ‘last meals’ on death row says 'you'll never get the death penalty right'",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-18T23:56:52.000Z",
-      "description": "Glossip and his wife spoke to The Associated Press on Friday, a day after a judge sentenced him to the nearly 30 years he has already served for a 1997 motel killing in Oklahoma. He was on the brink of execution three ti"
-    },
-    {
-      "id": "novMdrXVwYY",
-      "title": "Is this fake space mission secretly racist?",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-19T00:00:36.000Z",
-      "description": "Four streamers and a brain rot character on a secret Nasa mission which turned fatal - this fake narrative, known as the 2011 Jupiter Incident, has taken TikTok by storm in recent weeks. "
-    },
-    {
-      "id": "iZTsHTqt5U4",
-      "title": "'Dunesday' fans swarm Hollywood theaters for 'cinematic weekend'",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-18T20:37:07.000Z",
-      "description": "‘Dunesday’ brought fans to cinemas worldwide as ‘Avengers: Doomsday’ and ‘Dune: Part Three’ went head-to-head, with their combined ticket sales potentially smashing North America's previous box office records."
-    },
-    {
-      "id": "7_6j0iVb1Ok",
-      "title": "Grooming gangs inquiry | Rochdale whistleblower speaks to Sky News at end of first week",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-18T19:19:20.000Z",
-      "description": "⚠️ WARNING: This live stream includes graphic descriptions of sexual assault and violence - as well as strong and offensive language."
-    },
-    {
-      "id": "uskMoeOcdpA",
-      "title": "Southeast Asians 'tricked' into fighting for Russia in Ukraine • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-18T16:11:06.000Z",
-      "description": "Hundreds of men from Southeast Asia are now serving in the Russian army, and families across the region are urging their governments to bring them home. Many say they were lured with false promises of safe jobs. One recr"
-    },
-    {
-      "id": "dTP5Q82hdSE",
-      "title": "Secret burial sites found in Mexico amid outcry over missing",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-19T03:05:50.000Z",
-      "description": "Mexican authorities and relatives of missing people have located at least 10 burial sites in northern Mexico. The discoveries come amid a nationwide crisis in which around 130,000 people have disappeared over the past 20"
-    },
-    {
-      "id": "H2TCOJnAXLU",
-      "title": "Can E4-R4 prevent a forever war?",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-19T00:23:02.000Z",
-      "description": "It's been joked about as \"R2‑D2,\" but E4‑R4 might be the most unusual diplomatic table in Europe right now: four Western powers – Germany, France, Italy and the UK – talking maritime security with Turkey, Pakistan, Saudi"
-    },
-    {
-      "id": "YtZEmyJ9dOU",
-      "title": "Andy Burnham wants to abolish the House of Lords after 700 years",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-18T23:09:28.000Z",
-      "description": "British Prime Minister Andy Burnham has proposed abolishing the House of Lords and replacing it with an elected second chamber called the Senate of the Nations and Regions. The proposal has also drawn a rare intervention"
     }
   ]
 }
