@@ -1,53 +1,53 @@
 {
-  "updatedAt": "2026-12-19T20:13:34.135Z",
+  "updatedAt": "2026-12-19T23:50:55.646Z",
   "videos": [
     {
-      "id": "NGzPHsquBU0",
-      "title": "Europe's 1.8 billion dollar bet on AI drones: Helsing explained",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-19T20:00:28.000Z",
-      "description": "Helsing has raised $1.8 billion in funding. Now the German startup is developing its own AI-piloted combat drone from scratch, and Stephanie Lingemann is the woman leading the project. DW went inside the company's Bavari"
-    },
-    {
-      "id": "sRKJwc__NN4",
-      "title": "🎟️ 'Dunesday' fans swarm Hollywood theaters for 'cinematic weekend'",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-19T20:00:04.000Z",
-      "description": "Fans filled Hollywood movie theaters to watch \"Avengers: Doomsday\" and \"Dune: Part Three\" — a box office showdown known as \"Dunesday\" that could smash records."
-    },
-    {
-      "id": "EJ2p0v3LV8E",
-      "title": "Why does London say Wallahi?",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-19T19:49:32.000Z",
-      "description": "Arabic has made its way into London’s everyday language. Walk down the street and you’d expect to hear wallahi, habibi and yallah. Why?"
-    },
-    {
-      "id": "siU-aSSqtJk",
-      "title": "Thousands protest cost of living in France as 70,000 officers deployed across country",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-19T18:51:41.000Z",
-      "description": "Watch coverage from Paris as workers and students protest against the rising cost of living. The French government said an estimated 73,000 people took to the streets and around 70,000 police officers were deployed."
-    },
-    {
-      "id": "iwPPz1kGens",
-      "title": "France deploys massive police presence for new cost of living protests • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-19T17:53:00.000Z",
-      "description": "70,000 police officers were deployed nationwide across France to stop new protests over the cost of living before they could even take hold. The government imposed sweeping restrictions, citing fears of violence and loot"
-    },
-    {
-      "id": "7E-f-9TLLR0",
-      "title": "Fish feeding time at department store in Taiwan capital takes on a Christmas twist",
+      "id": "ObDpH0-AWKs",
+      "title": "JD Vance faces difficult reception at a Turning Point USA convention",
       "channel": "Associated Press",
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-19T16:14:26.000Z",
-      "description": "A diver dressed as Santa Claus feeds fish inside an aquarium at the Dayeh Takashimaya Department Store in Taipei, Taiwan. The store’s Christmas tradition sees mermaid coach Airi Chueh interact with children watching from"
+      "publishedAt": "2026-12-19T23:23:16.000Z",
+      "description": "Vice President JD Vance fought through boos and heckles on Saturday at Turning Point USA’s annual convention as he acknowledged young conservatives’ disappointment but dismissed his critics as “a few ankle biters.”"
+    },
+    {
+      "id": "2iU4xGGrxR8",
+      "title": "ACE Award 2026: Uruguay hosts Sheikh Tamim anti-corruption ceremony",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-19T23:11:18.000Z",
+      "description": "The 2026 Sheikh Tamim Bin Hamad Al Thani Anti-Corruption Excellence Award will be announced in Uruguay this year. It aims to highlight exemplary actions and good practices to promote anti-corruption models worldwide."
+    },
+    {
+      "id": "qq-C-pW5PCg",
+      "title": "Sky correspondent challenges far-right former Israeli minister at protests",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-19T23:05:36.000Z",
+      "description": "Sky's Yousra Elbagir was in Tel Aviv to witness the protests and challenged the former national security minister Itamar Ben-Gvir."
+    },
+    {
+      "id": "BcYVqG6KVY4",
+      "title": "Why do footballers \"fall down to stay ahead\"? A new study tries to find out... • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-19T22:59:03.000Z",
+      "description": "Football is a technical sport as well as a tactical sport, where teams will do anything to gain a slight advantage over their opponent, and sometimes that involves the dark arts. A new study by academics at the Universit"
+    },
+    {
+      "id": "3DJG36VgRjc",
+      "title": "France deploys 70,000 police as cost-of-living protests return",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-19T22:30:33.000Z",
+      "description": "Hundreds of people have been arrested in France as protesters return to the streets over the rising cost of living. The French government announced the deployment of around 70,000 police and special forces officers to pr"
+    },
+    {
+      "id": "B7sQ7NmZ0pU",
+      "title": "Young people fear AI is taking their jobs",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-19T20:20:57.000Z",
+      "description": "As AI does more jobs that junior white-collar entry-level workers used to do, discontent is growing in many countries that already are wrestling with high levels of youth unemployment."
     },
     {
       "id": "DwsKuZsFT-w",
@@ -58,52 +58,52 @@
       "description": "Across Houston, black poles with small black boxes have been appearing on roads and in neighbourhoods. They're Flock cameras: AI-powered licence plate readers that record every car that passes, including its make, model,"
     },
     {
-      "id": "1u36QVD_iCE",
-      "title": "FDA approves a blood test for up to 100 types of cancer. But how reliable is it?",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-19T18:45:39.000Z",
-      "description": "The FDA has approved Galleri, a blood test designed to detect signs of up to 100 types of cancer. But massive clinical trials failed to show a significant overall reduction in advanced cancer diagnoses. Here's what you n"
-    },
-    {
-      "id": "TDjvB7FZRrw",
-      "title": "Suspected drug trafficking ringleader extradited to US from Costa Rica",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-19T19:41:41.000Z",
-      "description": "Guobin Tam Zhang, a naturalized citizen arrested in October, was extradited to the United States on suspicion of leading an international cocaine trafficking and money laundering network."
-    },
-    {
-      "id": "w4PCL_UlefQ",
-      "title": "Jerusalem’s Latin Patriarch visits Gaza City",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-19T19:27:50.000Z",
-      "description": "Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City, saying the international community has failed Gaza and urging action to address the situation. He called for patience"
-    },
-    {
-      "id": "w8vGrLv74eQ",
-      "title": "Sir Ranulph Fiennes' stepson speaks out after wife's power of attorney suspended",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-19T18:08:55.000Z",
-      "description": "Sir Ranulph Fiennes' stepson Alex Millington-Coates has told Sky News he feels \"elated and validated\" after a judge suspended his wife Louise's lasting power of attorney."
-    },
-    {
-      "id": "UrxPgyc17x0",
-      "title": "Ukrainian journalists risk conscription as tensions with government mount • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-19T16:39:01.000Z",
-      "description": "Ukraine's government speaks freely to foreign reporters about the conflict, but when faced with domestic scrutiny, its relations with Ukrainian journalists appear to be strained. Ukrainska Pravda, one of the country's mo"
-    },
-    {
-      "id": "YcTCO12F98k",
-      "title": "As 2026 ends, Antarctica's penguins face a challenging future",
+      "id": "7E-f-9TLLR0",
+      "title": "Fish feeding time at department store in Taiwan capital takes on a Christmas twist",
       "channel": "Associated Press",
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-19T12:04:48.000Z",
-      "description": "Antarctica's penguin populations have faced another challenging year, with unusually low sea ice and rising temperatures putting pressure on colonies. While some species are finding ways to adapt to changing conditions, "
+      "publishedAt": "2026-12-19T16:14:26.000Z",
+      "description": "A diver dressed as Santa Claus feeds fish inside an aquarium at the Dayeh Takashimaya Department Store in Taipei, Taiwan. The store’s Christmas tradition sees mermaid coach Airi Chueh interact with children watching from"
+    },
+    {
+      "id": "RBBSIoKyqYw",
+      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-19T21:56:37.000Z",
+      "description": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest, killing five people and injuring 61 in the districts of Gopalganj and Madaripur."
+    },
+    {
+      "id": "1qy36LBKfys",
+      "title": "Sir Ranulph Fiennes's stepson 'elated and validated' after court ruling",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-19T22:20:41.000Z",
+      "description": "The wife of adventurer Sir Ranulph Fiennes has had her power of attorney suspended following concerns that family and friends have been blocked from seeing him."
+    },
+    {
+      "id": "yq58QBbE4Jc",
+      "title": "Raving in the face of war: Inside Ukraine’s wartime techno scene • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-19T22:56:55.000Z",
+      "description": "In wartime Ukraine, the dance floor has become a place of resistance. From Kyiv to Kharkiv, despite air raids, blackouts and curfews, civilians and soldiers are finding refuge in techno music. France 24's Mélina Huet and"
+    },
+    {
+      "id": "PI3myfpl4TU",
+      "title": "Luigi Mangione sentenced to prison, rejects portrayal as a hero",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-19T21:00:03.000Z",
+      "description": "Luigi Mangione has been sentenced to more than 35 years in prison on federal stalking charges in connection with the killing of UnitedHealthcare CEO Brian Thompson in 2024."
+    },
+    {
+      "id": "sRKJwc__NN4",
+      "title": "🎟️ 'Dunesday' fans swarm Hollywood theaters for 'cinematic weekend'",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-19T20:00:04.000Z",
+      "description": "Fans filled Hollywood movie theaters to watch \"Avengers: Doomsday\" and \"Dune: Part Three\" — a box office showdown known as \"Dunesday\" that could smash records."
     },
     {
       "id": "PBVCzJxYmW4",
@@ -114,44 +114,60 @@
       "description": ""
     },
     {
-      "id": "lRQgM16nQn0",
-      "title": "How Nigeria’s presidential election is a referendum on the economy",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-19T16:40:55.000Z",
-      "description": "Nigerians will head to the polls on January 16, 2027 to either elect a new president or to keep the one they have — Bola Tinubu. But Tinubu has introduced painful economic reforms he defends as necessary to fix the count"
+      "id": "YcTCO12F98k",
+      "title": "Antarctica's penguins face a challenging future as 2026 ends",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-19T12:04:48.000Z",
+      "description": "Antarctica's penguin populations have faced another challenging year, with unusually low sea ice and rising temperatures putting pressure on colonies. While some species are finding ways to adapt to changing conditions, "
     },
     {
-      "id": "rZZlxHvSV2U",
-      "title": "WARNING: GRAPHIC CONTENT: Witness video captures fireball in suspected Nigerian gas blast",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-19T19:41:34.000Z",
-      "description": "THIS VIDEO CONTAINS SENSITIVE FOOTAGE THAT MAY DISTURB SOME VIEWERS: Witness footage verified by Reuters captured the moment a large fireball rose from the Festac Town area of Lagos as an explosion and a blaze tore throu"
-    },
-    {
-      "id": "4C8BXBZZdbs",
-      "title": "Why has Nigeria's national power grid crashed again?",
+      "id": "EJ2p0v3LV8E",
+      "title": "Why does London say Wallahi?",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-19T18:00:22.000Z",
-      "description": "Nationwide power cuts across Nigeria. Its electricity grid crashed twice in two days this week."
+      "publishedAt": "2026-12-19T19:49:32.000Z",
+      "description": "Arabic has made its way into London’s everyday language. Walk down the street and you’d expect to hear wallahi, habibi and yallah. Why?"
     },
     {
-      "id": "C1z3ZnmuFU0",
-      "title": "Sinkhole opens up in Brooklyn",
+      "id": "AMlvy0__eVc",
+      "title": "Cambridge Chancellor Lord Smith steps back amid misconduct investigation",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-19T15:53:33.000Z",
-      "description": "A burst water main is being blamed for the creation of a huge sinkhole at a busy interchange on Brooklyn's Fourth Avenue."
+      "publishedAt": "2026-12-19T21:39:38.000Z",
+      "description": "Cambridge University Chancellor Lord Chris Smith has stepped back from some duties as an independent investigation into allegations of inappropriate relationships with students continues."
     },
     {
-      "id": "nU2v0bujfD4",
-      "title": "US says Somali refugees without permanent residence can be deported • FRANCE 24 English",
+      "id": "svdPkY4cpj4",
+      "title": "Netanyahu supporters clash with police as thousands protest Israel’s new government • FRANCE 24",
       "channel": "FRANCE 24 English",
       "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-19T16:22:52.000Z",
-      "description": "The US State Department said Friday that Somali refugees living in the United States who lack permanent resident status could be deported because they \"present serious adverse foreign policy consequences.\""
+      "publishedAt": "2026-12-19T21:34:01.000Z",
+      "description": "Just over a week into his premiership, Gadi Eisenkot is facing mounting pressure on the streets of Israel. Thousands of right-wing protesters have descended on Tel Aviv, denouncing his government's reliance on Arab lawma"
+    },
+    {
+      "id": "GihodAH2tNM",
+      "title": "Romania blames Russia for drone attacks",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-19T20:47:31.000Z",
+      "description": "Romania and the EU have blamed Russia after three commercial vessels were hit in the Black Sea. In a post on X, French President Emmanuel Macron called it another escalation by Moscow."
+    },
+    {
+      "id": "TDjvB7FZRrw",
+      "title": "Suspected drug trafficking ringleader extradited to US from Costa Rica",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-19T19:41:41.000Z",
+      "description": "Guobin Tam Zhang, a naturalized citizen arrested in October, was extradited to the United States on suspicion of leading an international cocaine trafficking and money laundering network."
+    },
+    {
+      "id": "CCBWpF-QpJI",
+      "title": "Judge suspends legendary explorer's wife's power of attorney",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-19T13:00:18.000Z",
+      "description": "The family of Sir Ranulph Fiennes say they're hopeful they'll see him at Christmas, after a judge's decision to suspend his wife's power of attorney. "
     },
     {
       "id": "Vh0FrEhHeZQ",
@@ -162,36 +178,20 @@
       "description": "Pete Hegseth took the stage at AmericaFest with a fiery speech, focusing on his vision for the country rather than his role as defense secretary. That vision, he told the crowd, can be summed up with an alliteration: “Bi"
     },
     {
-      "id": "xFG7gZWL8tA",
-      "title": "Spies, hacks and existential threats: A year of AI chaos",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-19T12:00:23.000Z",
-      "description": "2026 was the year AI changed everything. But was it also the year we began to lose control?"
-    },
-    {
-      "id": "5vacPEWuidM",
-      "title": "The dangerous rebirth of theater nukes",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-19T15:16:47.000Z",
-      "description": "Vladimir Putin’s tactical nuclear weapons backstopping his war on Ukraine. Xi Jinping’s 'Guam-killer' nukes tailored for supporting an invasion of Taiwan or a face-off with the US in the South China Sea or elsewhere in t"
-    },
-    {
-      "id": "O-fKK2aVkPk",
-      "title": "South Korean 'grandfather' mountaineers mark Christmas",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-19T16:36:27.000Z",
-      "description": "Christmas came early to a popular hill in Seoul as South Korean mountaineers in Santa costumes scaled the rocks."
-    },
-    {
-      "id": "LanIJxYe4VI",
-      "title": "Fighting across Yemen’s Marib as government forces report strikes on Houthis",
+      "id": "w4PCL_UlefQ",
+      "title": "Jerusalem’s Latin Patriarch visits Gaza City",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-19T17:44:14.000Z",
-      "description": "Yemeni government forces say they have carried out coordinated strikes against Ansarullah Houthi positions across several frontlines in the Marib region. The fighting stretches from southern Marib through the west and no"
+      "publishedAt": "2026-12-19T19:27:50.000Z",
+      "description": "Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City, saying the international community has failed Gaza and urging action to address the situation. He called for patience"
+    },
+    {
+      "id": "C1z3ZnmuFU0",
+      "title": "Sinkhole opens up in Brooklyn",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-19T15:53:33.000Z",
+      "description": "A burst water main is being blamed for the creation of a huge sinkhole at a busy interchange on Brooklyn's Fourth Avenue."
     }
   ]
 }
