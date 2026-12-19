@@ -111,6 +111,9 @@
   "publishedAt": "2026-12-19T20:13:57.574Z",
   "updatedAt": "2026-12-19T20:13:57.574Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177601782681745",
+    "sharedAt": "2026-12-19T20:17:34.851Z"
+  },
   "ogImage": "/og/deadly-clashes-erupt-in-bangladesh-over-exiled-leaders-return.jpg"
 }
