@@ -101,6 +101,9 @@
   "publishedAt": "2026-12-19T12:01:59.203Z",
   "updatedAt": "2026-12-19T12:01:59.203Z",
   "readingMinutes": 4,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177564840681745",
+    "sharedAt": "2026-12-19T12:05:40.297Z"
+  },
   "ogImage": "/og/federal-judge-orders-administration-to-reinstate-billions-in-green.jpg"
 }
