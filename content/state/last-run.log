@@ -1,23 +1,23 @@
-16:57:07 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-16:57:07 collecting videos…
-16:57:07   video feed BBC News: 15 in feed, 5 kept
-16:57:07   video feed Al Jazeera English: 15 in feed, 5 kept
-16:57:07   video feed DW News: 15 in feed, 5 kept
-16:57:07   video feed FRANCE 24 English: 15 in feed, 5 kept
-16:57:07   video feed Sky News: 15 in feed, 5 kept
-16:57:07   video feed Reuters: 15 in feed, 5 kept
-16:57:07   video feed Associated Press: 15 in feed, 5 kept
-16:57:07 videos: saved 24
-16:57:07 collecting feeds…
-16:57:08 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-16:57:08 518 new items
-16:57:09 412 candidate stories
-16:57:09 categories needing stories: health, sports, entertainment, politics, business, technology → reserved health
-16:57:09 writing: Scientists engineer ready-to-use T cells that recognize solid tumors in 3 distinct ways (1 sources)
-16:57:09   source text: 6396 chars
-16:57:14   too close to source wording — rewriting
-16:57:25   ✓ published: /news/novel-off-the-shelf-t-cells-target-solid-tumors-via-three-distinct/ [health] image: none
-16:57:25 writing: Death toll in migrant shipwreck off Italy rises to 19, including 9 children (5 sources)
-16:57:25   source text: 1861 / 1060 / 1760 chars
-16:57:32   ✓ published: /news/nineteen-migrants-lose-their-lives-in-tragic-shipwreck-near-italian/ [world] image: wikimedia via name "Lampedusa"
-16:57:32 done — 2 stories
+20:13:33 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+20:13:33 collecting videos…
+20:13:33   video feed BBC News: 15 in feed, 5 kept
+20:13:34   video feed Al Jazeera English: 15 in feed, 5 kept
+20:13:34   video feed DW News: 15 in feed, 5 kept
+20:13:34   video feed FRANCE 24 English: 15 in feed, 5 kept
+20:13:34   video feed Sky News: 15 in feed, 5 kept
+20:13:34   video feed Reuters: 15 in feed, 5 kept
+20:13:34   video feed Associated Press: 15 in feed, 5 kept
+20:13:34 videos: saved 24
+20:13:34 collecting feeds…
+20:13:37 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+20:13:37 541 new items
+20:13:37 434 candidate stories
+20:13:37 categories needing stories: sports, entertainment, politics, business, technology → reserved sports
+20:13:37 writing: Liverpool v Tottenham: Premier League – live (2 sources)
+20:13:37   source text: 7000 / 626 chars
+20:13:43   ✓ published: /news/cody-gakpo-inspires-liverpool-to-a-hard-fought-win-over-tottenham/ [sports] image: openverse via idea "Cody Gakpo Liverpool"
+20:13:43 writing: Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina (5 sources)
+20:13:44   source text: 3227 / 1934 / 2384 chars
+20:13:49   too close to source wording — rewriting
+20:13:58   ✓ published: /news/deadly-clashes-erupt-in-bangladesh-over-exiled-leaders-return/ [world] image: openverse via idea "Sheikh Hasina"
+20:13:58 done — 2 stories
