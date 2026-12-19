@@ -109,6 +109,9 @@
   "publishedAt": "2026-12-19T06:08:05.833Z",
   "updatedAt": "2026-12-19T06:08:05.833Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177534252681745",
+    "sharedAt": "2026-12-19T06:11:46.797Z"
+  },
   "ogImage": "/og/trump-announces-plans-for-renewed-dialogue-with-north-korean-leader.jpg"
 }

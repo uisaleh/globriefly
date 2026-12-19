@@ -84,6 +84,9 @@
   "publishedAt": "2026-12-19T06:07:51.510Z",
   "updatedAt": "2026-12-19T06:07:51.510Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177534084681745",
+    "sharedAt": "2026-12-19T06:11:24.578Z"
+  },
   "ogImage": "/og/mathematicians-criticise-ai-firm-researcher-over-abrupt-proof.jpg"
 }
