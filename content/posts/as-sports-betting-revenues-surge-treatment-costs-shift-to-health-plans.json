@@ -95,6 +95,9 @@
   "publishedAt": "2026-12-18T21:06:14.505Z",
   "updatedAt": "2026-12-18T21:06:14.505Z",
   "readingMinutes": 4,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177510396681745",
+    "sharedAt": "2026-12-19T00:30:39.093Z"
+  },
   "ogImage": "/og/as-sports-betting-revenues-surge-treatment-costs-shift-to-health-plans.jpg"
 }
