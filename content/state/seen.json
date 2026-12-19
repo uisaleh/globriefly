@@ -1,17 +1,5 @@
 {
   "urls": {
-    "https://thehill.com/policy/healthcare/6275932-cdc-updates-measles-death-tally/": 1797045461975,
-    "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss": 1797045461975,
-    "https://www.wired.com/story/what-counts-as-a-measles-death/": 1797045461975,
-    "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates": 1797045477205,
-    "https://www.scmp.com/news/world/united-states-canada/article/3377812/us-senate-passes-bill-keep-government-open-sends-it-trump": 1797045477205,
-    "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html": 1797045477205,
-    "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss": 1797045477205,
-    "https://www.japantimes.co.jp/news/2026/12/12/world/politics/us-congress-funding-bill-passes-shutdown/": 1797045477205,
-    "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html": 1797045477205,
-    "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/": 1797045477205,
-    "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown": 1797045477205,
-    "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/": 1797045477205,
     "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss": 1797103841112,
     "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/": 1797103841112,
     "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area": 1797103841112,
@@ -156,11 +144,14 @@
     "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss": 1797640039145,
     "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing": 1797640039145,
     "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf": 1797640039145,
-    "https://www.channelnewsasia.com/world/luigi-mangione-murder-case-sentencing-35-years-6726111": 1797640039145
+    "https://www.channelnewsasia.com/world/luigi-mangione-murder-case-sentencing-35-years-6726111": 1797640039145,
+    "https://www.newscientist.com/article/2605378-the-latest-mathpocalypse-drop-is-a-new-low-for-responsible-scientific-disclosure/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS": 1797660468414,
+    "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/": 1797660485196,
+    "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html": 1797660485196,
+    "https://www.channelnewsasia.com/world/donald-trump-kim-jong-un-meeting-6726571": 1797660485196,
+    "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year": 1797660485196
   },
   "fps": {
-    "cdc-count-death-matches-measles-reporting-state-updates": 1797045461975,
-    "avert-bill-government-happened-passes-senate-short-shutdown": 1797045477205,
     "700-blast-explosives-factory-injures-kills-serbia": 1797103841112,
     "335-lopes-oliveira-stream-ufc-where": 1797103856277,
     "g20-join-participation-putin-rules-summit-trump-virtually": 1797150689260,
@@ -185,6 +176,8 @@
     "chips-commerce-faced-lutnick-nvidia-questions-secretary-senate": 1797586051936,
     "bill-congress-epstein-overrides-trump-veto": 1797586090108,
     "chatgpt-control-now-skydive-voice-windows": 1797640024087,
-    "ceo-healthcare-killing-luigi-mangione-prison-sentenced-years": 1797640039145
+    "ceo-healthcare-killing-luigi-mangione-prison-sentenced-years": 1797640039145,
+    "disclosure-drop-latest-low-mathpocalypse-responsible-scientific": 1797660468414,
+    "kim-korea-meet-next-north-sometime-trump-year": 1797660485196
   }
 }

@@ -1,25 +1,25 @@
-00:26:53 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-00:26:53 collecting videos…
-00:26:53   video feed BBC News: 15 in feed, 5 kept
-00:26:53   video feed Al Jazeera English: 15 in feed, 5 kept
-00:26:53   video feed DW News: 15 in feed, 5 kept
-00:26:53   video feed FRANCE 24 English: 15 in feed, 5 kept
-00:26:53   video feed Sky News: 15 in feed, 5 kept
-00:26:53   video feed Reuters: 15 in feed, 5 kept
-00:26:53   video feed Associated Press: 15 in feed, 5 kept
-00:26:53 videos: saved 24
-00:26:53 collecting feeds…
-00:26:57 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-00:26:57 767 new items
-00:26:58 631 candidate stories
-00:26:58 categories needing stories: technology, science, health, entertainment, world, business, sports → reserved technology
-00:26:58 writing: ChatGPT’s Skydive voice control is now on Windows (2 sources)
-00:26:58   source text: 1603 / 1600 chars
-00:27:06   ✓ published: /news/openai-brings-skydive-voice-control-to-windows-and-expands-access/ [technology] image: openverse via name "OpenAI"
-00:27:06 writing: Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO (10 sources)
-00:27:07   source text: 6435 / 3886 / 7000 chars
-00:27:12   too close to source wording — rewriting
-00:27:20   ✓ published: /news/luigi-mangione-receives-prison-term-exceeding-35-years-for-executive/ [world] image: wikimedia via name "Luigi Mangione"
-00:27:20 writing explainer for: Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
-00:27:25 writer returned unusable output: { "headline": "Why was Luigi Mangione sentenced to 35 years in prison?", "standfirst": "Luigi Mangione has received a federal prison sentence of over 35 yea
-00:27:25 done — 2 stories
+06:07:19 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+06:07:19 collecting videos…
+06:07:37   video feed BBC News: 15 in feed, 5 kept
+06:07:37   video feed Al Jazeera English: 15 in feed, 5 kept
+06:07:37   video feed DW News: 15 in feed, 5 kept
+06:07:38   video feed FRANCE 24 English: 15 in feed, 5 kept
+06:07:38   video feed Sky News: 15 in feed, 5 kept
+06:07:38   video feed Reuters: 15 in feed, 5 kept
+06:07:38   video feed Associated Press: 15 in feed, 5 kept
+06:07:38 videos: saved 24
+06:07:38 collecting feeds…
+06:07:41 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+06:07:41 551 new items
+06:07:41 461 candidate stories
+06:07:41 categories needing stories: science, health, sports, entertainment, world, business, technology → reserved science
+06:07:41 writing: The latest mathpocalypse drop is a new low for responsible scientific disclosure (1 sources)
+06:07:42   source text: 5552 chars
+06:07:52   ✓ published: /news/mathematicians-criticise-ai-firm-researcher-over-abrupt-proof/ [science] image: none
+06:07:52 writing: Trump says to meet North Korea’s Kim ‘sometime next year’ (4 sources)
+06:07:52   source text: 2004 / 2231 / 0 / 539 chars
+06:07:58   too close to source wording — rewriting
+06:08:07   ✓ published: /news/trump-announces-plans-for-renewed-dialogue-with-north-korean-leader/ [world] image: openverse via idea "Donald Trump Mar-a-Lago"
+06:08:07 writing explainer for: Trump says to meet North Korea’s Kim ‘sometime next year’
+06:08:11   ✓ explainer: /news/why-are-donald-trump-and-kim-jong-un-planning-to-meet/
+06:08:11 done — 2 stories
