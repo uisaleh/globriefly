@@ -1,31 +1,23 @@
-12:01:49 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-12:01:49 collecting videos…
-12:01:49   video feed BBC News: 15 in feed, 5 kept
-12:01:49   video feed Al Jazeera English: 15 in feed, 5 kept
-12:01:49   video feed DW News: 15 in feed, 5 kept
-12:01:49   video feed FRANCE 24 English: 15 in feed, 5 kept
-12:01:50   video feed Sky News: 15 in feed, 5 kept
-12:01:50   video feed Reuters: 15 in feed, 5 kept
-12:01:50   video feed Associated Press: 15 in feed, 5 kept
-12:01:50 videos: saved 24
-12:01:50 collecting feeds…
-12:01:51 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-12:01:51 430 new items
-12:01:52 345 candidate stories
-12:01:52 categories needing stories: politics, health, sports, entertainment, business, technology → reserved politics
-12:01:52 writing: Judge Orders Trump Administration to Restore Billions in Grants to Blue States (2 sources)
-12:01:52   source text: 0 / 0 chars
-12:02:02   ✓ published: /news/federal-judge-orders-administration-to-reinstate-billions-in-green/ [politics] image: wikimedia via idea "Rita Lin federal court"
-12:02:02 writing: US soldier who won $400,000 on Polymarket from Maduro bet convicted of wire fraud (6 sources)
-12:02:03   source text: 3191 / 2889 / 2690 chars
-12:02:07   too close to source wording — rewriting
-12:02:10 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-12:02:24   ✓ published: /news/us-soldier-convicted-of-wire-fraud-over-prediction-market-bets-on/ [world] image: wikimedia via name "Maduro"
-12:02:25 done — 2 stories
+16:57:07 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+16:57:07 collecting videos…
+16:57:07   video feed BBC News: 15 in feed, 5 kept
+16:57:07   video feed Al Jazeera English: 15 in feed, 5 kept
+16:57:07   video feed DW News: 15 in feed, 5 kept
+16:57:07   video feed FRANCE 24 English: 15 in feed, 5 kept
+16:57:07   video feed Sky News: 15 in feed, 5 kept
+16:57:07   video feed Reuters: 15 in feed, 5 kept
+16:57:07   video feed Associated Press: 15 in feed, 5 kept
+16:57:07 videos: saved 24
+16:57:07 collecting feeds…
+16:57:08 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+16:57:08 518 new items
+16:57:09 412 candidate stories
+16:57:09 categories needing stories: health, sports, entertainment, politics, business, technology → reserved health
+16:57:09 writing: Scientists engineer ready-to-use T cells that recognize solid tumors in 3 distinct ways (1 sources)
+16:57:09   source text: 6396 chars
+16:57:14   too close to source wording — rewriting
+16:57:25   ✓ published: /news/novel-off-the-shelf-t-cells-target-solid-tumors-via-three-distinct/ [health] image: none
+16:57:25 writing: Death toll in migrant shipwreck off Italy rises to 19, including 9 children (5 sources)
+16:57:25   source text: 1861 / 1060 / 1760 chars
+16:57:32   ✓ published: /news/nineteen-migrants-lose-their-lives-in-tragic-shipwreck-near-italian/ [world] image: wikimedia via name "Lampedusa"
+16:57:32 done — 2 stories
