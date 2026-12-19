@@ -103,6 +103,9 @@
   "publishedAt": "2026-12-19T23:51:05.700Z",
   "updatedAt": "2026-12-19T23:51:05.700Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177612834681745",
+    "sharedAt": "2026-12-19T23:54:34.853Z"
+  },
   "ogImage": "/og/avengers-doomsday-smashes-box-office-records-with-massive-opening.jpg"
 }
