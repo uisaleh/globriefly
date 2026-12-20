@@ -1,21 +1,25 @@
-10:45:26 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-10:45:26 collecting videos…
-10:45:27   video feed BBC News: 15 in feed, 5 kept
-10:45:27   video feed Al Jazeera English: 15 in feed, 5 kept
-10:45:27   video feed DW News: 15 in feed, 5 kept
-10:45:27   video feed FRANCE 24 English: 15 in feed, 5 kept
-10:45:27   video feed Sky News: 15 in feed, 5 kept
-10:45:27   video feed Reuters: 15 in feed, 5 kept
-10:45:27   video feed Associated Press: 15 in feed, 5 kept
-10:45:27 videos: saved 24
-10:45:27 collecting feeds…
-10:45:28 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-10:45:28 450 new items
-10:45:28 364 candidate stories
-10:45:28 categories needing stories: technology, science, politics, business → reserved technology
-10:45:28 writing: I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up (1 sources)
-10:45:29   source text: 6002 chars
-10:45:30 gemini gemini-3.5-flash-lite failed (503): {
+16:05:21 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+16:05:21 collecting videos…
+16:05:21   video feed BBC News: 15 in feed, 5 kept
+16:05:21   video feed Al Jazeera English: 15 in feed, 5 kept
+16:05:22   video feed DW News: 15 in feed, 5 kept
+16:05:22   video feed FRANCE 24 English: 15 in feed, 5 kept
+16:05:22   video feed Sky News: 15 in feed, 5 kept
+16:05:22   video feed Reuters: 15 in feed, 5 kept
+16:05:22   video feed Associated Press: 15 in feed, 5 kept
+16:05:22 videos: saved 24
+16:05:22 collecting feeds…
+16:05:24 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+16:05:24 510 new items
+16:05:25 398 candidate stories
+16:05:25 categories needing stories: politics, technology, science, business, world → reserved politics
+16:05:25 writing: Senate passes resolution banning sexual relationships between senators, staff (2 sources)
+16:05:25   source text: 0 / 1514 chars
+16:05:32   too close to source wording — rewriting
+16:05:40   ✓ published: /news/us-senate-adopts-total-ban-on-intimate-ties-between-lawmakers-and-staff/ [politics] image: openverse via idea "US Capitol building Washington DC"
+16:05:40 writing: 20 Best Books of 2026 (5 sources)
+16:05:40   source text: 7000 / 7000 / 7000 chars
+16:05:43 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -23,11 +27,17 @@
   }
 }
 
-10:45:42   too close to source wording — rewriting
-10:45:48 writer returned unusable output: { "headline": "OpenAI introduces Skydive software to let users control devices by voice", "standfirst": "A new generative artificial intelligence tool from 
-10:45:48   skipped
-10:45:48 writing: Cyberattack hits Australia’s Home Affairs Department (5 sources)
-10:46:04   source text: 2590 / 0 / 2267 / 3727 chars
-10:46:12 writer returned unusable output: { "headline": "Australia's Home Affairs Department targeted in ongoing cyberattack wave", "standfirst": "Australia’s Department of Home Affairs has suffered
-10:46:12   skipped
-10:46:12 done — 0 stories
+16:05:50 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+DOMException [TimeoutError]: The operation was aborted due to timeout
+    at node:internal/deps/undici/undici:14976:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async callGemini (file:///home/runner/work/globriefly/globriefly/agent/llm.mjs:65:19)
+    at async generate (file:///home/runner/work/globriefly/globriefly/agent/llm.mjs:132:36)
+    at async main (file:///home/runner/work/globriefly/globriefly/agent/run.mjs:154:19)

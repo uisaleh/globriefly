@@ -1,45 +1,125 @@
 {
-  "updatedAt": "2026-12-20T10:45:27.139Z",
+  "updatedAt": "2026-12-20T16:05:22.198Z",
   "videos": [
     {
-      "id": "Boh5s8n-ofc",
-      "title": "Brief: US approves more weapons for Israel as it kills 4 UN observers in Syria",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-20T10:31:07.000Z",
-      "description": "This week:  436 days since the declaration of a ceasefire in Gaza, Israel has killed at least 1,788 Palestinians there. The US approved more weapons for Israel. Israel killed four UN observers in Syria. The UN declined t"
-    },
-    {
-      "id": "O9bYoiaQ_CU",
-      "title": "Police officers injured in Israeli anti-government protests encouraged by Netanyahu",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-20T10:17:51.000Z",
-      "description": "Coming to you live from the heart of London, Mornings brings you the day's essential stories - and drives the conversation with agenda-setting interviews."
-    },
-    {
-      "id": "Fz9UcUxPA_I",
-      "title": "Hezbollah holds major rally in Beirut amid tensions with Lebanese government • FRANCE 24 English",
+      "id": "t6_yVeBM0qE",
+      "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed • FRANCE 24 English",
       "channel": "FRANCE 24 English",
       "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-20T10:16:59.000Z",
-      "description": "Filippo Dionigi, senior politics lecturer at Bristol University specialised in the Middle East."
+      "publishedAt": "2026-12-20T15:36:58.000Z",
+      "description": "Shots fired at Hezbollah supporters returning from a mass protest against Lebanon's authorities in Beirut killed at least one person on Sunday."
     },
     {
-      "id": "gbiP8uDNy9s",
-      "title": "Casino millions: How a Czech village profits from gambling",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-20T10:00:00.000Z",
-      "description": "Just 800 residents, a massive casino and millions in tax revenue. The Czech village of Rozvadov has become a gambling hotspot, attracting players from across Europe. While some risk losing everything, locals benefit from"
+      "id": "v4YQIZmOedI",
+      "title": "Briefings against King Charles over House of Lords plan must stop, says Downing Street",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-20T15:26:45.000Z",
+      "description": "Downing Street has said \"unauthorised briefings\" against King Charles III must \"stop immediately\" after Buckingham Palace made a rare public intervention over plans to scrap the House of Lords."
     },
     {
-      "id": "mWgn0oyAGg4",
-      "title": "A spill at an Anglo American copper mine in Chile pollutes Santiago's main waterway",
+      "id": "BV0IM1dLOVo",
+      "title": "Rohingya ‘held for ransom’ on uninhabited Thai island",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-20T15:00:11.000Z",
+      "description": "More than 100 people from Bangladesh and Myanmar, including ethnic Rohingya, have been found on an uninhabited island near Thailand's tourist hotspot of Krabi. Authorities believe they were being held for ransom and have"
+    },
+    {
+      "id": "mMazG-a4GVs",
+      "title": "Holy Land’s top Catholic leader presides over Christmas Mass in Gaza City",
       "channel": "Associated Press",
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-20T09:20:00.000Z",
-      "description": "Chile's National Disaster Prevention and Response Service (Senapred) reported on Saturday a new spill at one of the mining operations of British mining company Anglo American in the Chilean Andes. The incident adds to a "
+      "publishedAt": "2026-12-20T14:40:31.000Z",
+      "description": "Cardinal Pierbattista Pizzaballa, the Latin Patriarch of Jerusalem, presided over Christmas Mass at the Holy Family Church in Gaza City on Sunday, concluding his four-day visit to the Gaza Strip. (Produced by Wafaa Shura"
+    },
+    {
+      "id": "mS-EawMhB20",
+      "title": "Israel protests turn violent as Netanyahu calls to topple government",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-20T14:24:09.000Z",
+      "description": "Protests encouraged by Israel's former Prime Minister Benjamin Netanyahu turn violent again in Tel Aviv. US Vice President JD Vance is heckled at Turning Point USA's AmericaFest. And how Mexican waterways are being choke"
+    },
+    {
+      "id": "AOOodxnD3Yk",
+      "title": "World's largest wind farm goes online",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-20T14:01:40.000Z",
+      "description": "The world's largest offshore wind farm has started sending electricity to UK homes - and could eventually power 3.3 million households."
+    },
+    {
+      "id": "w-hS_aIeUqc",
+      "title": "Pro-Netanyahu protest in Tel Aviv turns violent",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-20T12:46:54.000Z",
+      "description": "Thousands of pro-Netanyahu protesters took to the streets in Israel this weekend, blocking a major highway, setting bonfires, and attacking Arab citizens. It’s the largest turnout yet since Prime Minister Gadi Eisenkot t"
+    },
+    {
+      "id": "g5Ov13_UV6Q",
+      "title": "France holds teens on terror charges over suspected plot against hard-left • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-20T15:35:25.000Z",
+      "description": "French prosecutors have charged two teenagers with terror offences over a suspected plot to attack targets including the headquarters of the hard-left France Unbowed (LFI) party, a judicial source said on Sunday."
+    },
+    {
+      "id": "_Dx-WFXPfl8",
+      "title": "Google AI researcher warns of an \"AI Chernobyl\" risk",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-20T11:32:53.000Z",
+      "description": "A leading Google engineer has stepped down over AI safety, saying the industry could trigger its own version of Chernobyl."
+    },
+    {
+      "id": "2xRwcpAzcfg",
+      "title": "Mediterranean migration: Why the journey to Europe remains deadly",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-20T14:28:00.000Z",
+      "description": "Thousands of migrants and refugees continue to risk dangerous sea crossings in an attempt to reach Europe through the Mediterranean."
+    },
+    {
+      "id": "01a3MiAp5WE",
+      "title": "US military video shows a strike that killed 4 on an alleged drug boat in the Caribbean",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-20T12:45:08.000Z",
+      "description": "The U.S. military says it killed four people in a lethal strike Saturday on a small boat in the Caribbean Sea, while a separate attack a day earlier on a vessel in the eastern Pacific Ocean left three survivors. Both str"
+    },
+    {
+      "id": "VLiK9vU5jiI",
+      "title": "Vance confronts heckler at Turning Point event",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-20T13:04:44.000Z",
+      "description": "“I hear the few ankle biters out there.” JD Vance challenged a heckler to join him onstage after being interrupted during a speech at a Turning Point USA event in Phoenix."
+    },
+    {
+      "id": "8NMG2uyPiuc",
+      "title": "How police are responding to raised terror threat level this Christmas",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-20T13:00:34.000Z",
+      "description": "In April, the UK terror threat level was increased from substantial to severe. Sky's Amelia Harper joined police in London to see how they are operating over the festive period."
+    },
+    {
+      "id": "fK2mRE8y4oI",
+      "title": "Months after devastating floods, Nepal's survivors struggle to rebuild",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-20T11:30:11.000Z",
+      "description": "Four months after the devastating floods, survivors struggle with loss, destruction and a lack of help. Rebuilding has hardly begun. "
+    },
+    {
+      "id": "1GC0bXGmqZs",
+      "title": "AI predictions 2026: Tops, flops, and what's next • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-20T14:52:42.000Z",
+      "description": "Superhuman AI, mass unemployment, deceptive deepfakes: which AI predictions came true in 2026? Peter O'Brien looks at the hits, the flops (yes, Elon Musk), the forecasts to watch in 2027, and puts his own predictions on "
     },
     {
       "id": "8xdeoWuR0IU",
@@ -50,76 +130,28 @@
       "description": ""
     },
     {
+      "id": "wk90T7QNRBg",
+      "title": "UN set to name caretaker chief as Council deadlocks",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-20T14:02:55.000Z",
+      "description": "The UN is preparing to appoint a caretaker leader after 11 rounds of Security Council voting failed to agree on a successor to António Guterres before his term ends on December 31, highlighting deep divisions among perma"
+    },
+    {
+      "id": "mWgn0oyAGg4",
+      "title": "A spill at an Anglo American copper mine in Chile pollutes Santiago's main waterway",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-20T09:20:00.000Z",
+      "description": "Chile's National Disaster Prevention and Response Service (Senapred) reported on Saturday a new spill at one of the mining operations of British mining company Anglo American in the Chilean Andes. The incident adds to a "
+    },
+    {
       "id": "B7sQ7NmZ0pU",
       "title": "Young people fear AI is taking their jobs",
       "channel": "Reuters",
       "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
       "publishedAt": "2026-12-19T20:20:57.000Z",
       "description": "As AI does more jobs that junior white-collar entry-level workers used to do, discontent is growing in many countries that already are wrestling with high levels of youth unemployment."
-    },
-    {
-      "id": "6RQoASNEa28",
-      "title": "Syria family finds mass grave of relatives amid justice push",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-20T10:30:28.000Z",
-      "description": "In Syria’s Quneitra province, a family has uncovered the remains of four relatives abducted and killed by pro government forces in 2013 after a decade long search, highlighting the struggle for accountability as more tha"
-    },
-    {
-      "id": "FpAJpnQXlIM",
-      "title": "How police are responding to raised terror threat level this Christmas",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-20T10:04:24.000Z",
-      "description": "In April, the UK terror threat level was increased from substantial to severe. Sky's Amelia Harper joined police in London to see how they are operating over the festive period."
-    },
-    {
-      "id": "XZTeCoqW2c4",
-      "title": "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-20T10:14:55.000Z",
-      "description": "Kramatorsk, in eastern Ukraine, is the latest city to be gradually swallowed by a widening kill zone spanning up to 30 kilometers (19 miles) on both sides where drones fire on anything that moves."
-    },
-    {
-      "id": "wK1_GscCRCQ",
-      "title": "What is Russia doing in Libya?",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-20T08:30:15.000Z",
-      "description": "The Ukrainian attack on a Russian war ship at a Libyan port poses the question, what the vessel was doing there in the first place. So, what is Russia's strategy in Libya?"
-    },
-    {
-      "id": "ZUFDcrH2iuc",
-      "title": "Violent attacks on Ebola centers deepen fears in DR Congo",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-20T08:00:19.000Z",
-      "description": "Attacks on Ebola treatment centers and health workers in the eastern Democratic Republic of the Congo are raising concerns about the safety of the outbreak response. World Health Organization chief Tedros Adhanom Ghebrey"
-    },
-    {
-      "id": "fEXXLeAcRWU",
-      "title": "Effects of Super El Niño being felt across the world",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-20T08:58:49.000Z",
-      "description": "Fiji has extended a national state of disaster for a further 30 days as El Niño fuels a severe drought across the South Pacific island nation. Meanwhile in South America, extreme flooding has forces tens of thousands to "
-    },
-    {
-      "id": "sRKJwc__NN4",
-      "title": "🎟️ 'Dunesday' fans swarm Hollywood theaters for 'cinematic weekend'",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-19T20:00:04.000Z",
-      "description": "Fans filled Hollywood movie theaters to watch \"Avengers: Doomsday\" and \"Dune: Part Three\" — a box office showdown known as \"Dunesday\" that could smash records."
-    },
-    {
-      "id": "m4pMFBgSWKQ",
-      "title": "Gaza: Nobody can say they didn't know",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-20T10:00:24.000Z",
-      "description": "“Nobody in the world can now simply say they didn't know.”"
     },
     {
       "id": "zPVupcJrbGk",
@@ -130,68 +162,36 @@
       "description": "The US vice president confronted a heckler from the stage during a speech at a Turning Point conference in Arizona, marked by a group of vocal protesters."
     },
     {
-      "id": "cAA-jPoTLaM",
-      "title": "US believes Russia was behind Serbia explosives factory blast (NYT) • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-20T10:10:30.000Z",
-      "description": "US intelligence believes Russia's military spy agency was responsible for a deadly blast at an explosives factory in Serbia, the New York Times reported on Saturday as Belgrade sought international help for an investigat"
-    },
-    {
-      "id": "CYb44nOvSnU",
-      "title": "Why skilled Greeks are returning home after years abroad",
+      "id": "gbiP8uDNy9s",
+      "title": "Casino millions: How a Czech village profits from gambling",
       "channel": "DW News",
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-20T08:30:08.000Z",
-      "description": "Hundreds of thousands of Greeks left their country during the financial crisis, seeking better jobs and opportunities abroad. Now, many are returning. The Greek government is offering major tax incentives to attract skil"
+      "publishedAt": "2026-12-20T10:00:00.000Z",
+      "description": "Just 800 residents, a massive casino and millions in tax revenue. The Czech village of Rozvadov has become a gambling hotspot, attracting players from across Europe. While some risk losing everything, locals benefit from"
     },
     {
-      "id": "iMtDz3zjfBA",
-      "title": "Romania's president blames Russia for drone attacks on 3 ships in Black Sea",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-20T06:48:15.000Z",
-      "description": "Romania accused Russia of targeting three commercial vessels with drones in the Black Sea, raising concerns over escalating tensions near NATO territory. Romania’s Defense Ministry said that Romanian pilots flying F-16 f"
-    },
-    {
-      "id": "DwsKuZsFT-w",
-      "title": "How Houston's surveillance network was uncovered",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-19T16:00:31.000Z",
-      "description": "Across Houston, black poles with small black boxes have been appearing on roads and in neighbourhoods. They're Flock cameras: AI-powered licence plate readers that record every car that passes, including its make, model,"
-    },
-    {
-      "id": "TDjvB7FZRrw",
-      "title": "Suspected drug trafficking ringleader extradited to US from Costa Rica",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-19T19:41:41.000Z",
-      "description": "Guobin Tam Zhang, a naturalized citizen arrested in October, was extradited to the United States on suspicion of leading an international cocaine trafficking and money laundering network."
-    },
-    {
-      "id": "J1xfcsmewIM",
-      "title": "US strike on alleged drug boat in Caribbean kills four",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-20T04:31:55.000Z",
-      "description": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean. Four people were killed. The attack is the latest in the US campaign targeting alleged smuggling boats in the"
-    },
-    {
-      "id": "qq-C-pW5PCg",
-      "title": "Sky correspondent challenges far-right former Israeli minister at protests",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-19T23:05:36.000Z",
-      "description": "Sky's Yousra Elbagir was in Tel Aviv to witness the protests and challenged the former national security minister Itamar Ben-Gvir."
-    },
-    {
-      "id": "BcYVqG6KVY4",
-      "title": "Why do footballers \"fall down to stay ahead\"? A new study tries to find out... • FRANCE 24 English",
+      "id": "XZTeCoqW2c4",
+      "title": "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone • FRANCE 24 English",
       "channel": "FRANCE 24 English",
       "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-19T22:59:03.000Z",
-      "description": "Football is a technical sport as well as a tactical sport, where teams will do anything to gain a slight advantage over their opponent, and sometimes that involves the dark arts. A new study by academics at the Universit"
+      "publishedAt": "2026-12-20T10:14:55.000Z",
+      "description": "Kramatorsk, in eastern Ukraine, is the latest city to be gradually swallowed by a widening kill zone spanning up to 30 kilometers (19 miles) on both sides where drones fire on anything that moves."
+    },
+    {
+      "id": "fEXXLeAcRWU",
+      "title": "Effects of Super El Niño being felt across the world",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-20T08:58:49.000Z",
+      "description": "Fiji has extended a national state of disaster for a further 30 days as El Niño fuels a severe drought across the South Pacific island nation. Meanwhile in South America, extreme flooding has forces tens of thousands to "
+    },
+    {
+      "id": "Boh5s8n-ofc",
+      "title": "Brief: US approves more weapons for Israel as it kills 4 UN observers in Syria",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-20T10:31:07.000Z",
+      "description": "This week:  436 days since the declaration of a ceasefire in Gaza, Israel has killed at least 1,788 Palestinians there. The US approved more weapons for Israel. Israel killed four UN observers in Syria. The UN declined t"
     }
   ]
 }
