@@ -1,23 +1,34 @@
-23:50:54 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-23:50:54 collecting videos…
-23:50:54   video feed BBC News: 15 in feed, 5 kept
-23:50:54   video feed Al Jazeera English: 15 in feed, 5 kept
-23:50:54   video feed DW News: 15 in feed, 5 kept
-23:50:54   video feed FRANCE 24 English: 15 in feed, 5 kept
-23:50:54   video feed Sky News: 15 in feed, 5 kept
-23:50:55   video feed Reuters: 15 in feed, 5 kept
-23:50:55   video feed Associated Press: 15 in feed, 5 kept
-23:50:55 videos: saved 24
-23:50:55 collecting feeds…
-23:50:57 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-23:50:57 540 new items
-23:50:58 419 candidate stories
-23:50:58 categories needing stories: business, entertainment, politics, technology, sports → reserved business
-23:50:58 writing: ‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews (2 sources)
-23:50:58   source text: 4138 / 0 chars
-23:51:08   ✓ published: /news/avengers-doomsday-smashes-box-office-records-with-massive-opening/ [business] image: wikimedia via name "Spider-Man: Brand New Day"
-23:51:08 writing: China Pulls ‘Dune’ After Costume Designer Credits Dalai Lama (5 sources)
-23:51:09   source text: 2524 / 4360 / 4360 chars
-23:51:15   too close to source wording — rewriting
-23:51:22   ✓ published: /news/china-cancels-dune-three-premiere-following-costume-controversy/ [entertainment] image: wikimedia via name "Timothée Chalamet"
-23:51:22 done — 2 stories
+04:49:59 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+04:49:59 collecting videos…
+04:49:59   video feed BBC News: 15 in feed, 5 kept
+04:50:02   video feed Al Jazeera English: 15 in feed, 5 kept
+04:50:02   video feed DW News: 15 in feed, 5 kept
+04:50:02   video feed FRANCE 24 English: 15 in feed, 5 kept
+04:50:02   video feed Sky News: 15 in feed, 5 kept
+04:50:02   video feed Reuters: 15 in feed, 5 kept
+04:50:02   video feed Associated Press: 15 in feed, 5 kept
+04:50:02 videos: saved 24
+04:50:02 collecting feeds…
+04:50:04 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+04:50:04 481 new items
+04:50:05 367 candidate stories
+04:50:05 categories needing stories: technology, politics, business, sports → reserved technology
+04:50:05 writing: What do the different lines mean on Google Maps? (1 sources)
+04:50:05   source text: 3075 chars
+04:50:07 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+04:50:18 writer returned unusable output: { "headline": "Demystifying the colours and patterns used across digital maps", "standfirst": "A comprehensive guide to interpreting the various coloured li
+04:50:18   skipped
+04:50:18 writing: Devin Haney v Liam Paro: WBO/IBF welterweight title unification fight – live (4 sources)
+04:50:19   source text: 7000 / 5731 / 4923 chars
+04:50:24   too close to source wording — rewriting
+04:50:37   ✓ published: /news/devin-haney-and-liam-paro-clash-in-san-francisco-for-welterweight/ [sports] image: wikimedia via name "San Francisco"
+04:50:37 writing explainer for: Devin Haney v Liam Paro: WBO/IBF welterweight title unification fight – live
+04:50:42   ✓ explainer: /news/why-are-devin-haney-and-liam-paro-fighting/
+04:50:42 done — 1 stories

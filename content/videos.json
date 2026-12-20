@@ -1,21 +1,29 @@
 {
-  "updatedAt": "2026-12-19T23:50:55.646Z",
+  "updatedAt": "2026-12-20T04:50:02.679Z",
   "videos": [
     {
-      "id": "ObDpH0-AWKs",
-      "title": "JD Vance faces difficult reception at a Turning Point USA convention",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-19T23:23:16.000Z",
-      "description": "Vice President JD Vance fought through boos and heckles on Saturday at Turning Point USA’s annual convention as he acknowledged young conservatives’ disappointment but dismissed his critics as “a few ankle biters.”"
-    },
-    {
-      "id": "2iU4xGGrxR8",
-      "title": "ACE Award 2026: Uruguay hosts Sheikh Tamim anti-corruption ceremony",
+      "id": "J1xfcsmewIM",
+      "title": "US strike on alleged drug boat in Caribbean kills four",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-19T23:11:18.000Z",
-      "description": "The 2026 Sheikh Tamim Bin Hamad Al Thani Anti-Corruption Excellence Award will be announced in Uruguay this year. It aims to highlight exemplary actions and good practices to promote anti-corruption models worldwide."
+      "publishedAt": "2026-12-20T04:31:55.000Z",
+      "description": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean. Four people were killed. The attack is the latest in the US campaign targeting alleged smuggling boats in the"
+    },
+    {
+      "id": "P25Mknj2XqM",
+      "title": "Berlin marks tenth anniversary of Christmas market attack",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-20T04:20:29.000Z",
+      "description": "Ten years after an Islamist attack killed 13 people at a Berlin Christmas market, Germany remembers the victims. President Frank-Walter Steinmeier acknowledged the state's failures as the attack continues to shape securi"
+    },
+    {
+      "id": "795hZnb6_uA",
+      "title": "Runners in Sarajevo take part in annual Advent Run 5K ahead of Christmas",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-20T04:16:28.000Z",
+      "description": "Hundreds of people dressed in Christmas costumes took part in the seventh annual Advent Run 5K in Sarajevo, celebrating the festive season ahead of Christmas. The event, which began during the COVID-19 pandemic, has grow"
     },
     {
       "id": "qq-C-pW5PCg",
@@ -34,14 +42,6 @@
       "description": "Football is a technical sport as well as a tactical sport, where teams will do anything to gain a slight advantage over their opponent, and sometimes that involves the dark arts. A new study by academics at the Universit"
     },
     {
-      "id": "3DJG36VgRjc",
-      "title": "France deploys 70,000 police as cost-of-living protests return",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-19T22:30:33.000Z",
-      "description": "Hundreds of people have been arrested in France as protesters return to the streets over the rising cost of living. The French government announced the deployment of around 70,000 police and special forces officers to pr"
-    },
-    {
       "id": "B7sQ7NmZ0pU",
       "title": "Young people fear AI is taking their jobs",
       "channel": "Reuters",
@@ -58,20 +58,28 @@
       "description": "Across Houston, black poles with small black boxes have been appearing on roads and in neighbourhoods. They're Flock cameras: AI-powered licence plate readers that record every car that passes, including its make, model,"
     },
     {
-      "id": "7E-f-9TLLR0",
-      "title": "Fish feeding time at department store in Taiwan capital takes on a Christmas twist",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-19T16:14:26.000Z",
-      "description": "A diver dressed as Santa Claus feeds fish inside an aquarium at the Dayeh Takashimaya Department Store in Taipei, Taiwan. The store’s Christmas tradition sees mermaid coach Airi Chueh interact with children watching from"
-    },
-    {
-      "id": "RBBSIoKyqYw",
-      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+      "id": "KyTZf8j90UA",
+      "title": "Australia’s Department of Home Affairs hit by cyberattack",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-19T21:56:37.000Z",
-      "description": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest, killing five people and injuring 61 in the districts of Gopalganj and Madaripur."
+      "publishedAt": "2026-12-20T03:54:20.000Z",
+      "description": "Australia’s most powerful government department has come under cyber attack. The Department of Home Affairs is the highest target in a weeks-long wave of attacks which have caused supply chain chaos and millions of dolla"
+    },
+    {
+      "id": "T6FBjGNZPKw",
+      "title": "French protesters defy national bans",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-20T01:08:19.000Z",
+      "description": "More than 70,000 people rallied across France over the rising cost of living. Protest bans and a massive police operation failed to stop the demonstrations, disrupting one of the busiest shopping days before Christmas."
+    },
+    {
+      "id": "kIIIKo5iw5o",
+      "title": "Thousands rally in Tel Aviv against Israel’s new government",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-20T04:04:23.000Z",
+      "description": "Thousands of anti-government protesters in Israel blocked a major highway in Tel Aviv and lit bonfires on Saturday night during their largest rally yet since prime minister Gadi Eisenkot took office earlier this month, a"
     },
     {
       "id": "1qy36LBKfys",
@@ -90,14 +98,6 @@
       "description": "In wartime Ukraine, the dance floor has become a place of resistance. From Kyiv to Kharkiv, despite air raids, blackouts and curfews, civilians and soldiers are finding refuge in techno music. France 24's Mélina Huet and"
     },
     {
-      "id": "PI3myfpl4TU",
-      "title": "Luigi Mangione sentenced to prison, rejects portrayal as a hero",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-19T21:00:03.000Z",
-      "description": "Luigi Mangione has been sentenced to more than 35 years in prison on federal stalking charges in connection with the killing of UnitedHealthcare CEO Brian Thompson in 2024."
-    },
-    {
       "id": "sRKJwc__NN4",
       "title": "🎟️ 'Dunesday' fans swarm Hollywood theaters for 'cinematic weekend'",
       "channel": "Reuters",
@@ -114,20 +114,28 @@
       "description": ""
     },
     {
-      "id": "YcTCO12F98k",
-      "title": "Antarctica's penguins face a challenging future as 2026 ends",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-19T12:04:48.000Z",
-      "description": "Antarctica's penguin populations have faced another challenging year, with unusually low sea ice and rising temperatures putting pressure on colonies. While some species are finding ways to adapt to changing conditions, "
-    },
-    {
-      "id": "EJ2p0v3LV8E",
-      "title": "Why does London say Wallahi?",
+      "id": "szQPNokomDw",
+      "title": "Thief robs Brazilian reporter live on air",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-19T19:49:32.000Z",
-      "description": "Arabic has made its way into London’s everyday language. Walk down the street and you’d expect to hear wallahi, habibi and yallah. Why?"
+      "publishedAt": "2026-12-20T03:39:54.000Z",
+      "description": "A motorcyclist snatched Brazilian reporter Bruna Carvalho’s phone during a live broadcast in Rio de Janeiro. The device continued recording, capturing the thief’s escape as the news anchor watched in shock. "
+    },
+    {
+      "id": "3DJG36VgRjc",
+      "title": "France deploys 70,000 police as cost-of-living protests return",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-19T22:30:33.000Z",
+      "description": "Hundreds of people have been arrested in France as protesters return to the streets over the rising cost of living. The French government announced the deployment of around 70,000 police and special forces officers to pr"
+    },
+    {
+      "id": "bTwDKP2lZ3k",
+      "title": "Police use tear gas to disperse protesters in Albanian capital calling on PM to resign",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-20T02:53:36.000Z",
+      "description": "Anti-government protests in Albania’s capital, Tirana, turned violent as demonstrators demanded prime minister Edi Rama’s resignation, throwing stones and setting bins on fire. Police responded with tear gas to disperse "
     },
     {
       "id": "AMlvy0__eVc",
@@ -136,22 +144,6 @@
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
       "publishedAt": "2026-12-19T21:39:38.000Z",
       "description": "Cambridge University Chancellor Lord Chris Smith has stepped back from some duties as an independent investigation into allegations of inappropriate relationships with students continues."
-    },
-    {
-      "id": "svdPkY4cpj4",
-      "title": "Netanyahu supporters clash with police as thousands protest Israel’s new government • FRANCE 24",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-19T21:34:01.000Z",
-      "description": "Just over a week into his premiership, Gadi Eisenkot is facing mounting pressure on the streets of Israel. Thousands of right-wing protesters have descended on Tel Aviv, denouncing his government's reliance on Arab lawma"
-    },
-    {
-      "id": "GihodAH2tNM",
-      "title": "Romania blames Russia for drone attacks",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-19T20:47:31.000Z",
-      "description": "Romania and the EU have blamed Russia after three commercial vessels were hit in the Black Sea. In a post on X, French President Emmanuel Macron called it another escalation by Moscow."
     },
     {
       "id": "TDjvB7FZRrw",
@@ -170,20 +162,28 @@
       "description": "The family of Sir Ranulph Fiennes say they're hopeful they'll see him at Christmas, after a judge's decision to suspend his wife's power of attorney. "
     },
     {
-      "id": "Vh0FrEhHeZQ",
-      "title": "'Bibles, babies, borders and bullets': Hegseth's campaign-style speech at AmericaFest",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-19T11:05:53.000Z",
-      "description": "Pete Hegseth took the stage at AmericaFest with a fiery speech, focusing on his vision for the country rather than his role as defense secretary. That vision, he told the crowd, can be summed up with an alliteration: “Bi"
-    },
-    {
-      "id": "w4PCL_UlefQ",
-      "title": "Jerusalem’s Latin Patriarch visits Gaza City",
+      "id": "9VP9LVPAw5s",
+      "title": "5.7 magnitude earthquake hits eastern Turkiye",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-19T19:27:50.000Z",
-      "description": "Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City, saying the international community has failed Gaza and urging action to address the situation. He called for patience"
+      "publishedAt": "2026-12-20T03:31:29.000Z",
+      "description": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning, leaving customers scrambling for safety at a restaurant. Authorities have deployed emergency and rescue te"
+    },
+    {
+      "id": "PI3myfpl4TU",
+      "title": "Luigi Mangione sentenced to prison, rejects portrayal as a hero",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-19T21:00:03.000Z",
+      "description": "Luigi Mangione has been sentenced to more than 35 years in prison on federal stalking charges in connection with the killing of UnitedHealthcare CEO Brian Thompson in 2024."
+    },
+    {
+      "id": "ObDpH0-AWKs",
+      "title": "JD Vance faces difficult reception at a Turning Point USA convention",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-19T23:23:16.000Z",
+      "description": "Vice President JD Vance fought through boos and heckles on Saturday at Turning Point USA’s annual convention as he acknowledged young conservatives’ disappointment but dismissed his critics as “a few ankle biters.”"
     },
     {
       "id": "C1z3ZnmuFU0",
