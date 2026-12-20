@@ -1,23 +1,22 @@
-19:59:52 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-19:59:52 collecting videos…
-19:59:53   video feed BBC News: 15 in feed, 5 kept
-19:59:53   video feed Al Jazeera English: 15 in feed, 5 kept
-19:59:53   video feed DW News: 15 in feed, 5 kept
-19:59:53   video feed FRANCE 24 English: 15 in feed, 5 kept
-19:59:53   video feed Sky News: 15 in feed, 5 kept
-19:59:53   video feed Reuters: 15 in feed, 5 kept
-19:59:53   video feed Associated Press: 15 in feed, 5 kept
-19:59:53 videos: saved 24
-19:59:53 collecting feeds…
-20:00:01 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-20:00:01 563 new items
-20:00:01 426 candidate stories
-20:00:01 categories needing stories: technology, science, health, world, politics, business → reserved technology
-20:00:01 writing: 5 underrated Xbox Series X features you'll want to use (1 sources)
-20:00:01   source text: 7000 chars
-20:00:07 writer returned unusable output: { "headline": "Underrated Xbox Series X features you might be missing", "standfirst": "Explore lesser-known capabilities on Microsoft's flagship console, fr
-20:00:07   skipped
-20:00:07 writing: Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again (5 sources)
-20:00:22   source text: 0 / 1545 / 352 / 4144 / 0 chars
-20:00:30   ✓ published: /news/israeli-prime-minister-gadi-eisenkot-rejects-violence-after-tel-aviv/ [world] image: openverse via idea "Tel Aviv street protest Israel"
-20:00:30 done — 1 stories
+23:27:11 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+23:27:11 collecting videos…
+23:27:11   video feed BBC News: 15 in feed, 5 kept
+23:27:11   video feed Al Jazeera English: 15 in feed, 5 kept
+23:27:11   video feed DW News: 15 in feed, 5 kept
+23:27:11   video feed FRANCE 24 English: 15 in feed, 5 kept
+23:27:11   video feed Sky News: 15 in feed, 5 kept
+23:27:11   video feed Reuters: 15 in feed, 5 kept
+23:27:11   video feed Associated Press: 15 in feed, 5 kept
+23:27:11 videos: saved 24
+23:27:11 collecting feeds…
+23:27:14 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+23:27:14 551 new items
+23:27:15 408 candidate stories
+23:27:15 categories needing stories: technology, science, health, world, politics, business → reserved technology
+23:27:15 writing: Why Windows updates take so long (and how to make the next one faster) (1 sources)
+23:27:15   source text: 3742 chars
+23:27:22   ✓ published: /news/how-to-speed-up-slow-windows-updates-and-avoid-system-lag/ [technology] image: wikimedia via name "Microsoft"
+23:27:22 writing: SpaceX aborts Starship test flight due to fuel leak (5 sources)
+23:27:22   source text: 2762 / 1272 / 1264 chars
+23:27:28   ✓ published: /news/spacex-halts-starship-test-flight-after-ground-leak/ [science] image: wikimedia via idea "SpaceX Starship rocket Starbase Texas"
+23:27:28 done — 2 stories
