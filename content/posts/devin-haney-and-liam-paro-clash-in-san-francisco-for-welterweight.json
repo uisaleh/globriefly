@@ -110,6 +110,9 @@
   "publishedAt": "2026-12-20T04:50:34.167Z",
   "updatedAt": "2026-12-20T04:50:34.167Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177641292681745",
+    "sharedAt": "2026-12-20T04:53:57.904Z"
+  },
   "ogImage": "/og/devin-haney-and-liam-paro-clash-in-san-francisco-for-welterweight.jpg"
 }
