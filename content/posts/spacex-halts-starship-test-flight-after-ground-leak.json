@@ -113,6 +113,9 @@
   "publishedAt": "2026-12-20T23:27:28.245Z",
   "updatedAt": "2026-12-20T23:27:28.245Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177716418681745",
+    "sharedAt": "2026-12-20T23:31:01.417Z"
+  },
   "ogImage": "/og/spacex-halts-starship-test-flight-after-ground-leak.jpg"
 }
