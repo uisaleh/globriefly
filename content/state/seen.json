@@ -1,12 +1,5 @@
 {
   "urls": {
-    "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html": 1797150684322,
-    "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html": 1797150684322,
-    "https://timesofindia.indiatimes.com/world/us/trump-says-putin-will-join-g20-summit-virtually-rules-out-zelenskyys-participation/articleshow/136696097.cms": 1797150689260,
-    "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss": 1797150689260,
-    "https://www.thehindu.com/news/international/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi/article71810040.ece": 1797150689260,
-    "https://www.scmp.com/news/us/article/3377869/xi-leaves-miami-g20-summit-while-trump-says-putin-will-join-zoom": 1797150689260,
-    "https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/": 1797150689260,
     "https://www.theguardian.com/us-news/2026/dec/13/philadelphia-democratic-national-convention-2028": 1797209289392,
     "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html": 1797209289392,
     "https://thehill.com/policy/6277857-philadelphia-to-host-2028-dnc/": 1797209289392,
@@ -167,10 +160,16 @@
     "https://www.theguardian.com/sport/live/2026/dec/19/devin-haney-v-liam-paro-welterweight-title-fight-live-updates": 1797742231337,
     "https://sports.yahoo.com/boxing/articles/devin-haney-vs-liam-paro-083000764.html": 1797742231337,
     "\n                                                https://www.cbssports.com/boxing/news/devin-haney-vs-liam-paro-fight-predictions-odds-start-time-undercard/\n                    ": 1797742231337,
-    "https://variety.com/2026/shopping/news/how-to-watch-haney-vs-paro-dazn-boxing-live-online-1236976083/": 1797742231337
+    "https://variety.com/2026/shopping/news/how-to-watch-haney-vs-paro-dazn-boxing-live-online-1236976083/": 1797742231337,
+    "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/": 1797763548902,
+    "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss": 1797763572337,
+    "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf": 1797763572337,
+    "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss": 1797763572337,
+    "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more": 1797763572337,
+    "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss": 1797763572337,
+    "https://www.channelnewsasia.com/world/cyberattack-online-services-australia-home-affairs-department-6727676": 1797763572337
   },
   "fps": {
-    "g20-join-participation-putin-rules-summit-trump-virtually": 1797150689260,
     "2028-choose-convention-democrats-host-national-party-philadelphia": 1797209289392,
     "battled-bigfoot-dollar-lee-majors-man-million-six": 1797209305064,
     "approves-attack-government-inquiry-israel-oct-official": 1797262445633,
@@ -204,6 +203,8 @@
     "avengers-box-despite-doomsday-heads-office-poor-record": 1797724264635,
     "china-costume-credits-dalai-designer-dune-lama-pulls": 1797724281077,
     "different-google-lines-maps-mean-what": 1797742218496,
-    "devin-fight-haney-ibf-liam-live-paro-title": 1797742231337
+    "devin-fight-haney-ibf-liam-live-paro-title": 1797742231337,
+    "barely-iphone-keep-let-loose-openai-skydive": 1797763548902,
+    "affairs-australia-cyberattack-department-hits-home": 1797763572337
   }
 }
