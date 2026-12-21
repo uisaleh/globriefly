@@ -116,6 +116,9 @@
   "publishedAt": "2026-12-21T22:34:11.430Z",
   "updatedAt": "2026-12-21T22:34:11.430Z",
   "readingMinutes": 2,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177799284681745",
+    "sharedAt": "2026-12-21T22:38:13.066Z"
+  },
   "ogImage": "/og/why-is-the-uk-shocking-drug-facilitated-abuse-case-drawing-global.jpg"
 }

@@ -109,6 +109,9 @@
   "publishedAt": "2026-12-21T22:34:06.514Z",
   "updatedAt": "2026-12-21T22:34:06.514Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177799074681745",
+    "sharedAt": "2026-12-21T22:37:49.376Z"
+  },
   "ogImage": "/og/frankie-valli-legendary-frontman-of-the-four-seasons-dies-at-92.jpg"
 }
