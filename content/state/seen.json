@@ -1,19 +1,5 @@
 {
   "urls": {
-    "https://www.theguardian.com/us-news/2026/dec/13/philadelphia-democratic-national-convention-2028": 1797209289392,
-    "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html": 1797209289392,
-    "https://thehill.com/policy/6277857-philadelphia-to-host-2028-dnc/": 1797209289392,
-    "https://www.politico.com/news/2026/12/13/democratic-2028-convention-philadelphia-dnc-01209114": 1797209289392,
-    "https://www.nytimes.com/2026/12/13/arts/television/lee-majors-six-million-dollar-man-bigfoot.html": 1797209305064,
-    "https://deadline.com/2026/12/lee-majors-tribute-bionic-woman-lindsay-wagner-1237249192/": 1797209305064,
-    "https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html": 1797209305064,
-    "https://www.billboard.com/culture/tv-film/lee-majors-death-six-million-dollar-man-star-dies-obituary-1236405168/": 1797209305064,
-    "https://www.channelnewsasia.com/lifestyle/entertainment/lee-majors-dies-six-million-dollar-man-fall-guy-actor-6713541": 1797209305064,
-    "https://www.rnz.co.nz/life/people/celebrity/six-million-dollar-man-star-lee-majors-dies": 1797209305064,
-    "https://www.rollingstone.com/tv-movies/tv-movie-news/lee-majors-six-million-dollar-man-fall-guy-actor-dead-obit-1235675336/": 1797209305064,
-    "https://www.scmp.com/news/world/united-states-canada/article/3377912/lee-majors-star-six-million-dollar-man-and-fall-guy-dies-87": 1797209305064,
-    "https://deadline.com/2026/12/lee-majors-dead-the-six-million-dollar-man-the-fall-guy-1237249099/": 1797209305064,
-    "https://www.hollywoodreporter.com/tv/tv-news/lee-majors-dead-six-million-dollar-man-fall-guy-1236775554/": 1797209305064,
     "https://www.cbsnews.com/news/eisenkot-prime-minister-israel-inquiry-october-7-attack/": 1797262445633,
     "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss": 1797262445633,
     "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks": 1797262445633,
@@ -179,11 +165,21 @@
     "https://www.euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight": 1797809247602,
     "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece": 1797809247602,
     "https://www.scmp.com/news/world/united-states-canada/article/3378780/fuel-leak-halts-launch-countdown-spacexs-supersized-starship": 1797809247602,
-    "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video": 1797809247602
+    "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video": 1797809247602,
+    "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html": 1797830628843,
+    "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss": 1797830642297,
+    "https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-dead.html": 1797830642297,
+    "https://www.channelnewsasia.com/lifestyle/entertainment/frankie-valli-four-seasons-dead-6728996": 1797830642297,
+    "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o?at_medium=RSS&at_campaign=rss": 1797830642297,
+    "https://www.billboard.com/music/pop/frankie-valli-death-four-seasons-leader-1236406870/": 1797830642297,
+    "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92": 1797830642297,
+    "https://news.sky.com/story/singer-frankie-valli-dies-13626356": 1797830642297,
+    "https://www.rollingstone.com/music/music-news/frankie-valli-four-seasons-dead-obituary-1234810061/": 1797830642297,
+    "https://variety.com/2026/music/news/frankie-valli-dead-dies-four-seasons-singer-1236981048/": 1797830642297,
+    "https://deadline.com/2026/12/frankie-valli-dead-1237255472/": 1797830642297,
+    "https://www.hollywoodreporter.com/music/music-news/frankie-valli-dead-four-seasons-1236781214/": 1797830642297
   },
   "fps": {
-    "2028-choose-convention-democrats-host-national-party-philadelphia": 1797209289392,
-    "battled-bigfoot-dollar-lee-majors-man-million-six": 1797209305064,
     "approves-attack-government-inquiry-israel-oct-official": 1797262445633,
     "2026-best-performances": 1797262463498,
     "action-body-equality-greens-motion-racism-take-zionism": 1797338232282,
@@ -221,6 +217,8 @@
     "features-series-underrated-use-want-xbox-you": 1797796807099,
     "again-eisenkot-israeli-protests-surrender-turn-violent-vows": 1797796828258,
     "faster-how-long-make-next-one-take-updates": 1797809240008,
-    "aborts-due-flight-fuel-leak-spacex-starship-test": 1797809247602
+    "aborts-due-flight-fuel-leak-spacex-starship-test": 1797809247602,
+    "attacks-close-confirms-continue-hormuz-iran-resolving-rubio": 1797830628843,
+    "aged-died-four-frankie-has-seasons-singer-valli": 1797830642297
   }
 }

@@ -1,22 +1,25 @@
-23:27:11 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-23:27:11 collecting videos…
-23:27:11   video feed BBC News: 15 in feed, 5 kept
-23:27:11   video feed Al Jazeera English: 15 in feed, 5 kept
-23:27:11   video feed DW News: 15 in feed, 5 kept
-23:27:11   video feed FRANCE 24 English: 15 in feed, 5 kept
-23:27:11   video feed Sky News: 15 in feed, 5 kept
-23:27:11   video feed Reuters: 15 in feed, 5 kept
-23:27:11   video feed Associated Press: 15 in feed, 5 kept
-23:27:11 videos: saved 24
-23:27:11 collecting feeds…
-23:27:14 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-23:27:14 551 new items
-23:27:15 408 candidate stories
-23:27:15 categories needing stories: technology, science, health, world, politics, business → reserved technology
-23:27:15 writing: Why Windows updates take so long (and how to make the next one faster) (1 sources)
-23:27:15   source text: 3742 chars
-23:27:22   ✓ published: /news/how-to-speed-up-slow-windows-updates-and-avoid-system-lag/ [technology] image: wikimedia via name "Microsoft"
-23:27:22 writing: SpaceX aborts Starship test flight due to fuel leak (5 sources)
-23:27:22   source text: 2762 / 1272 / 1264 chars
-23:27:28   ✓ published: /news/spacex-halts-starship-test-flight-after-ground-leak/ [science] image: wikimedia via idea "SpaceX Starship rocket Starbase Texas"
-23:27:28 done — 2 stories
+05:23:36 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+05:23:36 collecting videos…
+05:23:36   video feed BBC News: 15 in feed, 5 kept
+05:23:37   video feed Al Jazeera English: 15 in feed, 5 kept
+05:23:37   video feed DW News: 15 in feed, 5 kept
+05:23:37   video feed FRANCE 24 English: 15 in feed, 5 kept
+05:23:37   video feed Sky News: 15 in feed, 5 kept
+05:23:37   video feed Reuters: 15 in feed, 5 kept
+05:23:37   video feed Associated Press: 15 in feed, 5 kept
+05:23:37 videos: saved 24
+05:23:37 collecting feeds…
+05:23:41 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+05:23:41 518 new items
+05:23:42 393 candidate stories
+05:23:42 categories needing stories: business, health, sports, entertainment, world, politics, technology → reserved business
+05:23:42 writing: Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue (1 sources)
+05:23:42   source text: 2094 chars
+05:23:50   ✓ published: /news/marco-rubio-states-united-states-is-far-from-resolving-ongoing-iran/ [business] image: wikimedia via name "Marco Rubio"
+05:23:50 writing: Four Seasons singer Frankie Valli has died aged 92 (10 sources)
+05:23:50   source text: 1627 / 1002 / 7000 chars
+05:23:57   too close to source wording — rewriting
+05:24:03   ✓ published: /news/frankie-valli-legendary-vocalist-of-the-four-seasons-passes-away-at-92/ [entertainment] image: wikimedia via idea "Frankie Valli performing"
+05:24:03 writing explainer for: Four Seasons singer Frankie Valli has died aged 92
+05:24:08 writer returned unusable output: { "headline": "Who was Frankie Valli and why did his voice define a generation?", "standfirst": "Frankie Valli, the legendary frontman of the Four Seasons a
+05:24:08 done — 2 stories
