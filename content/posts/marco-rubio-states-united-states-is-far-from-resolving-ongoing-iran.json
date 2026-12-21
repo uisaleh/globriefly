@@ -92,6 +92,9 @@
   "publishedAt": "2026-12-21T05:23:49.743Z",
   "updatedAt": "2026-12-21T05:23:49.743Z",
   "readingMinutes": 4,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177736254681745",
+    "sharedAt": "2026-12-21T05:27:19.072Z"
+  },
   "ogImage": "/og/marco-rubio-states-united-states-is-far-from-resolving-ongoing-iran.jpg"
 }
