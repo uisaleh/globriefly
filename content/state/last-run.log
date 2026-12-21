@@ -1,25 +1,86 @@
-05:23:36 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-05:23:36 collecting videos…
-05:23:36   video feed BBC News: 15 in feed, 5 kept
-05:23:37   video feed Al Jazeera English: 15 in feed, 5 kept
-05:23:37   video feed DW News: 15 in feed, 5 kept
-05:23:37   video feed FRANCE 24 English: 15 in feed, 5 kept
-05:23:37   video feed Sky News: 15 in feed, 5 kept
-05:23:37   video feed Reuters: 15 in feed, 5 kept
-05:23:37   video feed Associated Press: 15 in feed, 5 kept
-05:23:37 videos: saved 24
-05:23:37 collecting feeds…
-05:23:41 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-05:23:41 518 new items
-05:23:42 393 candidate stories
-05:23:42 categories needing stories: business, health, sports, entertainment, world, politics, technology → reserved business
-05:23:42 writing: Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue (1 sources)
-05:23:42   source text: 2094 chars
-05:23:50   ✓ published: /news/marco-rubio-states-united-states-is-far-from-resolving-ongoing-iran/ [business] image: wikimedia via name "Marco Rubio"
-05:23:50 writing: Four Seasons singer Frankie Valli has died aged 92 (10 sources)
-05:23:50   source text: 1627 / 1002 / 7000 chars
-05:23:57   too close to source wording — rewriting
-05:24:03   ✓ published: /news/frankie-valli-legendary-vocalist-of-the-four-seasons-passes-away-at-92/ [entertainment] image: wikimedia via idea "Frankie Valli performing"
-05:24:03 writing explainer for: Four Seasons singer Frankie Valli has died aged 92
-05:24:08 writer returned unusable output: { "headline": "Who was Frankie Valli and why did his voice define a generation?", "standfirst": "Frankie Valli, the legendary frontman of the Four Seasons a
-05:24:08 done — 2 stories
+14:58:20 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+14:58:20 collecting videos…
+14:58:20   video feed BBC News: 15 in feed, 5 kept
+14:58:20   video feed Al Jazeera English: 15 in feed, 5 kept
+14:58:20   video feed DW News: 15 in feed, 5 kept
+14:58:20   video feed FRANCE 24 English: 15 in feed, 5 kept
+14:58:20   video feed Sky News: 15 in feed, 5 kept
+14:58:20   video feed Reuters: 15 in feed, 5 kept
+14:58:20   video feed Associated Press: 15 in feed, 5 kept
+14:58:20 videos: saved 24
+14:58:20 collecting feeds…
+14:58:23 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+14:58:23 719 new items
+14:58:24 595 candidate stories
+14:58:24 categories needing stories: health, sports, world, politics, business, technology → reserved health
+14:58:24 writing: New cases of the coronavirus MERS confirmed in China, raising questions about spread (2 sources)
+14:58:24   source text: 7000 / 0 / 0 chars
+14:58:26 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+14:58:33 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+14:58:41 gemini gemini-3.6-flash failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+14:58:48 gemini gemini-3.6-flash failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+14:58:54   skipped
+14:58:54 writing: Renowned Egyptian singer Mohamed Mounir dies at 72 (5 sources)
+14:58:55   source text: 2791 / 2704 / 4213 chars
+14:58:57 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+14:59:04 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+14:59:19 gemini gemini-3.6-flash failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+14:59:28 gemini gemini-3.6-flash failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+14:59:34   skipped
+14:59:34 done — 0 stories
