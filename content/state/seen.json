@@ -1,17 +1,5 @@
 {
   "urls": {
-    "https://www.cbsnews.com/news/eisenkot-prime-minister-israel-inquiry-october-7-attack/": 1797262445633,
-    "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss": 1797262445633,
-    "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks": 1797262445633,
-    "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry": 1797262445633,
-    "https://www.channelnewsasia.com/world/new-israel-government-approves-state-inquiry-oct-7-failures-6715096": 1797262445633,
-    "https://www.france24.com/en/video/20261214-israel-s-new-government-approves-long-awaited-october-7-inquiry": 1797262445633,
-    "https://www.rollingstone.com/tv-movies/tv-movie-lists/best-tv-performances-of-2026-1235663643/": 1797262463498,
-    "https://www.theguardian.com/music/2026/dec/14/the-50-best-albums-of-2026-no-5-charli-xcx-music-fashion-film": 1797262463498,
-    "https://www.theguardian.com/film/2026/dec/14/best-movies-of-2026-in-the-us-no-5-two-prosecutors": 1797262463498,
-    "https://www.theverge.com/entertainment/1048609/best-games-2026": 1797262463498,
-    "https://www.nytimes.com/2026/12/14/arts/music/best-pop-songs.html": 1797262463498,
-    "https://www.hollywoodreporter.com/movies/movie-news/toronto-film-critics-association-2-1236775806/": 1797262463498,
     "https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&at_campaign=rss": 1797338232282,
     "https://www.theguardian.com/politics/2026/dec/15/equality-watchdog-ehrc-to-take-no-action-against-greens-over-zionism-is-racism-policy": 1797338232282,
     "https://www.cbsnews.com/news/north-korea-nuclear-us-south-korea-bolstering-forces/": 1797338255221,
@@ -184,11 +172,17 @@
     "https://www.dw.com/en/mohamed-mounir-star-egyptian-singer-dies-at-72/a-80269566?maca=en-rss-en-all-1573-rdf": 1797865174959,
     "http://www.africanews.com/2026/12/21/music-icon-mohamed-mounir-who-revolutionised-egyptian-pop-dies-at-72/": 1797865174959,
     "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies": 1797865174959,
-    "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss": 1797865174959
+    "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss": 1797865174959,
+    "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss": 1797892422925,
+    "https://www.channelnewsasia.com/world/joanne-young-husband-philip-rape-life-sentence-6730321": 1797892422925,
+    "https://www.dw.com/en/uk-man-gets-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf": 1797892422925,
+    "https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence": 1797892422925,
+    "https://www.billboard.com/music/music-news/frankie-valli-cause-of-death-revealed-1236411545/": 1797892446263,
+    "https://www.rollingstone.com/music/music-news/frankie-valli-cause-of-death-revealed-1235681073/": 1797892446263,
+    "https://deadline.com/2026/12/frankie-valli-cause-of-death-1237255942/": 1797892446263,
+    "https://variety.com/2026/music/news/frankie-valli-cause-of-death-1236981648/": 1797892446263
   },
   "fps": {
-    "approves-attack-government-inquiry-israel-oct-official": 1797262445633,
-    "2026-best-performances": 1797262463498,
     "action-body-equality-greens-motion-racism-take-zionism": 1797338232282,
     "bolster-forces-korea-north-nuclear-vows": 1797338255221,
     "bbc-case-deposed-january-trump": 1797402628626,
@@ -228,6 +222,8 @@
     "attacks-close-confirms-continue-hormuz-iran-resolving-rubio": 1797830628843,
     "aged-died-four-frankie-has-seasons-singer-valli": 1797830642297,
     "cases-china-confirmed-coronavirus-mers-questions-raising-spread": 1797865134674,
-    "dies-egyptian-mohamed-mounir-renowned-singer": 1797865174959
+    "dies-egyptian-mohamed-mounir-renowned-singer": 1797865174959,
+    "british-case-court-life-like-man-pelicot-raping": 1797892422925,
+    "cause-death-frankie-revealed-valli": 1797892446263
   }
 }
