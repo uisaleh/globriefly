@@ -1,33 +1,25 @@
-22:33:30 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-22:33:30 collecting videos…
-22:33:30   video feed BBC News: 15 in feed, 5 kept
-22:33:30   video feed Al Jazeera English: 15 in feed, 5 kept
-22:33:30   video feed DW News: 15 in feed, 5 kept
-22:33:30   video feed FRANCE 24 English: 15 in feed, 5 kept
-22:33:30   video feed Sky News: 15 in feed, 5 kept
-22:33:30   video feed Reuters: 15 in feed, 5 kept
-22:33:30   video feed Associated Press: 15 in feed, 5 kept
-22:33:30 videos: saved 24
-22:33:30 collecting feeds…
-22:33:33 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-22:33:33 770 new items
-22:33:34 647 candidate stories
-22:33:34 categories needing stories: world, politics, health, sports, business, technology → reserved world
-22:33:34 writing: British court sentences man to life for raping ex-wife in Pelicot-like case (4 sources)
-22:33:35   source text: 2487 / 5192 / 3227 chars
-22:33:45   ✓ published: /news/british-man-sentenced-to-life-in-prison-for-drugging-and-raping-his-ex/ [world] image: wikimedia via name "Philip Young"
-22:33:45 writing: Frankie Valli’s Cause of Death Revealed (4 sources)
-22:33:46   source text: 2321 / 1632 / 2023 chars
-22:33:52   too close to source wording — rewriting
-22:33:54 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-22:34:07   ✓ published: /news/frankie-valli-legendary-frontman-of-the-four-seasons-dies-at-92/ [entertainment] image: openverse via idea "Frankie Valli"
-22:34:07 writing explainer for: British court sentences man to life for raping ex-wife in Pelicot-like case
-22:34:12   ✓ explainer: /news/why-is-the-uk-shocking-drug-facilitated-abuse-case-drawing-global/
-22:34:12 done — 2 stories
+03:52:17 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+03:52:17 collecting videos…
+03:52:17   video feed BBC News: 15 in feed, 5 kept
+03:52:17   video feed Al Jazeera English: 15 in feed, 5 kept
+03:52:17   video feed DW News: 15 in feed, 5 kept
+03:52:17   video feed FRANCE 24 English: 15 in feed, 5 kept
+03:52:19   video feed Sky News: 15 in feed, 5 kept
+03:52:19   video feed Reuters: 15 in feed, 5 kept
+03:52:22   video feed Associated Press: 15 in feed, 5 kept
+03:52:23 videos: saved 24
+03:52:23 collecting feeds…
+03:52:27 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+03:52:27 655 new items
+03:52:28 531 candidate stories
+03:52:28 categories needing stories: politics, technology, science, health, sports, business, world → reserved politics
+03:52:28 writing: US revokes the visas of 9 individuals over alleged Chinese influence (2 sources)
+03:52:28   source text: 0 / 839 chars
+03:52:33   too close to source wording — rewriting
+03:52:45   skipped
+03:52:45 writing: SpaceX catches Starship booster, part one of double catch (7 sources)
+03:52:46   source text: 718 / 2518 / 1954 / 538 / 538 chars
+03:52:55   ✓ published: /news/spacex-secures-booster-stage-during-latest-starship-test-flight/ [science] image: wikimedia via name "Super Heavy"
+03:52:55 writing explainer for: SpaceX catches Starship booster, part one of double catch
+03:53:04   ✓ explainer: /news/how-is-spacex-revolutionizing-rocket-reuse-with-starship/
+03:53:04 done — 1 stories
