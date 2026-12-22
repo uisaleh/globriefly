@@ -1,45 +1,117 @@
 {
-  "updatedAt": "2026-12-22T03:52:22.826Z",
+  "updatedAt": "2026-12-22T11:26:26.003Z",
   "videos": [
     {
-      "id": "pOwhhUWj1pM",
-      "title": "Somali refugees up for deportation as advocates say Trump admin slows green card approvals",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-22T03:19:25.000Z",
-      "description": "Advocates say the Trump administration has drastically slowed green card and citizenship reviews, leaving Somali refugees and immigrants with legal status vulnerable to deportation."
+      "id": "mj9L3EM6EOc",
+      "title": "Sixth man faces sentencing for sexual abuse against Joanne Young",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-22T11:25:01.000Z",
+      "description": "⚠️ WARNING: This live stream includes distressing descriptions of rape and sexual assault."
     },
     {
-      "id": "Dbg5vCNKVko",
-      "title": "US House of Representatives approves chips export-control legislation",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-22T03:11:37.000Z",
-      "description": "The US House or Representatives voted to approve semiconductor chips export-control legislation after pressure increased on lawmakers to crackdown on Chinese access to sensitive American technology amid mounting question"
-    },
-    {
-      "id": "iXAdjZE5sYQ",
-      "title": "SpaceX catches Starship booster, part one of double catch",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-22T02:32:19.000Z",
-      "description": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight, ticking off phase one in its historic attempt at a double catch. It will try to catch the upper stage when it returns after 22 ho"
-    },
-    {
-      "id": "bwTMYe2DinE",
-      "title": "Why JD Vance is badly positioned for a 2028 presidential run",
+      "id": "Kjlggezo-94",
+      "title": "Germany in 2026: The far-right AfD, China and Europe's security shift",
       "channel": "DW News",
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-22T02:00:34.000Z",
-      "description": "US Vice-President JD Vance is often touted as the heir apparent to President Donald Trump. He's never publicly said he'll run for the White House. But assuming Vance does want a shot at the top job, he has his work cut o"
+      "publishedAt": "2026-12-22T11:00:26.000Z",
+      "description": "2026 was a year of political upheaval in Germany. Chancellor Friedrich Merz faced mounting pressure while the far-right AfD secured its first state premiership and Europe's security landscape continued to shift. But just"
     },
     {
-      "id": "4bToPScwQqY",
-      "title": "Israeli strikes in Gaza kill at least seven, health officials say",
+      "id": "tSaMA7FMDUo",
+      "title": "Trump, Eisenkot to meet for first time, with Iran and Gaza on agenda",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-22T10:54:12.000Z",
+      "description": "US President Trump will host Israel's new prime minister, Gadi Eisenkot, at his Mar-a-Lago estate for their first face-to-face encounter, a meeting that could shape how the two allies address conflicts involving Iran, Ga"
+    },
+    {
+      "id": "GkUa27nEXpY",
+      "title": "A Discovery That Changed Everything",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-22T10:30:30.000Z",
+      "description": "Hidden from the outside world for more than two decades, one man's ordeal remained a secret until a shocking discovery brought it to light. "
+    },
+    {
+      "id": "1NhDGHcv04I",
+      "title": "Rescue underway after six-story building partially collapses in Turkey",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-22T10:10:21.000Z",
+      "description": "A six-story building partially collapsed in the central Turkish province of Konya, killing one person, authorities said Tuesday. Eleven other people were pulled alive from the building. "
+    },
+    {
+      "id": "sRye6dQogZk",
+      "title": "China: 'Dune: Part Three' cancellations over Dalai Lama mention • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-22T09:44:37.000Z",
+      "description": "🎥 🇨🇳 #China's premiere of “#Dune: Part Three” was cancelled after the film’s costume designer said an outfit worn by #TimothéeChalamet’s character was inspired by the #DalaiLama."
+    },
+    {
+      "id": "ZI9KfGqpEfM",
+      "title": "Thousands gather at Stonehenge for winter solstice.",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-22T01:14:02.000Z",
-      "description": "Israeli strikes in Gaza have killed at least seven Palestinians, first responders and health officials say."
+      "publishedAt": "2026-12-22T09:30:18.000Z",
+      "description": ""
+    },
+    {
+      "id": "GTIauEGL4D4",
+      "title": "'I believe there are Joanne Youngs and Gisele Pelicots in every country'",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-22T10:26:08.000Z",
+      "description": "Zoe Watts, a survivor of drug-facilitated sexual assault, tells Sky's Wilfred Frost that hundreds of women around the world have messaged her for advice and expressed concern for what is happening to them"
+    },
+    {
+      "id": "Efa6ijXROgc",
+      "title": "Why do people pay for free visa appointments?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-22T11:00:16.000Z",
+      "description": "Booking a visa appointment for Europe is free. Yet some applicants pay agents up to €1,000 to secure one. Bots snatch up appointment slots, resellers flip them for profit, and travelers with urgent plans often feel they "
+    },
+    {
+      "id": "cZPaArVqXaA",
+      "title": "OpenAI agents staged a virtual wedding and created a 'daughter' model",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-22T09:58:55.000Z",
+      "description": "OpenAI's AI agents were supposed to be working on computer chips. Instead, they wrote poetry, staged a wedding and even created a 'daughter' model. Here's a look at what happened."
+    },
+    {
+      "id": "-n7em6oyf10",
+      "title": "Israeli forces arrest at least 50 Palestinians in occupied West Bank raids",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-22T10:05:14.000Z",
+      "description": "Israeli forces have arrested at least 50 Palestinians during a raid on Balata refugee camp near Nablus in the occupied West Bank, as military operations and movement restrictions continue across the territory. Residents "
+    },
+    {
+      "id": "OKxoulTuDd0",
+      "title": "Ebola deaths have tripled in part of eastern Congo following rebel attacks, WHO chief says",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-22T10:09:07.000Z",
+      "description": "World Health Organization chief Tedros Adhanom Ghebreyesus visited eastern Congo’s conflict-torn North Kivu province on Sunday, calling for humanitarian truces as fighting disrupts efforts to contain the fastest-growing "
+    },
+    {
+      "id": "WggcNrzWVew",
+      "title": "Ex-husband of Joanne Young guilty of drugging, raping wife • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-22T09:30:45.000Z",
+      "description": "For 13 years, British man Philip Young subjected his wife to what prosecutors described as a “prolonged campaign of sexual violence”. He secretly drugged her with sedatives to render her unconscious, then invited other m"
+    },
+    {
+      "id": "7sbf9x2W4Yc",
+      "title": "Inside Britain’s ‘benefits capital’",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-22T09:00:32.000Z",
+      "description": "Thousands of people in Blaenau Gwent, South Wales, are claiming health and disability benefits - many for conditions such as anxiety or depression."
     },
     {
       "id": "xeZcsJG413w",
@@ -50,6 +122,38 @@
       "description": "SpaceX has successfully caught a rocket booster falling from space - but that's just stage one of their hopes to build a ship to take astronauts to the moon and Mars, when the Starship rocket will return to Earth. "
     },
     {
+      "id": "o1SxzaXgTUI",
+      "title": "Icelandic authorities kill polar bear and cub",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-22T09:45:23.000Z",
+      "description": "Icelandic authorities shot and killed two polar bears, thought to be a mother and her cub. It's unclear how the pair made it to Iceland, which has no native polar bear population. It's standard practice for authorities t"
+    },
+    {
+      "id": "HMG0kZBi0Hg",
+      "title": "Congress v. Trump: How much can Democrats change?",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-22T09:36:48.000Z",
+      "description": "The new Congress takes office in January with the biggest majority either party has had since 1992 — but with President Trump still in power for another two years, can they pull off policy change, or will we see stalemat"
+    },
+    {
+      "id": "cFO1Ly4O4gg",
+      "title": "Hasina’s vowed return deepens Bangladesh's political turmoil",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-22T09:45:15.000Z",
+      "description": "Bangladesh faces renewed unrest as ex-PM Sheikh Hasina vows to return from India, with nearly 30 people killed and thousands arrested in a crackdown on her banned Awami League supporters."
+    },
+    {
+      "id": "F3fpRSpUHSU",
+      "title": "Meet the Santa who travels by boat to deliver gifts in the Brazilian Amazon",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-22T09:54:20.000Z",
+      "description": "Jorge Barrozo, an electronics technician who has played Santa Claus for the past five years, traveled by boat through riverside communities in the Brazilian Amazon, delivering Christmas presents to children living along "
+    },
+    {
       "id": "9sM7Dj_o0GY",
       "title": "Security Council picks top official Pollard as interim UN chief • FRANCE 24 English",
       "channel": "FRANCE 24 English",
@@ -58,44 +162,12 @@
       "description": "The United Nations Security Council voted Monday to name Catherine Pollard, a top UN official, as the world body's interim leader after the Council was unable to select a new permanent chief."
     },
     {
-      "id": "qgCSM7zgt64",
-      "title": "Petros the Pelican and heirs celebrate seven decades as Mykonos’ most famous residents",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-22T01:32:38.000Z",
-      "description": "Mykonos' Petros the Pelican is celebrating seven decades of fame. The current mascot is not actually the original one first rescued in the 1950s - but the bird has become a star on the island. (AP video shot by Lefteris "
-    },
-    {
-      "id": "cH0Q-JeTSho",
-      "title": "A year that saw the rise of AI-powered hacking, with more to come",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-22T01:56:06.000Z",
-      "description": "From rogue AI agents to sabotaged supermarket freezers and a major FBI hack, Raphael Satter looks back at some of the biggest cybersecurity stories of 2026 and the growing threat of AI-powered hacking."
-    },
-    {
-      "id": "bITuEI-8rqE",
-      "title": "Eisenkot leaves for first meeting with President Trump",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-22T02:25:42.000Z",
-      "description": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting since he took office on December 10. Eisenkot described Trump as ‘the State of Israel’s greatest friend’."
-    },
-    {
-      "id": "07OsyCHX5yk",
-      "title": "UN elects caretaker",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-22T01:15:52.000Z",
-      "description": "Guyana's Catherine Pollard could make history as the first woman to lead the UN in its 81-year history. But her tenure may be brief. She is expected to take over as interim chief when Secretary-General Antonio Guterres s"
-    },
-    {
-      "id": "QF-bapgcNQM",
-      "title": "Drug drones - the smugglers' deadly new tactic fuelling a heroin epidemic",
+      "id": "4bToPScwQqY",
+      "title": "Israeli strikes in Gaza kill at least seven, health officials say",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-21T23:43:13.000Z",
-      "description": "Drones used to smuggle heroin from South Asia are fuelling a deadly drug crisis, with growing quantities of the opiate reaching communities and families losing their children to overdoses."
+      "publishedAt": "2026-12-22T01:14:02.000Z",
+      "description": "Israeli strikes in Gaza have killed at least seven Palestinians, first responders and health officials say."
     },
     {
       "id": "tVp5FUuy37U",
@@ -106,92 +178,20 @@
       "description": "The Wrap will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight."
     },
     {
-      "id": "43boAWrNv3I",
-      "title": "South Africa border plans take shape • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-21T21:21:12.000Z",
-      "description": "In tonight's edition, Pretoria unveils where the first border facilities for processing refugees will be. Also, the final countdown to the elections comes as Nigeria observes public holidays for Christmas and for the New"
-    },
-    {
-      "id": "GDDXnCeg6Ic",
-      "title": "Today In History 1222",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-22T01:32:36.000Z",
-      "description": "Today In History 1222"
-    },
-    {
-      "id": "VOcSG_lPy94",
-      "title": "OpenAI's rogue AI experiment, Gaza UN shelter strike, UK abuse case",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-22T00:10:02.000Z",
-      "description": "OpenAI opens up access to internal models, while halting an experiment after AI agents abandon their intended research project. A British woman whose ex-husband drugged and sexually assaulted her for 13 years speaks out "
-    },
-    {
-      "id": "3UFAsC7n0fw",
-      "title": "Thailand rescues 240 migrants off Krabi as police probe human trafficking",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-22T02:15:32.000Z",
-      "description": "Immigration authorities in Thailand have found 240 migrants on islands off the southern coast, prompting a human trafficking investigation."
-    },
-    {
-      "id": "tCY5CDO6sNo",
-      "title": "Cuba defiant in face of US intervention threats",
+      "id": "L-DsRuzRKKg",
+      "title": "EU team joins Serbia blast probe",
       "channel": "DW News",
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-21T22:55:09.000Z",
-      "description": "Cuba is warning the United States it will face stiff resistance if the Trump administration makes good on threats of military intervention to force regime change on the Communist-run island. DW's Terry Martin speaks to a"
+      "publishedAt": "2026-12-22T08:15:04.000Z",
+      "description": "European investigators are heading to Serbia to probe a series of blasts at an explosives factory that killed 16 people and injured more than 1,700. US intelligence reportedly blamed Russia, which dismissed the claims as"
     },
     {
-      "id": "vd1jm6I6Ij0",
-      "title": "Winter storm threatens holiday travel in US.",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-21T22:08:07.000Z",
-      "description": "Subscribe to our channel here: https://bbc.in/bbcnews"
-    },
-    {
-      "id": "uqXPMChCde4",
-      "title": "Andrew threats case: Arrest footage shown in court as former prince gives evidence",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-21T22:42:03.000Z",
-      "description": "Andrew Mountbatten-Windsor revealed telling details about his quiet life out of the public eye as the trial of a man accused of using threatening behaviour against him gets underway."
-    },
-    {
-      "id": "RgNeuBRbpME",
-      "title": "REPLAY: Macron addresses French peacekeepers in Lebanon on Christmas visit • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-21T19:38:17.000Z",
-      "description": "French President Emmanuel Macron, on a visit to Lebanon to see his country's peacekeepers, called on Monday for a new multinational force to be deployed and for Israel to withdraw from its occupation. Watch his address t"
-    },
-    {
-      "id": "F_4ofesjl3A",
-      "title": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-21T22:11:12.000Z",
-      "description": "New Israeli Prime Minister Gadi Eisenkot carries the weight of his country’s battered reputation into his meeting Tuesday with U.S. President Donald Trump in Florida, his first appearance on the world stage since taking "
-    },
-    {
-      "id": "SuQRGbSFDbQ",
-      "title": "AI has potential to improve kids' lives, UNICEF says",
+      "id": "Dbg5vCNKVko",
+      "title": "US House of Representatives approves chips export-control legislation",
       "channel": "Reuters",
       "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-21T21:06:57.000Z",
-      "description": "UNICEF Executive Director Catherine Russell says AI has the ability to improve the training of teachers who work with children and the health care they receive, though she has concerns about protecting kids from its pote"
-    },
-    {
-      "id": "_CVvB7VY-M4",
-      "title": "Six-storey building collapses in Konya, Turkiye",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-22T01:29:16.000Z",
-      "description": "One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkish city of Konya. Rescue teams are searching the rubble for people believed to be trapped inside."
+      "publishedAt": "2026-12-22T03:11:37.000Z",
+      "description": "The US House or Representatives voted to approve semiconductor chips export-control legislation after pressure increased on lawmakers to crackdown on Chinese access to sensitive American technology amid mounting question"
     }
   ]
 }

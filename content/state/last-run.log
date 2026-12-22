@@ -1,25 +1,63 @@
-03:52:17 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-03:52:17 collecting videos…
-03:52:17   video feed BBC News: 15 in feed, 5 kept
-03:52:17   video feed Al Jazeera English: 15 in feed, 5 kept
-03:52:17   video feed DW News: 15 in feed, 5 kept
-03:52:17   video feed FRANCE 24 English: 15 in feed, 5 kept
-03:52:19   video feed Sky News: 15 in feed, 5 kept
-03:52:19   video feed Reuters: 15 in feed, 5 kept
-03:52:22   video feed Associated Press: 15 in feed, 5 kept
-03:52:23 videos: saved 24
-03:52:23 collecting feeds…
-03:52:27 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-03:52:27 655 new items
-03:52:28 531 candidate stories
-03:52:28 categories needing stories: politics, technology, science, health, sports, business, world → reserved politics
-03:52:28 writing: US revokes the visas of 9 individuals over alleged Chinese influence (2 sources)
-03:52:28   source text: 0 / 839 chars
-03:52:33   too close to source wording — rewriting
-03:52:45   skipped
-03:52:45 writing: SpaceX catches Starship booster, part one of double catch (7 sources)
-03:52:46   source text: 718 / 2518 / 1954 / 538 / 538 chars
-03:52:55   ✓ published: /news/spacex-secures-booster-stage-during-latest-starship-test-flight/ [science] image: wikimedia via name "Super Heavy"
-03:52:55 writing explainer for: SpaceX catches Starship booster, part one of double catch
-03:53:04   ✓ explainer: /news/how-is-spacex-revolutionizing-rocket-reuse-with-starship/
-03:53:04 done — 1 stories
+11:26:25 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+11:26:25 collecting videos…
+11:26:25   video feed BBC News: 15 in feed, 5 kept
+11:26:25   video feed Al Jazeera English: 15 in feed, 5 kept
+11:26:25   video feed DW News: 15 in feed, 5 kept
+11:26:25   video feed FRANCE 24 English: 15 in feed, 5 kept
+11:26:25   video feed Sky News: 15 in feed, 5 kept
+11:26:25   video feed Reuters: 15 in feed, 5 kept
+11:26:25   video feed Associated Press: 15 in feed, 5 kept
+11:26:26 videos: saved 24
+11:26:26 collecting feeds…
+11:26:29 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+11:26:29 578 new items
+11:26:29 476 candidate stories
+11:26:29 categories needing stories: politics, business, health, sports, technology, world → reserved politics
+11:26:29 writing: John McEntee enters the chat (2 sources)
+11:26:30   source text: 0 / 0 chars
+11:26:32 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+11:26:42   too close to source wording — rewriting
+11:26:46 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+11:26:53 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+11:27:00 gemini gemini-3.6-flash failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+11:27:07 gemini gemini-3.6-flash failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+11:27:13   skipped
+11:27:13 writing: Elon Musk, SpaceX distribute shares to millions of US children through Trump Accounts (3 sources)
+11:27:29   source text: 0 / 0 / 4830 / 4830 chars
+11:27:37   ✓ published: /news/spacex-deposits-millions-of-shares-into-childrens-investment-accounts/ [business] image: openverse via idea "Elon Musk SpaceX rocket"
+11:27:37 done — 1 stories
