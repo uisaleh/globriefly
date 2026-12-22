@@ -109,6 +109,9 @@
   "publishedAt": "2026-12-22T19:14:21.671Z",
   "updatedAt": "2026-12-22T19:14:21.671Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177868794681745",
+    "sharedAt": "2026-12-22T19:17:59.265Z"
+  },
   "ogImage": "/og/ukraine-reports-first-combat-success-with-domestically-built-fp-7.jpg"
 }

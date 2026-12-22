@@ -98,6 +98,9 @@
   "publishedAt": "2026-12-22T19:14:04.500Z",
   "updatedAt": "2026-12-22T19:14:04.500Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177868566681745",
+    "sharedAt": "2026-12-22T19:17:35.389Z"
+  },
   "ogImage": "/og/israeli-prime-minister-gadi-eisenkot-to-meet-donald-trump-in-florida.jpg"
 }
