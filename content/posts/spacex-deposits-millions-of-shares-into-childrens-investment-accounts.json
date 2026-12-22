@@ -105,6 +105,9 @@
   "publishedAt": "2026-12-22T11:27:36.849Z",
   "updatedAt": "2026-12-22T11:27:36.849Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177840948681745",
+    "sharedAt": "2026-12-22T11:30:50.401Z"
+  },
   "ogImage": "/og/spacex-deposits-millions-of-shares-into-childrens-investment-accounts.jpg"
 }
