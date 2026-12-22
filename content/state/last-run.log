@@ -1,63 +1,22 @@
-11:26:25 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-11:26:25 collecting videos…
-11:26:25   video feed BBC News: 15 in feed, 5 kept
-11:26:25   video feed Al Jazeera English: 15 in feed, 5 kept
-11:26:25   video feed DW News: 15 in feed, 5 kept
-11:26:25   video feed FRANCE 24 English: 15 in feed, 5 kept
-11:26:25   video feed Sky News: 15 in feed, 5 kept
-11:26:25   video feed Reuters: 15 in feed, 5 kept
-11:26:25   video feed Associated Press: 15 in feed, 5 kept
-11:26:26 videos: saved 24
-11:26:26 collecting feeds…
-11:26:29 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-11:26:29 578 new items
-11:26:29 476 candidate stories
-11:26:29 categories needing stories: politics, business, health, sports, technology, world → reserved politics
-11:26:29 writing: John McEntee enters the chat (2 sources)
-11:26:30   source text: 0 / 0 chars
-11:26:32 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-11:26:42   too close to source wording — rewriting
-11:26:46 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-11:26:53 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-11:27:00 gemini gemini-3.6-flash failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-11:27:07 gemini gemini-3.6-flash failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-11:27:13   skipped
-11:27:13 writing: Elon Musk, SpaceX distribute shares to millions of US children through Trump Accounts (3 sources)
-11:27:29   source text: 0 / 0 / 4830 / 4830 chars
-11:27:37   ✓ published: /news/spacex-deposits-millions-of-shares-into-childrens-investment-accounts/ [business] image: openverse via idea "Elon Musk SpaceX rocket"
-11:27:37 done — 1 stories
+19:13:48 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+19:13:48 collecting videos…
+19:13:48   video feed BBC News: 15 in feed, 5 kept
+19:13:48   video feed Al Jazeera English: 15 in feed, 5 kept
+19:13:48   video feed DW News: 15 in feed, 5 kept
+19:13:48   video feed FRANCE 24 English: 15 in feed, 5 kept
+19:13:49   video feed Sky News: 15 in feed, 5 kept
+19:13:49   video feed Reuters: 15 in feed, 5 kept
+19:13:49   video feed Associated Press: 15 in feed, 5 kept
+19:13:49 videos: saved 24
+19:13:49 collecting feeds…
+19:13:55 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+19:13:55 841 new items
+19:13:56 672 candidate stories
+19:13:56 categories needing stories: politics, health, sports, business, technology, world → reserved politics
+19:13:56 writing: Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister (2 sources)
+19:13:57   source text: 7000 / 0 chars
+19:14:06   ✓ published: /news/israeli-prime-minister-gadi-eisenkot-to-meet-donald-trump-in-florida/ [politics] image: openverse via idea "Donald Trump Mar-a-Lago"
+19:14:06 writing: Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile (5 sources)
+19:14:10   source text: 5337 / 4546 / 1549 chars
+19:14:22   ✓ published: /news/ukraine-reports-first-combat-success-with-domestically-built-fp-7/ [world] image: openverse via idea "Volodymyr Zelenskyy"
+19:14:22 done — 2 stories
