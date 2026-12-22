@@ -111,6 +111,9 @@
   "publishedAt": "2026-12-22T03:52:51.984Z",
   "updatedAt": "2026-12-22T03:52:51.984Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177815400681745",
+    "sharedAt": "2026-12-22T03:56:14.878Z"
+  },
   "ogImage": "/og/spacex-secures-booster-stage-during-latest-starship-test-flight.jpg"
 }
