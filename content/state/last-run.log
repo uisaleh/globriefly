@@ -1,33 +1,27 @@
-00:25:27 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-00:25:27 collecting videos…
-00:25:27   video feed BBC News: 15 in feed, 5 kept
-00:25:27   video feed Al Jazeera English: 15 in feed, 5 kept
-00:25:27   video feed DW News: 15 in feed, 5 kept
-00:25:28   video feed FRANCE 24 English: 15 in feed, 5 kept
-00:25:28   video feed Sky News: 15 in feed, 5 kept
-00:25:28   video feed Reuters: 15 in feed, 5 kept
-00:25:28   video feed Associated Press: 15 in feed, 5 kept
-00:25:28 videos: saved 24
-00:25:28 collecting feeds…
-00:25:31 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-00:25:31 758 new items
-00:25:32 609 candidate stories
-00:25:32 categories needing stories: health, sports, entertainment, world, politics, business, technology → reserved health
-00:25:32 writing: CDC unveils plan to regain measles elimination status amid rising cases (3 sources)
-00:25:47   source text: 0 / 0 / 0 chars
-00:25:55   ✓ published: /news/centers-for-disease-control-and-prevention-outlines-new-strategy-to/ [health] image: openverse via name "Centers for Disease Control and Prevention"
-00:25:55 writing: Maradona’s medical team sentenced over football legend’s death (6 sources)
-00:25:56   source text: 308 / 5035 / 2978 / 2978 chars
-00:26:01   too close to source wording — rewriting
-00:26:10   ✓ published: /news/argentine-court-sentences-six-medical-workers-over-maradona-death/ [world] image: openverse via name "Diego Maradona"
-00:26:10 writing explainer for: Maradona’s medical team sentenced over football legend’s death
-00:26:11 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-00:26:21   ✓ explainer: /news/why-was-diego-maradonas-medical-team-convicted-over-his-death/
-00:26:21 done — 2 stories
+07:10:28 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+07:10:28 collecting videos…
+07:10:28   video feed BBC News: 15 in feed, 5 kept
+07:10:28   video feed Al Jazeera English: 15 in feed, 5 kept
+07:10:28   video feed DW News: 15 in feed, 5 kept
+07:10:28   video feed FRANCE 24 English: 15 in feed, 5 kept
+07:10:28   video feed Sky News: 15 in feed, 5 kept
+07:10:28   video feed Reuters: 15 in feed, 5 kept
+07:10:28   video feed Associated Press: 15 in feed, 5 kept
+07:10:28 videos: saved 24
+07:10:28 collecting feeds…
+07:10:30 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+07:10:30 feed failed: WHO https://www.who.int/rss-feeds/news-english.xml — Attribute without value
+Line: 2
+Column: 348
+Char: /
+07:10:30 591 new items
+07:10:31 450 candidate stories
+07:10:31 categories needing stories: technology, science, sports, entertainment, politics, business → reserved technology
+07:10:31 writing: SpaceX recovers its entire Starship launch vehicle for the first time (4 sources)
+07:10:31   source text: 2048 / 397 / 2174 / 3014 chars
+07:10:41   ✓ published: /news/spacex-achieves-first-full-recovery-of-starship-in-landmark-test-flight/ [technology] image: wikimedia via idea "SpaceX Starship launch tower"
+07:10:41 writing: No immediate plan for further military action in Iran, says Trump after Eisenkot meeting (10 sources)
+07:10:56   source text: 2329 / 0 / 3877 / 2091 chars
+07:11:06   too close to source wording — rewriting
+07:11:15   ✓ published: /news/trump-and-israels-new-leader-rule-out-immediate-iran-strikes/ [world] image: openverse via name "Donald Trump"
+07:11:16 done — 2 stories
