@@ -102,6 +102,9 @@
   "publishedAt": "2026-12-23T00:25:53.296Z",
   "updatedAt": "2026-12-23T00:25:53.296Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177885366681745",
+    "sharedAt": "2026-12-23T00:29:32.023Z"
+  },
   "ogImage": "/og/centers-for-disease-control-and-prevention-outlines-new-strategy-to.jpg"
 }
