@@ -112,6 +112,9 @@
   "publishedAt": "2026-12-23T07:10:38.555Z",
   "updatedAt": "2026-12-23T07:10:38.555Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177908754681745",
+    "sharedAt": "2026-12-23T07:14:26.897Z"
+  },
   "ogImage": "/og/spacex-achieves-first-full-recovery-of-starship-in-landmark-test-flight.jpg"
 }

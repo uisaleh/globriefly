@@ -111,6 +111,9 @@
   "publishedAt": "2026-12-23T07:11:14.111Z",
   "updatedAt": "2026-12-23T07:11:14.111Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177908880681745",
+    "sharedAt": "2026-12-23T07:14:50.238Z"
+  },
   "ogImage": "/og/trump-and-israels-new-leader-rule-out-immediate-iran-strikes.jpg"
 }
