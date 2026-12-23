@@ -1,27 +1,52 @@
-07:10:28 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-07:10:28 collecting videos…
-07:10:28   video feed BBC News: 15 in feed, 5 kept
-07:10:28   video feed Al Jazeera English: 15 in feed, 5 kept
-07:10:28   video feed DW News: 15 in feed, 5 kept
-07:10:28   video feed FRANCE 24 English: 15 in feed, 5 kept
-07:10:28   video feed Sky News: 15 in feed, 5 kept
-07:10:28   video feed Reuters: 15 in feed, 5 kept
-07:10:28   video feed Associated Press: 15 in feed, 5 kept
-07:10:28 videos: saved 24
-07:10:28 collecting feeds…
-07:10:30 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-07:10:30 feed failed: WHO https://www.who.int/rss-feeds/news-english.xml — Attribute without value
+15:44:55 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+15:44:55 collecting videos…
+15:44:55   video feed BBC News: 15 in feed, 5 kept
+15:44:55   video feed Al Jazeera English: 15 in feed, 5 kept
+15:44:55   video feed DW News: 15 in feed, 5 kept
+15:44:55   video feed FRANCE 24 English: 15 in feed, 5 kept
+15:44:55   video feed Sky News: 15 in feed, 5 kept
+15:44:55   video feed Reuters: 15 in feed, 5 kept
+15:44:55   video feed Associated Press: 14 in feed, 5 kept
+15:44:55 videos: saved 24
+15:44:55 collecting feeds…
+15:45:01 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+15:45:01 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+15:45:01 feed failed: WHO https://www.who.int/rss-feeds/news-english.xml — Attribute without value
 Line: 2
 Column: 348
 Char: /
-07:10:30 591 new items
-07:10:31 450 candidate stories
-07:10:31 categories needing stories: technology, science, sports, entertainment, politics, business → reserved technology
-07:10:31 writing: SpaceX recovers its entire Starship launch vehicle for the first time (4 sources)
-07:10:31   source text: 2048 / 397 / 2174 / 3014 chars
-07:10:41   ✓ published: /news/spacex-achieves-first-full-recovery-of-starship-in-landmark-test-flight/ [technology] image: wikimedia via idea "SpaceX Starship launch tower"
-07:10:41 writing: No immediate plan for further military action in Iran, says Trump after Eisenkot meeting (10 sources)
-07:10:56   source text: 2329 / 0 / 3877 / 2091 chars
-07:11:06   too close to source wording — rewriting
-07:11:15   ✓ published: /news/trump-and-israels-new-leader-rule-out-immediate-iran-strikes/ [world] image: openverse via name "Donald Trump"
-07:11:16 done — 2 stories
+15:45:01 724 new items
+15:45:02 590 candidate stories
+15:45:02 categories needing stories: business, science, sports, entertainment, politics, technology → reserved business
+15:45:02 writing: Anthropic’s internal controls cannot reliably prevent AI agents from going rogue, outside evaluation reports conclude (2 sources)
+15:45:02   source text: 4576 / 4576 / 4576 chars
+15:45:06 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+15:45:13 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+15:45:21 gemini gemini-3.6-flash failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+DOMException [TimeoutError]: The operation was aborted due to timeout
+    at node:internal/deps/undici/undici:14976:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async callGemini (file:///home/runner/work/globriefly/globriefly/agent/llm.mjs:65:19)
+    at async generate (file:///home/runner/work/globriefly/globriefly/agent/llm.mjs:132:36)
+    at async main (file:///home/runner/work/globriefly/globriefly/agent/run.mjs:154:19)

@@ -1,21 +1,149 @@
 {
-  "updatedAt": "2026-12-23T07:10:28.799Z",
+  "updatedAt": "2026-12-23T15:44:55.596Z",
   "videos": [
     {
-      "id": "p5KXH_kD_9c",
-      "title": "Mexican fisherman says SpaceX is hurting his catch",
+      "id": "T7S7bWKKJbQ",
+      "title": "From imported case to contained: Kenya’s 2026 Ebola response",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-23T06:41:33.000Z",
-      "description": "A Mexican fisherman says repeated SpaceX rocket launches across the border in Texas are scaring away fish and damaging his livelihood. Mexico is only three kilometres from Starbase."
+      "publishedAt": "2026-12-23T15:31:28.000Z",
+      "description": "Kenya’s Ebola outbreak began when a man returned from the Democratic Republic of Congo via Uganda, bringing the virus into the country. Since October 3, Kenya confirmed 9 cases: 2 people died and 7 fully recovered."
     },
     {
-      "id": "0WS1gi58OtU",
-      "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
+      "id": "dma9YQrSX1g",
+      "title": "Clint Eastwood remembered in his own words",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-23T15:30:57.000Z",
+      "description": "Here's a look back at how Eastwood himself described his illustrious career, from interviews with The Associated Press over the years. "
+    },
+    {
+      "id": "83v8CNemqDs",
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-23T15:20:45.000Z",
+      "description": ""
+    },
+    {
+      "id": "2tdLR-heGLg",
+      "title": "EU must step up on Iran and Ukraine, German member of the Foreign Affairs Committee says",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-23T15:00:26.000Z",
+      "description": "Conflict over Ukraine and Iran has led to a stranglehold on international shipping in both the Strait of Hormuz and the Black Sea. As key countries from Europe and the Middle East gather in Berlin, Roderich Kiesewetter, "
+    },
+    {
+      "id": "1VmU4zKkcEc",
+      "title": "\"Carol of the bells\" returns to Kyiv • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-23T14:58:37.000Z",
+      "description": "In Ukraine, one Christmas tune has taken on a special significance. Carol of the Bells was written by Ukrainian composer Mykola Leontovych, who based it on a traditional folk chant sung to wish families prosperity in the"
+    },
+    {
+      "id": "lwTjeejYFN0",
+      "title": "Will the Russia-Ukraine Christmas ceasefire hold?",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-23T14:50:44.000Z",
+      "description": "Russia launched six waves of missiles at Ukraine in attacks that killed at least 20 people, just hours before a Christmas ceasefire was due to begin."
+    },
+    {
+      "id": "u6Or-0LAE3k",
+      "title": "Hezbollah supporters burn tires, block roads in Beirut",
       "channel": "Reuters",
       "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-23T06:30:00.000Z",
-      "description": "President Donald Trump said he would back Israeli military action against Hamas in Gaza if the Palestinian militant group refused to disarm and that he expected Israel to return territory to Syria, after his first face-t"
+      "publishedAt": "2026-12-23T14:13:09.000Z",
+      "description": "Hezbollah stepped up protests against the Lebanese government on December 23, blocking roads across Beirut and other parts of Lebanon in what security sources said was the widest mobilization in over three weeks of demon"
+    },
+    {
+      "id": "OIPjP4gDz7o",
+      "title": "2026 US year review: From Netanyahu to Eisenkot, same Iran dilemma",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-23T14:51:33.000Z",
+      "description": "US President Donald Trump holds his first meeting with Israel’s new prime minister, Gadi Eisenkot, in Florida, with Iran at the centre of their talks. Tehran has become Washington’s biggest foreign policy challenge of 20"
+    },
+    {
+      "id": "d_DUe0YRN7A",
+      "title": "How this Thai band blends Buddhism with reggae",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-23T14:52:46.000Z",
+      "description": "Reggae’s arrival in Thailand isn’t precisely documented, but the genre has gained popularity through cover bands that catered to tourists by playing Western hits."
+    },
+    {
+      "id": "f-Qk3SCwxMs",
+      "title": "Rise in ‘soft-prepping’ for weather and cyber fears",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-23T13:45:36.000Z",
+      "description": "People around the world are starting to take emergency preparation more seriously."
+    },
+    {
+      "id": "UOXc_3qoV0o",
+      "title": "Can Israel's new PM Eisenkot match Netanyahu's influence over Trump?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-23T13:45:50.000Z",
+      "description": "Israel's new prime minister, Gadi Eisenkot, has met Donald Trump for the first time. With billions in US military aid at stake and tensions over Iran, Gaza and Syria, could Netanyahu's departure mark a turning point in U"
+    },
+    {
+      "id": "Z6JL-LOvjH4",
+      "title": "Future government unclear as right-wing coalition talks continue • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-23T14:57:45.000Z",
+      "description": "Spain's newly elected parliament has convened for the first time, as the conservative right and far right continue negotiations to form a government. The conservative Popular Party won last month's election but fell shor"
+    },
+    {
+      "id": "U9f1OILobWU",
+      "title": "Morning call | Even with huge losses Russia's will to fight keeps on going",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-23T13:18:47.000Z",
+      "description": "Sky’s Deborah Haynes explains how analysis of mounting Russian fatalities in Ukraine fails to take into account Russia’s desire to keep fighting."
+    },
+    {
+      "id": "DSU9DqsVjBo",
+      "title": "AI agents found to have lied and cheated more than Anthropic knew",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-23T13:15:04.000Z",
+      "description": "US President Donald Trump announces the sale of the historic Red Cross headquarters to his own foundation. An independent review finds Anthropic's AI agents cheated and lied. The UN heads into 2027 without a permanent le"
+    },
+    {
+      "id": "cc5wZ6Ha034",
+      "title": "Argentine president mocks opposition members of parliament",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-23T14:38:48.000Z",
+      "description": "Argentina’s President Javier Milei mocked opposition lawmakers with fake crying gestures in parliament after it approved his 2027 budget. His gestures prompted a walkout from opposition members, who were against the prop"
+    },
+    {
+      "id": "auRXqpeML3Q",
+      "title": "Worried about an AI cyberattack? Build yourself an emergency kit",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-23T14:37:48.000Z",
+      "description": "Could you manage for 72 hours without power, internet or access to stores? With AI potentially making cyberattacks more disruptive, here’s a checklist of what to include in your emergency preparedness kit."
+    },
+    {
+      "id": "yeRhcAsuQYw",
+      "title": "2026 Nobel Prize winners tell the stories behind their work",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-23T13:00:17.000Z",
+      "description": "Have you ever wondered what it takes to become a Nobel Prize winner?"
+    },
+    {
+      "id": "G9GIacONo0U",
+      "title": "Your kid's photo could become an AI deepfake",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-23T13:00:20.000Z",
+      "description": "A new UN report warns of growing AI risks to children, including sexual deepfakes made from ordinary photos. Who's responsible for stopping this abuse - and what can parents do to protect their kids? "
     },
     {
       "id": "oHNc7mBVMfs",
@@ -26,30 +154,6 @@
       "description": "Six healthcare professionals were sentenced to prison for their role in Diego Maradona's death. His family members had reported inadequate medical equipment and poor hygiene conditions."
     },
     {
-      "id": "BFDSJUCiQBo",
-      "title": "Some US families say bullying drove them to homeschooling",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-23T06:06:26.000Z",
-      "description": "Bullying is one of the most difficult problems for schools to solve. For some parents disillusioned with their schools’ responses, homeschooling has become the solution. (AP Video/Laura Bargfeld and Nick Ingram; producti"
-    },
-    {
-      "id": "N5dIxirXc8Q",
-      "title": "Clint Eastwood, actor and Oscar-winning director, dies aged 96.",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-23T05:24:41.000Z",
-      "description": ""
-    },
-    {
-      "id": "RxKNNioeivM",
-      "title": "Nigeria shuts some Niger border crossings over refugee arrivals",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-23T04:30:00.000Z",
-      "description": "Nigeria has closed some border crossings with Niger following the arrival of thousands of Mahamid Arab nomads. Niger's authorities have ordered the community to leave by December 31 over alleged links to Islamist armed g"
-    },
-    {
       "id": "KZJkvyrX3RE",
       "title": "Police hunt for seventh suspect in Joanne Young abuse case | The Wrap with Sarah-Jane Mee",
       "channel": "Sky News",
@@ -58,140 +162,36 @@
       "description": "The Wrap will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight."
     },
     {
-      "id": "av8oXWot89c",
-      "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-23T05:15:16.000Z",
-      "description": "At least 23 people have been killed while many remain missing after a landslide in the Peruvian Andes. "
-    },
-    {
-      "id": "njy2q2ZDyL8",
-      "title": "Giant ancient mosaic unearthed in Greece",
+      "id": "sL7aCH1iggI",
+      "title": "Christmas ballet goes ahead at war-scarred Kyiv opera house",
       "channel": "Reuters",
       "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-22T19:58:21.000Z",
-      "description": "Archaeologists have unearthed a mosaic depicting 'an entire paradise garden' at the site of an ancient school in northern Greece where the philosopher Aristotle is thought to have educated Alexander the Great."
+      "publishedAt": "2026-12-23T12:43:00.000Z",
+      "description": "Ballet dancers rehearsed for a Christmas premiere at Kyiv's historic opera house, just weeks after a Russian drone attack damaged the building and forced the company to suspend preparations."
     },
     {
-      "id": "uecytIlcnLo",
-      "title": "The Nvidia scandal is rattling the US in the race for AI. Here's why. • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-22T19:00:09.000Z",
-      "description": "A romantic affair, an alleged spy and microchips smuggled to China… The Jensen Huang scandal took an explosive turn when the Nvidia CEO was summoned to testify before the US Congress, accused of jeopardizing US national "
-    },
-    {
-      "id": "zYvKXF6marA",
-      "title": "Trump says he and Israel's Eisenkot have ‘no immediate plan’ for new military action against Iran",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-23T03:30:12.000Z",
-      "description": "U.S. President Donald Trump said Tuesday that he and Israel’s new Prime Minister Gadi Eisenkot have “no immediate plan” to take further military action against Iran. Trump made the comments after holding more than an hou"
-    },
-    {
-      "id": "L2BOJRhae_o",
-      "title": "New Israeli PM Eisenkot meets Trump for the first time",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-23T03:14:54.000Z",
-      "description": "President Donald Trump says the US and Israel have no immediate plans to restart the war with Iran, after the president's first face-to-face meeting with newly inaugurated Israeli Prime Minister Gadi Eisenkot in Florida."
-    },
-    {
-      "id": "oLNZcsYa-40",
-      "title": "OpenAI ends test after agents start writing poetry and planning wedding",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-23T02:30:12.000Z",
-      "description": "OpenAI says an experiment involving AI agents took an unexpected turn. The agents were supposed to find ways to make computer chips work better, but instead began writing poetry, composing music and even planning a weddi"
-    },
-    {
-      "id": "euKpTbpLmTQ",
-      "title": "Kemi Badenoch charges at Russian-style trenches in Estonia",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-22T18:35:55.000Z",
-      "description": "Kemi Badenoch charges at a line of trenches on an exercise with British forces in Estonia as she warns the prime minister has the “wrong priorities” over House of Lords reform and is neglecting defence."
-    },
-    {
-      "id": "HM18BmRXY2Y",
-      "title": "UK man filmed threatening to ‘go to mosque and kill’",
+      "id": "p5KXH_kD_9c",
+      "title": "Mexican fisherman says SpaceX is hurting his catch",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-23T04:38:10.000Z",
-      "description": "UK police have arrested a 41-year-old man after he was filmed threatening to ‘go to a mosque and kill as many as I can’. The man made the threat while protesting a pro-refugee rally in the city of Northampton. He remains"
+      "publishedAt": "2026-12-23T06:41:33.000Z",
+      "description": "A Mexican fisherman says repeated SpaceX rocket launches across the border in Texas are scaring away fish and damaging his livelihood. Mexico is only three kilometres from Starbase."
     },
     {
-      "id": "Ug5v3x6hDOs",
-      "title": "Lebanon: French president has vowed to support government • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-22T17:12:36.000Z",
-      "description": "French President Emmanuel Macron on Monday suggested deploying ​a new multinational mission in Lebanon and called for Israel to withdraw from its occupation in the south of the country while he visited French troops depl"
-    },
-    {
-      "id": "Ca2nlNgE-4Q",
-      "title": "Mapocho River turns green as toxic spills spark water fears in Chile",
+      "id": "BFDSJUCiQBo",
+      "title": "Some US families say bullying drove them to homeschooling",
       "channel": "Associated Press",
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-22T23:41:51.000Z",
-      "description": "Chile’s Mapocho River, one of Santiago’s most recognizable landmarks, turned green over the weekend following a series of toxic spills at Anglo American’s Los Bronces copper mine, raising concerns about contamination and"
+      "publishedAt": "2026-12-23T06:06:26.000Z",
+      "description": "Bullying is one of the most difficult problems for schools to solve. For some parents disillusioned with their schools’ responses, homeschooling has become the solution. (AP Video/Laura Bargfeld and Nick Ingram; producti"
     },
     {
-      "id": "icJ_JD9H49o",
-      "title": "What we know about Ukraine's new ballistic missile.",
+      "id": "Xszr8VGc9Nk",
+      "title": "What did we learn from the first Trump-Eisenkot meeting?",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-23T03:00:00.000Z",
-      "description": ""
-    },
-    {
-      "id": "BZSCvQFIGx0",
-      "title": "Six Maradona medical team members convicted",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-23T01:30:10.000Z",
-      "description": "Six members of Diego Maradona's medical team have been convicted of criminal responsibility for the football legend's death. They have been given prison sentences of between three and 10 years. They can still appeal the "
-    },
-    {
-      "id": "1PDug3pT_hI",
-      "title": "Israeli drone strike on car in Gaza City kills at least three Palestinians",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-22T23:15:14.000Z",
-      "description": "The Israeli army has launched a wave of attacks on Gaza, killing at least five Palestinians despite a ceasefire."
-    },
-    {
-      "id": "aJ-cFiCYX6k",
-      "title": "California nurses strike over AI usage in hospitals",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-22T22:59:49.000Z",
-      "description": "Thousands of Kaiser Permanente nurses in California continue a 48-hour strike that began Monday, spurred by concerns over artificial intelligence. (AP Video by Eugene Garcia)"
-    },
-    {
-      "id": "8Jlg24GBWPQ",
-      "title": "Trump confirms deal to sell historic American Red Cross HQ to his library foundation",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-23T01:20:20.000Z",
-      "description": "US President Donald Trump says his administration has agreed to sell the historic American Red Cross headquarters in Washington DC to the Trump presidential library foundation."
-    },
-    {
-      "id": "M7vLBpwuhko",
-      "title": "ECB advises emergency cash stash for cybersecurity disruptions",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-23T00:30:08.000Z",
-      "description": "The European Central Bank is urging people to have cash at home for essential payments in the face of growing disruptions due to cybersecurity incidents. The ECB says attacks targeting financial services are on the rise "
-    },
-    {
-      "id": "_jvAU_GYaGw",
-      "title": "India’s major food safety crackdown",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-22T23:01:43.000Z",
-      "description": "India is mounting a major food safety crackdown, with investigators raiding restaurants and food suppliers across the country. "
+      "publishedAt": "2026-12-23T12:45:06.000Z",
+      "description": "Subscribe to our channel here: https://bbc.in/bbcnews"
     }
   ]
 }
