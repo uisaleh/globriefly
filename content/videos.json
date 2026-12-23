@@ -1,13 +1,109 @@
 {
-  "updatedAt": "2026-12-22T19:13:49.521Z",
+  "updatedAt": "2026-12-23T00:25:28.058Z",
   "videos": [
     {
-      "id": "ynpDmSF5o38",
-      "title": "Paris pastry chef turns the iconic French croissant into a Christmas Yule log",
+      "id": "bogNQjIBEr4",
+      "title": "Trump says ‘no immediate plan’ for new Iran strikes after talks with Eisenkot",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-23T00:07:16.000Z",
+      "description": "“No immediate plan for a new military action against Iran”, that's US Donald Trump following his first face-to-face meeting with Israel's new Prime Minister Gadi Eisenkot."
+    },
+    {
+      "id": "VI-ZDcS5Jbo",
+      "title": "New Israeli PM Eisenkot meets Trump for first time.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-22T23:58:28.000Z",
+      "description": ""
+    },
+    {
+      "id": "Ca2nlNgE-4Q",
+      "title": "Mapocho River turns green as toxic spills spark water fears in Chile",
       "channel": "Associated Press",
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-22T19:00:34.000Z",
-      "description": "A Paris pastry chef has reimagined the traditional French Christmas Yule log as a giant croissant, recreating the pastry's golden appearance and flaky layers. The dessert, designed to serve six to eight people, is part o"
+      "publishedAt": "2026-12-22T23:41:51.000Z",
+      "description": "Chile’s Mapocho River, one of Santiago’s most recognizable landmarks, turned green over the weekend following a series of toxic spills at Anglo American’s Los Bronces copper mine, raising concerns about contamination and"
+    },
+    {
+      "id": "8760WY60b8I",
+      "title": "Ecuador towns flooded in mud",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-22T23:30:01.000Z",
+      "description": "Torrential rains triggered by the El Niño weather pattern caused flooding and mudslides along Ecuador's coast. Officials say at least 19 people have been killed in San Vicente. #dwnews "
+    },
+    {
+      "id": "KZJkvyrX3RE",
+      "title": "Police hunt for seventh suspect in Joanne Young abuse case | The Wrap with Sarah-Jane Mee",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-22T23:01:12.000Z",
+      "description": "The Wrap will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight."
+    },
+    {
+      "id": "e74yuQncS4A",
+      "title": "Trump says foundation to buy Red Cross building for $25 million",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-22T22:27:31.000Z",
+      "description": "President Trump announced that his administration had agreed to sell the historic Washington headquarters of the American Red Cross for $25 million to the non-profit foundation he has set up to build a post-presidential "
+    },
+    {
+      "id": "4R4nqaciOD8",
+      "title": "Nigeria partially shuts Niger border over refugee influx • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-22T21:46:10.000Z",
+      "description": "In tonight's edition, Nigeria shuts key border crossings with Niger after nearly 13,000 Arab nomads flee across the border. Also, the hidden radioactive threat beneath the surface of Congo’s cobalt boom. And archaeologis"
+    },
+    {
+      "id": "1PDug3pT_hI",
+      "title": "Israeli drone strike on car in Gaza City kills at least three Palestinians",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-22T23:15:14.000Z",
+      "description": "The Israeli army has launched a wave of attacks on Gaza, killing at least five Palestinians despite a ceasefire."
+    },
+    {
+      "id": "dCQdIvbksOM",
+      "title": "Could a winter storm impact your holiday travel this week?",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-22T23:30:17.000Z",
+      "description": ""
+    },
+    {
+      "id": "aJ-cFiCYX6k",
+      "title": "California nurses strike over AI usage in hospitals",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-22T22:59:49.000Z",
+      "description": "Thousands of Kaiser Permanente nurses in California continue a 48-hour strike that began Monday, spurred by concerns over artificial intelligence. (AP Video by Eugene Garcia)"
+    },
+    {
+      "id": "oh1FlUm5GNo",
+      "title": "Poland boosts border defenses along border with Russia's Kaliningrad",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-22T22:30:03.000Z",
+      "description": "NATO member Poland is beefing up its defenses along its border with the Russian exclave of Kaliningrad to counter threats by President Vladimir Putin. DW's Terry Martin talks to Baltic security expert Edward Lucas about "
+    },
+    {
+      "id": "KrLktx-NYro",
+      "title": "How a 'reckless' doctor's actions led to Diego Maradona's death",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-22T22:30:52.000Z",
+      "description": "Never far from the spotlight, football legend Diego Maradona's magic on the pitch was accompanied by controversy and a life plagued by ill health and drug abuse. "
+    },
+    {
+      "id": "tncU9YOSchM",
+      "title": "Iran vows retaliation for Iraq strike, Ukraine missile debut, Maradona doctors",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-22T21:18:20.000Z",
+      "description": "xxx"
     },
     {
       "id": "uecytIlcnLo",
@@ -18,20 +114,36 @@
       "description": "A romantic affair, an alleged spy and microchips smuggled to China… The Jensen Huang scandal took an explosive turn when the Nvidia CEO was summoned to testify before the US Congress, accused of jeopardizing US national "
     },
     {
-      "id": "EWx1POarkRA",
-      "title": "Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-22T18:47:23.000Z",
-      "description": "Israel's new Prime Minister Gadi Eisenkot is in Florida on Tuesday to meet US President Donald Trump for the first time since taking power 12 days ago."
+      "id": "_jvAU_GYaGw",
+      "title": "India’s major food safety crackdown",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-22T23:01:43.000Z",
+      "description": "India is mounting a major food safety crackdown, with investigators raiding restaurants and food suppliers across the country. "
     },
     {
-      "id": "AfA-5tjskQE",
-      "title": "Joanne Young's rape case exposes online networks targeting women",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-22T18:40:57.000Z",
-      "description": "Mother-of-three Joanne Young had been advertised online for sex by her then-husband Philip, who said she was available for unprotected sex. British police said earlier this month that they had identified hundreds of onli"
+      "id": "Ubfavhc8ccY",
+      "title": "Why is the US worried about AI chips?",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-22T23:00:01.000Z",
+      "description": ""
+    },
+    {
+      "id": "ynpDmSF5o38",
+      "title": "Paris pastry chef turns the iconic French croissant into a Christmas Yule log",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-22T19:00:34.000Z",
+      "description": "A Paris pastry chef has reimagined the traditional French Christmas Yule log as a giant croissant, recreating the pastry's golden appearance and flaky layers. The dessert, designed to serve six to eight people, is part o"
+    },
+    {
+      "id": "kmLPCuAoXE0",
+      "title": "What could the AfD's ‘remigration unit’ mean for migrants in Saxony-Anhalt?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-22T21:30:06.000Z",
+      "description": "Germany’s far-right AfD is in power in Saxony-Anhalt and State Premier Ulrich Siegmund wants to ramp up deportations. German Chancellor Friedrich Merz has condemned the plans. What exactly is the AfD planning, and how fa"
     },
     {
       "id": "euKpTbpLmTQ",
@@ -42,28 +154,12 @@
       "description": "Kemi Badenoch charges at a line of trenches on an exercise with British forces in Estonia as she warns the prime minister has the “wrong priorities” over House of Lords reform and is neglecting defence."
     },
     {
-      "id": "YLdt1V3qlNU",
-      "title": "Diego Maradona's medical team sentenced to prison over his death",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-22T18:26:46.000Z",
-      "description": "Al Jazeera's Teresa Bo reports from Buenos Aires, Argentina, following the verdicts in the trial over the death of football legend Diego Maradona."
-    },
-    {
-      "id": "m9JuIMykBHo",
-      "title": "ASML: New US chip law targets Dutch firm's China business",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-22T17:00:11.000Z",
-      "description": "A new US chip bill could force Dutch tech giant ASML to seek Washington's permission just to service some of its machines in China. With China accounting for 29% of ASML's sales last year, billions in revenue could be at"
-    },
-    {
-      "id": "1NhDGHcv04I",
-      "title": "Rescue underway after six-story building partially collapses in Turkey",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-22T10:10:21.000Z",
-      "description": "A six-story building partially collapsed in the central Turkish province of Konya, killing one person, authorities said Tuesday. Eleven other people were pulled alive from the building. "
+      "id": "njy2q2ZDyL8",
+      "title": "Giant ancient mosaic unearthed in Greece",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-22T19:58:21.000Z",
+      "description": "Archaeologists have unearthed a mosaic depicting 'an entire paradise garden' at the site of an ancient school in northern Greece where the philosopher Aristotle is thought to have educated Alexander the Great."
     },
     {
       "id": "Ug5v3x6hDOs",
@@ -74,124 +170,28 @@
       "description": "French President Emmanuel Macron on Monday suggested deploying ​a new multinational mission in Lebanon and called for Israel to withdraw from its occupation in the south of the country while he visited French troops depl"
     },
     {
-      "id": "jePloF2MeGQ",
-      "title": "'Legend of Zelda film trailer moved me to tears', says fan.",
+      "id": "jz1YwpFsYHA",
+      "title": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-22T23:00:39.000Z",
+      "description": "Israeli military has arrested at least 50 Palestinians in a raid on the Balata Refugee camp, in the occupied West Bank."
+    },
+    {
+      "id": "1Gkk7ySD7IQ",
+      "title": "Judge gives emotional speech to wrongly convicted man.",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-22T18:24:44.000Z",
+      "publishedAt": "2026-12-22T22:30:27.000Z",
       "description": ""
     },
     {
-      "id": "nuIslmJtxpA",
-      "title": "Employee training crucial for workplace AI success, says consultant leader",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-22T17:33:28.000Z",
-      "description": "Joe Depa, EY global chief innovation officer, calls education and training an essential part of using AI to transform a business, citing a focus on trust, cybersecurity and an agentic-first process."
-    },
-    {
-      "id": "P5ljNF0ebv8",
-      "title": "Could Andrew ever return to public life?",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-22T18:13:50.000Z",
-      "description": "Could Andrew ever return to public life?"
-    },
-    {
-      "id": "v9lRO1cQ_gM",
-      "title": "Will Sudan's widening conflict spill over into a regional war?",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-22T18:00:31.000Z",
-      "description": "Fighting between the Sudanese army and the paramilitary R-S-F is expanding."
-    },
-    {
-      "id": "aAuXKedp9Q0",
-      "title": "How India is betting on its young workforce to gain global influence",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-22T15:00:25.000Z",
-      "description": "In mid-December, India and the European Union sealed a historic free trade agreement. But for India, it’s about more than just trade. India is the world’s most populous country, with roughly half its population under the"
-    },
-    {
-      "id": "OKxoulTuDd0",
-      "title": "Ebola deaths have tripled in part of eastern Congo following rebel attacks, WHO chief says",
+      "id": "1NhDGHcv04I",
+      "title": "Rescue underway after six-story building partially collapses in Turkey",
       "channel": "Associated Press",
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-22T10:09:07.000Z",
-      "description": "World Health Organization chief Tedros Adhanom Ghebreyesus visited eastern Congo’s conflict-torn North Kivu province on Sunday, calling for humanitarian truces as fighting disrupts efforts to contain the fastest-growing "
-    },
-    {
-      "id": "sRye6dQogZk",
-      "title": "China: 'Dune: Part Three' cancellations over Dalai Lama mention • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-22T09:44:37.000Z",
-      "description": "🎥 🇨🇳 #China's premiere of “#Dune: Part Three” was cancelled after the film’s costume designer said an outfit worn by #TimothéeChalamet’s character was inspired by the #DalaiLama."
-    },
-    {
-      "id": "lZGGqlRcelA",
-      "title": "Why Ukraine is struggling to find soldiers",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-22T17:00:15.000Z",
-      "description": "Is Ukraine experiencing a conscription crisis? "
-    },
-    {
-      "id": "Y4zSJC9vzlU",
-      "title": "Tech Weekly: NASA shoots for the moon, Japan's out-of-this-world beer",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-22T17:00:09.000Z",
-      "description": "From NASA's moon base ambitions to Japan's space-brewed beer, we explore this week's tech innovations."
-    },
-    {
-      "id": "o_nYG2K0fmU",
-      "title": "Thousands gather to watch winter solstice at Stonehenge",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-22T17:43:36.000Z",
-      "description": "People started gathering at Stonehenge just after 5am to watch the winter solstice sunrise at 8.09am"
-    },
-    {
-      "id": "RS-asE3gCfg",
-      "title": "Israeli attacks kill five Palestinians across Gaza",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-22T17:08:10.000Z",
-      "description": "Israeli fire and air strikes have killed five Palestinians, including two women, and wounded 18 others in Gaza, as Israel’s new defence minister vows to prevent Hamas from rebuilding its military capabilities."
-    },
-    {
-      "id": "Gxx9sBxqPXs",
-      "title": "Ukraine claims first successful FP-7 ballistic missile strike: A game changer?",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-22T14:00:31.000Z",
-      "description": "Ukraine's President Zelensky says the country's homegrown FP-7 ballistic missile has scored its first successful strike against a Russian military target. How much of a threat could the weapon pose to Russia, and can Ukr"
-    },
-    {
-      "id": "F3fpRSpUHSU",
-      "title": "Meet the Santa who travels by boat to deliver gifts in the Brazilian Amazon",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-22T09:54:20.000Z",
-      "description": "Jorge Barrozo, an electronics technician who has played Santa Claus for the past five years, traveled by boat through riverside communities in the Brazilian Amazon, delivering Christmas presents to children living along "
-    },
-    {
-      "id": "WggcNrzWVew",
-      "title": "Ex-husband of Joanne Young guilty of drugging, raping wife • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-22T09:30:45.000Z",
-      "description": "For 13 years, British man Philip Young subjected his wife to what prosecutors described as a “prolonged campaign of sexual violence”. He secretly drugged her with sedatives to render her unconscious, then invited other m"
-    },
-    {
-      "id": "7sbf9x2W4Yc",
-      "title": "Inside Britain’s ‘benefits capital’",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-22T09:00:32.000Z",
-      "description": "Thousands of people in Blaenau Gwent, South Wales, are claiming health and disability benefits - many for conditions such as anxiety or depression."
+      "publishedAt": "2026-12-22T10:10:21.000Z",
+      "description": "A six-story building partially collapsed in the central Turkish province of Konya, killing one person, authorities said Tuesday. Eleven other people were pulled alive from the building. "
     }
   ]
 }

@@ -1,22 +1,33 @@
-19:13:48 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-19:13:48 collecting videos…
-19:13:48   video feed BBC News: 15 in feed, 5 kept
-19:13:48   video feed Al Jazeera English: 15 in feed, 5 kept
-19:13:48   video feed DW News: 15 in feed, 5 kept
-19:13:48   video feed FRANCE 24 English: 15 in feed, 5 kept
-19:13:49   video feed Sky News: 15 in feed, 5 kept
-19:13:49   video feed Reuters: 15 in feed, 5 kept
-19:13:49   video feed Associated Press: 15 in feed, 5 kept
-19:13:49 videos: saved 24
-19:13:49 collecting feeds…
-19:13:55 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-19:13:55 841 new items
-19:13:56 672 candidate stories
-19:13:56 categories needing stories: politics, health, sports, business, technology, world → reserved politics
-19:13:56 writing: Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister (2 sources)
-19:13:57   source text: 7000 / 0 chars
-19:14:06   ✓ published: /news/israeli-prime-minister-gadi-eisenkot-to-meet-donald-trump-in-florida/ [politics] image: openverse via idea "Donald Trump Mar-a-Lago"
-19:14:06 writing: Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile (5 sources)
-19:14:10   source text: 5337 / 4546 / 1549 chars
-19:14:22   ✓ published: /news/ukraine-reports-first-combat-success-with-domestically-built-fp-7/ [world] image: openverse via idea "Volodymyr Zelenskyy"
-19:14:22 done — 2 stories
+00:25:27 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+00:25:27 collecting videos…
+00:25:27   video feed BBC News: 15 in feed, 5 kept
+00:25:27   video feed Al Jazeera English: 15 in feed, 5 kept
+00:25:27   video feed DW News: 15 in feed, 5 kept
+00:25:28   video feed FRANCE 24 English: 15 in feed, 5 kept
+00:25:28   video feed Sky News: 15 in feed, 5 kept
+00:25:28   video feed Reuters: 15 in feed, 5 kept
+00:25:28   video feed Associated Press: 15 in feed, 5 kept
+00:25:28 videos: saved 24
+00:25:28 collecting feeds…
+00:25:31 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+00:25:31 758 new items
+00:25:32 609 candidate stories
+00:25:32 categories needing stories: health, sports, entertainment, world, politics, business, technology → reserved health
+00:25:32 writing: CDC unveils plan to regain measles elimination status amid rising cases (3 sources)
+00:25:47   source text: 0 / 0 / 0 chars
+00:25:55   ✓ published: /news/centers-for-disease-control-and-prevention-outlines-new-strategy-to/ [health] image: openverse via name "Centers for Disease Control and Prevention"
+00:25:55 writing: Maradona’s medical team sentenced over football legend’s death (6 sources)
+00:25:56   source text: 308 / 5035 / 2978 / 2978 chars
+00:26:01   too close to source wording — rewriting
+00:26:10   ✓ published: /news/argentine-court-sentences-six-medical-workers-over-maradona-death/ [world] image: openverse via name "Diego Maradona"
+00:26:10 writing explainer for: Maradona’s medical team sentenced over football legend’s death
+00:26:11 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+00:26:21   ✓ explainer: /news/why-was-diego-maradonas-medical-team-convicted-over-his-death/
+00:26:21 done — 2 stories
