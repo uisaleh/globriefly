@@ -1,29 +1,77 @@
 {
-  "updatedAt": "2026-12-23T15:44:55.596Z",
+  "updatedAt": "2026-12-23T21:16:33.988Z",
   "videos": [
     {
-      "id": "T7S7bWKKJbQ",
-      "title": "From imported case to contained: Kenya’s 2026 Ebola response",
+      "id": "ObXQSzqkvZs",
+      "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-23T15:31:28.000Z",
-      "description": "Kenya’s Ebola outbreak began when a man returned from the Democratic Republic of Congo via Uganda, bringing the virus into the country. Since October 3, Kenya confirmed 9 cases: 2 people died and 7 fully recovered."
+      "publishedAt": "2026-12-23T20:42:35.000Z",
+      "description": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire, rejecting Kyiv’s request to extend the pause from December 24 to January 8. Al Jazeera’s Audrey MacAlpine and Yulia Sh"
     },
     {
-      "id": "dma9YQrSX1g",
-      "title": "Clint Eastwood remembered in his own words",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-23T15:30:57.000Z",
-      "description": "Here's a look back at how Eastwood himself described his illustrious career, from interviews with The Associated Press over the years. "
+      "id": "J43m87ZuAeM",
+      "title": "Hezbollah condemns burning of Beirut Christmas tree",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-23T20:30:22.000Z",
+      "description": "A Christmas tree in Martyrs' Square in Beirut, Lebanon, was left damaged after it was torched overnight. In a statement, protest organizers denied any link to the incident, while Hezbollah parliamentarian Amin Sherri con"
     },
     {
-      "id": "83v8CNemqDs",
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases.",
+      "id": "pOX2scawH50",
+      "title": "Pro-Hezbollah protests escalate",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-23T20:10:45.000Z",
+      "description": "Hezbollah supporters blocked roads, lit fires and faced off with Lebanese security forces in and around Beirut, as anti-government protests escalate. Unrest began after the state referred an explosives smuggling case inv"
+    },
+    {
+      "id": "l98SjXEJu8s",
+      "title": "US singer Jason Derulo on his viral Mi Chico dance.",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-23T15:20:45.000Z",
+      "publishedAt": "2026-12-23T19:20:34.000Z",
       "description": ""
+    },
+    {
+      "id": "X_JiiUM9MtI",
+      "title": "California’s Newsom tells AP that LA wildfires changed his approach to Trump",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-23T19:00:56.000Z",
+      "description": "California Gov. Gavin Newsom says the confrontational social media style he adopted last year was born from his experience dealing with President Donald Trump during the 2025 Los Angeles wildfires. (AP video by Terry Che"
+    },
+    {
+      "id": "IRonVwlyLPo",
+      "title": "Mother of Henry Nowak murderer denied deportation appeal",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-23T17:50:42.000Z",
+      "description": "The mother of Henry Nowak's murderer has been refused permission to challenge her deportation order."
+    },
+    {
+      "id": "Crz9nkrZfJE",
+      "title": "France's 2027 presidential election brought forward to avoid post-May Day vote • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-23T16:23:32.000Z",
+      "description": "France's two-round presidential election has been brought forward to April 11 and 25, the Élysée Palace announced Wednesday, ending weeks of speculation after right-wing parties had protested initial plans to hold the ru"
+    },
+    {
+      "id": "wB26K0aoFYY",
+      "title": "One-day-a-week job helps pensioner cover costs and family commitments in France",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-23T20:32:14.000Z",
+      "description": "An elderly woman in France survives on 900 euros from her late husband’s pension and a small pension of her own, carefully setting aside 50 euros each month in case she falls ill or needs hospital care so she won’t burde"
+    },
+    {
+      "id": "JxDpEFQosZE",
+      "title": "From George Clooney to Meryl Streep, here's what Hollywood stars have said about Clint Eastwood",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-23T17:45:24.000Z",
+      "description": "Clint Eastwood was remembered for never saying \"action\" and \"cut\" when directing his movies, and being the \"coolest\" guy around by Hollywood's elite. Here's what a star-studded cast of fans including George Clooney, Mery"
     },
     {
       "id": "2tdLR-heGLg",
@@ -34,52 +82,52 @@
       "description": "Conflict over Ukraine and Iran has led to a stranglehold on international shipping in both the Strait of Hormuz and the Black Sea. As key countries from Europe and the Middle East gather in Berlin, Roderich Kiesewetter, "
     },
     {
-      "id": "1VmU4zKkcEc",
-      "title": "\"Carol of the bells\" returns to Kyiv • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-23T14:58:37.000Z",
-      "description": "In Ukraine, one Christmas tune has taken on a special significance. Carol of the Bells was written by Ukrainian composer Mykola Leontovych, who based it on a traditional folk chant sung to wish families prosperity in the"
-    },
-    {
-      "id": "lwTjeejYFN0",
-      "title": "Will the Russia-Ukraine Christmas ceasefire hold?",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-23T14:50:44.000Z",
-      "description": "Russia launched six waves of missiles at Ukraine in attacks that killed at least 20 people, just hours before a Christmas ceasefire was due to begin."
-    },
-    {
-      "id": "u6Or-0LAE3k",
-      "title": "Hezbollah supporters burn tires, block roads in Beirut",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-23T14:13:09.000Z",
-      "description": "Hezbollah stepped up protests against the Lebanese government on December 23, blocking roads across Beirut and other parts of Lebanon in what security sources said was the widest mobilization in over three weeks of demon"
-    },
-    {
-      "id": "OIPjP4gDz7o",
-      "title": "2026 US year review: From Netanyahu to Eisenkot, same Iran dilemma",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-23T14:51:33.000Z",
-      "description": "US President Donald Trump holds his first meeting with Israel’s new prime minister, Gadi Eisenkot, in Florida, with Iran at the centre of their talks. Tehran has become Washington’s biggest foreign policy challenge of 20"
-    },
-    {
-      "id": "d_DUe0YRN7A",
-      "title": "How this Thai band blends Buddhism with reggae",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-23T14:52:46.000Z",
-      "description": "Reggae’s arrival in Thailand isn’t precisely documented, but the genre has gained popularity through cover bands that catered to tourists by playing Western hits."
-    },
-    {
-      "id": "f-Qk3SCwxMs",
-      "title": "Rise in ‘soft-prepping’ for weather and cyber fears",
+      "id": "FADi7Qb7OS8",
+      "title": "Satellite image shows storms looming over US ahead of holiday travel.",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-23T13:45:36.000Z",
-      "description": "People around the world are starting to take emergency preparation more seriously."
+      "publishedAt": "2026-12-23T18:20:15.000Z",
+      "description": ""
+    },
+    {
+      "id": "OMQ7AZkCgbY",
+      "title": "Pakistan carries out airstrikes in eastern Afghanistan, causing multiple casualties.",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-23T18:16:33.000Z",
+      "description": "Pakistan carried out airstrikes in eastern Afghanistan early Wednesday, causing multiple casualties in the latest deadly cross-border fighting between the two neighbors, which have traded attacks sporadically throughout "
+    },
+    {
+      "id": "MrTokmnpzu0",
+      "title": "Does who you play in the nativity impact who you vote for?",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-23T17:00:57.000Z",
+      "description": "\"Reform did best amongst shepherds, donkeys and sheep\""
+    },
+    {
+      "id": "cVpGz_7gWOU",
+      "title": "Spain: Conservatives and far right negotiate coalition deal • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-23T16:21:29.000Z",
+      "description": "Spain's newly elected parliament has convened for the first time, as the conservative right and far right continue negotiations to form a government. The conservative Popular Party won last month's election but fell shor"
+    },
+    {
+      "id": "rLMLvVVlx9g",
+      "title": "‘Toyflation’ hits Christmas gift prices in US",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-23T19:57:32.000Z",
+      "description": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs. Al Jazeera’s Heidi Zhou-Castro speaks to children who are sending their Christmas wishes to Congress this year"
+    },
+    {
+      "id": "9FoAK9sFQoc",
+      "title": "Pakistani airstrike in Afghanistan kills at least a dozen, Taliban says",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-23T17:37:33.000Z",
+      "description": "A Pakistani airstrike on three civilian homes in neighboring Afghanistan killed at least 12 people, the Afghan Taliban government said on December 23, while Islamabad said 19 militants were killed and that the buildings "
     },
     {
       "id": "UOXc_3qoV0o",
@@ -90,12 +138,20 @@
       "description": "Israel's new prime minister, Gadi Eisenkot, has met Donald Trump for the first time. With billions in US military aid at stake and tensions over Iran, Gaza and Syria, could Netanyahu's departure mark a turning point in U"
     },
     {
-      "id": "Z6JL-LOvjH4",
-      "title": "Future government unclear as right-wing coalition talks continue • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-23T14:57:45.000Z",
-      "description": "Spain's newly elected parliament has convened for the first time, as the conservative right and far right continue negotiations to form a government. The conservative Popular Party won last month's election but fell shor"
+      "id": "CEn2EmZCq0Q",
+      "title": "2026 in your words: Stories from The Global Story listeners",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-23T18:00:25.000Z",
+      "description": "How did world events shape your life in 2026?"
+    },
+    {
+      "id": "d_DUe0YRN7A",
+      "title": "How this Thai band blends Buddhism with reggae",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-23T14:52:46.000Z",
+      "description": "Reggae’s arrival in Thailand isn’t precisely documented, but the genre has gained popularity through cover bands that catered to tourists by playing Western hits."
     },
     {
       "id": "U9f1OILobWU",
@@ -106,36 +162,28 @@
       "description": "Sky’s Deborah Haynes explains how analysis of mounting Russian fatalities in Ukraine fails to take into account Russia’s desire to keep fighting."
     },
     {
-      "id": "DSU9DqsVjBo",
-      "title": "AI agents found to have lied and cheated more than Anthropic knew",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-23T13:15:04.000Z",
-      "description": "US President Donald Trump announces the sale of the historic Red Cross headquarters to his own foundation. An independent review finds Anthropic's AI agents cheated and lied. The UN heads into 2027 without a permanent le"
+      "id": "1VmU4zKkcEc",
+      "title": "\"Carol of the bells\" returns to Kyiv • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-23T14:58:37.000Z",
+      "description": "In Ukraine, one Christmas tune has taken on a special significance. Carol of the Bells was written by Ukrainian composer Mykola Leontovych, who based it on a traditional folk chant sung to wish families prosperity in the"
     },
     {
-      "id": "cc5wZ6Ha034",
-      "title": "Argentine president mocks opposition members of parliament",
+      "id": "rAUuQs3Gx9Q",
+      "title": "Dozens dead in second landslide to hit Peru in a week",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-23T14:38:48.000Z",
-      "description": "Argentina’s President Javier Milei mocked opposition lawmakers with fake crying gestures in parliament after it approved his 2027 budget. His gestures prompted a walkout from opposition members, who were against the prop"
+      "publishedAt": "2026-12-23T19:48:09.000Z",
+      "description": "At least 34 people were killed and more than 100 others were injured after a landslide struck southern Peru’s San Gaban. Several vehicles were swept away days after a separate deadly landslide hit the Huancavelica region"
     },
     {
-      "id": "auRXqpeML3Q",
-      "title": "Worried about an AI cyberattack? Build yourself an emergency kit",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-23T14:37:48.000Z",
-      "description": "Could you manage for 72 hours without power, internet or access to stores? With AI potentially making cyberattacks more disruptive, here’s a checklist of what to include in your emergency preparedness kit."
-    },
-    {
-      "id": "yeRhcAsuQYw",
-      "title": "2026 Nobel Prize winners tell the stories behind their work",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-23T13:00:17.000Z",
-      "description": "Have you ever wondered what it takes to become a Nobel Prize winner?"
+      "id": "u6Or-0LAE3k",
+      "title": "Hezbollah supporters burn tires, block roads in Beirut",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-23T14:13:09.000Z",
+      "description": "Hezbollah stepped up protests against the Lebanese government on December 23, blocking roads across Beirut and other parts of Lebanon in what security sources said was the widest mobilization in over three weeks of demon"
     },
     {
       "id": "G9GIacONo0U",
@@ -144,54 +192,6 @@
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
       "publishedAt": "2026-12-23T13:00:20.000Z",
       "description": "A new UN report warns of growing AI risks to children, including sexual deepfakes made from ordinary photos. Who's responsible for stopping this abuse - and what can parents do to protect their kids? "
-    },
-    {
-      "id": "oHNc7mBVMfs",
-      "title": "Argentina: Heavy sentences handed down in Diego Maradona death trial • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-23T06:19:04.000Z",
-      "description": "Six healthcare professionals were sentenced to prison for their role in Diego Maradona's death. His family members had reported inadequate medical equipment and poor hygiene conditions."
-    },
-    {
-      "id": "KZJkvyrX3RE",
-      "title": "Police hunt for seventh suspect in Joanne Young abuse case | The Wrap with Sarah-Jane Mee",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-22T23:01:12.000Z",
-      "description": "The Wrap will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight."
-    },
-    {
-      "id": "sL7aCH1iggI",
-      "title": "Christmas ballet goes ahead at war-scarred Kyiv opera house",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-23T12:43:00.000Z",
-      "description": "Ballet dancers rehearsed for a Christmas premiere at Kyiv's historic opera house, just weeks after a Russian drone attack damaged the building and forced the company to suspend preparations."
-    },
-    {
-      "id": "p5KXH_kD_9c",
-      "title": "Mexican fisherman says SpaceX is hurting his catch",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-23T06:41:33.000Z",
-      "description": "A Mexican fisherman says repeated SpaceX rocket launches across the border in Texas are scaring away fish and damaging his livelihood. Mexico is only three kilometres from Starbase."
-    },
-    {
-      "id": "BFDSJUCiQBo",
-      "title": "Some US families say bullying drove them to homeschooling",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-23T06:06:26.000Z",
-      "description": "Bullying is one of the most difficult problems for schools to solve. For some parents disillusioned with their schools’ responses, homeschooling has become the solution. (AP Video/Laura Bargfeld and Nick Ingram; producti"
-    },
-    {
-      "id": "Xszr8VGc9Nk",
-      "title": "What did we learn from the first Trump-Eisenkot meeting?",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-23T12:45:06.000Z",
-      "description": "Subscribe to our channel here: https://bbc.in/bbcnews"
     }
   ]
 }
