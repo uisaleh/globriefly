@@ -1,26 +1,23 @@
-17:41:04 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-17:41:04 collecting videos…
-17:41:04   video feed BBC News: 15 in feed, 5 kept
-17:41:04   video feed Al Jazeera English: 15 in feed, 5 kept
-17:41:04   video feed DW News: 15 in feed, 5 kept
-17:41:04   video feed FRANCE 24 English: 15 in feed, 5 kept
-17:41:04   video feed Sky News: 15 in feed, 5 kept
-17:41:04   video feed Reuters: 15 in feed, 5 kept
-17:41:04   video feed Associated Press: 15 in feed, 5 kept
-17:41:04 videos: saved 24
-17:41:04 collecting feeds…
-17:41:07 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-17:41:07 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-17:41:07 669 new items
-17:41:08 524 candidate stories
-17:41:08 categories needing stories: business, technology, science, health, sports, entertainment, politics, world → reserved business
-17:41:08 writing: Singapore to Bring Criminal Charges Against Megaspeed (4 sources)
-17:41:08   source text: 2594 / 0 / 1906 / 0 chars
-17:41:17   ✓ published: /news/singapore-prepares-criminal-charges-against-cloud-firm-linked-to-chip/ [business] image: openverse via subject "courthouse building exterior"
-17:41:17 writing: Dutch court orders Meta to halt sales of smart glasses over privacy fears (8 sources)
-17:41:17   source text: 2682 / 3251 / 3251 chars
-17:41:22   too close to source wording — rewriting
-17:41:30   ✓ published: /news/dutch-court-halts-meta-smart-glasses-sales-over-privacy-breaches/ [technology] image: openverse via idea "Meta smart glasses Ray Ban"
-17:41:30 writing explainer for: Dutch court orders Meta to halt sales of smart glasses over privacy fears
-17:41:36   ✓ explainer: /news/why-did-a-dutch-court-just-ban-meta-smart-glasses/
-17:41:36 done — 2 stories
+22:47:06 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+22:47:06 collecting videos…
+22:47:06   video feed BBC News: 15 in feed, 5 kept
+22:47:06   video feed Al Jazeera English: 15 in feed, 5 kept
+22:47:06   video feed DW News: 15 in feed, 5 kept
+22:47:06   video feed FRANCE 24 English: 15 in feed, 5 kept
+22:47:06   video feed Sky News: 15 in feed, 5 kept
+22:47:07   video feed Reuters: 15 in feed, 4 kept
+22:47:07   video feed Associated Press: 15 in feed, 5 kept
+22:47:07 videos: saved 24
+22:47:07 collecting feeds…
+22:47:11 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+22:47:11 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+22:47:11 591 new items
+22:47:11 480 candidate stories
+22:47:11 categories needing stories: politics, science, health, sports, entertainment, world, business → reserved politics
+22:47:11 writing: McEntee says support from Fuentes is 'welcome' (2 sources)
+22:47:11   source text: 0 / 0 chars
+22:47:19   ✓ published: /news/former-white-house-official-addresses-endorsement-from-far-right/ [politics] image: openverse via name "Former White House"
+22:47:19 writing: Suicide Bombing Kills at Least 21 at Funeral in Pakistan (7 sources)
+22:47:20   source text: 1033 / 3691 / 2666 chars
+22:47:27   ✓ published: /news/devastating-funeral-bombing-in-northwest-pakistan-leaves-dozens-dead/ [world] image: openverse via name "Khyber Pakhtunkhwa"
+22:47:27 done — 2 stories

@@ -1,13 +1,53 @@
 {
-  "updatedAt": "2026-12-24T17:41:04.679Z",
+  "updatedAt": "2026-12-24T22:47:07.156Z",
   "videos": [
     {
-      "id": "KS_PtOHpD4s",
-      "title": "Travelers drop ‘emotional baggage’ at Philadelphia airport before holiday travel",
+      "id": "UofuAeBwaBg",
+      "title": "An Israeli strike is heard as faithful leave a Christmas Eve Mass in Gaza",
       "channel": "Associated Press",
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-24T17:32:55.000Z",
-      "description": "Philadelphia International Airport gave travelers a chance to leave their emotional baggage behind before boarding. From family feuds to work stress and relationship woes, passengers could write down their worries and dr"
+      "publishedAt": "2026-12-24T22:27:46.000Z",
+      "description": "An Israeli strike hit near Gaza City’s Holy Family Church as members of the Christian community gathered outside after Christmas Mass, startling congregants and sending several children running inside the church. "
+    },
+    {
+      "id": "knlZ2RaNRaM",
+      "title": "Dutch court bans Meta smart glasses",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-24T22:07:55.000Z",
+      "description": "Meta has been ordered to stop selling its smart glasses in the Netherlands. A Dutch court issued the ruling on Thursday saying the glasses - which come with built-in cameras - pose an unacceptable threat to privacy. Meta"
+    },
+    {
+      "id": "Nq68J18oC9U",
+      "title": "The UN’s blue helmets: Who risks their lives to keep the peace?",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-24T21:28:20.000Z",
+      "description": "The top ten contributors to UN peacekeeping missions are all countries from the Global South. Al Jazeera’s Ahmed Ghoneim explains who funds these missions and who bears the human cost. "
+    },
+    {
+      "id": "WvUtffYd3cQ",
+      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-24T21:00:24.000Z",
+      "description": ""
+    },
+    {
+      "id": "kbTG62if23s",
+      "title": "Thousands of rough sleepers offered shelter ahead of Christmas Day‌",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-24T19:37:30.000Z",
+      "description": "Nearly 6,000 rough sleepers were offered a route off the streets last month, according to the government, as efforts continue to provide shelter before Christmas Day."
+    },
+    {
+      "id": "-AORPdnPbLw",
+      "title": "🫜 Radishes become holiday works of art at Mexican festival",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-24T19:25:03.000Z",
+      "description": "Figures carved from radishes were exhibited in southern Mexico at the Night of Radishes festival held each year ahead of Christmas. "
     },
     {
       "id": "XHiHQc7FMFU",
@@ -18,92 +58,36 @@
       "description": "The Christmas ceasefire between Russia and Ukraine appears to be largely holding, despite reports of violations from both sides."
     },
     {
-      "id": "7JizuHa9NtE",
-      "title": "The eerie music OpenAI bot made for virtual 'wedding'.",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-24T17:14:21.000Z",
-      "description": ""
-    },
-    {
-      "id": "34p8gsk0WCA",
-      "title": "Can India challenge China's manufacturing dominance?",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-24T17:00:24.000Z",
-      "description": "In just five days, India has redrawn its trade strategy, reaching a deal with Canada, an interim agreement with the United States and a free trade pact with the European Union."
-    },
-    {
-      "id": "CrvT9tlC8ys",
-      "title": "26 miners rescued from flooded mine in Bolivia",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-24T14:52:36.000Z",
-      "description": "One miner died and 26 others were rescued alive from a flooded gold mine in northern Bolivia, after spending nearly two days trapped underground, according to officials and local media. #dwnews"
-    },
-    {
-      "id": "510rikLDuvs",
-      "title": "Christmas Eve celebrations in Bethlehem's Manger Square",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-24T14:47:28.000Z",
-      "description": "Marching bands paraded through Bethlehem, playing Christmas music on drums and bagpipes as the Palestinian city in the Israeli-occupied West Bank marked Christmas Eve."
-    },
-    {
-      "id": "veC0f8HXoXQ",
-      "title": "Ukraine and Russia observe Christmas ceasefire after deadly Russian assault",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-24T13:57:03.000Z",
-      "description": "A Christmas ceasefire between Ukraine and Russia is holding, as European leaders call for a move towards lasting peace."
-    },
-    {
-      "id": "YzFBAu-M5zY",
-      "title": "‘Detty December’ turns the Nigerian city of Lagos into a global party destination",
+      "id": "c0mqKD0ahZ4",
+      "title": "With 110,000 lights, Jets’ Austin McNamara’s family helps Arizona street become Christmas spectacle",
       "channel": "Associated Press",
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-24T17:15:51.000Z",
-      "description": "The end-of-year events transform the city into a global party destination. This month-long celebration draws Nigeria's diaspora and international visitors to enjoy its vibrant nightlife. However, the influx of visitors s"
+      "publishedAt": "2026-12-24T21:59:49.000Z",
+      "description": "Powered by more than 110,000 lights, the 13-house stretch of East Comstock Drive in the Morrison Ranch neighborhood of Gilbert, Arizona, is at the heart of it all."
     },
     {
-      "id": "LhQeVfil0bw",
-      "title": "Ukraine: Is there any chance of an extension to the ceasefire? • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-24T17:01:10.000Z",
-      "description": "Five European powers and the EU said Thursday that a Christmas truce in Ukraine offered a \"unique\" opportunity to end the nearly five-year war with Russia, calling for the ceasefire to be extended for a full two weeks. W"
-    },
-    {
-      "id": "DZJB2r7e2xM",
-      "title": "Snow falls in parts of Australia's Snowy Mountains on Christmas Eve.",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-24T15:30:13.000Z",
-      "description": ""
-    },
-    {
-      "id": "I0W125xBcKU",
-      "title": "Breaking News: Deadly explosion in Damascus taxi blast injures several people",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-24T16:01:52.000Z",
-      "description": "At least two people have been killed in a taxi explosion in Damascus, with several others injured. The blast happened near a security checkpoint in the Mezzeh district."
-    },
-    {
-      "id": "Jh2unWUm00E",
-      "title": "Musk's SpaceX announces restrictions on Ukraine's Starlink use",
+      "id": "zqeiDJrpYHI",
+      "title": "Suspected suicide bomber kills dozens in Pakistan",
       "channel": "DW News",
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-24T13:47:07.000Z",
-      "description": "Elon Musk's SpaceX company has confirmed it is imposing limits on Ukraine's use of crucial Starlink communications services. Musk says that Kyiv's use of the technology for drone warfare violates Starlink's terms of agre"
+      "publishedAt": "2026-12-24T21:21:14.000Z",
+      "description": "At least 27 people have been killed and dozens injured in a suspected suicide bombing at a funeral in Pakistan's Khyber Pakhtunkhwa province, which borders Afghanistan. Local police have blamed militant groups, including"
     },
     {
-      "id": "JeyssZ4nYhA",
-      "title": "Kyiv metro rings with carols as Ukrainians hope truce holds",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-24T13:47:45.000Z",
-      "description": "Kyiv metro stations echoed with Christmas carols as a choir performed hours before a planned Christmas ceasefire began. Choir founder and conductor, Yevhen Maliarevskyi, said it was an act of courage for the group to sin"
+      "id": "Atxz_FUyS9o",
+      "title": "Deadly Iraq blast hits two cars reportedly linked to Kataib Hezbollah",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-24T21:25:06.000Z",
+      "description": "Six people have been killed in an attack on two vehicles in Jurf al-Nasr, south of Iraq's capital Baghdad."
+    },
+    {
+      "id": "M5v2hMnWCrk",
+      "title": "Ukrainians wish ceasefire with Russia 'could last longer'.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-24T19:30:03.000Z",
+      "description": ""
     },
     {
       "id": "N_c8tDUaSyA",
@@ -114,12 +98,68 @@
       "description": "From Cornwall to California - The final supermoon of 2026 was visible around the world. Professor Catherine Heymans explains what they are and why they happen"
     },
     {
-      "id": "_T8ApARogXk",
-      "title": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
+      "id": "510rikLDuvs",
+      "title": "Christmas Eve celebrations in Bethlehem's Manger Square",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-24T14:47:28.000Z",
+      "description": "Marching bands paraded through Bethlehem, playing Christmas music on drums and bagpipes as the Palestinian city in the Israeli-occupied West Bank marked Christmas Eve."
+    },
+    {
+      "id": "LhQeVfil0bw",
+      "title": "Ukraine: Is there any chance of an extension to the ceasefire? • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-24T17:01:10.000Z",
+      "description": "Five European powers and the EU said Thursday that a Christmas truce in Ukraine offered a \"unique\" opportunity to end the nearly five-year war with Russia, calling for the ceasefire to be extended for a full two weeks. W"
+    },
+    {
+      "id": "bs0zr2-iZtk",
+      "title": "Nairobi’s first Christmas Market wows shoppers and merrymakers",
       "channel": "Associated Press",
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-24T16:45:17.000Z",
-      "description": "The Trump administration said the U.S. and China will extend their trade truce by six months until July 10, 2027. The extension was announced Wednesday, about a week after President Donald Trump met with Chinese leader X"
+      "publishedAt": "2026-12-24T20:11:05.000Z",
+      "description": "A new Christmas market in Kenya is creating opportunities for customers to get experiences that make the festive season memorable. From themed decorations and family activities to food festivals and entertainment, Kenyan"
+    },
+    {
+      "id": "im0pd8OG2JU",
+      "title": "SpaceX admits limiting Starlink in Ukraine",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-24T18:57:59.000Z",
+      "description": "For the first time, Elon Musk’s SpaceX has acknowledged that it throttled Ukraine’s use of its satellite internet service. The company said it made the decision in response to Kyiv’s unauthorized use of the platform for "
+    },
+    {
+      "id": "P3wrrvkY3HE",
+      "title": "Christmas ceasefire between Ukraine and Russia ‘largely holding’",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-24T21:04:16.000Z",
+      "description": "Subscribe to our channel: http://bit.ly/AJSubscribe"
+    },
+    {
+      "id": "-yuLlP-WYQI",
+      "title": "Was 2026 the year we lost the internet?",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-24T18:00:36.000Z",
+      "description": "From slopaganda and brain rot to sleuthing and chat bots, 2026 has been a chaotic year even by the internet's standards. "
+    },
+    {
+      "id": "EDoO5M54Xa0",
+      "title": "The Wrap",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-24T10:00:32.000Z",
+      "description": "The Wrap will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight."
+    },
+    {
+      "id": "JeyssZ4nYhA",
+      "title": "Kyiv metro rings with carols as Ukrainians hope truce holds",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-24T13:47:45.000Z",
+      "description": "Kyiv metro stations echoed with Christmas carols as a choir performed hours before a planned Christmas ceasefire began. Choir founder and conductor, Yevhen Maliarevskyi, said it was an act of courage for the group to sin"
     },
     {
       "id": "WPMkn7UIpG0",
@@ -130,68 +170,28 @@
       "description": "France has brought forward the second round of its 2027 presidential election to April 25, instead of May 2. The change follows objections from several potential candidates, who warned that the original date could compli"
     },
     {
-      "id": "fvUq4icfZOY",
-      "title": "Singapore bus driver ‘looking for aliens’ shot by police after dramatic chase.",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-24T14:32:38.000Z",
-      "description": ""
-    },
-    {
-      "id": "4gUXTxGcbU8",
-      "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-24T15:53:49.000Z",
-      "description": "Jerusalem's Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace while addressing the genocide in Gaza and restrictions in the occupied West Bank, ahead of Christmas celebrations in Bethlehem."
-    },
-    {
-      "id": "7ylVMeqS0K4",
-      "title": "Afghanistan claims retaliatory strike after deadly Pakistani attack",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-24T10:30:01.000Z",
-      "description": "Afghanistan says it struck Pakistan in retaliation for airstrikes that killed 12 people, mostly women and children, according to Afghan officials. The Taliban government claims it targeted a facility used by Pakistani in"
-    },
-    {
-      "id": "sEgsyz9sawM",
-      "title": "Brazil's Rio issues highest-level heat alert as temperatures soar",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-24T09:46:11.000Z",
-      "description": "Brazil's Rio de Janeiro entered its highest heat alert level ever, with heat index values forecast to be above 44 degrees Celsius for at least two hours per day, ‌according to the city's alert system."
-    },
-    {
-      "id": "yQqNi2rdDno",
-      "title": "Former defence minister Al Carns: Military medal thieves 'scumbags'",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-23T21:58:51.000Z",
-      "description": "Former Labour armed services minister Al Carns has made a public appeal after several of his military medals and watches were stolen from his home. "
-    },
-    {
-      "id": "8OZ9KSYsJ48",
-      "title": "Mexican parents plead for deportation of second son after first dies in ICE custody",
+      "id": "KS_PtOHpD4s",
+      "title": "Travelers drop ‘emotional baggage’ at Philadelphia airport before holiday travel",
       "channel": "Associated Press",
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-24T09:15:10.000Z",
-      "description": "The parents of a Mexican migrant who died in U.S. immigration custody are pleading with American authorities to deport their other detained son, fearing he could suffer the same fate. Ricardo Rojas Morales, 37, died at a"
+      "publishedAt": "2026-12-24T17:32:55.000Z",
+      "description": "Philadelphia International Airport gave travelers a chance to leave their emotional baggage behind before boarding. From family feuds to work stress and relationship woes, passengers could write down their worries and dr"
     },
     {
-      "id": "NU_X6V77Ir4",
-      "title": "Bethlehem: Christians fear for their future amid regional tensions • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-24T09:55:53.000Z",
-      "description": "Bethlehem, in the occupied West Bank, is revered by Christians worldwide as the birthplace of Jesus Christ. But amid worsening security conditions across the Middle East, pilgrims remain scarce and many local Christians "
+      "id": "CrvT9tlC8ys",
+      "title": "26 miners rescued from flooded mine in Bolivia",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-24T14:52:36.000Z",
+      "description": "One miner died and 26 others were rescued alive from a flooded gold mine in northern Bolivia, after spending nearly two days trapped underground, according to officials and local media. #dwnews"
     },
     {
-      "id": "ffWrTIiawC0",
-      "title": "Everything that happened in 2026",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-24T13:00:26.000Z",
-      "description": "What were the stories that defined 2026?"
+      "id": "B4gIh7AdrQU",
+      "title": "Damascus car explosion kills three and injures seven",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-24T20:45:57.000Z",
+      "description": "Three people have been killed and seven others injured in a car explosion in Damascus, Syria, according to the Ministry of Health."
     }
   ]
 }
