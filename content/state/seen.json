@@ -1,17 +1,5 @@
 {
   "urls": {
-    "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html": 1797465513779,
-    "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss": 1797465513779,
-    "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria": 1797465513779,
-    "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers": 1797465513779,
-    "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss": 1797465513779,
-    "https://www.channelnewsasia.com/world/israel-un-post-syria-hit-four-peacekeepers-killed-nepal-6721311": 1797465513779,
-    "https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth": 1797465513779,
-    "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss": 1797465513779,
-    "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html": 1797465529023,
-    "https://www.scmp.com/news/world/united-states-canada/article/3378383/us-police-chase-uncovers-us200-million-worth-stolen-nvidia-chips": 1797465529023,
-    "https://www.thehindu.com/news/international/two-indians-arrested-with-nvidia-chips-worth-over-200-million-in-stolen-trucks/article71824488.ece": 1797465529023,
-    "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california": 1797465529023,
     "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/": 1797511986012,
     "https://www.politico.eu/article/what-you-need-know-about-uk-andy-burnhams-10-year-plan/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": 1797511986012,
     "https://www.channelnewsasia.com/asia/india-us-trade-deal-g20-what-you-need-know-6717296": 1797511986012,
@@ -220,11 +208,21 @@
     "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss": 1798060622629,
     "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit": 1798060622629,
     "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire": 1798060622629,
-    "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece": 1798060622629
+    "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece": 1798060622629,
+    "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html": 1798079424018,
+    "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece": 1798079437710,
+    "https://www.japantimes.co.jp/business/2026/12/24/us-china-trade-truce-six-months/": 1798079437710,
+    "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july": 1798079437710,
+    "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss": 1798079437710,
+    "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss": 1798079437710,
+    "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce": 1798079437710,
+    "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html": 1798079437710,
+    "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html": 1798079437710,
+    "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories": 1798079437710,
+    "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting": 1798079437710,
+    "https://www.channelnewsasia.com/world/us-china-trade-truce-extended-jul-10-6734941": 1798079437710
   },
   "fps": {
-    "fire-four-israeli-kills-peacekeepers-southern-syria": 1797465513779,
-    "200-california-chips-found-million-nvidia-stolen-tractor": 1797465529023,
     "had-here-know-models-moment-need-open-them": 1797511986012,
     "2028-bid-convicts-duterte-ends-move-philippine-presidential": 1797512017525,
     "cash-climate-countries-damage-first-five-fund-loss": 1797531740848,
@@ -272,6 +270,7 @@
     "entire-first-launch-recovers-spacex-starship-time-vehicle": 1798009838109,
     "action-eisenkot-further-immediate-iran-meeting-military-plan": 1798009872634,
     "bill-cuts-delayed-farm-law-sign-snap-sweeping": 1798060615200,
-    "before-ceasefire-christmas-hours-kill-kyiv-least-russian": 1798060622629
+    "before-ceasefire-christmas-hours-kill-kyiv-least-russian": 1798060622629,
+    "administration-agreed-china-extend-have-months-trade-truce": 1798079437710
   }
 }

@@ -1,28 +1,28 @@
-21:16:33 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-21:16:33 collecting videos…
-21:16:33   video feed BBC News: 15 in feed, 5 kept
-21:16:33   video feed Al Jazeera English: 15 in feed, 5 kept
-21:16:33   video feed DW News: 15 in feed, 5 kept
-21:16:33   video feed FRANCE 24 English: 15 in feed, 5 kept
-21:16:33   video feed Sky News: 15 in feed, 5 kept
-21:16:33   video feed Reuters: 15 in feed, 5 kept
-21:16:33   video feed Associated Press: 15 in feed, 5 kept
-21:16:33 videos: saved 24
-21:16:33 collecting feeds…
-21:16:37 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-21:16:37 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-21:16:37 feed failed: WHO https://www.who.int/rss-feeds/news-english.xml — Attribute without value
+02:30:13 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+02:30:13 collecting videos…
+02:30:13   video feed BBC News: 15 in feed, 5 kept
+02:30:13   video feed Al Jazeera English: 15 in feed, 5 kept
+02:30:15   video feed DW News: 15 in feed, 5 kept
+02:30:15   video feed FRANCE 24 English: 15 in feed, 5 kept
+02:30:20   video feed Sky News: 15 in feed, 5 kept
+02:30:20   video feed Reuters: 15 in feed, 5 kept
+02:30:20   video feed Associated Press: 15 in feed, 5 kept
+02:30:20 videos: saved 24
+02:30:20 collecting feeds…
+02:30:23 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+02:30:23 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+02:30:23 feed failed: WHO https://www.who.int/rss-feeds/news-english.xml — Attribute without value
 Line: 2
 Column: 348
 Char: /
-21:16:37 769 new items
-21:16:38 636 candidate stories
-21:16:38 categories needing stories: politics, business, science, sports, entertainment, technology → reserved politics
-21:16:38 writing: Trump Will Sign Sweeping Farm Bill Into Law With SNAP Cuts Delayed (2 sources)
-21:16:39   source text: 3832 / 0 chars
-21:16:48   too close to source wording — rewriting
-21:16:57   ✓ published: /news/president-trump-to-enact-major-farm-legislation-with-food-stamp-cuts/ [politics] image: openverse via idea "Donald Trump Mar-a-Lago"
-21:16:57 writing: Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire (6 sources)
-21:16:57   source text: 3210 / 5267 / 6712 chars
-21:17:04   ✓ published: /news/russian-air-strikes-hit-ukraine-hours-before-holiday-truce-begins/ [world] image: openverse via name "Kyiv"
-21:17:04 done — 2 stories
+02:30:23 629 new items
+02:30:23 503 candidate stories
+02:30:23 categories needing stories: business, science, health, sports, entertainment, politics, technology, world → reserved business
+02:30:23 writing: U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China (1 sources)
+02:30:24   source text: 0 chars
+02:30:24   skipped: only paywalled sources, not enough readable text
+02:30:24 writing: Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months (11 sources)
+02:30:24   source text: 1438 / 3416 / 1659 chars
+02:30:31   too close to source wording — rewriting
+02:30:37   skipped
+02:30:37 done — 0 stories

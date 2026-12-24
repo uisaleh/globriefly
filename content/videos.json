@@ -1,37 +1,117 @@
 {
-  "updatedAt": "2026-12-23T21:16:33.988Z",
+  "updatedAt": "2026-12-24T02:30:20.730Z",
   "videos": [
     {
-      "id": "ObXQSzqkvZs",
-      "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+      "id": "hPJIfmZO_VU",
+      "title": "Blizzard in Midwest and East Coast storms threaten US holiday travel",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-24T02:00:32.000Z",
+      "description": "Travelers share their experiences traveling to different airports around the country as winter storms disrupt Christmas holiday travel.  (AP video by Joseph Frederick and Erik Verduzco) "
+    },
+    {
+      "id": "XpyQLHU-r4o",
+      "title": "International force to deploy to Gaza by early 2027: Board of Peace official",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-23T20:42:35.000Z",
-      "description": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire, rejecting Kyiv’s request to extend the pause from December 24 to January 8. Al Jazeera’s Audrey MacAlpine and Yulia Sh"
+      "publishedAt": "2026-12-24T01:15:34.000Z",
+      "description": "An International Stabilisation Force (ISF) is expected to deploy to Gaza by February 2027, Josh Gruenbaum, a senior adviser to the US-backed Board of Peace and former White House official, told Al Jazeera."
     },
     {
-      "id": "J43m87ZuAeM",
-      "title": "Hezbollah condemns burning of Beirut Christmas tree",
+      "id": "D6TKOY9gaco",
+      "title": "UN appoints senior insider Catherine Pollard as caretaker chief",
       "channel": "Reuters",
       "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-23T20:30:22.000Z",
-      "description": "A Christmas tree in Martyrs' Square in Beirut, Lebanon, was left damaged after it was torched overnight. In a statement, protest organizers denied any link to the incident, while Hezbollah parliamentarian Amin Sherri con"
+      "publishedAt": "2026-12-24T01:02:23.000Z",
+      "description": "The UN appointed a senior insider as a caretaker to oversee the organization for the next two months, after the world's most powerful nations failed to agree on a new UN chief despite months of diplomatic negotiations."
     },
     {
-      "id": "pOX2scawH50",
-      "title": "Pro-Hezbollah protests escalate",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-23T20:10:45.000Z",
-      "description": "Hezbollah supporters blocked roads, lit fires and faced off with Lebanese security forces in and around Beirut, as anti-government protests escalate. Unrest began after the state referred an explosives smuggling case inv"
-    },
-    {
-      "id": "l98SjXEJu8s",
-      "title": "US singer Jason Derulo on his viral Mi Chico dance.",
+      "id": "0VceWZPnrwU",
+      "title": "Christmas ceasefire in Ukraine after at least 14 killed in Russian airstrikes",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-23T19:20:34.000Z",
+      "publishedAt": "2026-12-23T23:49:31.000Z",
+      "description": "Russia carried out one of its heaviest recent attacks on Ukraine’s capital and other cities, ahead of a Christmas 48 hour ceasefire that is underway."
+    },
+    {
+      "id": "vuzzAahO_3w",
+      "title": "A black German woman faces Saxony-Anhalt’s new political reality",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-23T23:12:53.000Z",
+      "description": "Juliana Gombe fled war in Angola in 1996 and has lived in Saxony-Anhalt for 30 years. Now, the far-right AfD governs the state, and strangers on the streetcar ask why she hasn’t left yet. She says she’s staying."
+    },
+    {
+      "id": "n2xI1GZIbXc",
+      "title": "Tributes paid to Clint Eastwood after acclaimed actor's death",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-23T23:02:22.000Z",
+      "description": "The Wrap will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight."
+    },
+    {
+      "id": "Crz9nkrZfJE",
+      "title": "France's 2027 presidential election brought forward to avoid post-May Day vote • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-23T16:23:32.000Z",
+      "description": "France's two-round presidential election has been brought forward to April 11 and 25, the Élysée Palace announced Wednesday, ending weeks of speculation after right-wing parties had protested initial plans to hold the ru"
+    },
+    {
+      "id": "nk9LHB0bcTc",
+      "title": "Trump says the US and China have agreed to extend their trade truce for 6 months",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-23T22:20:58.000Z",
+      "description": "The Trump administration said the U.S. and China will extend their trade truce by six months until July 10, 2027. The extension was announced Wednesday, about a week after President Donald Trump met with Chinese leader X"
+    },
+    {
+      "id": "VyYPqiEOmwM",
+      "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-24T00:38:35.000Z",
+      "description": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general, making her the first woman to lead the organisation. She will serve for two months after the Security Council failed to agree o"
+    },
+    {
+      "id": "jc0z8kmBboI",
+      "title": "Trump signs first US farm bill since 2018",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-24T00:50:11.000Z",
+      "description": "Trump signed the first five-year farm bill since 2018, enacting a nearly $1.4 trillion package that updates subsidies, raises farm loan limits, allows year-round sales of ethanol-blended gasoline, and delays a shift of f"
+    },
+    {
+      "id": "LMTWOfQ_WuU",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-23T21:24:04.000Z",
       "description": ""
+    },
+    {
+      "id": "ME9pLxsbZgc",
+      "title": "Clint Eastwood dies at 96: A look back at his extraordinary career",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-23T23:02:57.000Z",
+      "description": "Hollywood is mourning Clint Eastwood, who died on December 22 at the age of 96. From his breakthrough roles in Westerns and the Dirty Harry films to his Oscar-winning work as a director, Eastwood shaped American cinema f"
+    },
+    {
+      "id": "yQqNi2rdDno",
+      "title": "Former defence minister Al Carns: Military medal thieves 'scumbags'",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-23T21:58:51.000Z",
+      "description": "Former Labour armed services minister Al Carns has made a public appeal after several of his military medals and watches were stolen from his home. "
+    },
+    {
+      "id": "cVpGz_7gWOU",
+      "title": "Spain: Conservatives and far right negotiate coalition deal • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-23T16:21:29.000Z",
+      "description": "Spain's newly elected parliament has convened for the first time, as the conservative right and far right continue negotiations to form a government. The conservative Popular Party won last month's election but fell shor"
     },
     {
       "id": "X_JiiUM9MtI",
@@ -42,6 +122,38 @@
       "description": "California Gov. Gavin Newsom says the confrontational social media style he adopted last year was born from his experience dealing with President Donald Trump during the 2025 Los Angeles wildfires. (AP video by Terry Che"
     },
     {
+      "id": "5AcqzVjGds4",
+      "title": "Israeli raids, arrests in West Bank as Bethlehem prepares for Christmas",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-24T00:15:47.000Z",
+      "description": "In the occupied West Bank, Israeli forces have arrested dozens of young Palestinians, during a large military raid on al-Fawwar refugee camp. "
+    },
+    {
+      "id": "J43m87ZuAeM",
+      "title": "Hezbollah condemns burning of Beirut Christmas tree",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-23T20:30:22.000Z",
+      "description": "A Christmas tree in Martyrs' Square in Beirut, Lebanon, was left damaged after it was torched overnight. In a statement, protest organizers denied any link to the incident, while Hezbollah parliamentarian Amin Sherri con"
+    },
+    {
+      "id": "l98SjXEJu8s",
+      "title": "US singer Jason Derulo on his viral Mi Chico dance.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-23T19:20:34.000Z",
+      "description": ""
+    },
+    {
+      "id": "7_J-MPia5U0",
+      "title": "Why young Senegalese risk their lives to reach Europe",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-23T22:00:27.000Z",
+      "description": "At least 43 people died when a migrant boat sank off Senegal's northwest coast in November. One victim was a young tailor who had his own workshop, while another man who planned to board the same boat says he still wants"
+    },
+    {
       "id": "IRonVwlyLPo",
       "title": "Mother of Henry Nowak murderer denied deportation appeal",
       "channel": "Sky News",
@@ -50,12 +162,20 @@
       "description": "The mother of Henry Nowak's murderer has been refused permission to challenge her deportation order."
     },
     {
-      "id": "Crz9nkrZfJE",
-      "title": "France's 2027 presidential election brought forward to avoid post-May Day vote • FRANCE 24 English",
+      "id": "zENEXhu6q1M",
+      "title": "Russia attacks Ukraine ahead of truce • FRANCE 24 English",
       "channel": "FRANCE 24 English",
       "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-23T16:23:32.000Z",
-      "description": "France's two-round presidential election has been brought forward to April 11 and 25, the Élysée Palace announced Wednesday, ending weeks of speculation after right-wing parties had protested initial plans to hold the ru"
+      "publishedAt": "2026-12-23T16:20:21.000Z",
+      "description": "Russia has launched a barrage of missiles and drones against Kyiv and other Ukrainian cities, just hours before a Christmas ceasefire is due to take effect.At least 10 people have been killed and dozens more injured, man"
+    },
+    {
+      "id": "OMQ7AZkCgbY",
+      "title": "Pakistan carries out airstrikes in eastern Afghanistan, causing multiple casualties.",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-23T18:16:33.000Z",
+      "description": "Pakistan carried out airstrikes in eastern Afghanistan early Wednesday, causing multiple casualties in the latest deadly cross-border fighting between the two neighbors, which have traded attacks sporadically throughout "
     },
     {
       "id": "wB26K0aoFYY",
@@ -72,126 +192,6 @@
       "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
       "publishedAt": "2026-12-23T17:45:24.000Z",
       "description": "Clint Eastwood was remembered for never saying \"action\" and \"cut\" when directing his movies, and being the \"coolest\" guy around by Hollywood's elite. Here's what a star-studded cast of fans including George Clooney, Mery"
-    },
-    {
-      "id": "2tdLR-heGLg",
-      "title": "EU must step up on Iran and Ukraine, German member of the Foreign Affairs Committee says",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-23T15:00:26.000Z",
-      "description": "Conflict over Ukraine and Iran has led to a stranglehold on international shipping in both the Strait of Hormuz and the Black Sea. As key countries from Europe and the Middle East gather in Berlin, Roderich Kiesewetter, "
-    },
-    {
-      "id": "FADi7Qb7OS8",
-      "title": "Satellite image shows storms looming over US ahead of holiday travel.",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-23T18:20:15.000Z",
-      "description": ""
-    },
-    {
-      "id": "OMQ7AZkCgbY",
-      "title": "Pakistan carries out airstrikes in eastern Afghanistan, causing multiple casualties.",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-23T18:16:33.000Z",
-      "description": "Pakistan carried out airstrikes in eastern Afghanistan early Wednesday, causing multiple casualties in the latest deadly cross-border fighting between the two neighbors, which have traded attacks sporadically throughout "
-    },
-    {
-      "id": "MrTokmnpzu0",
-      "title": "Does who you play in the nativity impact who you vote for?",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-23T17:00:57.000Z",
-      "description": "\"Reform did best amongst shepherds, donkeys and sheep\""
-    },
-    {
-      "id": "cVpGz_7gWOU",
-      "title": "Spain: Conservatives and far right negotiate coalition deal • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-23T16:21:29.000Z",
-      "description": "Spain's newly elected parliament has convened for the first time, as the conservative right and far right continue negotiations to form a government. The conservative Popular Party won last month's election but fell shor"
-    },
-    {
-      "id": "rLMLvVVlx9g",
-      "title": "‘Toyflation’ hits Christmas gift prices in US",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-23T19:57:32.000Z",
-      "description": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs. Al Jazeera’s Heidi Zhou-Castro speaks to children who are sending their Christmas wishes to Congress this year"
-    },
-    {
-      "id": "9FoAK9sFQoc",
-      "title": "Pakistani airstrike in Afghanistan kills at least a dozen, Taliban says",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-23T17:37:33.000Z",
-      "description": "A Pakistani airstrike on three civilian homes in neighboring Afghanistan killed at least 12 people, the Afghan Taliban government said on December 23, while Islamabad said 19 militants were killed and that the buildings "
-    },
-    {
-      "id": "UOXc_3qoV0o",
-      "title": "Can Israel's new PM Eisenkot match Netanyahu's influence over Trump?",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-23T13:45:50.000Z",
-      "description": "Israel's new prime minister, Gadi Eisenkot, has met Donald Trump for the first time. With billions in US military aid at stake and tensions over Iran, Gaza and Syria, could Netanyahu's departure mark a turning point in U"
-    },
-    {
-      "id": "CEn2EmZCq0Q",
-      "title": "2026 in your words: Stories from The Global Story listeners",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-23T18:00:25.000Z",
-      "description": "How did world events shape your life in 2026?"
-    },
-    {
-      "id": "d_DUe0YRN7A",
-      "title": "How this Thai band blends Buddhism with reggae",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-23T14:52:46.000Z",
-      "description": "Reggae’s arrival in Thailand isn’t precisely documented, but the genre has gained popularity through cover bands that catered to tourists by playing Western hits."
-    },
-    {
-      "id": "U9f1OILobWU",
-      "title": "Morning call | Even with huge losses Russia's will to fight keeps on going",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-23T13:18:47.000Z",
-      "description": "Sky’s Deborah Haynes explains how analysis of mounting Russian fatalities in Ukraine fails to take into account Russia’s desire to keep fighting."
-    },
-    {
-      "id": "1VmU4zKkcEc",
-      "title": "\"Carol of the bells\" returns to Kyiv • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-23T14:58:37.000Z",
-      "description": "In Ukraine, one Christmas tune has taken on a special significance. Carol of the Bells was written by Ukrainian composer Mykola Leontovych, who based it on a traditional folk chant sung to wish families prosperity in the"
-    },
-    {
-      "id": "rAUuQs3Gx9Q",
-      "title": "Dozens dead in second landslide to hit Peru in a week",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-23T19:48:09.000Z",
-      "description": "At least 34 people were killed and more than 100 others were injured after a landslide struck southern Peru’s San Gaban. Several vehicles were swept away days after a separate deadly landslide hit the Huancavelica region"
-    },
-    {
-      "id": "u6Or-0LAE3k",
-      "title": "Hezbollah supporters burn tires, block roads in Beirut",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-23T14:13:09.000Z",
-      "description": "Hezbollah stepped up protests against the Lebanese government on December 23, blocking roads across Beirut and other parts of Lebanon in what security sources said was the widest mobilization in over three weeks of demon"
-    },
-    {
-      "id": "G9GIacONo0U",
-      "title": "Your kid's photo could become an AI deepfake",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-23T13:00:20.000Z",
-      "description": "A new UN report warns of growing AI risks to children, including sexual deepfakes made from ordinary photos. Who's responsible for stopping this abuse - and what can parents do to protect their kids? "
     }
   ]
 }
