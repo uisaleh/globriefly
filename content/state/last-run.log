@@ -1,28 +1,41 @@
-02:30:13 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-02:30:13 collecting videos…
-02:30:13   video feed BBC News: 15 in feed, 5 kept
-02:30:13   video feed Al Jazeera English: 15 in feed, 5 kept
-02:30:15   video feed DW News: 15 in feed, 5 kept
-02:30:15   video feed FRANCE 24 English: 15 in feed, 5 kept
-02:30:20   video feed Sky News: 15 in feed, 5 kept
-02:30:20   video feed Reuters: 15 in feed, 5 kept
-02:30:20   video feed Associated Press: 15 in feed, 5 kept
-02:30:20 videos: saved 24
-02:30:20 collecting feeds…
-02:30:23 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-02:30:23 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-02:30:23 feed failed: WHO https://www.who.int/rss-feeds/news-english.xml — Attribute without value
-Line: 2
-Column: 348
-Char: /
-02:30:23 629 new items
-02:30:23 503 candidate stories
-02:30:23 categories needing stories: business, science, health, sports, entertainment, politics, technology, world → reserved business
-02:30:23 writing: U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China (1 sources)
-02:30:24   source text: 0 chars
-02:30:24   skipped: only paywalled sources, not enough readable text
-02:30:24 writing: Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months (11 sources)
-02:30:24   source text: 1438 / 3416 / 1659 chars
-02:30:31   too close to source wording — rewriting
-02:30:37   skipped
-02:30:37 done — 0 stories
+10:10:09 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+10:10:09 collecting videos…
+10:10:09   video feed BBC News: 15 in feed, 5 kept
+10:10:09   video feed Al Jazeera English: 15 in feed, 5 kept
+10:10:10   video feed DW News: 15 in feed, 5 kept
+10:10:10   video feed FRANCE 24 English: 15 in feed, 5 kept
+10:10:10   video feed Sky News: 15 in feed, 5 kept
+10:10:10   video feed Reuters: 15 in feed, 5 kept
+10:10:10   video feed Associated Press: 15 in feed, 5 kept
+10:10:10 videos: saved 24
+10:10:10 collecting feeds…
+10:10:13 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+10:10:13 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+10:10:13 494 new items
+10:10:13 399 candidate stories
+10:10:13 categories needing stories: business, technology, science, health, sports, entertainment, world, politics → reserved business
+10:10:13 writing: Have You Found These Features in Your Phone’s Web Browser? (1 sources)
+10:10:14   source text: 0 / 0 chars
+10:10:14   skipped: only paywalled sources, not enough readable text
+10:10:14 writing: SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use (6 sources)
+10:10:14   source text: 3039 / 3258 / 5019 chars
+10:10:16 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+10:10:27 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+10:11:21   ✓ published: /news/spacex-admits-slowing-ukrainian-starlink-connection-over-unauthorized/ [world] image: wikimedia via name "Elon Musk"
+10:11:21 writing explainer for: SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use
+10:11:27 writer returned unusable output: { "headline": "Why did SpaceX slow down Starlink internet in Ukraine?", "standfirst": "SpaceX has admitted it throttled internet speeds for Ukraine's milita
+10:11:27 done — 1 stories
