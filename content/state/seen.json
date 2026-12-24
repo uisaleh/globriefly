@@ -1,16 +1,5 @@
 {
   "urls": {
-    "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/": 1797511986012,
-    "https://www.politico.eu/article/what-you-need-know-about-uk-andy-burnhams-10-year-plan/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": 1797511986012,
-    "https://www.channelnewsasia.com/asia/india-us-trade-deal-g20-what-you-need-know-6717296": 1797511986012,
-    "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid": 1797512017525,
-    "https://www.thehindu.com/news/international/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth-after-impeachment-trial/article71826541.ece": 1797512017525,
-    "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/philippines-sara-duterte-ousted/": 1797512017525,
-    "https://www.france24.com/en/asia-pacific/20261217-senate-votes-to-oust-philippine-vp-duterte-from-office": 1797512017525,
-    "https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305?maca=en-rss-en-all-1573-rdf": 1797512017525,
-    "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss": 1797512017525,
-    "https://www.scmp.com/news/asia/southeast-asia/article/3378457/first-vote-goes-against-sara-duterte-philippine-senate-decides-impeachment-fate": 1797512017525,
-    "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/politics/philippine-senate-vp-duterte-impeachment/": 1797512017525,
     "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss": 1797531740848,
     "https://phys.org/news/2026-12-climate-loss-fund-historic-payments.html": 1797531740848,
     "https://www.billboard.com/pro/tiktok-european-commission-fine/": 1797531755922,
@@ -227,11 +216,21 @@
     "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss": 1798107079166,
     "https://www.japantimes.co.jp/business/2026/12/24/tech/spacex-starlink-ukraine-drone/": 1798107079166,
     "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss": 1798107079166,
-    "https://www.scmp.com/news/world/russia-central-asia/article/3379179/spacex-says-it-slowed-starlink-ukraine-over-unauthorised-drone-use": 1798107079166
+    "https://www.scmp.com/news/world/russia-central-asia/article/3379179/spacex-says-it-slowed-starlink-ukraine-over-unauthorised-drone-use": 1798107079166,
+    "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html": 1798134073816,
+    "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/": 1798134073816,
+    "https://thehill.com/policy/international/6301082-singapore-to-charge-megaspeed/": 1798134073816,
+    "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/": 1798134073816,
+    "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss": 1798134089370,
+    "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss": 1798134089370,
+    "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747": 1798134089370,
+    "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns": 1798134089370,
+    "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/": 1798134089370,
+    "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears": 1798134089370,
+    "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/": 1798134089370,
+    "https://www.channelnewsasia.com/world/meta-ordered-halt-sales-smart-glasses-in-netherlands-6736061": 1798134089370
   },
   "fps": {
-    "had-here-know-models-moment-need-open-them": 1797511986012,
-    "2028-bid-convicts-duterte-ends-move-philippine-presidential": 1797512017525,
     "cash-climate-countries-damage-first-five-fund-loss": 1797531740848,
     "addictive-app-commission-design-fine-hit-record-tiktok": 1797531755922,
     "affect-does-endometriosis-fertility-how": 1797547546239,
@@ -279,6 +278,8 @@
     "bill-cuts-delayed-farm-law-sign-snap-sweeping": 1798060615200,
     "before-ceasefire-christmas-hours-kill-kyiv-least-russian": 1798060622629,
     "administration-agreed-china-extend-have-months-trade-truce": 1798079437710,
-    "connection-drone-due-spacex-starlink-throttled-ukraine-unauthorized": 1798107079166
+    "connection-drone-due-spacex-starlink-throttled-ukraine-unauthorized": 1798107079166,
+    "bring-charges-criminal-megaspeed-singapore": 1798134073816,
+    "court-dutch-fears-glasses-halt-meta-orders-privacy": 1798134089370
   }
 }

@@ -1,61 +1,125 @@
 {
-  "updatedAt": "2026-12-24T10:10:10.053Z",
+  "updatedAt": "2026-12-24T17:41:04.679Z",
   "videos": [
     {
-      "id": "Bn1emwku8wM",
-      "title": "Ukraine: Foster families offer children a new home • FRANCE 24 English",
+      "id": "KS_PtOHpD4s",
+      "title": "Travelers drop ‘emotional baggage’ at Philadelphia airport before holiday travel",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-24T17:32:55.000Z",
+      "description": "Philadelphia International Airport gave travelers a chance to leave their emotional baggage behind before boarding. From family feuds to work stress and relationship woes, passengers could write down their worries and dr"
+    },
+    {
+      "id": "XHiHQc7FMFU",
+      "title": "Christmas: What do Ukrainians and Russians think about the truce? • FRANCE 24 English",
       "channel": "FRANCE 24 English",
       "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-24T10:01:21.000Z",
-      "description": "The war in Ukraine has left many children without parents or unable to return to their families. As the country seeks to bring back thousands of children taken to Russia, it is strengthening its support for small, family"
+      "publishedAt": "2026-12-24T17:15:10.000Z",
+      "description": "The Christmas ceasefire between Russia and Ukraine appears to be largely holding, despite reports of violations from both sides."
     },
     {
-      "id": "sEgsyz9sawM",
-      "title": "Brazil's Rio issues highest-level heat alert as temperatures soar",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-24T09:46:11.000Z",
-      "description": "Brazil's Rio de Janeiro entered its highest heat alert level ever, with heat index values forecast to be above 44 degrees Celsius for at least two hours per day, ‌according to the city's alert system."
-    },
-    {
-      "id": "9gwbai4A_DI",
-      "title": "Germany's AfD faces calls for ban as party gains ground in regional politics",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-24T09:45:57.000Z",
-      "description": "Germany’s AfD has surged in regional politics, winning Saxony-Anhalt and entering the Bundesrat, even as the upper house moves to explore a legal ban. Thousands protested in Berlin, but some senior politicians warn outla"
-    },
-    {
-      "id": "MHAgDUaw8To",
-      "title": "Santas spread festive joy around the world.",
+      "id": "7JizuHa9NtE",
+      "title": "The eerie music OpenAI bot made for virtual 'wedding'.",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-24T09:30:23.000Z",
+      "publishedAt": "2026-12-24T17:14:21.000Z",
       "description": ""
     },
     {
-      "id": "9q_mU7W1dXk",
-      "title": "Can Christian candidates help Democrats win the White House in 2028?",
+      "id": "34p8gsk0WCA",
+      "title": "Can India challenge China's manufacturing dominance?",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-24T17:00:24.000Z",
+      "description": "In just five days, India has redrawn its trade strategy, reaching a deal with Canada, an interim agreement with the United States and a free trade pact with the European Union."
+    },
+    {
+      "id": "CrvT9tlC8ys",
+      "title": "26 miners rescued from flooded mine in Bolivia",
       "channel": "DW News",
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-24T09:30:17.000Z",
-      "description": "Christian leaders helped Democrats win key congressional seats in the 2026 US midterms, including a historic victory in Kansas, where pastor Adam Hamilton became the first Democrat elected to the Senate in 94 years. Thei"
+      "publishedAt": "2026-12-24T14:52:36.000Z",
+      "description": "One miner died and 26 others were rescued alive from a flooded gold mine in northern Bolivia, after spending nearly two days trapped underground, according to officials and local media. #dwnews"
     },
     {
-      "id": "8OZ9KSYsJ48",
-      "title": "Mexican parents plead for deportation of second son after first dies in ICE custody",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-24T09:15:10.000Z",
-      "description": "The parents of a Mexican migrant who died in U.S. immigration custody are pleading with American authorities to deport their other detained son, fearing he could suffer the same fate. Ricardo Rojas Morales, 37, died at a"
+      "id": "510rikLDuvs",
+      "title": "Christmas Eve celebrations in Bethlehem's Manger Square",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-24T14:47:28.000Z",
+      "description": "Marching bands paraded through Bethlehem, playing Christmas music on drums and bagpipes as the Palestinian city in the Israeli-occupied West Bank marked Christmas Eve."
     },
     {
-      "id": "bs9W3MH0DUM",
-      "title": "PM Andy Burnham delivers first Christmas message as Prime Minister",
+      "id": "veC0f8HXoXQ",
+      "title": "Ukraine and Russia observe Christmas ceasefire after deadly Russian assault",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-24T09:09:04.000Z",
-      "description": "Prime Minister Andy Burnham says England is on track to meet his pledge to offer every rough sleeper a route off the streets by Christmas."
+      "publishedAt": "2026-12-24T13:57:03.000Z",
+      "description": "A Christmas ceasefire between Ukraine and Russia is holding, as European leaders call for a move towards lasting peace."
+    },
+    {
+      "id": "YzFBAu-M5zY",
+      "title": "‘Detty December’ turns the Nigerian city of Lagos into a global party destination",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-24T17:15:51.000Z",
+      "description": "The end-of-year events transform the city into a global party destination. This month-long celebration draws Nigeria's diaspora and international visitors to enjoy its vibrant nightlife. However, the influx of visitors s"
+    },
+    {
+      "id": "LhQeVfil0bw",
+      "title": "Ukraine: Is there any chance of an extension to the ceasefire? • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-24T17:01:10.000Z",
+      "description": "Five European powers and the EU said Thursday that a Christmas truce in Ukraine offered a \"unique\" opportunity to end the nearly five-year war with Russia, calling for the ceasefire to be extended for a full two weeks. W"
+    },
+    {
+      "id": "DZJB2r7e2xM",
+      "title": "Snow falls in parts of Australia's Snowy Mountains on Christmas Eve.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-24T15:30:13.000Z",
+      "description": ""
+    },
+    {
+      "id": "I0W125xBcKU",
+      "title": "Breaking News: Deadly explosion in Damascus taxi blast injures several people",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-24T16:01:52.000Z",
+      "description": "At least two people have been killed in a taxi explosion in Damascus, with several others injured. The blast happened near a security checkpoint in the Mezzeh district."
+    },
+    {
+      "id": "Jh2unWUm00E",
+      "title": "Musk's SpaceX announces restrictions on Ukraine's Starlink use",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-24T13:47:07.000Z",
+      "description": "Elon Musk's SpaceX company has confirmed it is imposing limits on Ukraine's use of crucial Starlink communications services. Musk says that Kyiv's use of the technology for drone warfare violates Starlink's terms of agre"
+    },
+    {
+      "id": "JeyssZ4nYhA",
+      "title": "Kyiv metro rings with carols as Ukrainians hope truce holds",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-24T13:47:45.000Z",
+      "description": "Kyiv metro stations echoed with Christmas carols as a choir performed hours before a planned Christmas ceasefire began. Choir founder and conductor, Yevhen Maliarevskyi, said it was an act of courage for the group to sin"
+    },
+    {
+      "id": "N_c8tDUaSyA",
+      "title": "What are supermoons and why do they happen?",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-24T13:06:35.000Z",
+      "description": "From Cornwall to California - The final supermoon of 2026 was visible around the world. Professor Catherine Heymans explains what they are and why they happen"
+    },
+    {
+      "id": "_T8ApARogXk",
+      "title": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-24T16:45:17.000Z",
+      "description": "The Trump administration said the U.S. and China will extend their trade truce by six months until July 10, 2027. The extension was announced Wednesday, about a week after President Donald Trump met with Chinese leader X"
     },
     {
       "id": "WPMkn7UIpG0",
@@ -66,44 +130,36 @@
       "description": "France has brought forward the second round of its 2027 presidential election to April 25, instead of May 2. The change follows objections from several potential candidates, who warned that the original date could compli"
     },
     {
-      "id": "wYvUuDtNX1U",
-      "title": "California residents pay respects to former mayor and actor Clint Eastwood",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-24T09:39:16.000Z",
-      "description": "The late actor-filmmaker Clint Eastwood was an established Hollywood star, famed for his tough-guy, no-nonsense screen persona, when he decided in the mid-1980s to run for mayor of Carmel-by-the-Sea, the coastal Californ"
-    },
-    {
-      "id": "7vinQ_ziX00",
-      "title": "Suicide attack kills several at funeral in Pakistan",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-24T08:46:49.000Z",
-      "description": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan. At least 30 others have been injured. The attack happened a day after Pakistan and Afghanistan exchanged their la"
-    },
-    {
-      "id": "6obN2Pxt5Nc",
-      "title": "We predicted 2026 a year ago…how well did we do?",
+      "id": "fvUq4icfZOY",
+      "title": "Singapore bus driver ‘looking for aliens’ shot by police after dramatic chase.",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-24T09:00:09.000Z",
-      "description": "We look back at the moments that defined 2026.  An historic blue wave at the midterm elections, a US war in Iran that will define Donald Trump’s presidency, and an Nvidia spy scandal that threatens US national security. "
+      "publishedAt": "2026-12-24T14:32:38.000Z",
+      "description": ""
     },
     {
-      "id": "HUHbXDBNj3I",
-      "title": "Blackout",
+      "id": "4gUXTxGcbU8",
+      "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-24T15:53:49.000Z",
+      "description": "Jerusalem's Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace while addressing the genocide in Gaza and restrictions in the occupied West Bank, ahead of Christmas celebrations in Bethlehem."
+    },
+    {
+      "id": "7ylVMeqS0K4",
+      "title": "Afghanistan claims retaliatory strike after deadly Pakistani attack",
       "channel": "DW News",
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-24T08:00:30.000Z",
-      "description": "No power, no internet. Yet it is precisely in situations like this that information is vital. In Germany, crisis communication is still in its infancy. Not so in Halchter. This small town shows how to handle a crisis."
+      "publishedAt": "2026-12-24T10:30:01.000Z",
+      "description": "Afghanistan says it struck Pakistan in retaliation for airstrikes that killed 12 people, mostly women and children, according to Afghan officials. The Taliban government claims it targeted a facility used by Pakistani in"
     },
     {
-      "id": "cry3AsPccOs",
-      "title": "Watch the last supermoon of the year in AP photos",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-24T08:24:09.000Z",
-      "description": "The last supermoon of the year rose in the in various parts of the world, lighting up the Christmas eve sky. When a full moon is closer to Earth in its orbit, a so-called supermoon happens which makes the moon look up to"
+      "id": "sEgsyz9sawM",
+      "title": "Brazil's Rio issues highest-level heat alert as temperatures soar",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-24T09:46:11.000Z",
+      "description": "Brazil's Rio de Janeiro entered its highest heat alert level ever, with heat index values forecast to be above 44 degrees Celsius for at least two hours per day, ‌according to the city's alert system."
     },
     {
       "id": "yQqNi2rdDno",
@@ -114,6 +170,14 @@
       "description": "Former Labour armed services minister Al Carns has made a public appeal after several of his military medals and watches were stolen from his home. "
     },
     {
+      "id": "8OZ9KSYsJ48",
+      "title": "Mexican parents plead for deportation of second son after first dies in ICE custody",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-24T09:15:10.000Z",
+      "description": "The parents of a Mexican migrant who died in U.S. immigration custody are pleading with American authorities to deport their other detained son, fearing he could suffer the same fate. Ricardo Rojas Morales, 37, died at a"
+    },
+    {
       "id": "NU_X6V77Ir4",
       "title": "Bethlehem: Christians fear for their future amid regional tensions • FRANCE 24 English",
       "channel": "FRANCE 24 English",
@@ -122,76 +186,12 @@
       "description": "Bethlehem, in the occupied West Bank, is revered by Christians worldwide as the birthplace of Jesus Christ. But amid worsening security conditions across the Middle East, pilgrims remain scarce and many local Christians "
     },
     {
-      "id": "PFvNTvDLyq4",
-      "title": "Why Europe's summers are getting deadlier",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-24T09:26:58.000Z",
-      "description": "Heat waves killed about 43,600 people in Europe in the summer of 2026. Reuters reporter Maurice Tamman explains who is vulnerable to the deadly phenomenon and how hospitals are struggling to cope."
-    },
-    {
-      "id": "j_ZtTuMrYNw",
-      "title": "Church vandalised ahead of Christmas in Syria",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-24T08:18:46.000Z",
-      "description": "Sectarian slogans threatening Syria’s Christians were spray-painted inside the Greek Orthodox Church of Saint George in Jdeidet Artouz, Rural Damascus. The Nativity scene was vandalised and the Christmas tree set on fire"
-    },
-    {
-      "id": "0VceWZPnrwU",
-      "title": "Christmas ceasefire in Ukraine after at least 14 killed in Russian airstrikes",
+      "id": "ffWrTIiawC0",
+      "title": "Everything that happened in 2026",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-23T23:49:31.000Z",
-      "description": "Russia carried out one of its heaviest recent attacks on Ukraine’s capital and other cities, ahead of a Christmas 48 hour ceasefire that is underway."
-    },
-    {
-      "id": "4C9pn5lqY30",
-      "title": "Europe, AI and the race to smart industrial robots",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-24T08:00:21.000Z",
-      "description": "Less investment, fewer frontier models, a lot of regulation: There are enough reasons why Europe should fret over the pace of AI buildout on the continent. There's also reason for optimism. Black Forest Labs' purchase of"
-    },
-    {
-      "id": "Jr4JZO2AX-4",
-      "title": "Catherine Pollard appointed as UN Caretaker Secretary-General",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-24T06:15:13.000Z",
-      "description": "The United Nations has approved Catherine Pollard as caretaker secretary-general for two months beginning Jan. 1, after the Security Council failed to agree on a successor to António Guterres. The Guyanese diplomat will "
-    },
-    {
-      "id": "IRonVwlyLPo",
-      "title": "Mother of Henry Nowak murderer denied deportation appeal",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-23T17:50:42.000Z",
-      "description": "The mother of Henry Nowak's murderer has been refused permission to challenge her deportation order."
-    },
-    {
-      "id": "cVpGz_7gWOU",
-      "title": "Spain: Conservatives and far right negotiate coalition deal • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-23T16:21:29.000Z",
-      "description": "Spain's newly elected parliament has convened for the first time, as the conservative right and far right continue negotiations to form a government. The conservative Popular Party won last month's election but fell shor"
-    },
-    {
-      "id": "jc0z8kmBboI",
-      "title": "Trump signs first US farm bill since 2018",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-24T00:50:11.000Z",
-      "description": "Trump signed the first five-year farm bill since 2018, enacting a nearly $1.4 trillion package that updates subsidies, raises farm loan limits, allows year-round sales of ethanol-blended gasoline, and delays a shift of f"
-    },
-    {
-      "id": "XpyQLHU-r4o",
-      "title": "International force to deploy to Gaza by early 2027: Board of Peace official",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-24T01:15:34.000Z",
-      "description": "An International Stabilisation Force (ISF) is expected to deploy to Gaza by February 2027, Josh Gruenbaum, a senior adviser to the US-backed Board of Peace and former White House official, told Al Jazeera."
+      "publishedAt": "2026-12-24T13:00:26.000Z",
+      "description": "What were the stories that defined 2026?"
     }
   ]
 }
