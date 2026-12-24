@@ -108,6 +108,9 @@
   "publishedAt": "2026-12-24T17:41:16.431Z",
   "updatedAt": "2026-12-24T17:41:16.431Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178017330681745",
+    "sharedAt": "2026-12-24T17:44:46.192Z"
+  },
   "ogImage": "/og/singapore-prepares-criminal-charges-against-cloud-firm-linked-to-chip.jpg"
 }
