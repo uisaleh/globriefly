@@ -134,6 +134,9 @@
   "publishedAt": "2026-12-24T10:11:20.304Z",
   "updatedAt": "2026-12-24T10:11:20.304Z",
   "readingMinutes": 5,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122177993654681745",
+    "sharedAt": "2026-12-24T10:14:38.376Z"
+  },
   "ogImage": "/og/spacex-admits-slowing-ukrainian-starlink-connection-over-unauthorized.jpg"
 }
