@@ -80,6 +80,9 @@
   "publishedAt": "2026-12-25T10:19:26.259Z",
   "updatedAt": "2026-12-25T10:19:26.259Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178090884681745",
+    "sharedAt": "2026-12-25T17:44:24.987Z"
+  },
   "ogImage": "/og/winter-brings-rising-rates-of-respiratory-illnesses.jpg"
 }

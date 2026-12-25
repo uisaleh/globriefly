@@ -120,6 +120,9 @@
   "publishedAt": "2026-12-25T17:41:09.815Z",
   "updatedAt": "2026-12-25T17:41:09.815Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178090998681745",
+    "sharedAt": "2026-12-25T17:44:48.840Z"
+  },
   "ogImage": "/og/finland-says-fighter-jets-shot-down-armed-russian-cruise-missile.jpg"
 }
