@@ -1,32 +1,23 @@
-17:40:46 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-17:40:46 collecting videos…
-17:40:46   video feed BBC News: 15 in feed, 5 kept
-17:40:46   video feed Al Jazeera English: 15 in feed, 5 kept
-17:40:46   video feed DW News: 15 in feed, 5 kept
-17:40:46   video feed FRANCE 24 English: 15 in feed, 5 kept
-17:40:46   video feed Sky News: 15 in feed, 5 kept
-17:40:46   video feed Reuters: 15 in feed, 5 kept
-17:40:46   video feed Associated Press: 15 in feed, 5 kept
-17:40:46 videos: saved 24
-17:40:46 collecting feeds…
-17:40:50 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-17:40:50 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-17:40:50 459 new items
-17:40:50 358 candidate stories
-17:40:50 categories needing stories: sports, entertainment, politics, business → reserved sports
-17:40:50 writing: Christmas Day NFL playoff-clinching scenarios (3 sources)
-17:40:51   source text: 340 / 3310 / 4001 / 3538 chars
-17:40:51 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-17:41:03 writer returned unusable output: { "headline": "NFL Christmas showdown features high-stakes NFC North rivalry game", "standfirst": "The Green Bay Packers and Chicago Bears meet on Christmas
-17:41:03   skipped
-17:41:03 writing: Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile (9 sources)
-17:41:03   source text: 3029 / 2867 / 4329 chars
-17:41:11   ✓ published: /news/finland-says-fighter-jets-shot-down-armed-russian-cruise-missile/ [world] image: openverse via name "Alexander Stubb"
-17:41:11 done — 1 stories
+22:47:16 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+22:47:16 collecting videos…
+22:47:16   video feed BBC News: 15 in feed, 5 kept
+22:47:16   video feed Al Jazeera English: 15 in feed, 5 kept
+22:47:16   video feed DW News: 15 in feed, 5 kept
+22:47:16   video feed FRANCE 24 English: 15 in feed, 5 kept
+22:47:16   video feed Sky News: 15 in feed, 5 kept
+22:47:16   video feed Reuters: 15 in feed, 5 kept
+22:47:16   video feed Associated Press: 15 in feed, 5 kept
+22:47:16 videos: saved 24
+22:47:16 collecting feeds…
+22:47:19 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+22:47:19 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+22:47:19 401 new items
+22:47:19 322 candidate stories
+22:47:19 categories needing stories: politics, business, technology, sports, entertainment → reserved politics
+22:47:19 writing: Top House Democrat clashes with Justice Department over Epstein files (1 sources)
+22:47:19   source text: 0 chars
+22:47:28   ✓ published: /news/house-democrat-and-justice-department-clash-over-epstein-file-releases/ [politics] image: wikimedia via idea "Department of Justice building Washington"
+22:47:28 writing: King Charles Warns of A.I. Dangers in Christmas Address (7 sources)
+22:47:28   source text: 4414 / 3882 / 5132 chars
+22:47:35   ✓ published: /news/king-charles-highlights-artificial-intelligence-risks-in-christmas/ [world] image: openverse via name "King Charles III"
+22:47:35 done — 2 stories
