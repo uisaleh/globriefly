@@ -101,6 +101,9 @@
   "publishedAt": "2026-12-25T03:03:20.949Z",
   "updatedAt": "2026-12-25T03:03:20.949Z",
   "readingMinutes": 2,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178045878681745",
+    "sharedAt": "2026-12-25T03:07:13.842Z"
+  },
   "ogImage": "/og/why-are-ukraine-and-russia-trading-blame-during-a-holiday-truce.jpg"
 }

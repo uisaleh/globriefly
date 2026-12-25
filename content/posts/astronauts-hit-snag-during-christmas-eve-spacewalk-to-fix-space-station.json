@@ -114,6 +114,9 @@
   "publishedAt": "2026-12-25T03:03:04.693Z",
   "updatedAt": "2026-12-25T03:03:04.693Z",
   "readingMinutes": 4,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178045518681745",
+    "sharedAt": "2026-12-25T03:06:31.437Z"
+  },
   "ogImage": "/og/astronauts-hit-snag-during-christmas-eve-spacewalk-to-fix-space-station.jpg"
 }
