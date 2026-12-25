@@ -94,6 +94,9 @@
   "publishedAt": "2026-12-25T22:47:25.971Z",
   "updatedAt": "2026-12-25T22:47:25.971Z",
   "readingMinutes": 4,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178105980681745",
+    "sharedAt": "2026-12-25T22:50:46.689Z"
+  },
   "ogImage": "/og/house-democrat-and-justice-department-clash-over-epstein-file-releases.jpg"
 }
