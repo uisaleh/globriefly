@@ -1,13 +1,5 @@
 {
   "urls": {
-    "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss": 1797559874537,
-    "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034": 1797559874537,
-    "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html": 1797559874537,
-    "https://deadline.com/2026/12/netflix-fifa-world-cup-rights-2030-2034-1237253586/": 1797559874537,
-    "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss": 1797559894513,
-    "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss": 1797559894513,
-    "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump": 1797559894513,
-    "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html": 1797559894513,
     "https://www.npr.org/2026/12/18/nx-s1-6084106/commerce-secretary-lutnick-faced-tough-questions-in-senate-over-nvidia-chips": 1797586051936,
     "https://thehill.com/newsletters/technology/6289464-lutnick-spars-with-senate-panel/": 1797586051936,
     "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal": 1797586051936,
@@ -208,11 +200,20 @@
     "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan": 1798152446250,
     "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece": 1798152446250,
     "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf": 1798152446250,
-    "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan": 1798152446250
+    "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan": 1798152446250,
+    "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line": 1798167783841,
+    "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html": 1798167783841,
+    "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump": 1798167783841,
+    "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump": 1798167783841,
+    "https://www.japantimes.co.jp/news/2026/12/25/world/ukraine-russia-christmas-truce/": 1798167791003,
+    "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins": 1798167791003,
+    "https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511": 1798167791003,
+    "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides": 1798167791003,
+    "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html": 1798167791003,
+    "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece": 1798167791003,
+    "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins": 1798167791003
   },
   "fps": {
-    "2030-2034-cups-netflix-rights-wins-world": 1797559874537,
-    "board-cairo-deal-egypt-force-gaza-peace-police": 1797559894513,
     "chips-commerce-faced-lutnick-nvidia-questions-secretary-senate": 1797586051936,
     "bill-congress-epstein-overrides-trump-veto": 1797586090108,
     "chatgpt-control-now-skydive-voice-windows": 1797640024087,
@@ -258,6 +259,8 @@
     "bring-charges-criminal-megaspeed-singapore": 1798134073816,
     "court-dutch-fears-glasses-halt-meta-orders-privacy": 1798134089370,
     "fuentes-mcentee-support-welcome": 1798152437592,
-    "bombing-funeral-kills-least-pakistan-suicide": 1798152446250
+    "bombing-funeral-kills-least-pakistan-suicide": 1798152446250,
+    "astronauts-begin-christmas-cooling-eve-fix-fluid-iss": 1798167783841,
+    "begins-blame-christmas-russia-trade-truce-ukraine-violations": 1798167791003
   }
 }

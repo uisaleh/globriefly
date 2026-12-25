@@ -1,0 +1,106 @@
+{
+  "slug": "why-are-ukraine-and-russia-trading-blame-during-a-holiday-truce",
+  "status": "published",
+  "type": "explainer",
+  "category": "world",
+  "region": "Europe",
+  "headline": "Why are Ukraine and Russia trading blame during a holiday truce?",
+  "standfirst": "A temporary US-brokered holiday ceasefire between Ukraine and Russia is largely holding, though both sides have reported numerous frontline violations.",
+  "keyPoints": [
+    "A 48-hour US-brokered Christmas truce went into effect on Wednesday, marking the first of three planned holiday pauses.",
+    "Both Ukrainian President Volodymyr Zelenskyy and Russian President Vladimir Putin acknowledged that the ceasefire was largely holding despite minor infringements.",
+    "Kyiv and several European leaders called for the temporary truce to be extended through the entire holiday period.",
+    "Moscow rejected proposals to extend the pauses beyond the scheduled 48-hour windows, keeping broader peace talks deadlocked."
+  ],
+  "sections": [
+    {
+      "heading": "What is the holiday truce between Ukraine and Russia?",
+      "paragraphs": [
+        "Ukraine and Russia began a temporary 48-hour ceasefire coinciding with the Christmas holiday. Brokered by the United States, the pause in fighting is the first of three planned holiday truces intended to bring a brief respite to the long-running conflict.",
+        "The subsequent ceasefires are scheduled around New Year's and the traditional Orthodox Christmas celebrated in early January. While the front lines have been relatively calm compared to intense prior bombardments, civilians across Ukraine continue to grapple with severe power and water shortages following recent heavy air strikes."
+      ]
+    },
+    {
+      "heading": "Why are both sides accusing each other of violations?",
+      "paragraphs": [
+        "Although major missile strikes and massive aerial bombings largely halted after the truce took effect, both Kyiv and Moscow reported numerous localized infringements. Ukrainian officials documented over a hundred violations, primarily involving frontline shelling and small drone attacks.",
+        "On the other side, the Russian Defence Ministry claimed its forces recorded hundreds of violations by Ukrainian troops. Despite these mutual accusations, both leaderships noted that the ceasefire was broadly being observed and that the infractions were not severe enough to derail the temporary pause entirely."
+      ]
+    },
+    {
+      "heading": "Will the ceasefire be extended into a longer peace push?",
+      "paragraphs": [
+        "Following the start of the truce, Ukrainian President Volodymyr Zelenskyy and several key European leaders urged Moscow to extend the pause across the entire two-week holiday period. They argued that a continuous halt in hostilities offers a unique opportunity to build momentum toward a permanent peace.",
+        "However, Russian President Vladimir Putin indicated that Moscow had not received any formal proposals for a longer extension beyond the three scheduled 48-hour windows. Broader diplomatic negotiations to end the wider conflict remain deadlocked as fundamental territorial and political disagreements persist between the warring nations."
+      ]
+    }
+  ],
+  "highlight": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line.",
+  "timeline": [
+    {
+      "when": "December 2026",
+      "what": "A US-brokered 48-hour Christmas truce begins between Ukraine and Russia."
+    }
+  ],
+  "tags": [
+    "Ukraine",
+    "Russia",
+    "Volodymyr Zelenskyy",
+    "Vladimir Putin",
+    "ceasefire",
+    "conflict"
+  ],
+  "socialSummary": "Ukraine and Russia observe a fragile holiday truce while trading blame over frontline violations and debating a potential extension.",
+  "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Zelensky%2C_Merkel%2C_Macron%2C_Putin%2C_%282019-12-10%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "A damaged building in a Ukrainian city during the holiday ceasefire",
+    "credit": "Пресс-служба Президента Российской Федерации / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Zelensky,_Merkel,_Macron,_Putin,_(2019-12-10)_01.jpg",
+    "license": "CC BY 4.0",
+    "provider": "wikimedia",
+    "query": "Volodymyr Zelenskyy Vladimir Putin",
+    "matchedBy": "idea"
+  },
+  "imageSearch": {
+    "query": "Volodymyr Zelenskyy Vladimir Putin",
+    "names": [
+      "Volodymyr Zelenskyy",
+      "Vladimir Putin"
+    ],
+    "subject": "destroyed building front line"
+  },
+  "sources": [
+    {
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/25/world/ukraine-russia-christmas-truce/"
+    },
+    {
+      "name": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins"
+    },
+    {
+      "name": "CNA",
+      "url": "https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511"
+    },
+    {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
+    }
+  ],
+  "sourceTitles": [
+    "Ukraine and Russia trade blame over violations as Christmas truce begins",
+    "Ukraine and Russia trade blame over violations as Christmas truce begins",
+    "Ukraine and Russia trade blame over violations as Christmas truce begins",
+    "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+    "Christmas Truce in Ukraine Mostly Holds, So Far",
+    "U.S.-brokered Christmas truce begins between Russia, Ukraine"
+  ],
+  "sourceCount": 6,
+  "importance": 8,
+  "breaking": false,
+  "publishedAt": "2026-12-25T03:03:20.949Z",
+  "updatedAt": "2026-12-25T03:03:20.949Z",
+  "readingMinutes": 2,
+  "facebook": null,
+  "ogImage": "/og/why-are-ukraine-and-russia-trading-blame-during-a-holiday-truce.jpg"
+}

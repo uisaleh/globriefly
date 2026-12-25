@@ -1,0 +1,119 @@
+{
+  "slug": "astronauts-hit-snag-during-christmas-eve-spacewalk-to-fix-space-station",
+  "status": "published",
+  "type": "news",
+  "category": "science",
+  "region": "Global",
+  "headline": "Astronauts hit snag during Christmas Eve spacewalk to fix space station cooling loop",
+  "standfirst": "Two astronauts stepped outside the International Space Station on Christmas Eve to replace a failed cooling pump, but encountered a stubborn fluid line.",
+  "keyPoints": [
+    "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk performed a Christmas Eve spacewalk.",
+    "The spacewalk aimed to replace a failed external cooling pump module on the International Space Station.",
+    "A stuck fluid line prevented the full removal of the old unit, halting the task for a future excursion.",
+    "Further spacewalks are scheduled for Saturday and potentially Tuesday to complete the repair."
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Two spacewalkers ventured outside the orbiting laboratory on Thursday to begin repairing a broken cooling system component. NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk stepped into the vacuum of space on Christmas Eve to tackle the malfunctioning hardware. Their primary objective was removing and replacing an external ammonia coolant pump module that had unexpectedly failed earlier in the week.",
+        "The excursion commenced at daybreak in orbit and lasted for over six hours as the crew members tackled the complex mechanical task. For the majority of the outing, Menon operated from the end of the robotic arm while Kutryk tethered himself to the station's backbone truss. The duo successfully disconnected several electrical lines and fluid connections, broke torque on the main mounting bolts, and even prepared a replacement spare unit.",
+        "However, the operation hit an unexpected obstacle when the astronauts attempted to release a stubbornly stuck fluid line attached to the failed pump. Despite spending roughly three hours trying to free the half-inch quick disconnect valve using various tools and alignment aids, the hardware refused to budge. Mission Control ultimately instructed the crew to abandon that specific task and focus on securing the site for future work."
+      ]
+    },
+    {
+      "heading": "Background and operational context",
+      "paragraphs": [
+        "The emergency maintenance was triggered when the secondary cooling loop on the orbiting laboratory unexpectedly shut down. The station relies on dual loops to regulate temperatures, and while the primary loop continued functioning normally, the failure eliminated a vital backup system. As a precautionary measure, flight controllers powered down nonessential equipment across several modules to manage thermal loads safely.",
+        "The International Space Station has been continuously inhabited for a quarter-century, relying on routine maintenance and occasional major hardware swaps to sustain operations. Spacewalks, formally known as extravehicular activities, are frequently required to service external components that cannot be reached from inside the pressurized modules. Thursday's excursion marked the 102nd spacewalk performed using United States spacesuits and the tenth external maintenance trip of the year.",
+        "Despite political tensions and shifting geopolitical partnerships on Earth, international cooperation aboard the orbiting outpost has largely endured. Agencies from multiple nations continue to coordinate closely on crew safety, station upkeep, and life-support management. The current seven-person expedition crew remained safe throughout the cooling loop anomaly thanks to the redundancy provided by the remaining operational loop."
+      ]
+    },
+    {
+      "heading": "Mission objectives and crew strategy",
+      "paragraphs": [
+        "Space agency officials stressed that bringing both cooling loops back to full capacity is essential for maintaining robust safety standards. Ground controllers attempted to restart the stalled ammonia pump remotely before concluding that a physical replacement was the only viable solution. The onboard inventory already included a spare pump module, allowing the crew to move swiftly from diagnosis to hands-on repair efforts.",
+        "During the Christmas Eve excursion, the spacewalkers managed to loosen two of the four fluid lines and three of the five electrical cables tied to the old pump. They also positioned a grapple bar and loosened the hardware on the replacement unit to streamline the upcoming steps. Although the stuck quick disconnect forced a temporary halt, mission managers expressed satisfaction with the considerable progress achieved during the opening shift.",
+        "The astronauts involved bring extensive experience to these complex maintenance operations. Menon has accumulated dozens of hours across multiple career spacewalks, while Kutryk has similarly built up significant extravehicular hours during his time with the Canadian Space Agency. Their familiarity with the station's architecture proved vital when adapting to the mechanical difficulties encountered on the truss."
+      ]
+    },
+    {
+      "heading": "Wider implications for orbital infrastructure",
+      "paragraphs": [
+        "The incident highlights the ongoing engineering challenges of maintaining aging infrastructure in the harsh environment of low Earth orbit. As components endure years of exposure to extreme temperature swings and solar radiation, mechanical fittings can seize or degrade over time. Addressing these unexpected failures quickly is crucial for ensuring the continuous habitation of the complex until its eventual retirement.",
+        "Plans are already underway to safely deorbit the entire laboratory around the end of the decade by steering it toward an ocean descent. Until that time arrives, space agencies must remain vigilant and prepared to execute intricate spacewalk repairs at short notice. The success of these emergency missions directly impacts the feasibility of ongoing scientific research and international cooperation in space.",
+        "Furthermore, the resilience demonstrated by the flight control teams and spacewalkers reinforces the value of human presence in orbit. Automated systems can handle routine operations, but resolving unexpected hardware blockages often requires human ingenuity and manual intervention. The ability to improvise with pry bars and alignment aids in zero gravity remains a cornerstone of orbital maintenance."
+      ]
+    },
+    {
+      "heading": "Upcoming schedule and resolution",
+      "paragraphs": [
+        "Ground teams will spend the intervening days analyzing telemetry and devising new strategies to free the stubborn fluid line. Engineers on Earth will guide the crew through alternative troubleshooting techniques before the astronauts venture back outside the airlock. The primary goal remains the complete extraction of the failed pump and the successful installation of the standby replacement unit.",
+        "A second spacewalk is officially scheduled to take place to resume the heavy lifting on the station's exterior framework. During this upcoming excursion, the crew will attempt to overcome the blocked connection and finish swapping the two heavy hardware assemblies. If additional time is required to finalise the configuration, a third outing has been tentatively reserved on the calendar.",
+        "Until both loops are fully restored and verified, the station will continue operating under cautious thermal management protocols. The prompt response by the flight crew underscores the readiness required to sustain long-duration spaceflight missions. Mission participants hope to conclude the series of repairs successfully before the end of the year."
+      ]
+    }
+  ],
+  "highlight": "The International Space Station has been continuously inhabited for a quarter-century, relying on routine maintenance and occasional major hardware swaps to sustain operations.",
+  "timeline": [],
+  "tags": [
+    "International Space Station",
+    "NASA",
+    "Canadian Space Agency",
+    "spacewalk",
+    "Anil Menon",
+    "Joshua Kutryk"
+  ],
+  "socialSummary": "Astronauts on the ISS faced a stuck fluid line during a Christmas Eve spacewalk to replace a failed cooling pump.",
+  "image": {
+    "src": "https://images.rawpixel.com/image_1300/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcGQzNi0xLWlzczAzMmUwMjUyNTVfb3JpZy5qcGc.jpg",
+    "alt": "NASA astronauts in space -",
+    "credit": "NASA / Rawpixel",
+    "creditUrl": "https://www.rawpixel.com/image/440226/free-photo-image-nasa-international-space-station-aerospace",
+    "license": "CC0",
+    "provider": "openverse",
+    "query": "International Space Station spacewalk",
+    "matchedBy": "idea"
+  },
+  "imageSearch": {
+    "query": "International Space Station spacewalk",
+    "names": [
+      "Anil Menon",
+      "Joshua Kutryk",
+      "International Space Station"
+    ],
+    "subject": "astronaut on spacewalk"
+  },
+  "sources": [
+    {
+      "name": "Space.com",
+      "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line"
+    },
+    {
+      "name": "Phys.org",
+      "url": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html"
+    },
+    {
+      "name": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump"
+    },
+    {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump"
+    }
+  ],
+  "sourceTitles": [
+    "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
+    "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
+    "Astronauts make Christmas Eve spacewalk to repair failed ISS cooling pump",
+    "ISS astronauts make Christmas Eve spacewalk to replace failed pump"
+  ],
+  "sourceCount": 4,
+  "importance": 7,
+  "breaking": false,
+  "publishedAt": "2026-12-25T03:03:04.693Z",
+  "updatedAt": "2026-12-25T03:03:04.693Z",
+  "readingMinutes": 4,
+  "facebook": null,
+  "ogImage": "/og/astronauts-hit-snag-during-christmas-eve-spacewalk-to-fix-space-station.jpg"
+}

@@ -1,23 +1,25 @@
-22:47:06 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-22:47:06 collecting videos…
-22:47:06   video feed BBC News: 15 in feed, 5 kept
-22:47:06   video feed Al Jazeera English: 15 in feed, 5 kept
-22:47:06   video feed DW News: 15 in feed, 5 kept
-22:47:06   video feed FRANCE 24 English: 15 in feed, 5 kept
-22:47:06   video feed Sky News: 15 in feed, 5 kept
-22:47:07   video feed Reuters: 15 in feed, 4 kept
-22:47:07   video feed Associated Press: 15 in feed, 5 kept
-22:47:07 videos: saved 24
-22:47:07 collecting feeds…
-22:47:11 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-22:47:11 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-22:47:11 591 new items
-22:47:11 480 candidate stories
-22:47:11 categories needing stories: politics, science, health, sports, entertainment, world, business → reserved politics
-22:47:11 writing: McEntee says support from Fuentes is 'welcome' (2 sources)
-22:47:11   source text: 0 / 0 chars
-22:47:19   ✓ published: /news/former-white-house-official-addresses-endorsement-from-far-right/ [politics] image: openverse via name "Former White House"
-22:47:19 writing: Suicide Bombing Kills at Least 21 at Funeral in Pakistan (7 sources)
-22:47:20   source text: 1033 / 3691 / 2666 chars
-22:47:27   ✓ published: /news/devastating-funeral-bombing-in-northwest-pakistan-leaves-dozens-dead/ [world] image: openverse via name "Khyber Pakhtunkhwa"
-22:47:27 done — 2 stories
+03:01:28 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+03:01:28 collecting videos…
+03:01:53   video feed BBC News failed: Status code 503
+03:02:08   video feed Al Jazeera English: 15 in feed, 5 kept
+03:02:08   video feed DW News: 15 in feed, 5 kept
+03:02:11   video feed FRANCE 24 English: 15 in feed, 5 kept
+03:02:36   video feed Sky News failed: Status code 503
+03:02:36   video feed Reuters: 15 in feed, 5 kept
+03:02:52   video feed Associated Press: 15 in feed, 5 kept
+03:02:52 videos: saved 24
+03:02:52 collecting feeds…
+03:02:55 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+03:02:55 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+03:02:55 464 new items
+03:02:56 379 candidate stories
+03:02:56 categories needing stories: science, health, sports, entertainment, politics, business, world → reserved science
+03:02:56 writing: Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line (4 sources)
+03:02:56   source text: 4597 / 2205 / 1452 chars
+03:03:05   ✓ published: /news/astronauts-hit-snag-during-christmas-eve-spacewalk-to-fix-space-station/ [science] image: openverse via idea "International Space Station spacewalk"
+03:03:05 writing: Ukraine and Russia trade blame over violations as Christmas truce begins (6 sources)
+03:03:06   source text: 5315 / 4739 / 3705 chars
+03:03:16   ✓ published: /news/ukraine-and-russia-observe-holiday-truce-while-exchanging-mutual/ [world] image: openverse via name "Volodymyr Zelenskyy"
+03:03:16 writing explainer for: Ukraine and Russia trade blame over violations as Christmas truce begins
+03:03:21   ✓ explainer: /news/why-are-ukraine-and-russia-trading-blame-during-a-holiday-truce/
+03:03:21 done — 2 stories
