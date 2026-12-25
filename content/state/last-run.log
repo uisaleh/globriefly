@@ -1,25 +1,43 @@
-03:01:28 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-03:01:28 collecting videos…
-03:01:53   video feed BBC News failed: Status code 503
-03:02:08   video feed Al Jazeera English: 15 in feed, 5 kept
-03:02:08   video feed DW News: 15 in feed, 5 kept
-03:02:11   video feed FRANCE 24 English: 15 in feed, 5 kept
-03:02:36   video feed Sky News failed: Status code 503
-03:02:36   video feed Reuters: 15 in feed, 5 kept
-03:02:52   video feed Associated Press: 15 in feed, 5 kept
-03:02:52 videos: saved 24
-03:02:52 collecting feeds…
-03:02:55 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-03:02:55 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-03:02:55 464 new items
-03:02:56 379 candidate stories
-03:02:56 categories needing stories: science, health, sports, entertainment, politics, business, world → reserved science
-03:02:56 writing: Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line (4 sources)
-03:02:56   source text: 4597 / 2205 / 1452 chars
-03:03:05   ✓ published: /news/astronauts-hit-snag-during-christmas-eve-spacewalk-to-fix-space-station/ [science] image: openverse via idea "International Space Station spacewalk"
-03:03:05 writing: Ukraine and Russia trade blame over violations as Christmas truce begins (6 sources)
-03:03:06   source text: 5315 / 4739 / 3705 chars
-03:03:16   ✓ published: /news/ukraine-and-russia-observe-holiday-truce-while-exchanging-mutual/ [world] image: openverse via name "Volodymyr Zelenskyy"
-03:03:16 writing explainer for: Ukraine and Russia trade blame over violations as Christmas truce begins
-03:03:21   ✓ explainer: /news/why-are-ukraine-and-russia-trading-blame-during-a-holiday-truce/
-03:03:21 done — 2 stories
+10:19:01 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+10:19:01 collecting videos…
+10:19:01   video feed BBC News: 15 in feed, 5 kept
+10:19:01   video feed Al Jazeera English: 15 in feed, 5 kept
+10:19:01   video feed DW News: 15 in feed, 5 kept
+10:19:01   video feed FRANCE 24 English: 15 in feed, 5 kept
+10:19:01   video feed Sky News: 15 in feed, 5 kept
+10:19:01   video feed Reuters: 15 in feed, 5 kept
+10:19:01   video feed Associated Press: 15 in feed, 5 kept
+10:19:01 videos: saved 24
+10:19:01 collecting feeds…
+10:19:05 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+10:19:05 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+10:19:05 360 new items
+10:19:05 298 candidate stories
+10:19:05 categories needing stories: health, sports, entertainment, politics, business → reserved health
+10:19:05 writing: Cases of flu, COVID and RSV are rising. What you need to know (1 sources)
+10:19:20   source text: 0 chars
+10:19:26   ✓ published: /news/winter-brings-rising-rates-of-respiratory-illnesses/ [health] image: none
+10:19:26 writing: Pope Leo XIV calls for peace around the world at Christmas mass (6 sources)
+10:19:27   source text: 294 / 4335 / 6414 / 1799 chars
+10:19:28 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+10:19:37 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+DOMException [TimeoutError]: The operation was aborted due to timeout
+    at node:internal/deps/undici/undici:14976:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async callGemini (file:///home/runner/work/globriefly/globriefly/agent/llm.mjs:65:19)
+    at async generate (file:///home/runner/work/globriefly/globriefly/agent/llm.mjs:132:36)
+    at async main (file:///home/runner/work/globriefly/globriefly/agent/run.mjs:154:19)
