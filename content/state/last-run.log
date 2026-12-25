@@ -1,25 +1,22 @@
-10:19:01 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-10:19:01 collecting videos…
-10:19:01   video feed BBC News: 15 in feed, 5 kept
-10:19:01   video feed Al Jazeera English: 15 in feed, 5 kept
-10:19:01   video feed DW News: 15 in feed, 5 kept
-10:19:01   video feed FRANCE 24 English: 15 in feed, 5 kept
-10:19:01   video feed Sky News: 15 in feed, 5 kept
-10:19:01   video feed Reuters: 15 in feed, 5 kept
-10:19:01   video feed Associated Press: 15 in feed, 5 kept
-10:19:01 videos: saved 24
-10:19:01 collecting feeds…
-10:19:05 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-10:19:05 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-10:19:05 360 new items
-10:19:05 298 candidate stories
-10:19:05 categories needing stories: health, sports, entertainment, politics, business → reserved health
-10:19:05 writing: Cases of flu, COVID and RSV are rising. What you need to know (1 sources)
-10:19:20   source text: 0 chars
-10:19:26   ✓ published: /news/winter-brings-rising-rates-of-respiratory-illnesses/ [health] image: none
-10:19:26 writing: Pope Leo XIV calls for peace around the world at Christmas mass (6 sources)
-10:19:27   source text: 294 / 4335 / 6414 / 1799 chars
-10:19:28 gemini gemini-3.5-flash-lite failed (503): {
+17:40:46 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+17:40:46 collecting videos…
+17:40:46   video feed BBC News: 15 in feed, 5 kept
+17:40:46   video feed Al Jazeera English: 15 in feed, 5 kept
+17:40:46   video feed DW News: 15 in feed, 5 kept
+17:40:46   video feed FRANCE 24 English: 15 in feed, 5 kept
+17:40:46   video feed Sky News: 15 in feed, 5 kept
+17:40:46   video feed Reuters: 15 in feed, 5 kept
+17:40:46   video feed Associated Press: 15 in feed, 5 kept
+17:40:46 videos: saved 24
+17:40:46 collecting feeds…
+17:40:50 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+17:40:50 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+17:40:50 459 new items
+17:40:50 358 candidate stories
+17:40:50 categories needing stories: sports, entertainment, politics, business → reserved sports
+17:40:50 writing: Christmas Day NFL playoff-clinching scenarios (3 sources)
+17:40:51   source text: 340 / 3310 / 4001 / 3538 chars
+17:40:51 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -27,17 +24,9 @@
   }
 }
 
-10:19:37 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-DOMException [TimeoutError]: The operation was aborted due to timeout
-    at node:internal/deps/undici/undici:14976:13
-    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
-    at async callGemini (file:///home/runner/work/globriefly/globriefly/agent/llm.mjs:65:19)
-    at async generate (file:///home/runner/work/globriefly/globriefly/agent/llm.mjs:132:36)
-    at async main (file:///home/runner/work/globriefly/globriefly/agent/run.mjs:154:19)
+17:41:03 writer returned unusable output: { "headline": "NFL Christmas showdown features high-stakes NFC North rivalry game", "standfirst": "The Green Bay Packers and Chicago Bears meet on Christmas
+17:41:03   skipped
+17:41:03 writing: Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile (9 sources)
+17:41:03   source text: 3029 / 2867 / 4329 chars
+17:41:11   ✓ published: /news/finland-says-fighter-jets-shot-down-armed-russian-cruise-missile/ [world] image: openverse via name "Alexander Stubb"
+17:41:11 done — 1 stories

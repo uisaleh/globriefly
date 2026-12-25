@@ -1,16 +1,5 @@
 {
   "urls": {
-    "https://www.npr.org/2026/12/18/nx-s1-6084106/commerce-secretary-lutnick-faced-tough-questions-in-senate-over-nvidia-chips": 1797586051936,
-    "https://thehill.com/newsletters/technology/6289464-lutnick-spars-with-senate-panel/": 1797586051936,
-    "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal": 1797586051936,
-    "https://www.npr.org/2026/12/18/nx-s1-6082804/congress-overrides-trumps-veto-over-epstein-bill": 1797586090108,
-    "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss": 1797586090108,
-    "https://www.nytimes.com/2026/12/18/arts/television/late-night-trump-epstein-files.html": 1797586090108,
-    "https://www.euronews.com/2026/12/18/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto": 1797586090108,
-    "https://www.euronews.com/2026/12/18/us-congress-almost-unanimously-overrides-trumps-presidential-veto-to-block-release-of-rema": 1797586090108,
-    "https://www.japantimes.co.jp/news/2026/12/18/world/politics/congress-overrides-epstein-veto/": 1797586090108,
-    "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html": 1797586090108,
-    "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill": 1797586090108,
     "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": 1797640024087,
     "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/": 1797640024087,
     "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss": 1797640039144,
@@ -211,11 +200,25 @@
     "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides": 1798167791003,
     "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html": 1798167791003,
     "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece": 1798167791003,
-    "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins": 1798167791003
+    "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins": 1798167791003,
+    "https://sports.yahoo.com/nfl/articles/christmas-day-nfl-playoff-clinching-171856347.html": 1798220463394,
+    "\n                                                https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-55-bonus-packers-vs-bears-nfl-christmas-day-week-16/\n                    ": 1798220463394,
+    "\n                                                https://www.cbssports.com/betting/news/packers-vs-bears-picks-odds-prediction-time-betting-preview-best-bets-for-christmas-day-nfl-week-16/\n                    ": 1798220463394,
+    "\n                                                https://www.cbssports.com/betting/news/packers-bears-odds-spread-picks-2026-nfl-christmas-day-predictions-best-bets/\n                    ": 1798220463394,
+    "\n                                                https://www.cbssports.com/betting/news/bears-packers-prediction-odds-time-2026-week-16-nfl-christmas-day-picks-best-bets/\n                    ": 1798220463394,
+    "\n                                                https://www.cbssports.com/betting/news/nfl-dfs-christmas-day-2026-daily-fantasy-picks-lineups-draftkings-fanduel-contests/\n                    ": 1798220463394,
+    "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins": 1798220463394,
+    "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html": 1798220469206,
+    "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss": 1798220469206,
+    "https://www.thehindu.com/news/international/finnish-president-says-downed-object-was-likely-russian-cruise-missile/article71856784.ece": 1798220469206,
+    "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/": 1798220469206,
+    "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf": 1798220469206,
+    "https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/": 1798220469206,
+    "https://abcnews.com/International/wireStory/finnish-president-downed-object-russian-cruise-missile-139178340": 1798220469206,
+    "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate": 1798220469206,
+    "https://news.sky.com/story/highly-likely-object-shot-down-by-finlands-fighter-jets-was-russian-cruise-missile-president-says-13627377": 1798220469206
   },
   "fps": {
-    "chips-commerce-faced-lutnick-nvidia-questions-secretary-senate": 1797586051936,
-    "bill-congress-epstein-overrides-trump-veto": 1797586090108,
     "chatgpt-control-now-skydive-voice-windows": 1797640024087,
     "ceo-healthcare-killing-luigi-mangione-prison-sentenced-years": 1797640039145,
     "disclosure-drop-latest-low-mathpocalypse-responsible-scientific": 1797660468414,
@@ -261,6 +264,8 @@
     "fuentes-mcentee-support-welcome": 1798152437592,
     "bombing-funeral-kills-least-pakistan-suicide": 1798152446250,
     "astronauts-begin-christmas-cooling-eve-fix-fluid-iss": 1798167783841,
-    "begins-blame-christmas-russia-trade-truce-ukraine-violations": 1798167791003
+    "begins-blame-christmas-russia-trade-truce-ukraine-violations": 1798167791003,
+    "christmas-clinching-day-nfl-playoff-scenarios": 1798220463394,
+    "cruise-downed-finland-likely-missile-object-russian": 1798220469206
   }
 }
