@@ -89,6 +89,9 @@
   "publishedAt": "2026-12-26T02:56:06.962Z",
   "updatedAt": "2026-12-26T02:56:06.962Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178117680681745",
+    "sharedAt": "2026-12-26T02:59:41.280Z"
+  },
   "ogImage": "/og/surge-in-cyberattacks-threatens-individuals-across-the-nation.jpg"
 }

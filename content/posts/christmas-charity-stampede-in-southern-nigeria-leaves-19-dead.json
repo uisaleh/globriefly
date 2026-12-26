@@ -123,6 +123,9 @@
   "publishedAt": "2026-12-26T02:56:21.626Z",
   "updatedAt": "2026-12-26T02:56:21.626Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178117842681745",
+    "sharedAt": "2026-12-26T03:00:04.018Z"
+  },
   "ogImage": "/og/christmas-charity-stampede-in-southern-nigeria-leaves-19-dead.jpg"
 }
