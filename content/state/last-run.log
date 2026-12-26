@@ -1,26 +1,40 @@
-02:55:58 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-02:55:58 collecting videos…
-02:55:58   video feed BBC News: 15 in feed, 5 kept
-02:55:58   video feed Al Jazeera English: 15 in feed, 5 kept
-02:55:58   video feed DW News: 15 in feed, 5 kept
-02:55:58   video feed FRANCE 24 English: 15 in feed, 5 kept
-02:55:58   video feed Sky News: 15 in feed, 5 kept
-02:55:58   video feed Reuters: 15 in feed, 5 kept
-02:55:58   video feed Associated Press: 15 in feed, 5 kept
-02:55:58 videos: saved 24
-02:55:58 collecting feeds…
-02:56:01 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-02:56:01 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-02:56:01 321 new items
-02:56:01 251 candidate stories
-02:56:01 categories needing stories: business, technology, sports, entertainment, politics → reserved business
-02:56:01 writing: 'Huge uptick' in scams to come as cyberattacks could get worse, experts say (1 sources)
-02:56:02   source text: 0 chars
-02:56:08   ✓ published: /news/surge-in-cyberattacks-threatens-individuals-across-the-nation/ [business] image: openverse via subject "computer security screen"
-02:56:08 writing: Stampede at Christmas charity event in Nigeria leaves at least 19 dead (7 sources)
-02:56:09   source text: 1674 / 2058 / 2864 chars
-02:56:14   too close to source wording — rewriting
-02:56:22   ✓ published: /news/christmas-charity-stampede-in-southern-nigeria-leaves-19-dead/ [world] image: wikimedia via name "Calabar"
-02:56:22 writing explainer for: Stampede at Christmas charity event in Nigeria leaves at least 19 dead
-02:56:27   ✓ explainer: /news/why-did-a-charity-event-in-nigeria-turn-deadly/
-02:56:27 done — 2 stories
+09:46:39 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+09:46:39 collecting videos…
+09:46:39   video feed BBC News: 15 in feed, 5 kept
+09:46:39   video feed Al Jazeera English: 15 in feed, 5 kept
+09:46:39   video feed DW News: 15 in feed, 5 kept
+09:46:39   video feed FRANCE 24 English: 15 in feed, 5 kept
+09:46:39   video feed Sky News: 15 in feed, 5 kept
+09:46:39   video feed Reuters: 15 in feed, 5 kept
+09:46:39   video feed Associated Press: 15 in feed, 5 kept
+09:46:39 videos: saved 24
+09:46:39 collecting feeds…
+09:46:44 feed failed: France 24 https://www.france24.com/en/rss — Status code 403
+09:46:44 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+09:46:44 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+09:46:44 277 new items
+09:46:44 217 candidate stories
+09:46:44 categories needing stories: technology, science, sports, entertainment, politics, business → reserved technology
+09:46:44 writing: From AI crash to El Niño: five threats to the global economy in 2027 (1 sources)
+09:46:44   source text: 7000 chars
+09:46:53   ✓ published: /news/economic-resilience-faces-five-major-global-threats-heading-into-2027/ [technology] image: wikimedia via subject "stock market screen"
+09:46:53 writing: Russia hits Kyiv with missiles after Christmas truce ends (9 sources)
+09:47:08   source text: 0 / 4282 / 4799 / 2591 chars
+09:47:10 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+09:47:17 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+09:47:58   ✓ published: /news/kyiv-hit-by-russian-ballistic-missiles-after-short-christmas-truce-ends/ [world] image: wikimedia via idea "Kyiv skyline Dnipro river"
+09:47:59 done — 2 stories

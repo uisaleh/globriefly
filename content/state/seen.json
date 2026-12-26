@@ -1,10 +1,5 @@
 {
   "urls": {
-    "https://www.newscientist.com/article/2605378-the-latest-mathpocalypse-drop-is-a-new-low-for-responsible-scientific-disclosure/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS": 1797660468414,
-    "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/": 1797660485196,
-    "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html": 1797660485196,
-    "https://www.channelnewsasia.com/world/donald-trump-kim-jong-un-meeting-6726571": 1797660485196,
-    "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year": 1797660485196,
     "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html": 1797681718811,
     "https://thehill.com/newsletters/energy-environment/6292309-judge-orders-doe-to-restore-green-funds-to-blue-states/": 1797681718811,
     "https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud/": 1797681741700,
@@ -220,11 +215,19 @@
     "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/": 1798253780939,
     "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf": 1798253780939,
     "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss": 1798253780939,
-    "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452": 1798253780939
+    "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452": 1798253780939,
+    "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027": 1798278411136,
+    "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends": 1798278477719,
+    "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/": 1798278477719,
+    "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf": 1798278477719,
+    "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia": 1798278477719,
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss": 1798278477719,
+    "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece": 1798278477719,
+    "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says": 1798278477719,
+    "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/": 1798278477719,
+    "https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251": 1798278477719
   },
   "fps": {
-    "disclosure-drop-latest-low-mathpocalypse-responsible-scientific": 1797660468414,
-    "kim-korea-meet-next-north-sometime-trump-year": 1797660485196,
     "administration-billions-blue-grants-judge-orders-restore-states": 1797681718811,
     "000-400-bet-convicted-fraud-maduro-polymarket-soldier": 1797681741701,
     "cells-distinct-engineer-ready-recognize-scientists-solid-tumors": 1797699441653,
@@ -272,6 +275,8 @@
     "clashes-democrat-department-epstein-files-house-justice-top": 1798238845523,
     "address-charles-christmas-dangers-king-warns": 1798238853116,
     "come-cyberattacks-experts-get-huge-scams-uptick-worse": 1798253765908,
-    "charity-christmas-dead-event-least-leaves-nigeria-stampede": 1798253780939
+    "charity-christmas-dead-event-least-leaves-nigeria-stampede": 1798253780939,
+    "2027-crash-economy-five-global-threats": 1798278411136,
+    "christmas-ends-hits-kyiv-missiles-russia-truce": 1798278477719
   }
 }
