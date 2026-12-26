@@ -109,6 +109,9 @@
   "publishedAt": "2026-12-26T20:49:25.945Z",
   "updatedAt": "2026-12-26T20:49:25.945Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178174836681745",
+    "sharedAt": "2026-12-26T20:53:00.912Z"
+  },
   "ogImage": "/og/hezbollah-supporters-resume-airport-road-blockades-in-lebanon.jpg"
 }

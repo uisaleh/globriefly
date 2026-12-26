@@ -90,6 +90,9 @@
   "publishedAt": "2026-12-26T20:49:17.771Z",
   "updatedAt": "2026-12-26T20:49:17.771Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178174734681745",
+    "sharedAt": "2026-12-26T20:52:38.084Z"
+  },
   "ogImage": "/og/biological-age-estimates-shift-drastically-during-the-course-of-a.jpg"
 }
