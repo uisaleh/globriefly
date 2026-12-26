@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-25T22:47:16.358Z",
+  "updatedAt": "2026-12-26T02:55:58.543Z",
   "videos": [
+    {
+      "id": "sWCwsQOxF4A",
+      "title": "India’s women Gen Z protesters fighting for change",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-26T02:00:00.000Z",
+      "description": "After 12 years in power, India’s right-wing BJP government is facing its toughest political challenge - a rising tide of fed-up and determined young people, especially women."
+    },
+    {
+      "id": "zXQs1Qo6xU4",
+      "title": "China's lab-grown diamond boom shakes global industry",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-26T01:27:38.000Z",
+      "description": "China is reshaping the global diamond industry, flooding the market with cheaper lab-grown stones as demand for natural diamonds weakens. The shift is putting pressure on an industry long built on rarity and luxury."
+    },
+    {
+      "id": "uj9f6sVId_A",
+      "title": "Turning migration tragedies into hope in Senegal",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-25T23:00:19.000Z",
+      "description": "Meet Dekkil Yaakaar, the Senegalese citizens' coalition turning migration tragedies into stories of hope and new possibilities."
+    },
     {
       "id": "_4GHON2hbiI",
       "title": "WATCH: How people around the world celebrated Christmas",
@@ -8,30 +32,6 @@
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
       "publishedAt": "2026-12-25T22:23:24.000Z",
       "description": "People around the world marked Christmas on Thursday with church services, prayers, music and celebrations, from Bethlehem and Gaza to the Democratic Republic of Congo, Pakistan and Ukraine. Pope Leo XIV delivered his Ch"
-    },
-    {
-      "id": "QztRyz-N-Ic",
-      "title": "Analyst criticises closure of Al Jazeera in Pakistan",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-25T21:56:29.000Z",
-      "description": "Imtiaz Gul of the Center for Research and Security Studies says Pakistan shutting down Al Jazeera’s Islamabad bureau ‘raises questions about how it deals with foreign media’."
-    },
-    {
-      "id": "W2vxXeJ82iA",
-      "title": "Finland downs likely Russian cruise missile: Accident or provocation?",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-25T21:30:16.000Z",
-      "description": "Finland says an object shot down in its airspace was most likely a Russian cruise missile carrying explosives. President Alexander Stubb says there is currently no evidence that Finland was deliberately targeted. But the"
-    },
-    {
-      "id": "bQYoN4lqh9U",
-      "title": "'A bit of healing': Lebanon's new politics give blast victims hope",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-25T20:34:59.000Z",
-      "description": "A Lebanese judge indicted more than 50 former officials over the 2020 Beirut port blast. Tatiana Hasrouty, whose father was killed in the explosion, said political changes have finally brought victims ‘a bit of healing t"
     },
     {
       "id": "Qxm9dlK0L6A",
@@ -58,36 +58,36 @@
       "description": "Sheikh Hasina’s ousted party says the former Bangladeshi prime minister plans to return to the country on Monday, despite having been sentenced to death for crimes against humanity. After more than two years in exile in "
     },
     {
+      "id": "xVlrWV5VF18",
+      "title": "Israeli military officer tells class to shoot four-year-old children",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-26T01:07:31.000Z",
+      "description": "An Israeli military reserve officer was filmed undercover telling a class they must be prepared to shoot children as young as four. The footage was aired as part of an Israeli broadcaster’s investigation into religious Z"
+    },
+    {
+      "id": "oRk_oLqgVv8",
+      "title": "🏈 Superman actor David Corenswet plays another hero in 'Mr. Irrelevant'",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-25T23:00:16.000Z",
+      "description": "Superman actor David Corenswet trades his superhero suit for a football uniform in \"Mr. Irrelevant,\" portraying John Tuggle, the last pick in the 1983 NFL draft, who fought to prove himself on the field before facing an "
+    },
+    {
+      "id": "W2vxXeJ82iA",
+      "title": "Finland downs likely Russian cruise missile: Accident or provocation?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-25T21:30:16.000Z",
+      "description": "Finland says an object shot down in its airspace was most likely a Russian cruise missile carrying explosives. President Alexander Stubb says there is currently no evidence that Finland was deliberately targeted. But the"
+    },
+    {
       "id": "PrXEk2Svvf0",
       "title": "Serbia prepares for Sunday’s presidential election",
       "channel": "Associated Press",
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
       "publishedAt": "2026-12-25T08:45:13.000Z",
       "description": "Voters in Serbia will choose a new president this weekend in an election expected to hand another victory to a student movement. The movement's presidential election candidate Radomir Saicic, a 65-year-old chemistry acad"
-    },
-    {
-      "id": "9-SWqKHOUVk",
-      "title": "Bethlehem celebrations: Christmas day festivities offer hope to Palestinians",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-25T20:58:47.000Z",
-      "description": "Palestinian Christians in Bethlehem, in the occupied West Bank, hope more tourists this Christmas will help them make a living and bring much-needed relief to the local economy. But families worry that young Christians m"
-    },
-    {
-      "id": "nNyxZavpmOk",
-      "title": "El Nino triggers worst flooding in decades in Paraguay",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-25T20:46:46.000Z",
-      "description": "More than 200,000 people have been displaced after record-breaking floods swept through Paraguay. The capital Asuncion was especially hard hit."
-    },
-    {
-      "id": "1HqEes3tQo4",
-      "title": "Ukrainians gather at Kyiv Christmas tree during temporary ceasefire",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-25T19:41:44.000Z",
-      "description": "Residents of Kyiv queued to see the Ukrainian capital's main Christmas tree, taking photographs and enjoying festive decorations during a 48-hour Christmas ceasefire."
     },
     {
       "id": "Az4c8nqR8po",
@@ -114,36 +114,36 @@
       "description": "Myanmar has been gripped by civil war since a military coup in 2021, with civilians bearing the brunt of the violence. In the predominantly Buddhist country, Christian communities are particularly vulnerable. For them, C"
     },
     {
+      "id": "8-rUOf_vzMI",
+      "title": "Iranians mark Christmas amid war and economic hardship",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-26T00:56:50.000Z",
+      "description": "Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead as the country faces war and economic hardship."
+    },
+    {
+      "id": "bQYoN4lqh9U",
+      "title": "'A bit of healing': Lebanon's new politics give blast victims hope",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-25T20:34:59.000Z",
+      "description": "A Lebanese judge indicted more than 50 former officials over the 2020 Beirut port blast. Tatiana Hasrouty, whose father was killed in the explosion, said political changes have finally brought victims ‘a bit of healing t"
+    },
+    {
+      "id": "nNyxZavpmOk",
+      "title": "El Nino triggers worst flooding in decades in Paraguay",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-25T20:46:46.000Z",
+      "description": "More than 200,000 people have been displaced after record-breaking floods swept through Paraguay. The capital Asuncion was especially hard hit."
+    },
+    {
       "id": "Q9faHmBPxGc",
       "title": "Catholics in Congo’s Ebola epicenter attend Christmas Eve Mass",
       "channel": "Associated Press",
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
       "publishedAt": "2026-12-25T07:34:43.000Z",
       "description": "Faithful gathered at Saint Gustav Church on Thursday evening in Beni, an eastern Congolese city that has become one of the epicenters of the Ebola outbreak in recent months. (AP video by Sebastien Kitsa Musayi)"
-    },
-    {
-      "id": "AjSoso-xaEs",
-      "title": "Winter storm hits US East Coast on Christmas",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-25T17:23:06.000Z",
-      "description": "Subscribe to our channel: http://bit.ly/AJSubscribe"
-    },
-    {
-      "id": "crKXLzy7DDM",
-      "title": "Palestinian Christians celebrate Christmas amid settler violence",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-25T20:30:13.000Z",
-      "description": "Christmas celebrations in Bethlehem have been overshadowed by growing fears for the safety of Palestinian Christians in the occupied West Bank. An attack on a church in the town of Taybeh has shaken a community that has "
-    },
-    {
-      "id": "yZAYQgGRh_I",
-      "title": "'My house is under water': Super El Nino rains flood Paraguay",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-25T14:53:45.000Z",
-      "description": "Heavy rains linked to an exceptionally strong El Niño have forced mass evacuations across parts of South America, with one Asuncion resident, in despair over his flooded home, telling Reuters, 'I can't do it anymore'."
     },
     {
       "id": "5KwTbAvCJ5c",
@@ -170,28 +170,28 @@
       "description": "Sudan’s armed forces have invoked Article 51 of the UN Charter, asserting the country’s right to defend its territorial integrity amid escalating tensions with neighbouring Ethiopia. Military movements, cross-border dron"
     },
     {
-      "id": "pHTfpGNdTQ0",
-      "title": "How robots evolved in 2026: From sport to helping in the home",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-25T05:45:07.000Z",
-      "description": "Humanoid robots have made significant strides in 2026. From helping with household chores to sprinting 100 meters at their own version of the Olympics, it has been a year of rapid progress for the technology."
-    },
-    {
-      "id": "jb2Ku_IIoL8",
-      "title": "Sudanese army says it repelled RSF assaults near Ethiopian border amid drone attacks in Gedaref",
+      "id": "QztRyz-N-Ic",
+      "title": "Analyst criticises closure of Al Jazeera in Pakistan",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-25T17:02:05.000Z",
-      "description": "Sudan’s eastern state of Gedaref has come under renewed attack. The Sudanese army says it repelled assaults by the paramilitary Rapid Support Forces (RSF) launched from across the border with Ethiopia. Sources said the R"
+      "publishedAt": "2026-12-25T21:56:29.000Z",
+      "description": "Imtiaz Gul of the Center for Research and Security Studies says Pakistan shutting down Al Jazeera’s Islamabad bureau ‘raises questions about how it deals with foreign media’."
     },
     {
-      "id": "djbijN4KA2g",
-      "title": "Bangladesh fire destroys shelters in Rohingya refugee camp",
+      "id": "1HqEes3tQo4",
+      "title": "Ukrainians gather at Kyiv Christmas tree during temporary ceasefire",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-25T19:41:44.000Z",
+      "description": "Residents of Kyiv queued to see the Ukrainian capital's main Christmas tree, taking photographs and enjoying festive decorations during a 48-hour Christmas ceasefire."
+    },
+    {
+      "id": "crKXLzy7DDM",
+      "title": "Palestinian Christians celebrate Christmas amid settler violence",
       "channel": "DW News",
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-25T14:00:18.000Z",
-      "description": "A fire tore through a Rohingya refugee camp in Bangladesh, leaving hundreds of families homeless."
+      "publishedAt": "2026-12-25T20:30:13.000Z",
+      "description": "Christmas celebrations in Bethlehem have been overshadowed by growing fears for the safety of Palestinian Christians in the occupied West Bank. An attack on a church in the town of Taybeh has shaken a community that has "
     }
   ]
 }

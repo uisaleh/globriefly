@@ -1,23 +1,26 @@
-22:47:16 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-22:47:16 collecting videos…
-22:47:16   video feed BBC News: 15 in feed, 5 kept
-22:47:16   video feed Al Jazeera English: 15 in feed, 5 kept
-22:47:16   video feed DW News: 15 in feed, 5 kept
-22:47:16   video feed FRANCE 24 English: 15 in feed, 5 kept
-22:47:16   video feed Sky News: 15 in feed, 5 kept
-22:47:16   video feed Reuters: 15 in feed, 5 kept
-22:47:16   video feed Associated Press: 15 in feed, 5 kept
-22:47:16 videos: saved 24
-22:47:16 collecting feeds…
-22:47:19 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-22:47:19 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-22:47:19 401 new items
-22:47:19 322 candidate stories
-22:47:19 categories needing stories: politics, business, technology, sports, entertainment → reserved politics
-22:47:19 writing: Top House Democrat clashes with Justice Department over Epstein files (1 sources)
-22:47:19   source text: 0 chars
-22:47:28   ✓ published: /news/house-democrat-and-justice-department-clash-over-epstein-file-releases/ [politics] image: wikimedia via idea "Department of Justice building Washington"
-22:47:28 writing: King Charles Warns of A.I. Dangers in Christmas Address (7 sources)
-22:47:28   source text: 4414 / 3882 / 5132 chars
-22:47:35   ✓ published: /news/king-charles-highlights-artificial-intelligence-risks-in-christmas/ [world] image: openverse via name "King Charles III"
-22:47:35 done — 2 stories
+02:55:58 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+02:55:58 collecting videos…
+02:55:58   video feed BBC News: 15 in feed, 5 kept
+02:55:58   video feed Al Jazeera English: 15 in feed, 5 kept
+02:55:58   video feed DW News: 15 in feed, 5 kept
+02:55:58   video feed FRANCE 24 English: 15 in feed, 5 kept
+02:55:58   video feed Sky News: 15 in feed, 5 kept
+02:55:58   video feed Reuters: 15 in feed, 5 kept
+02:55:58   video feed Associated Press: 15 in feed, 5 kept
+02:55:58 videos: saved 24
+02:55:58 collecting feeds…
+02:56:01 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+02:56:01 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+02:56:01 321 new items
+02:56:01 251 candidate stories
+02:56:01 categories needing stories: business, technology, sports, entertainment, politics → reserved business
+02:56:01 writing: 'Huge uptick' in scams to come as cyberattacks could get worse, experts say (1 sources)
+02:56:02   source text: 0 chars
+02:56:08   ✓ published: /news/surge-in-cyberattacks-threatens-individuals-across-the-nation/ [business] image: openverse via subject "computer security screen"
+02:56:08 writing: Stampede at Christmas charity event in Nigeria leaves at least 19 dead (7 sources)
+02:56:09   source text: 1674 / 2058 / 2864 chars
+02:56:14   too close to source wording — rewriting
+02:56:22   ✓ published: /news/christmas-charity-stampede-in-southern-nigeria-leaves-19-dead/ [world] image: wikimedia via name "Calabar"
+02:56:22 writing explainer for: Stampede at Christmas charity event in Nigeria leaves at least 19 dead
+02:56:27   ✓ explainer: /news/why-did-a-charity-event-in-nigeria-turn-deadly/
+02:56:27 done — 2 stories

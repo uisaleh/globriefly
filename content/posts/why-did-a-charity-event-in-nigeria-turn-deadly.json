@@ -1,0 +1,113 @@
+{
+  "slug": "why-did-a-charity-event-in-nigeria-turn-deadly",
+  "status": "published",
+  "type": "explainer",
+  "category": "world",
+  "region": "Africa",
+  "headline": "Why did a charity event in Nigeria turn deadly?",
+  "standfirst": "A tragic stampede at a Christmas food distribution in southern Nigeria left at least 19 people dead and dozens injured, highlighting severe food insecurity.",
+  "keyPoints": [
+    "At least 19 people died in a stampede during a Christmas charity event in Calabar, Nigeria.",
+    "Twelve others were injured as large crowds gathered to collect food and other items.",
+    "Amnesty International noted the tragedy underscores severe food insecurity driven by economic hardship.",
+    "President Bola Tinubu expressed condolences and called for safer methods of distributing aid."
+  ],
+  "sections": [
+    {
+      "heading": "What happened during the Christmas charity event?",
+      "paragraphs": [
+        "A tragic stampede broke out on Christmas Day in Calabar, the capital of Nigeria's Cross River state, leaving at least 19 people dead and 12 others injured. Large crowds had gathered outside a local secretariat hoping to collect food and other holiday charity items.",
+        "Police and local authorities confirmed that the majority of the victims were women and children. Witnesses reported that residents began arriving in the early hours of the morning, and the immense pressure of the surging crowd ultimately triggered the fatal crush."
+      ]
+    },
+    {
+      "heading": "Why did such a large crowd gather?",
+      "paragraphs": [
+        "The event took place outside the headquarters of the City Boy Movement, a youth-led political group. While the premises were used for the gathering, the group stated that it did not organize the distribution, and police have been investigating the exact origins of the event.",
+        "Many attendees reportedly arrived following expectations or erroneous information regarding a food distribution drive. Similar charitable handouts in previous years have drawn massive crowds as vulnerable residents seek assistance."
+      ]
+    },
+    {
+      "heading": "What is causing widespread food insecurity?",
+      "paragraphs": [
+        "Human rights organizations and economic analysts point to severe financial strains across Nigeria as a primary driver of these desperate crowds. Millions of citizens face extreme poverty, exacerbated by recent economic reforms and high inflation rates affecting basic necessities like food and fuel.",
+        "Amnesty International described the tragedy as a chilling reminder of how deep economic struggles have intensified food insecurity among impoverished populations. Similar deadly stampedes at food distribution events have occurred in recent years."
+      ]
+    },
+    {
+      "heading": "How are leaders responding to the tragedy?",
+      "paragraphs": [
+        "Nigerian President Bola Ahmed Tinubu expressed deep grief over the loss of life and extended condolences to the victims' families. He emphasized that the spirit of giving must continue, but urged organizers and authorities to improve safety measures.",
+        "Officials are currently questioning individuals connected to the planning of the event to understand how it escalated. Authorities hope to establish better crowd control protocols to ensure future charitable distributions are conducted safely and with dignity."
+      ]
+    }
+  ],
+  "highlight": "The Calabar tragedy is a chilling reminder that the current economic crisis has exacerbated the level of food insecurity amongst those living in poverty.",
+  "timeline": [
+    {
+      "when": "December 25, 2026",
+      "what": "A stampede at a Christmas charity food distribution event in Calabar, Nigeria, kills at least 19 people."
+    }
+  ],
+  "tags": [
+    "Nigeria",
+    "Calabar",
+    "food security",
+    "charity",
+    "stampede"
+  ],
+  "socialSummary": "A Christmas food distribution event in Calabar, Nigeria, ended in a tragic stampede that killed at least 19 people.",
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Asiwaju_Bola_Ahmed_Tinubu_%285980497975%29.jpg/1920px-Asiwaju_Bola_Ahmed_Tinubu_%285980497975%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Democracy in Nigeria and the Rebirth of Opposition, 18 July 2011",
+    "credit": "Chatham House / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Asiwaju_Bola_Ahmed_Tinubu_(5980497975).jpg",
+    "license": "CC BY 2.0",
+    "provider": "wikimedia",
+    "query": "Bola Tinubu",
+    "matchedBy": "name"
+  },
+  "imageSearch": {
+    "query": "Calabar Nigeria street",
+    "names": [
+      "Calabar",
+      "Nigeria",
+      "Bola Tinubu"
+    ],
+    "subject": "crowd gathered outside building"
+  },
+  "sources": [
+    {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece"
+    },
+    {
+      "name": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
+    },
+    {
+      "name": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead"
+    },
+    {
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/"
+    }
+  ],
+  "sourceTitles": [
+    "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+    "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+    "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+    "Stampede at Christmas charity event in Nigeria kills at least 19",
+    "Nigeria: Christmas Day stampede leaves many dead",
+    "Stampede at Nigeria Christmas charity event kills 19"
+  ],
+  "sourceCount": 7,
+  "importance": 7,
+  "breaking": false,
+  "publishedAt": "2026-12-26T02:56:26.898Z",
+  "updatedAt": "2026-12-26T02:56:26.898Z",
+  "readingMinutes": 2,
+  "facebook": null,
+  "ogImage": "/og/why-did-a-charity-event-in-nigeria-turn-deadly.jpg"
+}

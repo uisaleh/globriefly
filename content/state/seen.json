@@ -1,17 +1,5 @@
 {
   "urls": {
-    "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": 1797640024087,
-    "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/": 1797640024087,
-    "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss": 1797640039144,
-    "https://www.hollywoodreporter.com/news/general-news/luigi-mangione-sentence-35-years-unitedhealthcare-ceo-1236780458/": 1797640039145,
-    "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss": 1797640039145,
-    "https://www.thehindu.com/news/international/ny-judge-sentences-mangione-to-35-years-in-prison-in-health-exec-killing/article71832960.ece": 1797640039145,
-    "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates": 1797640039145,
-    "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo": 1797640039145,
-    "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss": 1797640039145,
-    "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing": 1797640039145,
-    "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf": 1797640039145,
-    "https://www.channelnewsasia.com/world/luigi-mangione-murder-case-sentencing-35-years-6726111": 1797640039145,
     "https://www.newscientist.com/article/2605378-the-latest-mathpocalypse-drop-is-a-new-low-for-responsible-scientific-disclosure/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS": 1797660468414,
     "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/": 1797660485196,
     "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html": 1797660485196,
@@ -224,11 +212,17 @@
     "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message": 1798238853116,
     "https://www.scmp.com/news/world/europe/article/3379370/king-charles-warns-ai-must-not-eclipse-humanity-christmas-message": 1798238853116,
     "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity": 1798238853116,
-    "https://www.euronews.com/video/2026/12/25/king-charles-iii-leads-royal-family-at-sandringham-christmas-service": 1798238853116
+    "https://www.euronews.com/video/2026/12/25/king-charles-iii-leads-royal-family-at-sandringham-christmas-service": 1798238853116,
+    "https://news.sky.com/story/huge-uptick-in-scam-emails-to-come-as-wave-of-cyberattacks-could-get-worse-experts-say-13626377": 1798253765908,
+    "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece": 1798253780939,
+    "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html": 1798253780939,
+    "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead": 1798253780939,
+    "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/": 1798253780939,
+    "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf": 1798253780939,
+    "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss": 1798253780939,
+    "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452": 1798253780939
   },
   "fps": {
-    "chatgpt-control-now-skydive-voice-windows": 1797640024087,
-    "ceo-healthcare-killing-luigi-mangione-prison-sentenced-years": 1797640039145,
     "disclosure-drop-latest-low-mathpocalypse-responsible-scientific": 1797660468414,
     "kim-korea-meet-next-north-sometime-trump-year": 1797660485196,
     "administration-billions-blue-grants-judge-orders-restore-states": 1797681718811,
@@ -276,6 +270,8 @@
     "christmas-clinching-day-nfl-playoff-scenarios": 1798220463394,
     "cruise-downed-finland-likely-missile-object-russian": 1798220469206,
     "clashes-democrat-department-epstein-files-house-justice-top": 1798238845523,
-    "address-charles-christmas-dangers-king-warns": 1798238853116
+    "address-charles-christmas-dangers-king-warns": 1798238853116,
+    "come-cyberattacks-experts-get-huge-scams-uptick-worse": 1798253765908,
+    "charity-christmas-dead-event-least-leaves-nigeria-stampede": 1798253780939
   }
 }
