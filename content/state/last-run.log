@@ -1,33 +1,24 @@
-16:17:23 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-16:17:23 collecting videos…
-16:17:23   video feed BBC News: 15 in feed, 5 kept
-16:17:23   video feed Al Jazeera English: 15 in feed, 5 kept
-16:17:23   video feed DW News: 15 in feed, 5 kept
-16:17:23   video feed FRANCE 24 English: 15 in feed, 5 kept
-16:17:23   video feed Sky News: 15 in feed, 5 kept
-16:17:23   video feed Reuters: 15 in feed, 5 kept
-16:17:23   video feed Associated Press: 15 in feed, 5 kept
-16:17:23 videos: saved 24
-16:17:23 collecting feeds…
-16:17:26 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-16:17:26 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-16:17:26 447 new items
-16:17:27 344 candidate stories
-16:17:27 categories needing stories: science, health, sports, entertainment, politics, business, technology → reserved science
-16:17:27 writing: January full moon 2027: When, where and how to see the Wolf Moon (1 sources)
-16:17:27   source text: 7000 chars
-16:17:33   too close to source wording — rewriting
-16:17:35 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-16:17:53   ✓ published: /news/january-2027-brings-final-consecutive-supermoon-known-as-the-wolf-moon/ [science] image: openverse via idea "full moon night sky"
-16:17:53 writing: Brazil retirement home fire kills 14, leaves eight injured in Santa Catarina (7 sources)
-16:17:54   source text: 0 / 1579 / 1579 / 1280 chars
-16:17:58   too close to source wording — rewriting
-16:18:09   ✓ published: /news/tragic-blaze-at-brazilian-care-facility-claims-fourteen-lives/ [world] image: wikimedia via idea "Porto Belo Santa Catarina"
-16:18:09 done — 2 stories
+20:49:01 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+20:49:01 collecting videos…
+20:49:01   video feed BBC News: 15 in feed, 5 kept
+20:49:01   video feed Al Jazeera English: 15 in feed, 5 kept
+20:49:01   video feed DW News: 15 in feed, 5 kept
+20:49:01   video feed FRANCE 24 English: 15 in feed, 5 kept
+20:49:01   video feed Sky News: 15 in feed, 5 kept
+20:49:01   video feed Reuters: 15 in feed, 5 kept
+20:49:01   video feed Associated Press: 15 in feed, 5 kept
+20:49:01 videos: saved 24
+20:49:01 collecting feeds…
+20:49:04 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+20:49:04 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+20:49:04 504 new items
+20:49:04 388 candidate stories
+20:49:04 categories needing stories: health, sports, entertainment, politics, business, technology → reserved health
+20:49:04 writing: Your biological age could change by years between breakfast and bedtime (1 sources)
+20:49:04   source text: 5603 chars
+20:49:10   too close to source wording — rewriting
+20:49:18   ✓ published: /news/biological-age-estimates-shift-drastically-during-the-course-of-a/ [health] image: wikimedia via idea "blood sample vial laboratory"
+20:49:18 writing: Hezbollah supporters keep up Beirut airport roads blockade in fresh protests (4 sources)
+20:49:19   source text: 5079 / 3143 / 687 / 2996 chars
+20:49:26   ✓ published: /news/hezbollah-supporters-resume-airport-road-blockades-in-lebanon/ [world] image: wikimedia via name "Hezbollah"
+20:49:26 done — 2 stories

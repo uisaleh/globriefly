@@ -1,13 +1,109 @@
 {
-  "updatedAt": "2026-12-26T16:17:23.942Z",
+  "updatedAt": "2026-12-26T20:49:01.849Z",
   "videos": [
     {
-      "id": "N4oYA6DbTXw",
-      "title": "Russia attacks leave Kyiv apartments damaged after ceasefire",
+      "id": "CwwKKzmeR08",
+      "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-26T20:19:00.000Z",
+      "description": "Iraq’s Interior Ministry ordered security forces to deploy across Baghdad after the Iran-backed Iraqi armed group Kataib Hezbollah issued threats against the US embassy."
+    },
+    {
+      "id": "1NifU5cFCgQ",
+      "title": "Will attacks on Ukraine continue into the next ceasefire?",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-26T20:18:33.000Z",
+      "description": "Will attacks on Ukraine continue into the next ceasefire?"
+    },
+    {
+      "id": "ATZLiAGkYrY",
+      "title": "Families grieve five children killed in Kinshasa's floods",
       "channel": "Reuters",
       "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-26T16:08:59.000Z",
-      "description": "Russia attacked Kyiv with missiles and drones shortly after a Christmas ceasefire ended, killing at least one person, wounding at least 13 and cutting power to parts of the capital, Ukrainian officials said."
+      "publishedAt": "2026-12-26T19:45:45.000Z",
+      "description": "Families in Kinshasa mourned the victims after torrential rains triggered flooding that killed at least 115 people in the Democratic Republic of Congo's capital this week."
+    },
+    {
+      "id": "YHIN6Al0zRc",
+      "title": "Boko Haram attack kills dozens of Chad army soldiers",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-26T19:13:29.000Z",
+      "description": "Officials in Chad say dozens of government soldiers were killed and many more wounded in an attack by Boko Haram militants. The attack occurred late Friday in the Lake Chad Basin. The region has been a stronghold for Bok"
+    },
+    {
+      "id": "65Er5Sv9m7w",
+      "title": "Hezbollah supporters block Beirut airport road a day after Christmas pause",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-26T17:16:25.000Z",
+      "description": "Hezbollah supporters blocked roads leading to Beirut’s international airport with burning tires and debris, disrupting holiday travel after a two-day Christmas pause in protests. (AP video by Hassan Ammar and Ali Sharafe"
+    },
+    {
+      "id": "vD49ajXlWAg",
+      "title": "Hezbollah supporters resume protests • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-26T17:02:13.000Z",
+      "description": "Lebanon is facing growing political tensions, as Hezbollah supporters take to the streets to challenge the government's efforts to curb the group's military power. Roads leading to Beirut's airport were blocked on Saturd"
+    },
+    {
+      "id": "V_W104peiRA",
+      "title": "Is Russia trying to push Nato with actions in Finland?",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-26T17:00:09.000Z",
+      "description": ""
+    },
+    {
+      "id": "VVqWF-J8pQo",
+      "title": "Handmade in Mexico, keeping traditions alive",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-26T20:00:39.000Z",
+      "description": "Mexico isn't just a top global handicraft exporter — it's a living museum of 500 years of cultural collision. We travel to artisan communities, one protected by law, one protected by community will alone, to ask what it "
+    },
+    {
+      "id": "gidOo0DwnoA",
+      "title": "Gambling firms without a British licence to be banned from sponsoring football clubs‌",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-26T19:55:25.000Z",
+      "description": "Gambling firms without a British licence will be banned from football kits, pitch advertising and stadium naming rights from August 2027, the government says."
+    },
+    {
+      "id": "6vFobno41Yo",
+      "title": "Ecuador clears mud as El Niño rains leave at least 17 dead",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-26T19:26:20.000Z",
+      "description": "Residents and workers cleared mud in Atacames in Ecuador's northern Esmeraldas province after landslides triggered by heavy rains killed at least 17 people."
+    },
+    {
+      "id": "UKBvihtdObM",
+      "title": "Young, religious, online: How Gen Z is reinventing faith",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-26T16:00:20.000Z",
+      "description": "Josef prays before every basketball game. Celine is a queer Christian influencer. Religious messages – some of them radical – are reaching millions online. "
+    },
+    {
+      "id": "0JSZ_tKt_6Q",
+      "title": "Aftermath of Russian attack on Ukraine after Christmas truce ends",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-26T16:42:36.000Z",
+      "description": "Emergency workers cleared rubble in Kyiv after a Russian missile struck the city about an hour after the Christmas ceasefire ended. Ukrainian authorities said one person was killed and more than a dozen were wounded. In "
+    },
+    {
+      "id": "PL0Ej3ryOFc",
+      "title": "Serbia to hold presidential election • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-26T17:00:47.000Z",
+      "description": "More than six million Serbians are expected to head to the polls this Sunday for a presidential election overshadowed by a deadly explosion at an arms factory just weeks ago, which killed at least 20 people. Front-runner"
     },
     {
       "id": "P4CtsQlpnHE",
@@ -18,20 +114,28 @@
       "description": ""
     },
     {
-      "id": "IJ6_w7o9IAg",
-      "title": "Thousands displaced as El Nino weather disasters strike South America",
+      "id": "0RzD1n2of2E",
+      "title": "Bangladesh tightens security along India as Sheikh Hasina plans return by Monday",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-26T15:46:24.000Z",
-      "description": "Weather disasters driven by the hottest El Nino on record are battering South America, according to the World Meteorological Organization displacing tens of thousands of people and triggering emergencies across the regio"
+      "publishedAt": "2026-12-26T19:20:32.000Z",
+      "description": "Bangladesh has tightened security nationwide, particularly in border areas, after former Prime Minister Sheikh Hasina announced plans to return by 28 December. Clashes have involved Hasina’s supporters, her opponents and"
     },
     {
-      "id": "Wz44osMn4dg",
-      "title": "Ukraine-Russia war: Why a lasting peace deal remains out of reach",
+      "id": "iEFXZdFMbFo",
+      "title": "Double killer Simon Levy a suspect in nine other incidents on public transport",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-26T15:11:46.000Z",
-      "description": "Russian forces have launched fresh attacks across Ukraine despite a Christmas ceasefire, killing civilians and damaging residential buildings."
+      "publishedAt": "2026-12-26T18:22:51.000Z",
+      "description": "Police investigating double killer Simon Levy have launched inquiries into nine alleged incidents on London's public transport network."
+    },
+    {
+      "id": "Uy2zZ-jYsEA",
+      "title": "CCTV footage shows Christmas Day landslide in Indonesia",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-26T19:04:31.000Z",
+      "description": "CCTV footage shows the moment a landslide crashed down a hillside in Indonesia’s West Sumatra province."
     },
     {
       "id": "awcXXUTm3iQ",
@@ -58,14 +162,6 @@
       "description": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been killed and 13 wounded in overnight strikes "
     },
     {
-      "id": "sApBflDwXk8",
-      "title": "Ukraine truce ends, US warship off Cuba and couriers in Russia’s coldest city",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-26T16:01:12.000Z",
-      "description": "Ukraine’s capital is attacked by Russian missiles and drones after a 48-hour Christmas truce ends. A US warship is spotted off the coast of Cuba as fears of a possible US military strike grips the island. Ousted Banglade"
-    },
-    {
       "id": "EDmw6qg9Xoo",
       "title": "On set with the cast of the new Harry Potter TV series",
       "channel": "BBC News",
@@ -74,12 +170,12 @@
       "description": "The first two episodes of the new Harry Potter series were released on HBO Max in more than 100 countries on Christmas Day."
     },
     {
-      "id": "UXilK0wzd2A",
-      "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+      "id": "IJ6_w7o9IAg",
+      "title": "Thousands displaced as El Nino weather disasters strike South America",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-26T15:42:45.000Z",
-      "description": "Pakistan’s government has shut down Al Jazeera’s office in Islamabad over terminology used by the network with which the government disagrees. Al Jazeera English Director of News Ibrahim Helal responds to the decision."
+      "publishedAt": "2026-12-26T15:46:24.000Z",
+      "description": "Weather disasters driven by the hottest El Nino on record are battering South America, according to the World Meteorological Organization displacing tens of thousands of people and triggering emergencies across the regio"
     },
     {
       "id": "FX57hbfN5Vg",
@@ -90,108 +186,12 @@
       "description": "More than a third of UK adults (37%) plan to shop in the Boxing Day sales, up from 26% last year, but will be keeping a tighter grip on spending, figures suggest."
     },
     {
-      "id": "V_PPTpEctRU",
-      "title": "Blast at Indian mine kills at least five",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-26T13:19:35.000Z",
-      "description": "An explosion at an illegal coal mine in India’s Meghalaya state has killed at least five people, according to local media. The incident comes after a blast at a state-owned coal mine in West Bengal killed 42 workers on D"
-    },
-    {
-      "id": "mFpKUf7Pgvs",
-      "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-26T11:47:29.000Z",
-      "description": "Ukraine is using ground robots to evacuate civilians from dangerous areas near the front lines. These robots, initially used to transport supplies and wounded soldiers, are now rescuing civilians and on Christmas Eve, a "
-    },
-    {
-      "id": "-xXPyz-zuS8",
-      "title": "Suspected Russian plane near Porvoo • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-26T09:31:28.000Z",
-      "description": "Finland has accused Russia of violating its airspace for the second time in a week. The Finnish Defence Ministry said a Russian military aircraft was detected over the Gulf of Finland, near the southern city of Porvoo. T"
-    },
-    {
       "id": "TA-oKqoKSNk",
       "title": "US fire-truck prices double, deliveries lag",
       "channel": "Reuters",
       "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
       "publishedAt": "2026-12-26T15:35:17.000Z",
       "description": "Industry-wide orders for fire trucks have risen from 4,500 annually to a peak of 6,500 in 2022 according to the Fire Apparatus Manufacturer’s Association. Reuters’ Tim Aeppel toured an assembly plant to see how they are "
-    },
-    {
-      "id": "0TaEu2Oxlx0",
-      "title": "Russia hits Ukraine with ballistic missiles shortly after Christmas ceasefire ends",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-26T09:10:18.000Z",
-      "description": "At least one person has been killed and 13 others injured in an overnight Russian ballistic missile attack on Ukraine's capital that also left a swathe of the city without water supply, local officials said."
-    },
-    {
-      "id": "f6eRkfbeXJQ",
-      "title": "Hezbollah supporters block Beirut airport road as protests resume",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-26T15:39:08.000Z",
-      "description": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s main airport. The anti-government protests resumed after a two-day Christmas pause."
-    },
-    {
-      "id": "IA1g4Sh-OjM",
-      "title": "Mornings",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-26T10:09:23.000Z",
-      "description": "Coming to you live from the heart of London, Mornings brings you the day's essential stories - and drives the conversation with agenda-setting interviews."
-    },
-    {
-      "id": "3z4I-jVvo4E",
-      "title": "Iron-air batteries: Can rust solve one of renewable energy's biggest problems?",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-26T12:00:29.000Z",
-      "description": "Iron-air batteries can store energy for up to 100 hours, far longer than conventional lithium-ion batteries. Could this low-cost technology solve one of the biggest challenges of the clean energy transition?"
-    },
-    {
-      "id": "am5_6yaNXQ0",
-      "title": "Londoners spend Boxing Day on the River Thames, 1931",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-26T08:30:34.000Z",
-      "description": "Today, Boxing Day is known for its post-Christmas sales. But back in 1931, Londoners gathered along the River Thames to watch rowers compete in the Richmond Regatta."
-    },
-    {
-      "id": "zPo4J15iEZs",
-      "title": "Ex-PM Hasina plans to enter Bangladesh • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-25T16:42:58.000Z",
-      "description": "Sheikh Hasina’s ousted party says the former Bangladeshi prime minister plans to return to the country on Monday, despite having been sentenced to death for crimes against humanity. After more than two years in exile in "
-    },
-    {
-      "id": "zXQs1Qo6xU4",
-      "title": "China's lab-grown diamond boom shakes global industry",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-26T01:27:38.000Z",
-      "description": "China is reshaping the global diamond industry, flooding the market with cheaper lab-grown stones as demand for natural diamonds weakens. The shift is putting pressure on an industry long built on rarity and luxury."
-    },
-    {
-      "id": "yxE-zGGq7cs",
-      "title": "Is your brain creating your reality?",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-26T06:00:01.000Z",
-      "description": "What if the world around us isn't quite what we think it is? "
-    },
-    {
-      "id": "2fCPO6nSvzc",
-      "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-26T15:13:34.000Z",
-      "description": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India, as her Awami League party seeks to revive its political influence."
     }
   ]
 }
