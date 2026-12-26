@@ -1,13 +1,5 @@
 {
   "urls": {
-    "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html": 1797681718811,
-    "https://thehill.com/newsletters/energy-environment/6292309-judge-orders-doe-to-restore-green-funds-to-blue-states/": 1797681718811,
-    "https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud/": 1797681741700,
-    "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html": 1797681741700,
-    "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf": 1797681741700,
-    "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528": 1797681741700,
-    "https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/": 1797681741701,
-    "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss": 1797681741701,
     "https://medicalxpress.com/news/2026-12-scientists-ready-cells-solid-tumors.html": 1797699441653,
     "https://abcnews.com/International/wireStory/death-toll-migrant-shipwreck-off-italy-rises-19-139058522": 1797699451220,
     "https://www.channelnewsasia.com/world/italy-lampedusa-shipwreck-migrants-death-toll-19-6727236": 1797699451220,
@@ -225,11 +217,17 @@
     "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece": 1798278477719,
     "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says": 1798278477719,
     "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/": 1798278477719,
-    "https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251": 1798278477719
+    "https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251": 1798278477719,
+    "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon": 1798301871428,
+    "https://timesofindia.indiatimes.com/world/rest-of-world/brazil-retirement-home-fire-kills-14-leaves-eight-injured-in-santa-catarina/articleshow/137066241.cms": 1798301888583,
+    "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people": 1798301888583,
+    "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss": 1798301888583,
+    "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf": 1798301888583,
+    "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss": 1798301888583,
+    "https://www.thehindu.com/news/international/brazil-retirement-home-fire-deaths-injury-december-26-2026/article71858440.ece": 1798301888583,
+    "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil": 1798301888583
   },
   "fps": {
-    "administration-billions-blue-grants-judge-orders-restore-states": 1797681718811,
-    "000-400-bet-convicted-fraud-maduro-polymarket-soldier": 1797681741701,
     "cells-distinct-engineer-ready-recognize-scientists-solid-tumors": 1797699441653,
     "children-death-including-italy-migrant-off-rises-shipwreck": 1797699451220,
     "league-live-liverpool-premier-tottenham": 1797711222115,
@@ -277,6 +275,8 @@
     "come-cyberattacks-experts-get-huge-scams-uptick-worse": 1798253765908,
     "charity-christmas-dead-event-least-leaves-nigeria-stampede": 1798253780939,
     "2027-crash-economy-five-global-threats": 1798278411136,
-    "christmas-ends-hits-kyiv-missiles-russia-truce": 1798278477719
+    "christmas-ends-hits-kyiv-missiles-russia-truce": 1798278477719,
+    "2027-full-how-january-moon-see-when-where": 1798301871428,
+    "brazil-catarina-eight-fire-home-injured-kills-leaves": 1798301888583
   }
 }

@@ -1,6 +1,110 @@
 {
-  "updatedAt": "2026-12-26T09:46:39.824Z",
+  "updatedAt": "2026-12-26T16:17:23.942Z",
   "videos": [
+    {
+      "id": "N4oYA6DbTXw",
+      "title": "Russia attacks leave Kyiv apartments damaged after ceasefire",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-26T16:08:59.000Z",
+      "description": "Russia attacked Kyiv with missiles and drones shortly after a Christmas ceasefire ended, killing at least one person, wounding at least 13 and cutting power to parts of the capital, Ukrainian officials said."
+    },
+    {
+      "id": "P4CtsQlpnHE",
+      "title": "Rescuers attempt to find survivors after deadly landslides in Ecuador.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-26T15:56:51.000Z",
+      "description": ""
+    },
+    {
+      "id": "IJ6_w7o9IAg",
+      "title": "Thousands displaced as El Nino weather disasters strike South America",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-26T15:46:24.000Z",
+      "description": "Weather disasters driven by the hottest El Nino on record are battering South America, according to the World Meteorological Organization displacing tens of thousands of people and triggering emergencies across the regio"
+    },
+    {
+      "id": "Wz44osMn4dg",
+      "title": "Ukraine-Russia war: Why a lasting peace deal remains out of reach",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-26T15:11:46.000Z",
+      "description": "Russian forces have launched fresh attacks across Ukraine despite a Christmas ceasefire, killing civilians and damaging residential buildings."
+    },
+    {
+      "id": "awcXXUTm3iQ",
+      "title": "The last chapter of colonialism?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-26T15:00:24.000Z",
+      "description": "Africa’s colonial era is far from over. In Western Sahara, a decades-long conflict between Morocco and the Polisario Front is threatening to reignite.The UN still considers the territory as awaiting/needing decolonizatio"
+    },
+    {
+      "id": "PsrIBJoYaDI",
+      "title": "How the older generation are embracing Hyrox races in Hong Kong",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-26T14:54:32.000Z",
+      "description": "At 64, Toby Leung is proving that age is no barrier as he takes on gruelling Hyrox fitness competitions in Hong Kong. After discovering the sport at 63, he has become a certified coach, inspiring people over 50 to push t"
+    },
+    {
+      "id": "d2KAhVLjCIs",
+      "title": "Russia restarts strikes across Ukraine • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-26T14:18:35.000Z",
+      "description": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been killed and 13 wounded in overnight strikes "
+    },
+    {
+      "id": "sApBflDwXk8",
+      "title": "Ukraine truce ends, US warship off Cuba and couriers in Russia’s coldest city",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-26T16:01:12.000Z",
+      "description": "Ukraine’s capital is attacked by Russian missiles and drones after a 48-hour Christmas truce ends. A US warship is spotted off the coast of Cuba as fears of a possible US military strike grips the island. Ousted Banglade"
+    },
+    {
+      "id": "EDmw6qg9Xoo",
+      "title": "On set with the cast of the new Harry Potter TV series",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-26T14:00:18.000Z",
+      "description": "The first two episodes of the new Harry Potter series were released on HBO Max in more than 100 countries on Christmas Day."
+    },
+    {
+      "id": "UXilK0wzd2A",
+      "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-26T15:42:45.000Z",
+      "description": "Pakistan’s government has shut down Al Jazeera’s office in Islamabad over terminology used by the network with which the government disagrees. Al Jazeera English Director of News Ibrahim Helal responds to the decision."
+    },
+    {
+      "id": "FX57hbfN5Vg",
+      "title": "Shoppers head to Oxford Street for Boxing Day sales",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-26T14:08:11.000Z",
+      "description": "More than a third of UK adults (37%) plan to shop in the Boxing Day sales, up from 26% last year, but will be keeping a tighter grip on spending, figures suggest."
+    },
+    {
+      "id": "V_PPTpEctRU",
+      "title": "Blast at Indian mine kills at least five",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-26T13:19:35.000Z",
+      "description": "An explosion at an illegal coal mine in India’s Meghalaya state has killed at least five people, according to local media. The incident comes after a blast at a state-owned coal mine in West Bengal killed 42 workers on D"
+    },
+    {
+      "id": "mFpKUf7Pgvs",
+      "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-26T11:47:29.000Z",
+      "description": "Ukraine is using ground robots to evacuate civilians from dangerous areas near the front lines. These robots, initially used to transport supplies and wounded soldiers, are now rescuing civilians and on Christmas Eve, a "
+    },
     {
       "id": "-xXPyz-zuS8",
       "title": "Suspected Russian plane near Porvoo • FRANCE 24 English",
@@ -10,28 +114,44 @@
       "description": "Finland has accused Russia of violating its airspace for the second time in a week. The Finnish Defence Ministry said a Russian military aircraft was detected over the Gulf of Finland, near the southern city of Porvoo. T"
     },
     {
+      "id": "TA-oKqoKSNk",
+      "title": "US fire-truck prices double, deliveries lag",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-26T15:35:17.000Z",
+      "description": "Industry-wide orders for fire trucks have risen from 4,500 annually to a peak of 6,500 in 2022 according to the Fire Apparatus Manufacturer’s Association. Reuters’ Tim Aeppel toured an assembly plant to see how they are "
+    },
+    {
       "id": "0TaEu2Oxlx0",
-      "title": "Explosions inside Ukraine shortly after Christmas ceasefire with Russia ends",
+      "title": "Russia hits Ukraine with ballistic missiles shortly after Christmas ceasefire ends",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
       "publishedAt": "2026-12-26T09:10:18.000Z",
       "description": "At least one person has been killed and 13 others injured in an overnight Russian ballistic missile attack on Ukraine's capital that also left a swathe of the city without water supply, local officials said."
     },
     {
-      "id": "MI358QwazLk",
-      "title": "Controversy over Germany's new civil service law",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-26T09:00:32.000Z",
-      "description": "About 90,000 people enter volunteer services in Germany every year. They play an essential role in many hospitals, retirement homes, and kindergartens across the country.  "
-    },
-    {
-      "id": "JmwjmXTQMrE",
-      "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
+      "id": "f6eRkfbeXJQ",
+      "title": "Hezbollah supporters block Beirut airport road as protests resume",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-26T08:45:17.000Z",
-      "description": "Empty display shelves were seen in eyewear stores in the Netherlands after a Dutch court banned the sale of Meta’s smart glasses. The halt comes amid growing concerns over privacy and the potential for the technology to "
+      "publishedAt": "2026-12-26T15:39:08.000Z",
+      "description": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s main airport. The anti-government protests resumed after a two-day Christmas pause."
+    },
+    {
+      "id": "IA1g4Sh-OjM",
+      "title": "Mornings",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-26T10:09:23.000Z",
+      "description": "Coming to you live from the heart of London, Mornings brings you the day's essential stories - and drives the conversation with agenda-setting interviews."
+    },
+    {
+      "id": "3z4I-jVvo4E",
+      "title": "Iron-air batteries: Can rust solve one of renewable energy's biggest problems?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-26T12:00:29.000Z",
+      "description": "Iron-air batteries can store energy for up to 100 hours, far longer than conventional lithium-ion batteries. Could this low-cost technology solve one of the biggest challenges of the clean energy transition?"
     },
     {
       "id": "am5_6yaNXQ0",
@@ -42,12 +162,12 @@
       "description": "Today, Boxing Day is known for its post-Christmas sales. But back in 1931, Londoners gathered along the River Thames to watch rowers compete in the Richmond Regatta."
     },
     {
-      "id": "HFI-7__tmFU",
-      "title": "AI is advancing and job redundancy is on the rise - what do you recommend for the everyday worker?",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-26T07:22:45.000Z",
-      "description": "What to expect from AI in 2027? Could it change life as we know it? Do we have a kill switch if things go wrong? And can we trust AI chatbots with our personal data?"
+      "id": "zPo4J15iEZs",
+      "title": "Ex-PM Hasina plans to enter Bangladesh • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-25T16:42:58.000Z",
+      "description": "Sheikh Hasina’s ousted party says the former Bangladeshi prime minister plans to return to the country on Monday, despite having been sentenced to death for crimes against humanity. After more than two years in exile in "
     },
     {
       "id": "zXQs1Qo6xU4",
@@ -58,14 +178,6 @@
       "description": "China is reshaping the global diamond industry, flooding the market with cheaper lab-grown stones as demand for natural diamonds weakens. The shift is putting pressure on an industry long built on rarity and luxury."
     },
     {
-      "id": "zPo4J15iEZs",
-      "title": "Ex-PM Hasina plans to enter Bangladesh • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-25T16:42:58.000Z",
-      "description": "Sheikh Hasina’s ousted party says the former Bangladeshi prime minister plans to return to the country on Monday, despite having been sentenced to death for crimes against humanity. After more than two years in exile in "
-    },
-    {
       "id": "yxE-zGGq7cs",
       "title": "Is your brain creating your reality?",
       "channel": "BBC News",
@@ -74,124 +186,12 @@
       "description": "What if the world around us isn't quite what we think it is? "
     },
     {
-      "id": "gjrr7LHQ5GM",
-      "title": "Floods kill more than 100 in DR Congo’s capital",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-26T05:24:53.000Z",
-      "description": "At least 115 people have died as the result of flash flooding and days of torrential downpour in Kinshasa, the capital of the Democratic Republic of the Congo, according to Kinshasa's provincial governor Daniel Bumba.  "
-    },
-    {
-      "id": "6AHeYq3H9eg",
-      "title": "Philippines Political Crisis: Former President Faces ICC Trial as Vice President Is Impeached",
+      "id": "2fCPO6nSvzc",
+      "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-26T08:27:20.000Z",
-      "description": "The Philippines’ political feud intensified this year as former president Rodrigo Duterte faced trial at The Hague over crimes against humanity, while his daughter Sara was impeached as vice president, derailing her pres"
-    },
-    {
-      "id": "_4GHON2hbiI",
-      "title": "WATCH: How people around the world celebrated Christmas",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-25T22:23:24.000Z",
-      "description": "People around the world marked Christmas on Thursday with church services, prayers, music and celebrations, from Bethlehem and Gaza to the Democratic Republic of Congo, Pakistan and Ukraine. Pope Leo XIV delivered his Ch"
-    },
-    {
-      "id": "XFEy8QmdJtU",
-      "title": "Far-right wave, Ukraine war and extreme weather: How 2027 could be a turning point for Europe",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-26T06:53:45.000Z",
-      "description": "A political shake-up, a war with no end in sight and the growing threat of extreme weather. Sky's Alistair Bunkall looks at three major developments that could be pivotal for Europe next year."
-    },
-    {
-      "id": "oRk_oLqgVv8",
-      "title": "🏈 Superman actor David Corenswet plays another hero in 'Mr. Irrelevant'",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-25T23:00:16.000Z",
-      "description": "Superman actor David Corenswet trades his superhero suit for a football uniform in \"Mr. Irrelevant,\" portraying John Tuggle, the last pick in the 1983 NFL draft, who fought to prove himself on the field before facing an "
-    },
-    {
-      "id": "hjMpFJ15olw",
-      "title": "Myanmar: Tense Christmas in Karen region • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-25T14:50:43.000Z",
-      "description": "Myanmar has been gripped by civil war since a military coup in 2021, with civilians bearing the brunt of the violence. In the predominantly Buddhist country, Christian communities are particularly vulnerable. For them, C"
-    },
-    {
-      "id": "nBgpxhNsJzk",
-      "title": "How can you tell if your wrapping paper is recyclable?",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-25T19:00:00.000Z",
-      "description": ""
-    },
-    {
-      "id": "2ML0OdWfgz0",
-      "title": "Nepal floods: Families bury loved ones after months of waiting",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-26T03:00:02.000Z",
-      "description": "Nearly four months after devastating floods in Nepal, families are finally receiving the remains of missing loved ones. DNA testing has helped identify some victims, allowing relatives to perform long-awaited funeral rit"
-    },
-    {
-      "id": "3S5Hs3TRebQ",
-      "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-26T07:20:05.000Z",
-      "description": "Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut after the group suspended its protests for two days to allow Christmas celebrations."
-    },
-    {
-      "id": "PrXEk2Svvf0",
-      "title": "Serbia prepares for Sunday’s presidential election",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-25T08:45:13.000Z",
-      "description": "Voters in Serbia will choose a new president this weekend in an election expected to hand another victory to a student movement. The movement's presidential election candidate Radomir Saicic, a 65-year-old chemistry acad"
-    },
-    {
-      "id": "Qxm9dlK0L6A",
-      "title": "UK sees warmest Christmas Day since 1920 as temperatures reach 15.5C",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-25T19:25:37.000Z",
-      "description": "The UK has experienced one of its warmest Christmas Days on record, with temperatures reaching 15.5C in Yorkshire and a record minimum temperature of 12.8C in North Wales."
-    },
-    {
-      "id": "bQYoN4lqh9U",
-      "title": "'A bit of healing': Lebanon's new politics give blast victims hope",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-25T20:34:59.000Z",
-      "description": "A Lebanese judge indicted more than 50 former officials over the 2020 Beirut port blast. Tatiana Hasrouty, whose father was killed in the explosion, said political changes have finally brought victims ‘a bit of healing t"
-    },
-    {
-      "id": "drxXjdoJR8c",
-      "title": "Drones kill 3 in Sudan's Al Qadarif • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-25T14:48:50.000Z",
-      "description": "Sudan’s armed forces have invoked Article 51 of the UN Charter, asserting the country’s right to defend its territorial integrity amid escalating tensions with neighbouring Ethiopia. Military movements, cross-border dron"
-    },
-    {
-      "id": "rDdtOd5ugkc",
-      "title": "Why does Christmas dinner make you sleepy?",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-25T17:00:00.000Z",
-      "description": ""
-    },
-    {
-      "id": "uj9f6sVId_A",
-      "title": "Turning migration tragedies into hope in Senegal",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-25T23:00:19.000Z",
-      "description": "Meet Dekkil Yaakaar, the Senegalese citizens' coalition turning migration tragedies into stories of hope and new possibilities."
+      "publishedAt": "2026-12-26T15:13:34.000Z",
+      "description": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India, as her Awami League party seeks to revive its political influence."
     }
   ]
 }
