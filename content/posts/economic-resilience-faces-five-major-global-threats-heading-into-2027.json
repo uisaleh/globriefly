@@ -90,6 +90,9 @@
   "publishedAt": "2026-12-26T09:46:52.341Z",
   "updatedAt": "2026-12-26T09:46:52.341Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178138236681745",
+    "sharedAt": "2026-12-26T09:51:14.643Z"
+  },
   "ogImage": "/og/economic-resilience-faces-five-major-global-threats-heading-into-2027.jpg"
 }

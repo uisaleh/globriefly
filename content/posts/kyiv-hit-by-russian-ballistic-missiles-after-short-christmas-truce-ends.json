@@ -129,6 +129,9 @@
   "publishedAt": "2026-12-26T09:47:58.103Z",
   "updatedAt": "2026-12-26T09:47:58.103Z",
   "readingMinutes": 5,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178138356681745",
+    "sharedAt": "2026-12-26T09:51:38.740Z"
+  },
   "ogImage": "/og/kyiv-hit-by-russian-ballistic-missiles-after-short-christmas-truce-ends.jpg"
 }
