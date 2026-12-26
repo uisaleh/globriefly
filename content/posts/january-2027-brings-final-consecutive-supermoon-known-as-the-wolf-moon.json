@@ -94,6 +94,9 @@
   "publishedAt": "2026-12-26T16:17:52.118Z",
   "updatedAt": "2026-12-26T16:17:52.118Z",
   "readingMinutes": 4,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178159590681745",
+    "sharedAt": "2026-12-26T16:21:21.741Z"
+  },
   "ogImage": "/og/january-2027-brings-final-consecutive-supermoon-known-as-the-wolf-moon.jpg"
 }

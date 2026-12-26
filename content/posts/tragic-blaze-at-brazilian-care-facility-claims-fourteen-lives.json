@@ -110,6 +110,9 @@
   "publishedAt": "2026-12-26T16:18:08.881Z",
   "updatedAt": "2026-12-26T16:18:08.881Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178159722681745",
+    "sharedAt": "2026-12-26T16:21:44.968Z"
+  },
   "ogImage": "/og/tragic-blaze-at-brazilian-care-facility-claims-fourteen-lives.jpg"
 }
