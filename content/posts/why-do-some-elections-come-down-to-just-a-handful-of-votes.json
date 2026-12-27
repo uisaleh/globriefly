@@ -99,6 +99,9 @@
   "publishedAt": "2026-12-27T00:39:18.842Z",
   "updatedAt": "2026-12-27T00:39:18.842Z",
   "readingMinutes": 2,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178187094681745",
+    "sharedAt": "2026-12-27T00:42:52.496Z"
+  },
   "ogImage": "/og/why-do-some-elections-come-down-to-just-a-handful-of-votes.jpg"
 }

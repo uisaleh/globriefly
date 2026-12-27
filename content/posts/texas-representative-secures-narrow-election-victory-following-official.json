@@ -94,6 +94,9 @@
   "publishedAt": "2026-12-27T00:39:01.384Z",
   "updatedAt": "2026-12-27T00:39:01.384Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178186980681745",
+    "sharedAt": "2026-12-27T00:42:29.185Z"
+  },
   "ogImage": "/og/texas-representative-secures-narrow-election-victory-following-official.jpg"
 }
