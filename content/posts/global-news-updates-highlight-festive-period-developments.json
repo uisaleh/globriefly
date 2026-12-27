@@ -100,6 +100,9 @@
   "publishedAt": "2026-12-27T14:30:19.399Z",
   "updatedAt": "2026-12-27T14:30:19.399Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178228512681745",
+    "sharedAt": "2026-12-27T14:33:30.530Z"
+  },
   "ogImage": "/og/global-news-updates-highlight-festive-period-developments.jpg"
 }
