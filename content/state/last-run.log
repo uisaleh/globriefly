@@ -1,24 +1,24 @@
-19:40:14 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-19:40:14 collecting videos…
-19:40:14   video feed BBC News: 15 in feed, 5 kept
-19:40:14   video feed Al Jazeera English: 15 in feed, 5 kept
-19:40:14   video feed DW News: 15 in feed, 5 kept
-19:40:14   video feed FRANCE 24 English: 15 in feed, 5 kept
-19:40:14   video feed Sky News: 15 in feed, 5 kept
-19:40:14   video feed Reuters: 15 in feed, 5 kept
-19:40:14   video feed Associated Press: 15 in feed, 5 kept
-19:40:15 videos: saved 24
-19:40:15 collecting feeds…
-19:40:16 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-19:40:16 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-19:40:16 504 new items
-19:40:17 385 candidate stories
-19:40:17 categories needing stories: business, technology, science, sports, entertainment → reserved business
-19:40:17 writing: A Father, a Son and the Stick Shift That Thawed Their Icy Relationship (1 sources)
-19:40:17   source text: 0 chars
-19:40:17   skipped: only paywalled sources, not enough readable text
-19:40:17 writing: At least 21 die in Cameroon stadium crush before show by French rapper Tiakola (8 sources)
-19:40:17   source text: 3702 / 2661 / 0 / 2827 chars
-19:40:23   too close to source wording — rewriting
-19:40:35   ✓ published: /news/fatal-stadium-surge-in-yaounde-leaves-21-dead-before-music-event/ [world] image: none
-19:40:35 done — 1 stories
+23:45:09 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+23:45:09 collecting videos…
+23:45:09   video feed BBC News: 15 in feed, 5 kept
+23:45:09   video feed Al Jazeera English: 15 in feed, 5 kept
+23:45:09   video feed DW News: 15 in feed, 5 kept
+23:45:09   video feed FRANCE 24 English: 15 in feed, 5 kept
+23:45:09   video feed Sky News: 15 in feed, 5 kept
+23:45:10   video feed Reuters: 15 in feed, 5 kept
+23:45:10   video feed Associated Press: 15 in feed, 5 kept
+23:45:10 videos: saved 24
+23:45:10 collecting feeds…
+23:45:13 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+23:45:13 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+23:45:13 507 new items
+23:45:13 367 candidate stories
+23:45:13 categories needing stories: business, technology, science, health, sports, entertainment → reserved business
+23:45:13 writing: Ready to retire? Answer these 5 questions to make sure your life after work is a happy one. (1 sources)
+23:45:13   source text: 0 chars
+23:45:13   skipped: only paywalled sources, not enough readable text
+23:45:13 writing: Trump Says He Will Not Sign A.I. Chip Bill (8 sources)
+23:45:14   source text: 2689 / 2539 / 3513 chars
+23:45:21   too close to source wording — rewriting
+23:45:29   ✓ published: /news/trump-refuses-to-sign-artificial-intelligence-chip-export-restriction/ [politics] image: openverse via idea "Donald Trump"
+23:45:29 done — 1 stories

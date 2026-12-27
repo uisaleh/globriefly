@@ -1,13 +1,29 @@
 {
-  "updatedAt": "2026-12-27T19:40:15.001Z",
+  "updatedAt": "2026-12-27T23:45:10.043Z",
   "videos": [
     {
-      "id": "8COGk8tvw7M",
-      "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+      "id": "-gpA-i-stl0",
+      "title": "Israeli attacks kill at least 5 Palestinians in Gaza, including 2 children",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-27T19:26:23.000Z",
-      "description": "Sudan’s Security and Defence Council has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25. It says it has evidence to support the allegation and will take legal act"
+      "publishedAt": "2026-12-27T23:00:12.000Z",
+      "description": "At least five Palestinians have been killed in Israeli attacks across Gaza on Sunday. "
+    },
+    {
+      "id": "iIDcN6W6OKM",
+      "title": "What does Israel's deadly strike mean for Lebanon?",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-27T22:24:46.000Z",
+      "description": "An Israeli strike on an apartment in the Mount Lebanon area south of Beirut has killed Hezbollah commander Abu Issa. A woman was also killed, with a mother and toddler injured in the blast."
+    },
+    {
+      "id": "9vrM4k8WF-c",
+      "title": "Israel launches new strikes on Hezbollah targets in Lebanon despite ceasefire deal",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-27T22:15:20.000Z",
+      "description": "Israel has launched fresh airstrikes on Hezbollah targets in eastern Lebanon, a day after killing a senior Hezbollah commander near Beirut. Israel says it is eliminating immediate security threats, while Lebanon condemns"
     },
     {
       "id": "amJnrFAOBDE",
@@ -34,22 +50,6 @@
       "description": "For centuries, reindeer have been an important way of life in Lapland."
     },
     {
-      "id": "_QGbVCPVM3c",
-      "title": "Watch: Astronauts perform spacewalk to repair 'unexpected' issue",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-27T16:12:13.000Z",
-      "description": "Astronauts stepped outside the International Space Station to repair part of its cooling system."
-    },
-    {
-      "id": "6H-lFLABj3c",
-      "title": "Netanyahu supporters clash with police as Israel strikes Lebanon",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-27T16:09:17.000Z",
-      "description": "Israel is facing mounting political unrest as pro-Netanyahu protesters clash with police in Tel Aviv, leaving at least 31 officers injured and more than 100 people arrested. Former Prime Minister Benjamin Netanyahu has e"
-    },
-    {
       "id": "ZUxTp5-UdKc",
       "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
       "channel": "Associated Press",
@@ -58,20 +58,28 @@
       "description": "Voting was underway in Serbia 's presidential election Sunday that is expected to hand another victory to a student movement as authorities probe deadly blasts at an explosives factory that triggered speculation about po"
     },
     {
-      "id": "TfPFp-Q850s",
-      "title": "Israeli strike south of Beirut kills senior Hezbollah military leader Abu Issa",
+      "id": "lt1P9Mf7duo",
+      "title": "Hezbollah holds funeral for commander killed in Israeli strike",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-27T19:13:12.000Z",
-      "description": "Hezbollah has buried senior military commander Muhammad Ali Sharaf, known as Abu Issa, after an Israeli air strike south of Beirut broke a six‑month framework that had kept strikes away from the capital."
+      "publishedAt": "2026-12-27T22:42:40.000Z",
+      "description": "Hezbollah supporters gathered in southern Lebanon for the funeral of Mohammad Ali Sharaf, the group’s military chief of staff, killed in an Israeli strike near Beirut. His killing comes amid continued Israeli attacks in "
     },
     {
-      "id": "Mt6v379vWYA",
-      "title": "Hezbollah commander killed near Beirut • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-27T13:36:16.000Z",
-      "description": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Leba"
+      "id": "_QGbVCPVM3c",
+      "title": "Watch: Astronauts perform spacewalk to repair 'unexpected' issue",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-27T16:12:13.000Z",
+      "description": "Astronauts stepped outside the International Space Station to repair part of its cooling system."
+    },
+    {
+      "id": "5TQWr9wyHSE",
+      "title": "At least 21 killed in Cameroon concert crush",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-27T21:18:13.000Z",
+      "description": "What was meant to be a night of music ended in tragedy. At least 21 people were killed and 31 injured as crowds tried to enter a stadium for French rapper Tiakola's concert in Cameroon. Witnesses describe people pushing "
     },
     {
       "id": "ESujTVJ9ijg",
@@ -90,22 +98,6 @@
       "description": "Speculation is growing that US President Donald Trump's administration is considering taking military action to topple the communist government in Cuba."
     },
     {
-      "id": "95piGgh4GS8",
-      "title": "Vodafone hack: Cyber expert 'quite surprised' if agentic AI was not involved",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-27T15:35:48.000Z",
-      "description": "Vodafone says an unauthorised third party accessed limited information about fewer than 25,000 customers in a cyber attack detected on 22 December. Its communication services were not affected."
-    },
-    {
-      "id": "LR0tlecJEg0",
-      "title": "GeoGuess: Follow the clues and figure out this place!",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-27T16:00:16.000Z",
-      "description": "Are you up for a riddle? If you've been following the news, guessing this geopolitical hotspot that's been making headlines in 2026 should be the perfect challenge for you. "
-    },
-    {
       "id": "xfuKCu-crow",
       "title": "Women cycle through streets of Pakistani city in event promoting female empowerment",
       "channel": "Associated Press",
@@ -114,12 +106,28 @@
       "description": "A women’s cycling event was held in Lahore to promote women’s empowerment and encourage healthy activities, drawing enthusiastic participation despite the cold weather. Organized by the district administration, the five-"
     },
     {
-      "id": "rndROhiUfyo",
-      "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+      "id": "qJV1W_9MMaw",
+      "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-27T18:44:58.000Z",
-      "description": "Vehicles have been torched and rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India. Ousted in a student-led uprising in 2024, the former prime minister faces a death sentenc"
+      "publishedAt": "2026-12-27T22:37:59.000Z",
+      "description": "Dr Hussam Abu Safia, director of Gaza’s Kamal Adwan Hospital, enters his third year in Israeli detention without charge or trial. His family and rights groups warn of deteriorating health, reported torture and prolonged "
+    },
+    {
+      "id": "95piGgh4GS8",
+      "title": "Vodafone hack: Cyber expert 'quite surprised' if agentic AI was not involved",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-27T15:35:48.000Z",
+      "description": "Vodafone says an unauthorised third party accessed limited information about fewer than 25,000 customers in a cyber attack detected on 22 December. Its communication services were not affected."
+    },
+    {
+      "id": "W_iXYmgZa_8",
+      "title": "US military buildup near Cuba fuels fears of intervention",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-27T19:23:41.000Z",
+      "description": "US warships, military drills and tanker aircraft movements are raising questions about Washington's intentions toward Cuba. President Donald Trump is keeping his options open, while Cuba's president vows his country will"
     },
     {
       "id": "6e1Z19FNTs8",
@@ -130,28 +138,12 @@
       "description": "Giant balloons depicting cartoon favorites from Snoopy to Hong Kong's own McDull paraded along the city's waterfront, drawing hundreds of spectators."
     },
     {
-      "id": "kJbjN67pDZg",
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil.",
+      "id": "1VnqXZOD_tk",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina’s planned return",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-27T15:00:03.000Z",
-      "description": ""
-    },
-    {
-      "id": "6M_F1gRA538",
-      "title": "'A recipe for a growing blaze': Israeli strikes fuel fears of regional escalation",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-27T13:13:39.000Z",
-      "description": "A funeral procession is under way in Beirut for Hezbollah commander Bilal Abu Issa, killed in an Israeli airstrike. The attack marks a major escalation under Israel's new government."
-    },
-    {
-      "id": "7TL_9XeIb70",
-      "title": "Why the world can't escape America's currency",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-27T11:30:39.000Z",
-      "description": "The US doesn't have to be part of a trade deal to have a say in it. As China and Brazil look for ways to reduce their dependence on the dollar, they're confronting an uncomfortable reality. Can they escape Washington's f"
+      "publishedAt": "2026-12-27T14:36:59.000Z",
+      "description": "The chief prosecutor of Bangladesh has said the ousted Prime Minister Sheikh Hasina faces immediate arrest if she returns from exile in India."
     },
     {
       "id": "GA2s2FF6ccY",
@@ -162,12 +154,28 @@
       "description": "North Korean state media shows leader Kim Jong Un opening a new ski resort in the far north, with his daughter Kim Ju Ae skiing down the main slope as he watched. Video from the state broadcaster KRT showed the Kims, Kim"
     },
     {
-      "id": "UPGRT-cqgmo",
-      "title": "Heavy fighting in Taiz marks critical phase in Yemen’s War",
+      "id": "BZfAYx1Njw0",
+      "title": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-27T18:15:42.000Z",
-      "description": "The situation in Taiz has become extremely tense as government forces and Ansarullah Houthi fighters enter a critical phase of confrontations. Artillery shelling and air strikes are hitting the eastern front of the city "
+      "publishedAt": "2026-12-27T22:01:08.000Z",
+      "description": "The Afghan foreign minister has told Al Jazeera the government is still committed to talks with Pakistan. But he has also described Islamabad's demands as “unacceptable”."
+    },
+    {
+      "id": "6M_F1gRA538",
+      "title": "'A recipe for a growing blaze': Israeli strikes fuel fears of regional escalation",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-27T13:13:39.000Z",
+      "description": "A funeral procession is under way in Beirut for Hezbollah commander Bilal Abu Issa, killed in an Israeli airstrike. The attack marks a major escalation under Israel's new government."
+    },
+    {
+      "id": "LR0tlecJEg0",
+      "title": "GeoGuess: Follow the clues and figure out this place!",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-27T16:00:16.000Z",
+      "description": "Are you up for a riddle? If you've been following the news, guessing this geopolitical hotspot that's been making headlines in 2026 should be the perfect challenge for you. "
     },
     {
       "id": "0TLqyf8UXtw",
@@ -184,14 +192,6 @@
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
       "publishedAt": "2026-12-27T13:30:16.000Z",
       "description": ""
-    },
-    {
-      "id": "xagFrTih4OE",
-      "title": "Could Labour be heading for an election comeback?",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-27T11:28:44.000Z",
-      "description": "Could Labour be heading for an election comeback?"
     }
   ]
 }
