@@ -1,0 +1,104 @@
+{
+  "slug": "why-do-some-elections-come-down-to-just-a-handful-of-votes",
+  "status": "published",
+  "type": "explainer",
+  "category": "politics",
+  "region": "Americas",
+  "headline": "Why do some elections come down to just a handful of votes?",
+  "standfirst": "A Texas state representative race was decided by a razor-thin margin of five votes after a meticulous hand recount.",
+  "keyPoints": [
+    "Republican Keresa Richardson won her Texas House seat by five votes after a hand recount.",
+    "Her Democratic opponent, Brittany Black, initially lost by seven votes in November.",
+    "Election officials spent three weeks meticulously recounting ballots by hand.",
+    "The losing candidate plans to further contest the results through the state legislature."
+  ],
+  "sections": [
+    {
+      "heading": "How does a race end in a five-vote margin?",
+      "paragraphs": [
+        "In modern democratic elections, voters cast ballots across districts that often contain tens of thousands of registered citizens. Most competitive races are decided by hundreds or thousands of votes, making a nail-biting finish a rare occurrence. However, every single election cycle inevitably produces a handful of contests where the final tally is separated by the narrowest possible statistical margin.",
+        "When an election is exceptionally close, every discarded ballot, uncounted provisional vote, or clerical error suddenly takes on massive importance. In the race for Texas House District 61, Republican incumbent Keresa Richardson and Democratic challenger Brittany Black engaged in a contest where nearly ninety thousand total votes were cast. When the initial counts were finalized, the difference between the two candidates came down to single digits."
+      ]
+    },
+    {
+      "heading": "What happens when an election is contested?",
+      "paragraphs": [
+        "Because the initial margin was only seven votes, the losing candidate exercised her legal right to request a comprehensive recount. In many jurisdictions, extremely close margins automatically trigger a recount under state law, or allow candidates to formally petition election administrators to check the work.",
+        "A recount is not simply pressing a button on a computer; it often involves physically retrieving sealed ballot boxes, verifying signatures, and meticulously reviewing each paper ballot by hand. In Collin County, Texas, a dedicated committee spent three weeks working through the process to ensure every lawful ballot was accounted for with absolute accuracy."
+      ]
+    },
+    {
+      "heading": "Why are hand recounts so thorough?",
+      "paragraphs": [
+        "Counting votes by hand is a painstaking human endeavor designed to catch any mechanical or optical-scanner errors that might occur during machine tabulation. Committee members inspect physical paper trails, looking for stray marks, ambiguous bubble fillings, or any discrepancies that machines might misinterpret.",
+        "While hand recounts provide a high degree of transparency and public trust, they are also time-consuming and intensely scrutinized by both political parties. Every step of the process is observed by campaign representatives to ensure that neither side gains an unfair advantage."
+      ]
+    },
+    {
+      "heading": "What are the next steps after a recount?",
+      "paragraphs": [
+        "Once a recount is certified by local election officials, the results are officially recorded, and the winning candidate is declared. In this specific Texas race, the final hand recount shifted the margin slightly to a five-vote victory for Richardson, prompting local officials to declare the matter settled.",
+        "Despite the official completion of the recount, close elections often face further legal or legislative challenges. Losing candidates frequently retain the option to take their grievances to state courts or legislative bodies to investigate procedural concerns, ensuring that the saga of a tight election can continue long after the final ballot is tallied."
+      ]
+    }
+  ],
+  "highlight": "In modern democratic elections, voters cast ballots across districts that often contain tens of thousands of registered citizens.",
+  "timeline": [
+    {
+      "when": "November",
+      "what": "Initial election results showed a seven-vote margin in House District 61."
+    },
+    {
+      "when": "December",
+      "what": "A multi-week hand recount was conducted to verify every ballot."
+    },
+    {
+      "when": "Late December",
+      "what": "Officials announced the final recount confirmed a five-vote victory."
+    }
+  ],
+  "tags": [
+    "Texas",
+    "elections",
+    "recount",
+    "voting",
+    "politics"
+  ],
+  "socialSummary": "Discover how a Texas state representative race came down to a razor-thin margin of just five votes after a hand recount.",
+  "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Texas_State_Capitol_building-front_left_front_oblique_view.JPG",
+    "alt": "Texas State Capitol building-front left front oblique view",
+    "credit": "Daniel Mayer / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/w/index.php?curid=1792124",
+    "license": "CC BY-SA 3.0",
+    "provider": "openverse",
+    "query": "Texas state capitol building",
+    "matchedBy": "idea"
+  },
+  "imageSearch": {
+    "query": "Texas state capitol building",
+    "names": [
+      "Keresa Richardson",
+      "Brittany Black",
+      "Collin County"
+    ],
+    "subject": "election ballot box"
+  },
+  "sources": [
+    {
+      "name": "The Hill",
+      "url": "https://thehill.com/homenews/state-watch/6302839-texas-state-rep-wins-reelection-by-5-votes-after-recount/"
+    }
+  ],
+  "sourceTitles": [
+    "Texas state Rep. wins reelection by 5 votes after recount"
+  ],
+  "sourceCount": 1,
+  "importance": 5,
+  "breaking": false,
+  "publishedAt": "2026-12-27T00:39:18.842Z",
+  "updatedAt": "2026-12-27T00:39:18.842Z",
+  "readingMinutes": 2,
+  "facebook": null,
+  "ogImage": "/og/why-do-some-elections-come-down-to-just-a-handful-of-votes.jpg"
+}

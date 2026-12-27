@@ -1,12 +1,5 @@
 {
   "urls": {
-    "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html": 1797724264635,
-    "https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886/": 1797724264635,
-    "https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html": 1797724281077,
-    "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss": 1797724281077,
-    "https://www.rollingstone.com/tv-movies/tv-movie-news/china-cancels-dune-part-three-premiere-designer-dalai-lama-1235680111/": 1797724281077,
-    "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss": 1797724281077,
-    "https://www.cbsnews.com/news/dune-part-three-china-cancelled-dalai-lama/": 1797724281077,
     "https://www.engadget.com/2345348/google-maps-different-lines-meaning/": 1797742218496,
     "https://www.theguardian.com/sport/live/2026/dec/19/devin-haney-v-liam-paro-welterweight-title-fight-live-updates": 1797742231337,
     "https://sports.yahoo.com/boxing/articles/devin-haney-vs-liam-paro-083000764.html": 1797742231337,
@@ -217,11 +210,15 @@
     "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests": 1798318164240,
     "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss": 1798318164240,
     "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss": 1798318164240,
-    "https://www.thehindu.com/news/international/hezbollah-supporters-block-beirut-airport-as-anti-government-protests-resume/article71859167.ece": 1798318164240
+    "https://www.thehindu.com/news/international/hezbollah-supporters-block-beirut-airport-as-anti-government-protests-resume/article71859167.ece": 1798318164240,
+    "https://thehill.com/homenews/state-watch/6302839-texas-state-rep-wins-reelection-by-5-votes-after-recount/": 1798331940372,
+    "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece": 1798331949322,
+    "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon": 1798331949322,
+    "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/": 1798331949322,
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss": 1798331949322,
+    "https://www.channelnewsasia.com/world/israel-military-strike-senior-hezbollah-member-6737841": 1798331949322
   },
   "fps": {
-    "avengers-box-despite-doomsday-heads-office-poor-record": 1797724264635,
-    "china-costume-credits-dalai-designer-dune-lama-pulls": 1797724281077,
     "different-google-lines-maps-mean-what": 1797742218496,
     "devin-fight-haney-ibf-liam-live-paro-title": 1797742231337,
     "barely-iphone-keep-let-loose-openai-skydive": 1797763548902,
@@ -267,6 +264,8 @@
     "2027-full-how-january-moon-see-when-where": 1798301871428,
     "brazil-catarina-eight-fire-home-injured-kills-leaves": 1798301888583,
     "age-bedtime-between-biological-breakfast-change-years-your": 1798318157459,
-    "airport-beirut-blockade-fresh-hezbollah-keep-protests-roads": 1798318164240
+    "airport-beirut-blockade-fresh-hezbollah-keep-protests-roads": 1798318164240,
+    "recount-reelection-rep-state-texas-votes-wins": 1798331940372,
+    "chief-hezbollah-israeli-military-staff-struck": 1798331949322
   }
 }
