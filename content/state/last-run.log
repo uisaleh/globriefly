@@ -1,26 +1,23 @@
-00:38:48 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-00:38:48 collecting videos…
-00:38:48   video feed BBC News: 15 in feed, 5 kept
-00:38:48   video feed Al Jazeera English: 15 in feed, 5 kept
-00:38:48   video feed DW News: 15 in feed, 5 kept
-00:38:48   video feed FRANCE 24 English: 15 in feed, 5 kept
-00:38:48   video feed Sky News: 15 in feed, 5 kept
-00:38:48   video feed Reuters: 15 in feed, 5 kept
-00:38:48   video feed Associated Press: 15 in feed, 5 kept
-00:38:48 videos: saved 24
-00:38:48 collecting feeds…
-00:38:53 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-00:38:53 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-00:38:53 493 new items
-00:38:53 375 candidate stories
-00:38:53 categories needing stories: politics, sports, entertainment, business, technology → reserved politics
-00:38:53 writing: Texas state Rep. wins reelection by 5 votes after recount (1 sources)
-00:38:54   source text: 2458 chars
-00:39:03   ✓ published: /news/texas-representative-secures-narrow-election-victory-following-official/ [politics] image: openverse via idea "Collin County Texas courthouse"
-00:39:03 writing: Israeli military says it struck Hezbollah’s chief of staff (5 sources)
-00:39:04   source text: 3979 / 3945 / 697 / 1427 chars
-00:39:09 writer returned unusable output: { "headline": "Israeli military strikes residential complex near Beirut targeting Hezbollah commander", "standfirst": "The Israeli military launched a strik
-00:39:09   skipped
-00:39:09 writing explainer for: Texas state Rep. wins reelection by 5 votes after recount
-00:39:19   ✓ explainer: /news/why-do-some-elections-come-down-to-just-a-handful-of-votes/
-00:39:19 done — 1 stories
+07:06:00 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+07:06:00 collecting videos…
+07:06:08   video feed BBC News: 15 in feed, 5 kept
+07:06:34   video feed Al Jazeera English failed: Status code 503
+07:06:59   video feed DW News failed: Status code 503
+07:07:25   video feed FRANCE 24 English failed: Status code 503
+07:07:51   video feed Sky News failed: Status code 503
+07:08:17   video feed Reuters failed: Status code 503
+07:08:30 videos: saved 24
+07:08:30 collecting feeds…
+07:08:35   video feed Associated Press: 15 in feed, 5 kept
+07:08:35 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+07:08:35 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+07:08:35 373 new items
+07:08:35 296 candidate stories
+07:08:35 categories needing stories: business, sports, entertainment, technology → reserved business
+07:08:35 writing: ‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income? (1 sources)
+07:08:36   source text: 0 chars
+07:08:36   skipped: only paywalled sources, not enough readable text
+07:08:36 writing: Senior Hezbollah commander killed in Israeli strike on Lebanon (6 sources)
+07:08:36   source text: 1552 / 5330 / 4890 chars
+07:08:43   ✓ published: /news/senior-hezbollah-commander-killed-in-israeli-strike-near-beirut/ [world] image: openverse via idea "Beirut skyline Lebanon"
+07:08:43 done — 1 stories

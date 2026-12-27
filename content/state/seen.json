@@ -1,10 +1,5 @@
 {
   "urls": {
-    "https://www.engadget.com/2345348/google-maps-different-lines-meaning/": 1797742218496,
-    "https://www.theguardian.com/sport/live/2026/dec/19/devin-haney-v-liam-paro-welterweight-title-fight-live-updates": 1797742231337,
-    "https://sports.yahoo.com/boxing/articles/devin-haney-vs-liam-paro-083000764.html": 1797742231337,
-    "\n                                                https://www.cbssports.com/boxing/news/devin-haney-vs-liam-paro-fight-predictions-odds-start-time-undercard/\n                    ": 1797742231337,
-    "https://variety.com/2026/shopping/news/how-to-watch-haney-vs-paro-dazn-boxing-live-online-1236976083/": 1797742231337,
     "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/": 1797763548902,
     "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss": 1797763572337,
     "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf": 1797763572337,
@@ -216,11 +211,16 @@
     "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon": 1798331949322,
     "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/": 1798331949322,
     "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss": 1798331949322,
-    "https://www.channelnewsasia.com/world/israel-military-strike-senior-hezbollah-member-6737841": 1798331949322
+    "https://www.channelnewsasia.com/world/israel-military-strike-senior-hezbollah-member-6737841": 1798331949322,
+    "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories": 1798355316010,
+    "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon": 1798355321528,
+    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss": 1798355321528,
+    "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire": 1798355321528,
+    "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss": 1798355321528,
+    "https://news.sky.com/story/israel-says-it-struck-hezbollah-chief-at-hideout-near-beirut-in-lebanon-13627768": 1798355321528,
+    "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html": 1798355321528
   },
   "fps": {
-    "different-google-lines-maps-mean-what": 1797742218496,
-    "devin-fight-haney-ibf-liam-live-paro-title": 1797742231337,
     "barely-iphone-keep-let-loose-openai-skydive": 1797763548902,
     "affairs-australia-cyberattack-department-hits-home": 1797763572337,
     "features-series-underrated-use-want-xbox-you": 1797796807099,
@@ -266,6 +266,7 @@
     "age-bedtime-between-biological-breakfast-change-years-your": 1798318157459,
     "airport-beirut-blockade-fresh-hezbollah-keep-protests-roads": 1798318164240,
     "recount-reelection-rep-state-texas-votes-wins": 1798331940372,
-    "chief-hezbollah-israeli-military-staff-struck": 1798331949322
+    "chief-hezbollah-israeli-military-staff-struck": 1798331949322,
+    "commander-hezbollah-israeli-killed-lebanon-senior-strike": 1798355321528
   }
 }
