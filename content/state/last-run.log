@@ -1,24 +1,25 @@
-23:45:09 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-23:45:09 collecting videos…
-23:45:09   video feed BBC News: 15 in feed, 5 kept
-23:45:09   video feed Al Jazeera English: 15 in feed, 5 kept
-23:45:09   video feed DW News: 15 in feed, 5 kept
-23:45:09   video feed FRANCE 24 English: 15 in feed, 5 kept
-23:45:09   video feed Sky News: 15 in feed, 5 kept
-23:45:10   video feed Reuters: 15 in feed, 5 kept
-23:45:10   video feed Associated Press: 15 in feed, 5 kept
-23:45:10 videos: saved 24
-23:45:10 collecting feeds…
-23:45:13 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-23:45:13 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-23:45:13 507 new items
-23:45:13 367 candidate stories
-23:45:13 categories needing stories: business, technology, science, health, sports, entertainment → reserved business
-23:45:13 writing: Ready to retire? Answer these 5 questions to make sure your life after work is a happy one. (1 sources)
-23:45:13   source text: 0 chars
-23:45:13   skipped: only paywalled sources, not enough readable text
-23:45:13 writing: Trump Says He Will Not Sign A.I. Chip Bill (8 sources)
-23:45:14   source text: 2689 / 2539 / 3513 chars
-23:45:21   too close to source wording — rewriting
-23:45:29   ✓ published: /news/trump-refuses-to-sign-artificial-intelligence-chip-export-restriction/ [politics] image: openverse via idea "Donald Trump"
-23:45:29 done — 1 stories
+06:08:02 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+06:08:02 collecting videos…
+06:08:10   video feed BBC News: 15 in feed, 5 kept
+06:08:36   video feed Al Jazeera English failed: Status code 503
+06:09:01   video feed DW News failed: Status code 503
+06:09:27   video feed FRANCE 24 English failed: Status code 503
+06:09:52   video feed Sky News failed: Status code 503
+06:10:17   video feed Reuters failed: Status code 503
+06:10:32 videos: saved 24
+06:10:32 collecting feeds…
+06:10:36 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+06:10:36 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+06:10:36 472 new items
+06:10:36 344 candidate stories
+06:10:36 categories needing stories: business, technology, science, health, sports, entertainment, politics → reserved business
+06:10:36 writing: How the world’s super rich are investing in 2027 — and what they’re avoiding (1 sources)
+06:10:36   source text: 6136 chars
+06:10:44 writer returned unusable output: { "headline": "Global billionaires adjust investment strategies as artificial intelligence enthusiasm cools", "standfirst": "Wealthy investors and family of
+06:10:44   skipped
+06:10:44 writing: Serbia's student-led movement declares victory in presidential election (7 sources)
+06:10:44   source text: 3670 / 6209 / 4246 chars
+06:10:45   video feed Associated Press failed: Status code 503
+06:10:49   too close to source wording — rewriting
+06:10:57   skipped
+06:10:57 done — 0 stories
