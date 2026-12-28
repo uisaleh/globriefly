@@ -115,6 +115,9 @@
   "publishedAt": "2026-12-28T17:42:20.867Z",
   "updatedAt": "2026-12-28T17:42:20.867Z",
   "readingMinutes": 2,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178318704681745",
+    "sharedAt": "2026-12-28T17:46:16.641Z"
+  },
   "ogImage": "/og/why-are-u-s-leaders-clashing-over-sudden-airstrikes-on-cuba.jpg"
 }
