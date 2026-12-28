@@ -1,12 +1,5 @@
 {
   "urls": {
-    "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/?utm_campaign=rss": 1797865134674,
-    "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html": 1797865134674,
-    "https://abcnews.com/International/wireStory/renowned-egyptian-singer-mohamed-mounir-dies-72-139086032": 1797865174959,
-    "https://www.dw.com/en/mohamed-mounir-star-egyptian-singer-dies-at-72/a-80269566?maca=en-rss-en-all-1573-rdf": 1797865174959,
-    "http://www.africanews.com/2026/12/21/music-icon-mohamed-mounir-who-revolutionised-egyptian-pop-dies-at-72/": 1797865174959,
-    "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies": 1797865174959,
-    "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss": 1797865174959,
     "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss": 1797892422925,
     "https://www.channelnewsasia.com/world/joanne-young-husband-philip-rape-life-sentence-6730321": 1797892422925,
     "https://www.dw.com/en/uk-man-gets-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf": 1797892422925,
@@ -222,11 +215,23 @@
     "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite": 1798438257959,
     "https://www.scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election": 1798438257959,
     "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf": 1798438257959,
-    "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia": 1798438257959
+    "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia": 1798438257959,
+    "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html": 1798479698511,
+    "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china": 1798479698511,
+    "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips": 1798479698511,
+    "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html": 1798479698511,
+    "https://abcnews.com/International/wireStory/singapore-charges-megaspeed-alleged-illegal-transfers-nvidia-ai-139204791": 1798479698511,
+    "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips": 1798479698511,
+    "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military": 1798479730592,
+    "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/": 1798479730592,
+    "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/": 1798479730592,
+    "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference": 1798479730592,
+    "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss": 1798479730592,
+    "https://www.thehindu.com/news/international/from-siege-to-open-attack-trumps-actions-against-cuba/article71865801.ece": 1798479730592,
+    "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces": 1798479730592,
+    "https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551?maca=en-rss-en-all-1573-rdf": 1798479730592
   },
   "fps": {
-    "cases-china-confirmed-coronavirus-mers-questions-raising-spread": 1797865134674,
-    "dies-egyptian-mohamed-mounir-renowned-singer": 1797865174959,
     "british-case-court-life-like-man-pelicot-raping": 1797892422925,
     "cause-death-frankie-revealed-valli": 1797892446263,
     "alleged-chinese-individuals-influence-revokes-visas": 1797911565626,
@@ -268,6 +273,8 @@
     "before-cameroon-crush-die-french-least-rapper-show": 1798400430842,
     "bill-chip-sign-trump": 1798415126495,
     "2027-avoiding-how-investing-rich-super-they-what": 1798438244006,
-    "declares-election-led-movement-presidential-serbia-student-victory": 1798438257959
+    "declares-election-led-movement-presidential-serbia-student-victory": 1798438257959,
+    "162-alleged-charges-criminal-customer-former-megaspeed-million": 1798479698511,
+    "attack-claims-cuba-direct-justify-live-poses-seeks": 1798479730592
   }
 }

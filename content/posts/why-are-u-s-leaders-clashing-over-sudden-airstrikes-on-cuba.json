@@ -1,0 +1,120 @@
+{
+  "slug": "why-are-u-s-leaders-clashing-over-sudden-airstrikes-on-cuba",
+  "status": "published",
+  "type": "explainer",
+  "category": "world",
+  "region": "Americas",
+  "headline": "Why are U.S. leaders clashing over sudden airstrikes on Cuba?",
+  "standfirst": "President Trump defended sudden airstrikes on a naval shipyard in Havana, sparking sharp bipartisan backlash in Congress over war powers.",
+  "keyPoints": [
+    "President Trump ordered sudden airstrikes against a naval shipyard in Havana, citing a direct security threat.",
+    "The Cuban government strongly denied accusations that it was developing offensive weapons or drones.",
+    "Lawmakers from both parties criticized the administration for bypassing Congress to launch military action.",
+    "Major U.S. airlines temporarily canceled flights to Cuba following Federal Aviation Administration airspace bans."
+  ],
+  "sections": [
+    {
+      "heading": "What sparked the sudden military strikes on Cuba?",
+      "paragraphs": [
+        "In the early hours of a Monday morning, the United States military carried out airstrikes targeting a naval shipyard in Havana, Cuba. President Donald Trump defended the operation during a press conference at his Mar-a-Lago resort in Florida, asserting that the island nation posed a direct threat to American security.",
+        "Administration officials claimed that the Cuban regime had covertly developed and positioned advanced weapons, including aerial drones, missiles, and unmanned underwater attack systems, just ninety miles from U.S. shores. Cuban leaders, including President Miguel Díaz-Canel, swiftly disputed these allegations, maintaining that no offensive military equipment was present at the targeted facility."
+      ]
+    },
+    {
+      "heading": "Why are lawmakers in Washington pushing back?",
+      "paragraphs": [
+        "The military action immediately ignited a fierce political debate in Washington. Lawmakers from both political parties criticized the White House for initiating an attack without seeking prior authorization or a formal declaration of war from Congress, pointing to potential violations of the War Powers Act of 1973.",
+        "Democratic leaders called the strikes reckless and demanded that top administration officials testify before Senate committees. Several Republican lawmakers also voiced serious concerns, emphasizing that Congress must reassert its constitutional role in matters of war and national security."
+      ]
+    },
+    {
+      "heading": "How is the travel and aviation sector responding?",
+      "paragraphs": [
+        "The sudden escalation had an immediate impact on commercial travel between the United States and the Caribbean. Following the military strikes, the Federal Aviation Administration banned U.S. carriers from operating within Cuban airspace.",
+        "Major airlines, including American Airlines and Delta Air Lines, promptly canceled scheduled flights to and from Havana. The airspace restrictions also caused secondary flight delays and forced carriers to reroute numerous journeys across the region."
+      ]
+    },
+    {
+      "heading": "What happens next as political tensions rise?",
+      "paragraphs": [
+        "With a new session of Congress convening soon, congressional leaders have outlined plans to challenge the administration's actions. Lawmakers intend to introduce War Powers Resolutions and scrutinize future government funding bills to ensure that military operations cannot proceed without proper legislative approval.",
+        "While the administration has indicated that all options remain on the table regarding Cuba's future, the mounting political pressure suggests that the debate over executive war powers will be a central battleground in Washington in the coming weeks."
+      ]
+    }
+  ],
+  "highlight": "The military action immediately ignited a fierce political debate in Washington, with lawmakers from both political parties criticizing the White House for initiating an attack without seeking prior authorization from Congress.",
+  "timeline": [
+    {
+      "when": "Early Monday morning",
+      "what": "U.S. military carries out airstrikes on a naval shipyard in Havana."
+    },
+    {
+      "when": "Monday morning",
+      "what": "FAA bans U.S. carriers from Cuban airspace, leading to flight cancellations."
+    },
+    {
+      "when": "Monday afternoon",
+      "what": "President Trump defends the strikes at a press conference in Florida."
+    }
+  ],
+  "tags": [
+    "Cuba",
+    "United States",
+    "Donald Trump",
+    "Congress",
+    "military strikes"
+  ],
+  "socialSummary": "Lawmakers criticize the White House over unapproved airstrikes in Cuba as aviation authorities suspend flights.",
+  "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Damas_de_Blanco_demonstration_in_Havana%2C_Cuba.jpg",
+    "alt": "Damas de Blanco demonstration in Havana, Cuba",
+    "credit": "Hvd69 / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/w/index.php?curid=19377769",
+    "license": "CC BY-SA 3.0",
+    "provider": "openverse",
+    "query": "Havana",
+    "matchedBy": "name"
+  },
+  "imageSearch": {
+    "query": "Havana naval shipyard Cuba",
+    "names": [
+      "Havana",
+      "Cuba"
+    ],
+    "subject": "coastal naval shipyard"
+  },
+  "sources": [
+    {
+      "name": "New York Times",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
+    },
+    {
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+    },
+    {
+      "name": "Wired",
+      "url": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference"
+    }
+  ],
+  "sourceTitles": [
+    "Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack",
+    "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+    "Everything We Know About the US Attack on Cuba",
+    "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+    "US Congress reacts to Trump’s military attack on Cuba",
+    "From siege to open attack: Trump’s actions against Cuba"
+  ],
+  "sourceCount": 8,
+  "importance": 8,
+  "breaking": false,
+  "publishedAt": "2026-12-28T17:42:20.867Z",
+  "updatedAt": "2026-12-28T17:42:20.867Z",
+  "readingMinutes": 2,
+  "facebook": null,
+  "ogImage": "/og/why-are-u-s-leaders-clashing-over-sudden-airstrikes-on-cuba.jpg"
+}
