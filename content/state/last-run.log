@@ -1,26 +1,22 @@
-01:47:17 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-01:47:17 collecting videos…
-01:47:17   video feed BBC News: 15 in feed, 5 kept
-01:47:17   video feed Al Jazeera English: 15 in feed, 5 kept
-01:47:17   video feed DW News: 15 in feed, 5 kept
-01:47:18   video feed FRANCE 24 English: 15 in feed, 5 kept
-01:47:18   video feed Sky News: 15 in feed, 5 kept
-01:47:18   video feed Reuters: 15 in feed, 5 kept
-01:47:18   video feed Associated Press: 15 in feed, 5 kept
-01:47:18 videos: saved 24
-01:47:18 collecting feeds…
-01:47:20 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-01:47:20 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-01:47:20 611 new items
-01:47:21 449 candidate stories
-01:47:21 categories needing stories: politics, technology, science, health, sports, entertainment, business, world → reserved politics
-01:47:21 writing: Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes (2 sources)
-01:47:21   source text: 338 / 0 chars
-01:47:29 writer returned unusable output: { "headline": "Marco Rubio faces critical test over Cuba policy following military strikes", "standfirst": "United States military action in Havana places S
-01:47:29   skipped
-01:47:29 writing: Potential 2028 Democrats seize on Trump’s Cuba strikes (6 sources)
-01:47:30   source text: 0 / 7000 / 4860 / 3317 chars
-01:47:31 gemini gemini-3.5-flash-lite failed (503): {
+09:25:43 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+09:25:43 collecting videos…
+09:25:43   video feed BBC News: 15 in feed, 5 kept
+09:25:43   video feed Al Jazeera English: 15 in feed, 5 kept
+09:25:43   video feed DW News: 15 in feed, 5 kept
+09:25:43   video feed FRANCE 24 English: 15 in feed, 5 kept
+09:25:44   video feed Sky News: 15 in feed, 5 kept
+09:25:44   video feed Reuters: 15 in feed, 5 kept
+09:25:44   video feed Associated Press: 15 in feed, 5 kept
+09:25:44 videos: saved 24
+09:25:44 collecting feeds…
+09:25:46 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+09:25:46 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+09:25:46 469 new items
+09:25:46 344 candidate stories
+09:25:46 categories needing stories: politics, technology, science, health, sports, entertainment, business → reserved politics
+09:25:46 writing: The best year: There’s nothing so ex as an ex-MP, so standing down in 2010 was a gamble. My diaries saved me | Chris Mullin (1 sources)
+09:25:47   source text: 4631 chars
+09:25:53 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -28,8 +24,7 @@
   }
 }
 
-01:47:41   too close to source wording — rewriting
-01:47:42 gemini gemini-3.5-flash-lite failed (503): {
+09:26:03 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -37,7 +32,56 @@
   }
 }
 
-01:47:56   ✓ published: /news/united-states-military-launches-precision-airstrikes-against-targets-in/ [world] image: openverse via idea "Havana skyline Cuba"
-01:47:56 writing explainer for: Potential 2028 Democrats seize on Trump’s Cuba strikes
-01:48:06   ✓ explainer: /news/why-did-the-united-states-launch-sudden-airstrikes-against-cuba/
-01:48:06 done — 1 stories
+09:26:11 gemini gemini-3.6-flash failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+09:26:18 gemini gemini-3.6-flash failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+09:26:24   skipped
+09:26:24 writing: Gaza war death toll reaches 75,000: Health ministry (4 sources)
+09:26:39   source text: 3288 / 0 / 3225 / 628 chars
+09:26:41 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+09:26:50 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+09:27:50 gemini gemini-3.6-flash failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+09:27:59 gemini gemini-3.6-flash failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+09:28:05   skipped
+09:28:05 done — 0 stories

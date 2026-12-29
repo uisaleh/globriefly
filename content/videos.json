@@ -1,13 +1,181 @@
 {
-  "updatedAt": "2026-12-29T01:47:18.054Z",
+  "updatedAt": "2026-12-29T09:25:44.038Z",
   "videos": [
     {
-      "id": "tSGuyI06MGs",
-      "title": "US launches 'precision strike' against Cuba",
+      "id": "9z_iEvZcnmg",
+      "title": "The Wrap",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-29T01:25:00.000Z",
-      "description": "Donald Trump confirms the US has launched \"a precision strike\" against Cuba to eliminate its offensive drone and missile programme."
+      "publishedAt": "2026-12-29T09:11:20.000Z",
+      "description": "The Wrap will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight."
+    },
+    {
+      "id": "scYx9Fu2oEI",
+      "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-29T09:05:16.000Z",
+      "description": "South Sudan President Salva Kiir has launched his campaign for another term after more than 15 years in power, as the country prepares for its first national election since gaining independence in 2011."
+    },
+    {
+      "id": "3BOhYvwDJ6Y",
+      "title": "Cuban President Miguel Díaz-Canel joins protests after US air strikes on Havana",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-29T08:25:02.000Z",
+      "description": "After reminding the US that Cuba \"never will be\" a threat to its neighbour, Cuban President Miguel Díaz-Canel led thousands in protest on the streets of Havana."
+    },
+    {
+      "id": "WkXSwz7r8cU",
+      "title": "Protesters rally in American cities against attack on Cuba",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-29T08:24:28.000Z",
+      "description": "Hundreds gathered in New York and San Francisco to denounce the US trikes on Cuba. One protester called the act ‘criminal aggression.'"
+    },
+    {
+      "id": "NWRL8QlyB7M",
+      "title": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-29T07:45:55.000Z",
+      "description": "Real Madrid striker and French captain Kylian Mbappé won the Best Striker and Best Player of the season awards at the Globe Soccer Awards ceremony in the United Arab Emirates. His awards were presented by his idol, Crist"
+    },
+    {
+      "id": "H6xSAhszuDM",
+      "title": "US strikes Cuba: What happens next?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-29T04:15:26.000Z",
+      "description": "The US has launched airstrikes on Cuba amid renewed efforts by President Donald Trump to topple the island's communist government. Cuban President Miguel Diaz-Canel has vowed to resist US pressure, while Washington has w"
+    },
+    {
+      "id": "HsW8_UjPPss",
+      "title": "Putin admits that a Russian missile crossed into Finland and says it was ‘unintentional’",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-29T00:29:16.000Z",
+      "description": "Russia’s President Vladimir Putin on Monday confirmed that a Russian cruise missile crossed into Finland last week in what he called an “unintentional” incident. Putin spoke to reporters after a phone conversation with F"
+    },
+    {
+      "id": "1bMZ_f2yIm0",
+      "title": "Cuban-Americans celebrate Trump's strike on Cuba",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-29T08:00:40.000Z",
+      "description": "While the US strikes on Cuba have attracted criticism and condemnation, in one area of Miami, President Trump's actions have full backing."
+    },
+    {
+      "id": "q6POrGCWCdA",
+      "title": "Nigeria plane crash kills four people",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-29T08:59:30.000Z",
+      "description": "A plane crash near an airport in Owerri, Nigeria, has killed four people. "
+    },
+    {
+      "id": "u92gd9bRZME",
+      "title": "On The Frontline: Stopping The Boats",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-29T08:00:34.000Z",
+      "description": "The number of migrants crossing to the UK by small boat has fallen to its lowest level for 5 years, in 2026. "
+    },
+    {
+      "id": "O8NPTbDl71Q",
+      "title": "New Year's Eve ball gets a crystal makeover for 2027 drop",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-28T22:46:32.000Z",
+      "description": "Times Square unveiled three new Waterford crystal designs for its 2027 New Year's Eve Ball as preparations continued for the annual countdown. #balldrop "
+    },
+    {
+      "id": "W8PXnBh7ipc",
+      "title": "Sudan clashes with Ethiopia over RSF cross border attacks • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-29T00:38:28.000Z",
+      "description": "The UN expresses concern over reports that RSF fighters, who are battling the military in Sudan's war, crossed over from neighboring Ethiopia to launch attacks. Khartoum declares Addis Ababa an aggressor state and recall"
+    },
+    {
+      "id": "-5WpkfQ9tSE",
+      "title": "Cuba rejects US pressure as Trump threatens further action",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-29T04:02:46.000Z",
+      "description": "Cuba has rejected talks with Washington following US airstrikes on Havana, as Trump warns further military action remains an option."
+    },
+    {
+      "id": "rFU-E4RfT5A",
+      "title": "60 alleged victims have died waiting for justice in New Hampshire's youth detention scandal",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-28T23:44:22.000Z",
+      "description": "More than 2,200 people have come forward since 2019 claiming they were abused as children at New Hampshire’s youth detention center and other state facilities. Seven years later, at least 60 alleged victims have died, mo"
+    },
+    {
+      "id": "ZliGXASaLm0",
+      "title": "Trump won't rule out more attacks as he defends US strike on Havana",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-28T23:03:37.000Z",
+      "description": "The Wrap will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight."
+    },
+    {
+      "id": "jVRB3BgpIwM",
+      "title": "Thousands march in Havana to condemn US military strikes",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-29T05:21:20.000Z",
+      "description": "Thousands of Cubans have marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country. Díaz-Canel says Cuba will defend itself against further aggression."
+    },
+    {
+      "id": "Rl1YV-Giyqo",
+      "title": "CCTV footage shows moment of US strike on Cuba.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-29T05:07:39.000Z",
+      "description": ""
+    },
+    {
+      "id": "kZaiJ-AQ5_w",
+      "title": "Radomir Saičić says too soon to blame Russia for Serbia blast",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-27T18:57:22.000Z",
+      "description": "Radomir Saičić, widely favored to be elected Serbia’s president in two days, said the cause of a deadly blast at an explosives factory remained unknown and it was wrong to blame Russia."
+    },
+    {
+      "id": "amJnrFAOBDE",
+      "title": "Polls in Serbia close as vote wraps up • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-27T19:13:31.000Z",
+      "description": "Polls closed and counting began Sunday in Serbia's presidential election overshadowed by a deadly arms factory blast, with a student-led movement seeking to cement its historic October victory over long-ruling nationalis"
+    },
+    {
+      "id": "Ue1AQaH-ejA",
+      "title": "A troubled past: Cuba and the US",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-28T15:26:49.000Z",
+      "description": "US-Cuban relations have been strained for decades. Trump tightened US economic sanctions and now has ordered military action against the island. But the clash was far from inevitable."
+    },
+    {
+      "id": "03VQQ7ACYx0",
+      "title": "Trump says Cuba poses a 'threat' to the US, but didn’t provide evidence",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-28T22:44:48.000Z",
+      "description": "An Associated Press White House reporter in Palm Beach, Florida, details President Donald Trump's demeanor and his reasoning for launching overnight airstrikes on Cuba. (AP Video/Collin Binkley/Nathan Ellgren)"
+    },
+    {
+      "id": "tx9o56r1uJA",
+      "title": "A look at how severe the military threat from Cuba is",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-28T22:22:24.000Z",
+      "description": "Donald Trump has been keen to stress the severity of the threat posed by Cuba, which he says justified the military attack."
     },
     {
       "id": "rjHvn2QRx-4",
@@ -24,174 +192,6 @@
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
       "publishedAt": "2026-12-29T00:53:25.000Z",
       "description": "News of the attack overnight in Cuba by the US sparked celebrations on the streets of Little Havana in Miami, Florida - the centre of the Cuban exile community in the United States."
-    },
-    {
-      "id": "W8PXnBh7ipc",
-      "title": "Sudan clashes with Ethiopia over RSF cross border attacks • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-29T00:38:28.000Z",
-      "description": "The UN expresses concern over reports that RSF fighters, who are battling the military in Sudan's war, crossed over from neighboring Ethiopia to launch attacks. Khartoum declares Addis Ababa an aggressor state and recall"
-    },
-    {
-      "id": "HsW8_UjPPss",
-      "title": "Putin admits that a Russian missile crossed into Finland and says it was ‘unintentional’",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-29T00:29:16.000Z",
-      "description": "Russia’s President Vladimir Putin on Monday confirmed that a Russian cruise missile crossed into Finland last week in what he called an “unintentional” incident. Putin spoke to reporters after a phone conversation with F"
-    },
-    {
-      "id": "u89tqhsK_2k",
-      "title": "Protests erupt across Europe following US strikes on Cuba",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-28T23:10:14.000Z",
-      "description": "Thousands of protesters took to streets across Europe on December 28 to condemn US military strikes on Cuba, waving flags, chanting slogans and holding banners in support of the Caribbean island."
-    },
-    {
-      "id": "Ue1AQaH-ejA",
-      "title": "A troubled past: Cuba and the US",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-28T15:26:49.000Z",
-      "description": "US-Cuban relations have been strained for decades. Trump tightened US economic sanctions and now has ordered military action against the island. But the clash was far from inevitable."
-    },
-    {
-      "id": "ZliGXASaLm0",
-      "title": "Trump won't rule out more attacks as he defends US strike on Havana",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-28T23:03:37.000Z",
-      "description": "The Wrap will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight."
-    },
-    {
-      "id": "kxShYG8Nj70",
-      "title": "Trump blames Cuba for funding Black Lives Matter protests",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-29T00:17:10.000Z",
-      "description": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota. There is no evidence for the claims, which Trump made while justifying US military strikes on Cuba."
-    },
-    {
-      "id": "H1aNGcLuVNg",
-      "title": "Trump warns Cuba the US \"may go all the way” after launching airstrikes",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-29T00:51:05.000Z",
-      "description": "Donald Trump has said that the US “may go all the way” against Cuba, after US strikes hit a military facility and naval shipyard in Havana."
-    },
-    {
-      "id": "moIfEAWpkE8",
-      "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-28T16:45:09.000Z",
-      "description": "The United States launched pre-dawn airstrikes on a naval shipyard in Cuba's capital on Monday. President Donald Trump said the strikes targeted a missile and drone programme that posed a \"direct threat\" to the US homela"
-    },
-    {
-      "id": "rFU-E4RfT5A",
-      "title": "60 alleged victims have died waiting for justice in New Hampshire's youth detention scandal",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-28T23:44:22.000Z",
-      "description": "More than 2,200 people have come forward since 2019 claiming they were abused as children at New Hampshire’s youth detention center and other state facilities. Seven years later, at least 60 alleged victims have died, mo"
-    },
-    {
-      "id": "O8NPTbDl71Q",
-      "title": "New Year's Eve ball gets a crystal makeover for 2027 drop",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-28T22:46:32.000Z",
-      "description": "Times Square unveiled three new Waterford crystal designs for its 2027 New Year's Eve Ball as preparations continued for the annual countdown. #balldrop "
-    },
-    {
-      "id": "KyFbAvGTxG0",
-      "title": "Witnesses to US attacks on Cuba describe 'sound of bombs'",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-28T12:15:25.000Z",
-      "description": "Two witnesses describe hearing explosions in Havana following US strikes on Cuba."
-    },
-    {
-      "id": "tx9o56r1uJA",
-      "title": "A look at how severe the military threat from Cuba is",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-28T22:22:24.000Z",
-      "description": "Donald Trump has been keen to stress the severity of the threat posed by Cuba, which he says justified the military attack."
-    },
-    {
-      "id": "6bUwxvonwgc",
-      "title": "Why did the US attack Cuba?",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-29T00:07:28.000Z",
-      "description": "The US launched a military attack on Cuba’s capital after tightening the blockade and creating a fuel crisis. Al Jazeera’s Hala Al Shami explains why US President Donald Trump attacked now."
-    },
-    {
-      "id": "BPJ8tP2KCkg",
-      "title": "Has the US broken international law by bombing Cuba?",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-28T21:36:31.000Z",
-      "description": ""
-    },
-    {
-      "id": "amJnrFAOBDE",
-      "title": "Polls in Serbia close as vote wraps up • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-27T19:13:31.000Z",
-      "description": "Polls closed and counting began Sunday in Serbia's presidential election overshadowed by a deadly arms factory blast, with a student-led movement seeking to cement its historic October victory over long-ruling nationalis"
-    },
-    {
-      "id": "03VQQ7ACYx0",
-      "title": "Trump says Cuba poses a 'threat' to the US, but didn’t provide evidence",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-28T22:44:48.000Z",
-      "description": "An Associated Press White House reporter in Palm Beach, Florida, details President Donald Trump's demeanor and his reasoning for launching overnight airstrikes on Cuba. (AP Video/Collin Binkley/Nathan Ellgren)"
-    },
-    {
-      "id": "kZaiJ-AQ5_w",
-      "title": "Radomir Saičić says too soon to blame Russia for Serbia blast",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-27T18:57:22.000Z",
-      "description": "Radomir Saičić, widely favored to be elected Serbia’s president in two days, said the cause of a deadly blast at an explosives factory remained unknown and it was wrong to blame Russia."
-    },
-    {
-      "id": "9vrM4k8WF-c",
-      "title": "Israel launches new strikes on Hezbollah targets in Lebanon despite ceasefire deal",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-27T22:15:20.000Z",
-      "description": "Israel has launched fresh airstrikes on Hezbollah targets in eastern Lebanon, a day after killing a senior Hezbollah commander near Beirut. Israel says it is eliminating immediate security threats, while Lebanon condemns"
-    },
-    {
-      "id": "iIDcN6W6OKM",
-      "title": "What does Israel's deadly strike mean for Lebanon?",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-27T22:24:46.000Z",
-      "description": "An Israeli strike on an apartment in the Mount Lebanon area south of Beirut has killed Hezbollah commander Abu Issa. A woman was also killed, with a mother and toddler injured in the blast."
-    },
-    {
-      "id": "76SClTed2RI",
-      "title": "India: A young woman’s fight for her community",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-28T23:16:48.000Z",
-      "description": "24-year-old Divya Ahirwar has emerged as the unlikely leader of a community that’s going underwater in rural Madhya Pradesh, India."
-    },
-    {
-      "id": "x8d2pLdIMa8",
-      "title": "How will Cubans be feeling about the US strike?",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-28T17:00:10.000Z",
-      "description": "Some Cubans living abroad have celebrated the US strike on a military facility in Havana, but on the island, people woke up to explosions, fear, and uncertainty. #Cuba #Havana #US #DonaldTrump #BBCNews"
     }
   ]
 }
