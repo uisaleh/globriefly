@@ -1,13 +1,5 @@
 {
   "urls": {
-    "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss": 1797892422925,
-    "https://www.channelnewsasia.com/world/joanne-young-husband-philip-rape-life-sentence-6730321": 1797892422925,
-    "https://www.dw.com/en/uk-man-gets-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf": 1797892422925,
-    "https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence": 1797892422925,
-    "https://www.billboard.com/music/music-news/frankie-valli-cause-of-death-revealed-1236411545/": 1797892446263,
-    "https://www.rollingstone.com/music/music-news/frankie-valli-cause-of-death-revealed-1235681073/": 1797892446263,
-    "https://deadline.com/2026/12/frankie-valli-cause-of-death-1237255942/": 1797892446263,
-    "https://variety.com/2026/music/news/frankie-valli-cause-of-death-1236981648/": 1797892446263,
     "https://thehill.com/policy/international/6296054-rubio-revokes-chinese-influence-visas/": 1797911565626,
     "https://www.scmp.com/news/world/united-states-canada/article/3378902/us-revokes-visas-9-latin-americans-accused-aiding-beijings-interests": 1797911565626,
     "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss": 1797911571144,
@@ -229,11 +221,19 @@
     "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss": 1798479730592,
     "https://www.thehindu.com/news/international/from-siege-to-open-attack-trumps-actions-against-cuba/article71865801.ece": 1798479730592,
     "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces": 1798479730592,
-    "https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551?maca=en-rss-en-all-1573-rdf": 1798479730592
+    "https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551?maca=en-rss-en-all-1573-rdf": 1798479730592,
+    "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html": 1798508849870,
+    "https://www.france24.com/en/video/20261228-us-cuba-marco-rubio-s-relationship-with-the-island": 1798508849870,
+    "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993": 1798508874554,
+    "https://www.cbsnews.com/news/cuba-us-military-strikes/": 1798508874554,
+    "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html": 1798508874554,
+    "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html": 1798508874554,
+    "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html": 1798508874554,
+    "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes": 1798508874554,
+    "https://www.scmp.com/news/us/diplomacy/article/3379596/trumps-cuba-strikes-trigger-global-backlash": 1798508874554,
+    "https://www.euronews.com/2026/12/28/eu-urges-trump-to-show-restraint-after-us-strikes-on-cuba": 1798508874554
   },
   "fps": {
-    "british-case-court-life-like-man-pelicot-raping": 1797892422925,
-    "cause-death-frankie-revealed-valli": 1797892446263,
     "alleged-chinese-individuals-influence-revokes-visas": 1797911565626,
     "booster-catch-catches-double-one-part-spacex-starship": 1797911571144,
     "chat-enters-john-mcentee": 1797938833723,
@@ -275,6 +275,8 @@
     "2027-avoiding-how-investing-rich-super-they-what": 1798438244006,
     "declares-election-led-movement-presidential-serbia-student-victory": 1798438257959,
     "162-alleged-charges-criminal-customer-former-megaspeed-million": 1798479698511,
-    "attack-claims-cuba-direct-justify-live-poses-seeks": 1798479730592
+    "attack-claims-cuba-direct-justify-live-poses-seeks": 1798479730592,
+    "cuba-goal-marco-remaking-rubio-strikes-tested": 1798508849870,
+    "2028-cuba-democrats-potential-seize-strikes-trump": 1798508874554
   }
 }

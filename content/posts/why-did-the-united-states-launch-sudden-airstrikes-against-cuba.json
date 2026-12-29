@@ -1,0 +1,101 @@
+{
+  "slug": "why-did-the-united-states-launch-sudden-airstrikes-against-cuba",
+  "status": "published",
+  "type": "explainer",
+  "category": "world",
+  "region": "Americas",
+  "headline": "Why did the United States launch sudden airstrikes against Cuba?",
+  "standfirst": "U.S. forces launched targeted airstrikes against military and naval facilities in Havana, citing alleged drone programs and drawing immediate international concern.",
+  "keyPoints": [
+    "U.S. fighter jets struck four warehouse units in Havana, targeting alleged military and naval drone facilities.",
+    "President Trump stated the operation was necessary to eliminate weapons systems close to U.S. shores.",
+    "Cuban officials condemned the attack as a violation of international law and denied possessing offensive weapons.",
+    "International leaders, including European Union officials, called for maximum restraint and de-escalation."
+  ],
+  "sections": [
+    {
+      "heading": "What happened in Havana?",
+      "paragraphs": [
+        "In the early hours of Monday morning, the United States military carried out a series of airstrikes hitting targets in Havana, Cuba. The operation involved U.S. F-35 fighter jets striking four warehouse units located within a naval shipyard and military facility. According to American officials, the targets housed covertly developed aerial and underwater attack drones that posed a direct security risk to the United States.",
+        "President Donald Trump announced the military action from his Mar-a-Lago resort in Florida, displaying unclassified photographs of the purported weapons. Defense Secretary Pete Hegseth stated that the operation was limited, precise, and aimed at neutralizing offensive capabilities just ninety miles off the coast of Florida. Cuban authorities confirmed that the strikes caused damage and reported at least one injury."
+      ]
+    },
+    {
+      "heading": "Why did the U.S. target Cuba now?",
+      "paragraphs": [
+        "The Trump administration justified the military operation by pointing to what it described as a dangerous and sophisticated weapons program being assembled on the island. Washington claimed that Cuba had become a base for foreign powers developing advanced drone and missile technology that could threaten the American homeland. Officials compared the situation to historical security crises involving foreign military assets stationed in the region.",
+        "However, critics and foreign observers have questioned the urgency and legality of the strikes. Lawmakers in Washington demanded formal briefings, noting that the administration did not seek a congressional declaration of war or an authorization for use of military force before launching the operation."
+      ]
+    },
+    {
+      "heading": "How has Cuba and the world responded?",
+      "paragraphs": [
+        "The Cuban government fiercely rejected the American accusations, calling the airstrikes an unjustified attack and a blatant violation of national sovereignty and international law. Cuban officials maintained that the country has never acquired or developed offensive weapons intended to target U.S. territory.",
+        "Globally, the reaction was swift and cautious. European Union leaders, including European Commission President Ursula von der Leyen, urged immediate de-escalation and a return to diplomatic channels. Meanwhile, domestic political figures in the U.S. seized on the operation to stake out positions ahead of upcoming presidential campaigns, dividing opinion over whether the action was a necessary display of strength or an unconstitutional escalation."
+      ]
+    }
+  ],
+  "highlight": "The United States launched airstrikes against Cuba early following weeks of anticipated action from the Trump administration.",
+  "timeline": [],
+  "tags": [
+    "United States",
+    "Cuba",
+    "Donald Trump",
+    "military strikes",
+    "foreign policy"
+  ],
+  "socialSummary": "U.S. airstrikes hit military facilities in Havana, prompting international calls for restraint and fierce denials from Cuba.",
+  "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/Joe_Biden_and_Donald_Trump.jpg",
+    "alt": "Joe Biden and Donald Trump",
+    "credit": "Joe Biden: Gage Skidmore from Peoria, AZ, United States of America (source: Joe  / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/w/index.php?curid=95804882",
+    "license": "CC BY-SA 2.0",
+    "provider": "openverse",
+    "query": "Donald Trump",
+    "matchedBy": "name"
+  },
+  "imageSearch": {
+    "query": "Port of Havana Cuba",
+    "names": [
+      "Cuba",
+      "Havana",
+      "Donald Trump"
+    ],
+    "subject": "military warehouse smoke"
+  },
+  "sources": [
+    {
+      "name": "Politico",
+      "url": "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993"
+    },
+    {
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+    },
+    {
+      "name": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html"
+    },
+    {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes"
+    }
+  ],
+  "sourceTitles": [
+    "Potential 2028 Democrats seize on Trump’s Cuba strikes",
+    "U.S. launches strikes against Cuba, Trump announces",
+    "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
+    "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
+    "What Trump Wants in Cuba",
+    "Trump gives shifting justifications for Cuba strikes"
+  ],
+  "sourceCount": 6,
+  "importance": 8,
+  "breaking": false,
+  "publishedAt": "2026-12-29T01:48:04.728Z",
+  "updatedAt": "2026-12-29T01:48:04.728Z",
+  "readingMinutes": 2,
+  "facebook": null,
+  "ogImage": "/og/why-did-the-united-states-launch-sudden-airstrikes-against-cuba.jpg"
+}

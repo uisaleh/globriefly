@@ -1,22 +1,26 @@
-17:41:03 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-17:41:03 collecting videos…
-17:41:03   video feed BBC News: 15 in feed, 5 kept
-17:41:03   video feed Al Jazeera English: 15 in feed, 5 kept
-17:41:03   video feed DW News: 15 in feed, 5 kept
-17:41:03   video feed FRANCE 24 English: 15 in feed, 5 kept
-17:41:03   video feed Sky News: 15 in feed, 5 kept
-17:41:03   video feed Reuters: 15 in feed, 5 kept
-17:41:03   video feed Associated Press: 15 in feed, 5 kept
-17:41:03 videos: saved 24
-17:41:03 collecting feeds…
-17:41:07 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-17:41:07 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-17:41:07 697 new items
-17:41:08 523 candidate stories
-17:41:08 categories needing stories: business, technology, science, health, sports, entertainment, world, politics → reserved business
-17:41:08 writing: Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds (5 sources)
-17:41:23   source text: 2913 / 2868 / 0 / 2862 chars
-17:41:25 gemini gemini-3.5-flash-lite failed (503): {
+01:47:17 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+01:47:17 collecting videos…
+01:47:17   video feed BBC News: 15 in feed, 5 kept
+01:47:17   video feed Al Jazeera English: 15 in feed, 5 kept
+01:47:17   video feed DW News: 15 in feed, 5 kept
+01:47:18   video feed FRANCE 24 English: 15 in feed, 5 kept
+01:47:18   video feed Sky News: 15 in feed, 5 kept
+01:47:18   video feed Reuters: 15 in feed, 5 kept
+01:47:18   video feed Associated Press: 15 in feed, 5 kept
+01:47:18 videos: saved 24
+01:47:18 collecting feeds…
+01:47:20 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+01:47:20 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+01:47:20 611 new items
+01:47:21 449 candidate stories
+01:47:21 categories needing stories: politics, technology, science, health, sports, entertainment, business, world → reserved politics
+01:47:21 writing: Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes (2 sources)
+01:47:21   source text: 338 / 0 chars
+01:47:29 writer returned unusable output: { "headline": "Marco Rubio faces critical test over Cuba policy following military strikes", "standfirst": "United States military action in Havana places S
+01:47:29   skipped
+01:47:29 writing: Potential 2028 Democrats seize on Trump’s Cuba strikes (6 sources)
+01:47:30   source text: 0 / 7000 / 4860 / 3317 chars
+01:47:31 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -24,10 +28,8 @@
   }
 }
 
-17:41:40   ✓ published: /news/singapore-charges-megaspeed-over-server-transfers-tied-to-nvidia-chips/ [business] image: wikimedia via name "Nvidia"
-17:41:40 writing: Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack (8 sources)
-17:41:41   source text: 7000 / 2540 / 4627 chars
-17:41:41 gemini gemini-3.5-flash-lite failed (503): {
+01:47:41   too close to source wording — rewriting
+01:47:42 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -35,16 +37,7 @@
   }
 }
 
-17:41:55   too close to source wording — rewriting
-17:41:56 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-17:42:14   ✓ published: /news/u-s-strikes-on-cuba-spark-fierce-congressional-pushback-over-war-powers/ [world] image: openverse via name "Donald Trump"
-17:42:14 writing explainer for: Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack
-17:42:21   ✓ explainer: /news/why-are-u-s-leaders-clashing-over-sudden-airstrikes-on-cuba/
-17:42:21 done — 2 stories
+01:47:56   ✓ published: /news/united-states-military-launches-precision-airstrikes-against-targets-in/ [world] image: openverse via idea "Havana skyline Cuba"
+01:47:56 writing explainer for: Potential 2028 Democrats seize on Trump’s Cuba strikes
+01:48:06   ✓ explainer: /news/why-did-the-united-states-launch-sudden-airstrikes-against-cuba/
+01:48:06 done — 1 stories
