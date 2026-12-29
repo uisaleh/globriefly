@@ -1,28 +1,92 @@
 {
-  "updatedAt": "2026-12-29T17:55:14.733Z",
+  "updatedAt": "2026-12-29T23:29:06.038Z",
   "videos": [
     {
-      "id": "LUKtROVEfXw",
-      "title": "Chinese trail runner stripped of 100km title over missing cable.",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-29T17:30:04.000Z",
-      "description": ""
+      "id": "Ilu7tSCLjvM",
+      "title": "Emergency UN Security Council meeting about US strikes on Cuba",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-29T23:03:30.000Z",
+      "description": "China and Russia condemned the US strike on Cuba at an emergency meeting of the UN Security Council. The US Ambassador to the United Nations Mike Waltz defended his government's decision to attack Cuba."
     },
     {
-      "id": "tZD6LoWyqrI",
-      "title": "Vatican confirms chow chow puppy is part of Pope Leo’s household",
+      "id": "II7132M5GS4",
+      "title": "Cubans in Spain say they support US strikes against Cuba",
       "channel": "Associated Press",
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-29T17:20:28.000Z",
-      "description": "Meet Max, the newest four-legged member of Pope Leo XIV’s household. The Vatican confirmed Tuesday that Max, a fluffy white chow chow puppy, was given to Leo as a gift and is being cared for by members of the papal house"
+      "publishedAt": "2026-12-29T22:50:01.000Z",
+      "description": "Hundreds of Cuban expatriates and dissidents rallied in Madrid’s central Puerta del Sol square, expressing support for U.S. intervention in Cuba and condemning the communist government in Havana. (AP video shot by Alicia"
     },
     {
-      "id": "rkTXHJtcP5Y",
-      "title": "Satellite images reveal damage from US strike in Cuba",
+      "id": "q107OwDEyBU",
+      "title": "How the Trump administration choked Cuba's economy",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-29T22:38:43.000Z",
+      "description": "John Sparks looks at how the US squeezed Cuba's economy ahead of strikes on a military installation in Havana."
+    },
+    {
+      "id": "ofIpZ70Yri4",
+      "title": "Russian strikes kill three in Ukraine’s Zaporizhzhia ahead of prisoner swap",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-29T17:12:15.000Z",
+      "publishedAt": "2026-12-29T22:20:01.000Z",
+      "description": "Russia and Ukraine have resumed drone and missile strikes, after the end of the first US-brokered Christmas ceasefire."
+    },
+    {
+      "id": "p4InxOBX2qs",
+      "title": "Trump plans to ban money transfers from the US to Somalia • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-29T21:44:24.000Z",
+      "description": "First, Somalia urges the US Trump administration to roll back plans to stop Somalis living in the United States from sending money back home to support their families. Then, the families of the victims of a stampede at t"
+    },
+    {
+      "id": "Jo3VxZcPNXE",
+      "title": "Our reporters in Cuba tell us what it's really like there",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-29T20:25:09.000Z",
+      "description": "The US attacked a Cuban base on Monday morning, claiming it was an \"attack drone\" facility."
+    },
+    {
+      "id": "wvbqohV3epA",
+      "title": "Loved ones sob for 22 year old killed in Cameroon crowd crush",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-29T18:44:14.000Z",
+      "description": "Family and friends of Joanna Ornella Afana gathered to mourn the death of the 22-year-old, who was among at least 21 people killed during a crowd crush at a rap concert in Cameroon's capital Yaounde."
+    },
+    {
+      "id": "Ol91XPC2ku0",
+      "title": "Russian leader apologizes to Finland for 'stray' missile",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-29T21:37:14.000Z",
+      "description": "In a rare apology, Russian President Vladimir Putin has said sorry to Finnish President Alexander Stubb for a Russian cruise missile breaching Finnish airspace. Moscow blames a technical malfunction, but Finland is takin"
+    },
+    {
+      "id": "rEs7qXwXeKg",
+      "title": "People in Chile, Peru, Colombia and Venezuela react to US strikes in Cuba",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-29T17:52:50.000Z",
+      "description": "Multiple protests and expressions of solidarity or hostility toward the Cuban government gathered outside Cuban embassies in Santiago, Lima, Bogota, and Caracas. Many carried Cuban and red flags of Communist parties; oth"
+    },
+    {
+      "id": "BQDHqIO50FU",
+      "title": "UN secretary general tells emergency meeting US strike was against international law",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-29T22:23:24.000Z",
+      "description": "America's strike on Cuba has been condemned at an emergency meeting of the United Nations Security Council."
+    },
+    {
+      "id": "2fgGAp6viRY",
+      "title": "Former Bangladesh cricket captain and MP arrested in Dhaka",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-29T21:51:47.000Z",
       "description": "Subscribe to our channel: http://bit.ly/AJSubscribe"
     },
     {
@@ -34,6 +98,14 @@
       "description": "Hours ⁠after striking military facilities ​in Cuba on Monday, US President Donald Trump alleged the island's leaders had been developing sophisticated weapons and the country had been a base for espionage activities ​by "
     },
     {
+      "id": "UIrJAxh9l0A",
+      "title": "Fountain of lava pours from Hawaii’s Kilauea volcano.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-29T18:30:26.000Z",
+      "description": ""
+    },
+    {
       "id": "OTpg4F11B_8",
       "title": "Ronaldo urges world leaders to end wars in 2027",
       "channel": "Reuters",
@@ -42,12 +114,20 @@
       "description": "Cristiano Ronaldo used his appearance at the Globe Soccer Awards in Dubai to urge world leaders to end wars, saying he hoped 2027 would bring peace."
     },
     {
-      "id": "BK_AHqyMIiw",
-      "title": "US attack on Cuba: What do Cubans in Europe think?",
+      "id": "YsynSokupH0",
+      "title": "Tensions flare at UN over US strike on Cuba",
       "channel": "DW News",
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-29T17:01:11.000Z",
-      "description": "The US attack on Cuba has sparked strong reactions among Cubans living in Europe. Some see outside intervention as the only way to end decades of repression and political oppression."
+      "publishedAt": "2026-12-29T19:30:38.000Z",
+      "description": "At an emergency session of the United Nations Security Council, Cuba's representative to the UN has accused the United States of endangering regional and global security by striking the island. Ernesto Soberon Guzman wen"
+    },
+    {
+      "id": "tZD6LoWyqrI",
+      "title": "Vatican confirms chow chow puppy is part of Pope Leo’s household",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-29T17:20:28.000Z",
+      "description": "Meet Max, the newest four-legged member of Pope Leo XIV’s household. The Vatican confirmed Tuesday that Max, a fluffy white chow chow puppy, was given to Leo as a gift and is being cared for by members of the papal house"
     },
     {
       "id": "vVXa5Y1g4no",
@@ -58,28 +138,12 @@
       "description": "A Ukrainian fuel station worker says he has seen no sign of a ceasefire as Russian attacks continue in Zaporizhzhia."
     },
     {
-      "id": "pR5yeKbAtw0",
-      "title": "Finland's president responds to Russian missile incursion",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-29T17:00:16.000Z",
-      "description": "Finland's President Alexander Stubb has said he had a “direct and professional phone call” with Russia's President Vladimir Putin after a missile entered Finnish airspace last week."
-    },
-    {
-      "id": "shIsLxxHtFs",
-      "title": "The UK 'can't support' the US strikes on Cuba, foreign secretary says",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-29T16:56:09.000Z",
-      "description": "The United Kingdom said on Tuesday it could not support the U.S. military strikes on Cuba, with Foreign Secretary Ed Miliband calling for de-escalation, diplomacy and dialogue to resolve the situation."
-    },
-    {
-      "id": "ZcwehD-ggXk",
-      "title": "2026 changed the rules. Who will shape the world in 2027?",
+      "id": "N5DSrNNFHkM",
+      "title": "Hezbollah supporters block Beirut roads over push to disarm group",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-29T17:00:22.000Z",
-      "description": "From the war on Iran and its global economic fallout to Donald Trump's electoral setback and China's growing influence, 2026 exposed the limits of power and the fragility of the international order. As 2027 approaches, p"
+      "publishedAt": "2026-12-29T21:37:56.000Z",
+      "description": "“We are willing to shed blood to protect it.” Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby. The group rejects disarmament and says seized explosives were "
     },
     {
       "id": "UKjSuFNevFI",
@@ -90,6 +154,14 @@
       "description": "In Gaza, where the war has devastated daily life, moments of joy have become an act of defiance. From children following a man dressed as Santa Claus through the streets of Gaza City to a university graduation and a wedd"
     },
     {
+      "id": "JjQrgOQ0UsA",
+      "title": "How did Liverpool's biggest celebration turn into a nightmare?",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-29T18:00:21.000Z",
+      "description": "More than 130 people were injured when Paul Doyle drove his car through crowds celebrating Liverpool Football Club's Premiership win. "
+    },
+    {
       "id": "tDpGEYWO29I",
       "title": "A year after Maduro's capture, Venezuelans see uneven change",
       "channel": "Reuters",
@@ -98,28 +170,12 @@
       "description": "Nearly a year after US forces seized President Nicolas Maduro, Venezuelans still await the promised windfall. A Reuters investigation finds some Trump-connected officials, lobbyists and investors hold sway over oil field"
     },
     {
-      "id": "-5WpkfQ9tSE",
-      "title": "Cuba rejects US pressure as Trump threatens further action",
+      "id": "BK_AHqyMIiw",
+      "title": "US attack on Cuba: What do Cubans in Europe think?",
       "channel": "DW News",
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-29T04:02:46.000Z",
-      "description": "Cuba has rejected talks with Washington following US airstrikes on Havana, as Trump warns further military action remains an option."
-    },
-    {
-      "id": "NAia864b19M",
-      "title": "Live from Havana as world reacts to Trump's strikes on Cuba",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-29T13:50:00.000Z",
-      "description": "Watch the scene live in Cuba's capital after a US air attack on a Havana shipyard on Monday led to condemnation around the world."
-    },
-    {
-      "id": "F0IUMaS8pwI",
-      "title": "Japan executes man jailed for one of country's deadliest mass killings.",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-29T16:30:28.000Z",
-      "description": ""
+      "publishedAt": "2026-12-29T17:01:11.000Z",
+      "description": "The US attack on Cuba has sparked strong reactions among Cubans living in Europe. Some see outside intervention as the only way to end decades of repression and political oppression."
     },
     {
       "id": "LjJ0CltkVGc",
@@ -130,68 +186,12 @@
       "description": "What does it take to run a marathon inside Ikea? 120 runners took on 34 laps through a London store, covering 26.2 miles past furniture displays, kitchenware and bedroom showrooms. The winner even walked away with a DIY "
     },
     {
-      "id": "ETh4-400ssI",
-      "title": "Russian attack on Ukraine kills three people",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-29T16:42:39.000Z",
-      "description": "At least three people were killed and four injured in Russian attacks on Ukraine's Zaporizhzhia Tuesday morning, a day before a New Year ceasefire is set to take effect."
-    },
-    {
-      "id": "NWRL8QlyB7M",
-      "title": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-29T07:45:55.000Z",
-      "description": "Real Madrid striker and French captain Kylian Mbappé won the Best Striker and Best Player of the season awards at the Globe Soccer Awards ceremony in the United Arab Emirates. His awards were presented by his idol, Crist"
-    },
-    {
-      "id": "WkXSwz7r8cU",
-      "title": "Protesters rally in American cities against attack on Cuba",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-29T08:24:28.000Z",
-      "description": "Hundreds gathered in New York and San Francisco to denounce the US trikes on Cuba. One protester called the act ‘criminal aggression.'"
-    },
-    {
-      "id": "Ue1AQaH-ejA",
-      "title": "A troubled past: Cuba and the US",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-28T15:26:49.000Z",
-      "description": "US-Cuban relations have been strained for decades. Trump tightened US economic sanctions and now has ordered military action against the island. But the clash was far from inevitable."
-    },
-    {
-      "id": "9z_iEvZcnmg",
-      "title": "The Wrap",
+      "id": "NAia864b19M",
+      "title": "Live from Havana as world reacts to Trump's strikes on Cuba",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-29T09:11:20.000Z",
-      "description": "The Wrap will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight."
-    },
-    {
-      "id": "x4hi0q_yyLo",
-      "title": "What did the US find at Cuba's weapons base?",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-29T16:02:48.000Z",
-      "description": "The Trump administration has accused Cuba of running a \"sophisticated\" and dangerous drone programme, which it said justified a US military strike early on Monday morning."
-    },
-    {
-      "id": "rFU-E4RfT5A",
-      "title": "60 alleged victims have died waiting for justice in New Hampshire's youth detention scandal",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-28T23:44:22.000Z",
-      "description": "More than 2,200 people have come forward since 2019 claiming they were abused as children at New Hampshire’s youth detention center and other state facilities. Seven years later, at least 60 alleged victims have died, mo"
-    },
-    {
-      "id": "v4WQ5AXZRJY",
-      "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-29T16:37:51.000Z",
-      "description": "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza. Her death comes as UNICEF reports at least 387 Palestinian children have been killed since the ceasefire took effect "
+      "publishedAt": "2026-12-29T13:50:00.000Z",
+      "description": "Watch the scene live in Cuba's capital after a US air attack on a Havana shipyard on Monday led to condemnation around the world."
     }
   ]
 }

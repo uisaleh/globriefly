@@ -1,22 +1,23 @@
-17:55:14 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-17:55:14 collecting videos…
-17:55:14   video feed BBC News: 15 in feed, 5 kept
-17:55:14   video feed Al Jazeera English: 15 in feed, 5 kept
-17:55:14   video feed DW News: 15 in feed, 5 kept
-17:55:14   video feed FRANCE 24 English: 15 in feed, 5 kept
-17:55:14   video feed Sky News: 15 in feed, 5 kept
-17:55:14   video feed Reuters: 15 in feed, 5 kept
-17:55:14   video feed Associated Press: 15 in feed, 5 kept
-17:55:14 videos: saved 24
-17:55:14 collecting feeds…
-17:55:18 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-17:55:18 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-17:55:18 698 new items
-17:55:18 543 candidate stories
-17:55:18 categories needing stories: politics, business, technology, science, health, sports, entertainment, world → reserved politics
-17:55:18 writing: UK 'can't support' US strikes on Cuba, says Burnham (3 sources)
-17:55:19   source text: 4489 / 4160 / 4160 chars
-17:55:21 gemini gemini-3.5-flash-lite failed (503): {
+23:29:05 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+23:29:05 collecting videos…
+23:29:05   video feed BBC News: 15 in feed, 5 kept
+23:29:05   video feed Al Jazeera English: 15 in feed, 5 kept
+23:29:05   video feed DW News: 15 in feed, 5 kept
+23:29:05   video feed FRANCE 24 English: 15 in feed, 5 kept
+23:29:05   video feed Sky News: 15 in feed, 5 kept
+23:29:06   video feed Reuters: 15 in feed, 5 kept
+23:29:06   video feed Associated Press: 15 in feed, 5 kept
+23:29:06 videos: saved 24
+23:29:06 collecting feeds…
+23:29:09 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+23:29:09 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+23:29:09 655 new items
+23:29:10 507 candidate stories
+23:29:10 categories needing stories: business, technology, science, health, sports, entertainment, politics → reserved business
+23:29:10 writing: China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027 (2 sources)
+23:29:10   source text: 5452 / 0 chars
+23:29:15   too close to source wording — rewriting
+23:29:18 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -24,25 +25,8 @@
   }
 }
 
-17:55:29 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-17:56:26   too close to source wording — rewriting
-17:56:30 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-17:56:45   ✓ published: /news/uk-government-declines-to-endorse-us-military-actions-in-havana/ [politics] image: openverse via name "Andy Burnham"
-17:56:45 writing: World powers urge US to halt Cuba strikes at emergency UN Security Council session (6 sources)
-17:57:15   source text: 0 / 7000 / 381 / 0 / 0 chars
-17:57:23   ✓ published: /news/world-powers-urge-united-states-to-halt-military-strikes-against-cuba/ [world] image: openverse via idea "United Nations Security Council"
-17:57:23 done — 2 stories
+23:29:33   ✓ published: /news/china-equities-face-worst-annual-drop-since-2022-amid-economic-struggles/ [business] image: openverse via subject "stock market screen"
+23:29:33 writing: Google says attacker stole code of Gemini AI models in cyber breach (6 sources)
+23:29:33   source text: 2347 / 3751 / 1817 chars
+23:29:41   ✓ published: /news/google-reports-security-breach-involving-gemini-artificial-intelligence/ [technology] image: openverse via idea "Google logo building"
+23:29:41 done — 2 stories

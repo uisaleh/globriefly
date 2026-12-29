@@ -1,12 +1,5 @@
 {
   "urls": {
-    "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html": 1797966843929,
-    "https://www.cbsnews.com/video/trump-gears-up-for-high-stakes-meeting-with-new-israeli-prime-minister/": 1797966843929,
-    "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece": 1797966860837,
-    "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile": 1797966860837,
-    "https://abcnews.com/International/wireStory/zelenskyy-claims-successful-strike-russian-target-ukrainian-made-139116534": 1797966860837,
-    "https://www.channelnewsasia.com/world/ukraine-claims-first-successful-fp-7-ballistic-missile-strike-6732206": 1797966860837,
-    "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication": 1797966860837,
     "https://www.npr.org/2026/12/22/nx-s1-6087947/cdc-unveils-plan-to-regain-measles-elimination-status-amid-rising-cases": 1797985552416,
     "https://thehill.com/newsletters/healthcare/6298288-cdc-has-a-plan-to-eliminate-measles-again/": 1797985552416,
     "https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html": 1797985552416,
@@ -231,11 +224,17 @@
     "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/": 1798567042843,
     "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world": 1798567042843,
     "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack": 1798567042843,
-    "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece": 1798567042843
+    "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece": 1798567042843,
+    "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html": 1798586970484,
+    "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest": 1798586970484,
+    "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html": 1798586978517,
+    "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach": 1798586978517,
+    "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html": 1798586978517,
+    "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas": 1798586978517,
+    "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/": 1798586978517,
+    "https://www.channelnewsasia.com/world/google-hacker-stole-code-gemini-ai-models-data-breach-6741601": 1798586978517
   },
   "fps": {
-    "becoming-days-eisenkot-israeli-just-meet-minister-prime": 1797966843929,
-    "ballistic-claims-first-missile-russian-strike-successful-target": 1797966860837,
     "cases-cdc-elimination-measles-plan-regain-rising-status": 1797985552416,
     "death-football-legend-maradona-medical-sentenced-team": 1797985569179,
     "entire-first-launch-recovers-spacex-starship-time-vehicle": 1798009838109,
@@ -277,6 +276,8 @@
     "2010-best-chris-diaries-down-gamble-mullin-nothing": 1798536384189,
     "000-death-gaza-health-ministry-reaches-toll-war": 1798536485878,
     "burnham-can-cuba-strikes-support": 1798567001389,
-    "council-cuba-emergency-halt-powers-security-session-strikes": 1798567042843
+    "council-cuba-emergency-halt-powers-security-session-strikes": 1798567042843,
+    "2022-2027-china-expect-headed-here-market-since": 1798586970484,
+    "attacker-breach-code-cyber-gemini-google-models-stole": 1798586978517
   }
 }
