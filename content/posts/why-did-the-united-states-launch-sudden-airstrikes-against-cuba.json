@@ -96,6 +96,9 @@
   "publishedAt": "2026-12-29T01:48:04.728Z",
   "updatedAt": "2026-12-29T01:48:04.728Z",
   "readingMinutes": 2,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178346556681745",
+    "sharedAt": "2026-12-29T01:51:37.299Z"
+  },
   "ogImage": "/og/why-did-the-united-states-launch-sudden-airstrikes-against-cuba.jpg"
 }
