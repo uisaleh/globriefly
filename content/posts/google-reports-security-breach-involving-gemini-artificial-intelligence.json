@@ -110,6 +110,9 @@
   "publishedAt": "2026-12-29T23:29:39.018Z",
   "updatedAt": "2026-12-29T23:29:39.018Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178405560681745",
+    "sharedAt": "2026-12-29T23:33:12.217Z"
+  },
   "ogImage": "/og/google-reports-security-breach-involving-gemini-artificial-intelligence.jpg"
 }

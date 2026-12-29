@@ -99,6 +99,9 @@
   "publishedAt": "2026-12-29T23:29:32.681Z",
   "updatedAt": "2026-12-29T23:29:32.681Z",
   "readingMinutes": 4,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178405374681745",
+    "sharedAt": "2026-12-29T23:32:51.070Z"
+  },
   "ogImage": "/og/china-equities-face-worst-annual-drop-since-2022-amid-economic-struggles.jpg"
 }
