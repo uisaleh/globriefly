@@ -1,10 +1,5 @@
 {
   "urls": {
-    "https://www.politico.com/video/2026/12/22/john-mcentee-enters-the-chat-2260217": 1797938833723,
-    "https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html": 1797938833723,
-    "https://timesofindia.indiatimes.com/business/international-business/elon-musk-spacex-distribute-shares-to-millions-of-us-children-through-trump-accounts/articleshow/136947231.cms": 1797938854702,
-    "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children": 1797938854702,
-    "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss": 1797938854702,
     "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html": 1797966843929,
     "https://www.cbsnews.com/video/trump-gears-up-for-high-stakes-meeting-with-new-israeli-prime-minister/": 1797966843929,
     "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece": 1797966860837,
@@ -227,11 +222,18 @@
     "https://www.channelnewsasia.com/world/gaza-war-death-toll-reaches-75000-health-ministry-6739651": 1798536485878,
     "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza": 1798536485878,
     "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says": 1798536485878,
-    "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says": 1798536485878
+    "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says": 1798536485878,
+    "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss": 1798567001389,
+    "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband": 1798567001389,
+    "https://www.npr.org/2026/12/29/nx-s1-6094079/rep-nicole-malliotakis-r-n-y-discusses-her-support-of-the-u-s-strikes-on-cuba": 1798567001389,
+    "https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session": 1798567042843,
+    "https://thehill.com/newsletters/1230-report/6306127-what-to-know-from-the-un-security-councils-emergency-meeting/": 1798567042843,
+    "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/": 1798567042843,
+    "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world": 1798567042843,
+    "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack": 1798567042843,
+    "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece": 1798567042843
   },
   "fps": {
-    "chat-enters-john-mcentee": 1797938833723,
-    "accounts-children-distribute-elon-millions-musk-shares-spacex": 1797938854702,
     "becoming-days-eisenkot-israeli-just-meet-minister-prime": 1797966843929,
     "ballistic-claims-first-missile-russian-strike-successful-target": 1797966860837,
     "cases-cdc-elimination-measles-plan-regain-rising-status": 1797985552416,
@@ -273,6 +275,8 @@
     "cuba-goal-marco-remaking-rubio-strikes-tested": 1798508849870,
     "2028-cuba-democrats-potential-seize-strikes-trump": 1798508874554,
     "2010-best-chris-diaries-down-gamble-mullin-nothing": 1798536384189,
-    "000-death-gaza-health-ministry-reaches-toll-war": 1798536485878
+    "000-death-gaza-health-ministry-reaches-toll-war": 1798536485878,
+    "burnham-can-cuba-strikes-support": 1798567001389,
+    "council-cuba-emergency-halt-powers-security-session-strikes": 1798567042843
   }
 }
