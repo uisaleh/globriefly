@@ -86,6 +86,9 @@
   "publishedAt": "2026-12-30T06:06:53.806Z",
   "updatedAt": "2026-12-30T06:06:53.806Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178423104681745",
+    "sharedAt": "2026-12-30T06:10:45.091Z"
+  },
   "ogImage": "/og/astronauts-capture-unusual-sediment-swirl-resembling-number-two-from.jpg"
 }

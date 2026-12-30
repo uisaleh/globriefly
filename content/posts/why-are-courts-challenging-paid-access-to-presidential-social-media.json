@@ -111,6 +111,9 @@
   "publishedAt": "2026-12-30T06:07:33.201Z",
   "updatedAt": "2026-12-30T06:07:33.201Z",
   "readingMinutes": 2,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178423416681745",
+    "sharedAt": "2026-12-30T06:11:28.685Z"
+  },
   "ogImage": "/og/why-are-courts-challenging-paid-access-to-presidential-social-media.jpg"
 }
