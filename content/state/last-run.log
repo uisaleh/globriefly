@@ -1,23 +1,22 @@
-23:29:05 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-23:29:05 collecting videos…
-23:29:05   video feed BBC News: 15 in feed, 5 kept
-23:29:05   video feed Al Jazeera English: 15 in feed, 5 kept
-23:29:05   video feed DW News: 15 in feed, 5 kept
-23:29:05   video feed FRANCE 24 English: 15 in feed, 5 kept
-23:29:05   video feed Sky News: 15 in feed, 5 kept
-23:29:06   video feed Reuters: 15 in feed, 5 kept
-23:29:06   video feed Associated Press: 15 in feed, 5 kept
-23:29:06 videos: saved 24
-23:29:06 collecting feeds…
-23:29:09 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-23:29:09 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-23:29:09 655 new items
-23:29:10 507 candidate stories
-23:29:10 categories needing stories: business, technology, science, health, sports, entertainment, politics → reserved business
-23:29:10 writing: China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027 (2 sources)
-23:29:10   source text: 5452 / 0 chars
-23:29:15   too close to source wording — rewriting
-23:29:18 gemini gemini-3.5-flash-lite failed (503): {
+06:06:30 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+06:06:30 collecting videos…
+06:06:31   video feed BBC News: 15 in feed, 5 kept
+06:06:31   video feed Al Jazeera English: 15 in feed, 5 kept
+06:06:31   video feed DW News: 15 in feed, 5 kept
+06:06:31   video feed FRANCE 24 English: 15 in feed, 5 kept
+06:06:31   video feed Sky News: 15 in feed, 5 kept
+06:06:31   video feed Reuters: 15 in feed, 5 kept
+06:06:31   video feed Associated Press: 15 in feed, 5 kept
+06:06:31 videos: saved 24
+06:06:31 collecting feeds…
+06:06:34 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+06:06:34 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+06:06:34 529 new items
+06:06:34 389 candidate stories
+06:06:34 categories needing stories: science, health, sports, entertainment, world, politics, business, technology → reserved science
+06:06:34 writing: Counting Down to 2027: Two (2 sources)
+06:06:34   source text: 3342 / 834 chars
+06:06:35 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -25,8 +24,19 @@
   }
 }
 
-23:29:33   ✓ published: /news/china-equities-face-worst-annual-drop-since-2022-amid-economic-struggles/ [business] image: openverse via subject "stock market screen"
-23:29:33 writing: Google says attacker stole code of Gemini AI models in cyber breach (6 sources)
-23:29:33   source text: 2347 / 3751 / 1817 chars
-23:29:41   ✓ published: /news/google-reports-security-breach-involving-gemini-artificial-intelligence/ [technology] image: openverse via idea "Google logo building"
-23:29:41 done — 2 stories
+06:06:56   ✓ published: /news/astronauts-capture-unusual-sediment-swirl-resembling-number-two-from/ [science] image: none
+06:06:56 writing: Trump likely violates Constitution with Truth Social posts fed first to Wall Street, says Judge (6 sources)
+06:06:56   source text: 3635 / 0 / 3054 / 3374 chars
+06:07:06   too close to source wording — rewriting
+06:07:18   ✓ published: /news/federal-judge-finds-paid-early-access-to-presidential-posts/ [politics] image: wikimedia via name "Wall Street"
+06:07:18 writing explainer for: Trump likely violates Constitution with Truth Social posts fed first to Wall Street, says Judge
+06:07:20 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+06:07:33   ✓ explainer: /news/why-are-courts-challenging-paid-access-to-presidential-social-media/
+06:07:33 done — 2 stories
