@@ -118,6 +118,9 @@
   "publishedAt": "2026-12-30T14:16:26.797Z",
   "updatedAt": "2026-12-30T14:16:26.797Z",
   "readingMinutes": 4,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178446624681745",
+    "sharedAt": "2026-12-30T14:19:39.413Z"
+  },
   "ogImage": "/og/russia-and-ukraine-exchange-prisoners-as-major-strikes-precede-short.jpg"
 }
