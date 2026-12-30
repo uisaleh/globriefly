@@ -1,22 +1,27 @@
-06:06:30 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-06:06:30 collecting videos…
-06:06:31   video feed BBC News: 15 in feed, 5 kept
-06:06:31   video feed Al Jazeera English: 15 in feed, 5 kept
-06:06:31   video feed DW News: 15 in feed, 5 kept
-06:06:31   video feed FRANCE 24 English: 15 in feed, 5 kept
-06:06:31   video feed Sky News: 15 in feed, 5 kept
-06:06:31   video feed Reuters: 15 in feed, 5 kept
-06:06:31   video feed Associated Press: 15 in feed, 5 kept
-06:06:31 videos: saved 24
-06:06:31 collecting feeds…
-06:06:34 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-06:06:34 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-06:06:34 529 new items
-06:06:34 389 candidate stories
-06:06:34 categories needing stories: science, health, sports, entertainment, world, politics, business, technology → reserved science
-06:06:34 writing: Counting Down to 2027: Two (2 sources)
-06:06:34   source text: 3342 / 834 chars
-06:06:35 gemini gemini-3.5-flash-lite failed (503): {
+14:14:47 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+14:14:47 collecting videos…
+14:14:47   video feed BBC News: 15 in feed, 5 kept
+14:14:47   video feed Al Jazeera English: 15 in feed, 5 kept
+14:14:47   video feed DW News: 15 in feed, 5 kept
+14:14:47   video feed FRANCE 24 English: 15 in feed, 5 kept
+14:14:47   video feed Sky News: 15 in feed, 5 kept
+14:14:47   video feed Reuters: 15 in feed, 5 kept
+14:14:47   video feed Associated Press: 15 in feed, 5 kept
+14:14:48 videos: saved 24
+14:14:48 collecting feeds…
+14:14:53 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+14:14:53 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+14:14:53 641 new items
+14:14:53 503 candidate stories
+14:14:53 categories needing stories: health, sports, entertainment, world, business, technology → reserved health
+14:14:53 writing: Doctors' phone habits reveal a more nuanced story about the effects of screen time (1 sources)
+14:14:54   source text: 5721 chars
+14:15:11 writer returned unusable output: { "headline": "Medical residency screen time study reveals nuanced mood links", "standfirst": "A recent study tracking medical interns' smartphone habits de
+14:15:11   skipped
+14:15:11 writing: Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire (6 sources)
+14:15:12   source text: 0 / 1996 / 3640 / 2821 chars
+14:15:26   too close to source wording — rewriting
+14:15:27 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -24,13 +29,7 @@
   }
 }
 
-06:06:56   ✓ published: /news/astronauts-capture-unusual-sediment-swirl-resembling-number-two-from/ [science] image: none
-06:06:56 writing: Trump likely violates Constitution with Truth Social posts fed first to Wall Street, says Judge (6 sources)
-06:06:56   source text: 3635 / 0 / 3054 / 3374 chars
-06:07:06   too close to source wording — rewriting
-06:07:18   ✓ published: /news/federal-judge-finds-paid-early-access-to-presidential-posts/ [politics] image: wikimedia via name "Wall Street"
-06:07:18 writing explainer for: Trump likely violates Constitution with Truth Social posts fed first to Wall Street, says Judge
-06:07:20 gemini gemini-3.5-flash-lite failed (503): {
+14:15:34 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -38,5 +37,5 @@
   }
 }
 
-06:07:33   ✓ explainer: /news/why-are-courts-challenging-paid-access-to-presidential-social-media/
-06:07:33 done — 2 stories
+14:16:27   ✓ published: /news/russia-and-ukraine-exchange-prisoners-as-major-strikes-precede-short/ [world] image: none
+14:16:27 done — 1 stories

@@ -1,29 +1,125 @@
 {
-  "updatedAt": "2026-12-30T06:06:31.096Z",
+  "updatedAt": "2026-12-30T14:14:47.964Z",
   "videos": [
     {
-      "id": "9rqiAhIhLsk",
-      "title": "North Korea's Kim Jong Un calls US attack on Cuba a 'tyrannical and outrageous' use of force",
+      "id": "H2wROtPgb98",
+      "title": "Tourist bypasses security and parachutes from Tower of Pisa",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-30T14:04:46.000Z",
+      "description": "A man used a standard admission ticket to enter the Leaning Tower of Pisa before bypassing internal safety barriers and parachuting from an upper level, landing safely on the lawn below. Police later tracked him down, se"
+    },
+    {
+      "id": "Wd0rs5KKsk4",
+      "title": "Military industrial complex damaged after US strikes, Cuban TV shows",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-30T14:01:42.000Z",
+      "description": "Cuban television broadcast video of the damage to the Granma military industrial complex on December 29 in Havana following US strikes on December 28. https://reut.rs/4upx2MS"
+    },
+    {
+      "id": "DkbpeCjfiwk",
+      "title": "Can we predict what will happen in the US in 2027?",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-30T14:00:15.000Z",
+      "description": "Who will be leading Democrats and Republicans into 2028? After another historic year in US politics, what can we expect next year as both parties position themselves in advance of the 2028 presidential race?"
+    },
+    {
+      "id": "zqHnTifNMRc",
+      "title": "China embraces the skiing boom • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-30T13:37:21.000Z",
+      "description": "Skiing is rapidly gaining popularity in China, with the government actively promoting the sport as part of an effort to encourage more citizens to take to the slopes and boost the country's performance in international c"
+    },
+    {
+      "id": "PgMwKjQF2QU",
+      "title": "Fidel Castro's daughter says Cuba's leaders should 'give up'",
       "channel": "Associated Press",
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-30T05:39:18.000Z",
-      "description": "North Korean leader Kim Jong Un condemned U.S. strikes on Cuba during his speech to North Korea’s rubber-stamp parliament in Pyongyang, state media said Wednesday. (AP video by Jeevita Serrao)"
+      "publishedAt": "2026-12-30T13:30:33.000Z",
+      "description": "Alina Fernandez, the daughter of the late Cuban leader Fidel Castro, on Monday said Cuba's leaders should consider giving up power, saying she could not relate to their determination to hold on to power despite decades o"
     },
     {
-      "id": "DWDnLf6yibM",
-      "title": "Female weightlifter in Pakistan break barriers",
+      "id": "QdjYG3tOfgM",
+      "title": "How does Cuba strike fit into Trump's strategy?",
       "channel": "DW News",
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-30T05:00:22.000Z",
-      "description": "Salma Faiz is challenging gender stereotypes in Pakistan, pursuing her passion for weightlifting despite social expectations and traditional attitudes. From Khyber Pakhtunkhwa, she hopes her six-year journey will inspire"
+      "publishedAt": "2026-12-30T13:00:22.000Z",
+      "description": "The US strike on Cuba and Donald Trump's reiteration of the Monroe Doctrine have raised the specter of US imperialism in the Western Hemisphere again. Will US neighbors continue to be targeted by Washington? Who could be"
     },
     {
-      "id": "WpInItV1dv4",
-      "title": "Part 2: Trump100 review a crazy 2026",
+      "id": "NisG2V_Eo5Q",
+      "title": "Russia launches missile and drone attack on Ukraine just hours before New Year ceasefire",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-30T05:00:01.000Z",
-      "description": "We're picking up where we left off, with the second half of a head-spinning 2026."
+      "publishedAt": "2026-12-30T11:35:17.000Z",
+      "description": "Russia has launched a missile and drone attack on Ukraine just hours before a New Year ceasefire was due to start. "
+    },
+    {
+      "id": "yxMWenqd6Ds",
+      "title": "South Korea cyberattacks expose nearly 400,000 foreigners' records",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-30T13:59:40.000Z",
+      "description": "South Korea is investigating cyberattacks on three government immigration portals that exposed personal data for nearly 400,000 foreign nationals, and a separate customs breach affecting about 860,000 travellers. AI is s"
+    },
+    {
+      "id": "POj5AEpN1VY",
+      "title": "'Beauty amid ruins': Shattered windows turned into Christmas tree in Kyiv",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-30T13:25:00.000Z",
+      "description": "A bakery in Ukraine's capital, Kyiv, has transformed windows shattered by Russian drone and missile attacks into a Christmas tree, turning the scars of nearly five years of war into a symbol of resilience and hope ahead "
+    },
+    {
+      "id": "RULwyQdlqzA",
+      "title": "The horrifying secret behind an ordinary school run",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-30T13:00:06.000Z",
+      "description": "Chloe and Josh Bashford lived in Newhaven near Brighton, England, with their four children. Derek Martin, a family friend, became increasingly close to the couple, loaning them money and helping with the school run.  "
+    },
+    {
+      "id": "fKGDLYXBNLQ",
+      "title": "Cubans 'on alert' as fear of US attacks clouds New Year's Eve preparations • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-30T12:08:40.000Z",
+      "description": "In the Havana neighbourhood where the US bombed a military facility on December 28, residents are struggling to get back to their lives and prepare for upcoming New Year's Eve celebrations amid uncertainty over what come"
+    },
+    {
+      "id": "zeK9qZTbHrY",
+      "title": "Massive storm in California brings flooding and blizzard conditions",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-30T12:45:04.000Z",
+      "description": "Powerful winter storm brought heavy rain and flooding to parts of Northern California on Tuesday, inundating streets, businesses and parking lots in San Anselmo and Novato."
+    },
+    {
+      "id": "TxG1dnmst4o",
+      "title": "Brush fire threatens homes and forces evacuations on Hawaii's Big Island",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-30T10:00:02.000Z",
+      "description": "A fast-moving wildfire has burned at least 405 hectares (1,000 acres) on Hawaii's Big Island, threatening dozens of homes and forcing residents to evacuate. Residents reported flames just a few hundred feet from homes, a"
+    },
+    {
+      "id": "xTdk07zjml4",
+      "title": "UK welcomes in 2027 with fireworks over London",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-30T10:51:27.000Z",
+      "description": "Watch live from London as UK rings in the New Year with fireworks over the River Thames."
+    },
+    {
+      "id": "kJgzYLguAcE",
+      "title": "Israel joining UNICEF board despite killing more than 20,000 children",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-30T13:55:29.000Z",
+      "description": "Israel will join UNICEF’s executive board from January 1st, despite killing nearly 22,000 Palestinian children during its genocidal war on Gaza. The move has drawn criticism and comes even as the Israeli military remains"
     },
     {
       "id": "IOJJiHjAvFs",
@@ -34,52 +130,52 @@
       "description": "Two F-16 jets collided on the taxiway at Tucson International Airport in Arizona. Both pilots escaped with no apparent injuries, a US Air Force spokesperson said."
     },
     {
-      "id": "peXPipLMUaM",
-      "title": "At least 41 killed in truck crash in central Nigeria",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-30T04:03:25.000Z",
-      "description": "At least 41 people have been killed and more than 70 injured after a truck carrying livestock, goods and more than 100 people crashed in Niger state, Nigeria. The accident happened on Monday, with preliminary findings po"
-    },
-    {
-      "id": "AkZjMxGWz7U",
-      "title": "US condemned by world powers over strikes on Cuba",
+      "id": "NhkihNF0ius",
+      "title": "Dozens killed after record snowfall hits western Himalayas.",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-30T03:33:07.000Z",
-      "description": "The US has insisted that Cuba poses a \"growing offensive military threat\" after facing fierce criticism at the United Nations from world powers, which urged it to hold off from further strikes against the Caribbean natio"
+      "publishedAt": "2026-12-30T12:30:39.000Z",
+      "description": ""
     },
     {
-      "id": "p4InxOBX2qs",
-      "title": "Trump plans to ban money transfers from the US to Somalia • FRANCE 24 English",
+      "id": "measmTPOVKY",
+      "title": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner • FRANCE 24 English",
       "channel": "FRANCE 24 English",
       "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-29T21:44:24.000Z",
-      "description": "First, Somalia urges the US Trump administration to roll back plans to stop Somalis living in the United States from sending money back home to support their families. Then, the families of the victims of a stampede at t"
+      "publishedAt": "2026-12-30T11:46:39.000Z",
+      "description": "Trump defended his attack on Cuba from condemnation across the globe at a gathering of supportive Caribbean and Latin American allies on Tuesday evening where he vowed to eliminate communism from the region. The dinner c"
     },
     {
-      "id": "BPLukA9RGqs",
-      "title": "Trump defends Cuba attack and says Rubio 'has been dispatched to deliver our terms'",
+      "id": "etIJv2ZJA5I",
+      "title": "Michigan's Ranjeev Puri to make history as South Asians take elected offices across the US",
       "channel": "Associated Press",
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-30T04:33:25.000Z",
-      "description": "Speaking at a meeting in Florida of the Shield of the Americas, President Trump defended the US attack on Cuba, adding that Marco Rubio has been “dispatched to deliver our terms” to the Cuban government. He also said his"
+      "publishedAt": "2026-12-30T11:30:31.000Z",
+      "description": "The number of South Asian lawmakers serving in state legislatures is on the rise across the U.S. (AP video: Mike Householder)"
     },
     {
-      "id": "Ol91XPC2ku0",
-      "title": "Russian leader apologizes to Finland for 'stray' missile",
+      "id": "WV_C2sHBh8A",
+      "title": "Latvia's smart forest tradition",
       "channel": "DW News",
       "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-29T21:37:14.000Z",
-      "description": "In a rare apology, Russian President Vladimir Putin has said sorry to Finnish President Alexander Stubb for a Russian cruise missile breaching Finnish airspace. Moscow blames a technical malfunction, but Finland is takin"
+      "publishedAt": "2026-12-30T09:00:29.000Z",
+      "description": "In Latvia, you can cut down your own Christmas tree for free in state-managed forests. The outdoor winter tradition not only comes at zero cost for families, it also helps maintain the forests and protect future timber s"
     },
     {
-      "id": "i-n6ZKz8f2I",
-      "title": "Trump wants regime change in Cuba. Can he get it?",
+      "id": "n5JqLsm44KQ",
+      "title": "Live from Havana as Trump says Iran could have supplied Cuba with drones",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-29T23:47:13.000Z",
-      "description": "Donald Trump is ramping up the pressure on Cuba, with military strikes and an economic blockade. "
+      "publishedAt": "2026-12-30T08:23:16.000Z",
+      "description": "Watch live from Cuba's capital after US launched airstrikes, leading to the most dramatic rupture in relations between the two countries in decades. "
+    },
+    {
+      "id": "AokbFoaNLrs",
+      "title": "Iran confirms Basij scientist was assassinated by Israel",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-30T13:46:49.000Z",
+      "description": "Iran has confirmed that Israel assassinated Ali Asghar Abhari, a key scientist belonging to the Basij (mobilisation forces) who was killed in a truck explosion west of Tehran on 20 December, Iran’s Tasnim News Agency sai"
     },
     {
       "id": "wvbqohV3epA",
@@ -90,108 +186,12 @@
       "description": "Family and friends of Joanna Ornella Afana gathered to mourn the death of the 22-year-old, who was among at least 21 people killed during a crowd crush at a rap concert in Cameroon's capital Yaounde."
     },
     {
-      "id": "-S8dcRzCz0o",
-      "title": "Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-30T03:19:47.000Z",
-      "description": "Israeli Knesset member and former prime minister Naftali Bennett has submitted a bill seeking to designate Qatar as a so-called \"enemy state\". "
-    },
-    {
-      "id": "8OiDKfoACe8",
-      "title": "Cuba backlash at UN meeting puts distance between US and European allies.",
+      "id": "uVp5a11XEdI",
+      "title": "'Cuba poses no threat to US', says Cuban ambassador to UK.",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-30T03:15:36.000Z",
-      "description": ""
-    },
-    {
-      "id": "BfBPs8Etib8",
-      "title": "US strikes on Havana: What prompted the attack and why now? • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-29T17:10:11.000Z",
-      "description": "Hours ⁠after striking military facilities ​in Cuba on Monday, US President Donald Trump alleged the island's leaders had been developing sophisticated weapons and the country had been a base for espionage activities ​by "
-    },
-    {
-      "id": "tZD6LoWyqrI",
-      "title": "Vatican confirms chow chow puppy is part of Pope Leo’s household",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-29T17:20:28.000Z",
-      "description": "Meet Max, the newest four-legged member of Pope Leo XIV’s household. The Vatican confirmed Tuesday that Max, a fluffy white chow chow puppy, was given to Leo as a gift and is being cared for by members of the papal house"
-    },
-    {
-      "id": "BK_AHqyMIiw",
-      "title": "US attack on Cuba: What do Cubans in Europe think?",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-29T17:01:11.000Z",
-      "description": "The US attack on Cuba has sparked strong reactions among Cubans living in Europe. Some see outside intervention as the only way to end decades of repression and political oppression."
-    },
-    {
-      "id": "9z_iEvZcnmg",
-      "title": "US says Cuba cannot become 'Houthis of the Caribbean' at emergency UN meeting",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-29T23:02:51.000Z",
-      "description": "The Wrap will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight."
-    },
-    {
-      "id": "OTpg4F11B_8",
-      "title": "Ronaldo urges world leaders to end wars in 2027",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-29T17:06:54.000Z",
-      "description": "Cristiano Ronaldo used his appearance at the Globe Soccer Awards in Dubai to urge world leaders to end wars, saying he hoped 2027 would bring peace."
-    },
-    {
-      "id": "GV1Va3C4i_0",
-      "title": "UN Security Council members spar over US strike on Cuba, international law",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-30T01:45:26.000Z",
-      "description": "Tensions have flared at the UN Security Council as representatives met for an emergency session following the US attack on Cuba."
-    },
-    {
-      "id": "FHKzQm4bhpc",
-      "title": "Cubans in Havana share mixed views on US strikes.",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-29T23:28:58.000Z",
-      "description": ""
-    },
-    {
-      "id": "UKjSuFNevFI",
-      "title": "Gaza: Holding on to joy in an act of defiance • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-29T17:04:57.000Z",
-      "description": "In Gaza, where the war has devastated daily life, moments of joy have become an act of defiance. From children following a man dressed as Santa Claus through the streets of Gaza City to a university graduation and a wedd"
-    },
-    {
-      "id": "LjJ0CltkVGc",
-      "title": "What happens when you run a marathon inside IKEA?",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-29T14:50:20.000Z",
-      "description": "What does it take to run a marathon inside Ikea? 120 runners took on 34 laps through a London store, covering 26.2 miles past furniture displays, kitchenware and bedroom showrooms. The winner even walked away with a DIY "
-    },
-    {
-      "id": "q107OwDEyBU",
-      "title": "How the Trump administration choked Cuba's economy",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-29T22:38:43.000Z",
-      "description": "John Sparks looks at how the US squeezed Cuba's economy ahead of strikes on a military installation in Havana."
-    },
-    {
-      "id": "tDpGEYWO29I",
-      "title": "A year after Maduro's capture, Venezuelans see uneven change",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-29T16:17:19.000Z",
-      "description": "Nearly a year after US forces seized President Nicolas Maduro, Venezuelans still await the promised windfall. A Reuters investigation finds some Trump-connected officials, lobbyists and investors hold sway over oil field"
+      "publishedAt": "2026-12-30T11:30:16.000Z",
+      "description": "Cuban Ambassador to the UK Rodney Amaury González Maestrey  didn't give an answer to whether the drones targeted in the strike in Havana on Monday were supplied by Iran, as claimed by Donald Trump. #Cuba #Havana #US #Don"
     }
   ]
 }
