@@ -1,27 +1,22 @@
-14:14:47 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-14:14:47 collecting videos…
-14:14:47   video feed BBC News: 15 in feed, 5 kept
-14:14:47   video feed Al Jazeera English: 15 in feed, 5 kept
-14:14:47   video feed DW News: 15 in feed, 5 kept
-14:14:47   video feed FRANCE 24 English: 15 in feed, 5 kept
-14:14:47   video feed Sky News: 15 in feed, 5 kept
-14:14:47   video feed Reuters: 15 in feed, 5 kept
-14:14:47   video feed Associated Press: 15 in feed, 5 kept
-14:14:48 videos: saved 24
-14:14:48 collecting feeds…
-14:14:53 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-14:14:53 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-14:14:53 641 new items
-14:14:53 503 candidate stories
-14:14:53 categories needing stories: health, sports, entertainment, world, business, technology → reserved health
-14:14:53 writing: Doctors' phone habits reveal a more nuanced story about the effects of screen time (1 sources)
-14:14:54   source text: 5721 chars
-14:15:11 writer returned unusable output: { "headline": "Medical residency screen time study reveals nuanced mood links", "standfirst": "A recent study tracking medical interns' smartphone habits de
-14:15:11   skipped
-14:15:11 writing: Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire (6 sources)
-14:15:12   source text: 0 / 1996 / 3640 / 2821 chars
-14:15:26   too close to source wording — rewriting
-14:15:27 gemini gemini-3.5-flash-lite failed (503): {
+21:16:31 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+21:16:31 collecting videos…
+21:16:31   video feed BBC News: 15 in feed, 5 kept
+21:16:31   video feed Al Jazeera English: 15 in feed, 5 kept
+21:16:32   video feed DW News: 15 in feed, 5 kept
+21:16:32   video feed FRANCE 24 English: 15 in feed, 5 kept
+21:16:32   video feed Sky News: 15 in feed, 5 kept
+21:16:32   video feed Reuters: 15 in feed, 5 kept
+21:16:32   video feed Associated Press: 15 in feed, 5 kept
+21:16:32 videos: saved 24
+21:16:32 collecting feeds…
+21:16:38 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+21:16:38 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+21:16:38 699 new items
+21:16:39 530 candidate stories
+21:16:39 categories needing stories: health, sports, entertainment, world, business, technology → reserved health
+21:16:39 writing: High-intensity exercise improves young adults' mood and helps reduce symptoms of depression (1 sources)
+21:16:40   source text: 2961 chars
+21:16:41 gemini gemini-3.5-flash-lite failed (503): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -29,13 +24,9 @@
   }
 }
 
-14:15:34 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-14:16:27   ✓ published: /news/russia-and-ukraine-exchange-prisoners-as-major-strikes-precede-short/ [world] image: none
-14:16:27 done — 1 stories
+21:16:55   too close to source wording — rewriting
+21:17:03   skipped
+21:17:03 writing: The Best TV Pairs of 2026 (7 sources)
+21:17:04   source text: 7000 / 7000 / 4529 chars
+21:17:13   ✓ published: /news/a-historic-year-of-spaceflight-milestones-and-exploration/ [science] image: wikimedia via idea "Artemis II rocket launch"
+21:17:13 done — 1 stories
