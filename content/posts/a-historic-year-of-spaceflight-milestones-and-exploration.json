@@ -111,6 +111,9 @@
   "publishedAt": "2026-12-30T21:17:12.861Z",
   "updatedAt": "2026-12-30T21:17:12.861Z",
   "readingMinutes": 2,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178468968681745",
+    "sharedAt": "2026-12-30T21:20:25.761Z"
+  },
   "ogImage": "/og/a-historic-year-of-spaceflight-milestones-and-exploration.jpg"
 }
