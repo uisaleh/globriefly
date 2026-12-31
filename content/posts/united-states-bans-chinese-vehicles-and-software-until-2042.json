@@ -128,6 +128,9 @@
   "publishedAt": "2026-12-31T10:40:16.377Z",
   "updatedAt": "2026-12-31T10:40:16.377Z",
   "readingMinutes": 4,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178505406681745",
+    "sharedAt": "2026-12-31T10:43:49.452Z"
+  },
   "ogImage": "/og/united-states-bans-chinese-vehicles-and-software-until-2042.jpg"
 }

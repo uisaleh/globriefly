@@ -113,6 +113,9 @@
   "publishedAt": "2026-12-31T10:39:59.295Z",
   "updatedAt": "2026-12-31T10:39:59.295Z",
   "readingMinutes": 5,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178505304681745",
+    "sharedAt": "2026-12-31T10:43:28.027Z"
+  },
   "ogImage": "/og/crude-oil-markets-surge-as-washington-weighs-fresh-military-action.jpg"
 }
