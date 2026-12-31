@@ -99,6 +99,9 @@
   "publishedAt": "2026-12-31T02:33:56.621Z",
   "updatedAt": "2026-12-31T02:33:56.621Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178481850681745",
+    "sharedAt": "2026-12-31T02:37:34.178Z"
+  },
   "ogImage": "/og/kering-chief-executive-apologises-after-controversial-client-remarks.jpg"
 }

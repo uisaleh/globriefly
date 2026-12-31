@@ -124,6 +124,9 @@
   "publishedAt": "2026-12-31T02:34:18.209Z",
   "updatedAt": "2026-12-31T02:34:18.209Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178482030681745",
+    "sharedAt": "2026-12-31T02:37:56.053Z"
+  },
   "ogImage": "/og/cuba-rejects-us-demands-after-american-airstrikes-hit-havana.jpg"
 }
