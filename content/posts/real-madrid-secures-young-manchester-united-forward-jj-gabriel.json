@@ -110,6 +110,9 @@
   "publishedAt": "2026-12-31T18:39:19.589Z",
   "updatedAt": "2026-12-31T18:39:19.589Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178538814681745",
+    "sharedAt": "2026-12-31T18:42:34.288Z"
+  },
   "ogImage": "/og/real-madrid-secures-young-manchester-united-forward-jj-gabriel.jpg"
 }
