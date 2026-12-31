@@ -1,40 +1,26 @@
-10:39:31 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-10:39:31 collecting videos…
-10:39:31   video feed BBC News: 15 in feed, 5 kept
-10:39:31   video feed Al Jazeera English: 15 in feed, 5 kept
-10:39:31   video feed DW News: 15 in feed, 5 kept
-10:39:31   video feed FRANCE 24 English: 15 in feed, 5 kept
-10:39:31   video feed Sky News: 15 in feed, 5 kept
-10:39:31   video feed Reuters: 15 in feed, 5 kept
-10:39:31   video feed Associated Press: 15 in feed, 5 kept
-10:39:31 videos: saved 24
-10:39:31 collecting feeds…
-10:39:34 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-10:39:34 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-10:39:34 555 new items
-10:39:35 417 candidate stories
-10:39:35 categories needing stories: politics, technology, health, sports, entertainment, business → reserved politics
-10:39:35 writing: Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years (4 sources)
-10:39:35   source text: 2672 / 2391 / 0 / 0 chars
-10:39:40   too close to source wording — rewriting
-10:39:43 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-10:40:02   ✓ published: /news/crude-oil-markets-surge-as-washington-weighs-fresh-military-action/ [politics] image: openverse via idea "oil tanker ship"
-10:40:02 writing: Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years (7 sources)
-10:40:03   source text: 3986 / 3074 / 2457 chars
-10:40:03 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-10:40:18   ✓ published: /news/united-states-bans-chinese-vehicles-and-software-until-2042/ [world] image: openverse via idea "Donald Trump"
-10:40:18 done — 2 stories
+18:38:48 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+18:38:48 collecting videos…
+18:38:48   video feed BBC News: 15 in feed, 5 kept
+18:38:48   video feed Al Jazeera English: 15 in feed, 5 kept
+18:38:48   video feed DW News: 15 in feed, 5 kept
+18:38:48   video feed FRANCE 24 English: 15 in feed, 5 kept
+18:38:48   video feed Sky News: 15 in feed, 5 kept
+18:38:48   video feed Reuters: 15 in feed, 5 kept
+18:38:48   video feed Associated Press: 15 in feed, 5 kept
+18:38:48 videos: saved 24
+18:38:48 collecting feeds…
+18:38:52 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+18:38:52 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+18:38:52 606 new items
+18:38:53 455 candidate stories
+18:38:53 categories needing stories: technology, health, sports, entertainment, politics, business → reserved technology
+18:38:53 writing: Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions (2 sources)
+18:38:53   source text: 2027 / 0 chars
+18:38:59   too close to source wording — rewriting
+18:39:04 writer returned unusable output: { "headline": "California social media restrictions for minors withstand legal challenge", "standfirst": "Major technology firms failed to halt a new Califo
+18:39:04   skipped
+18:39:04 writing: Three New Year’s resolutions for the Packers (5 sources)
+18:39:05   source text: 5835 / 7000 / 2877 chars
+18:39:10   too close to source wording — rewriting
+18:39:21   ✓ published: /news/real-madrid-secures-young-manchester-united-forward-jj-gabriel/ [sports] image: openverse via name "Real Madrid"
+18:39:21 done — 1 stories

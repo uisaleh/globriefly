@@ -1,17 +1,5 @@
 {
   "urls": {
-    "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html": 1798134073816,
-    "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/": 1798134073816,
-    "https://thehill.com/policy/international/6301082-singapore-to-charge-megaspeed/": 1798134073816,
-    "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/": 1798134073816,
-    "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss": 1798134089370,
-    "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss": 1798134089370,
-    "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747": 1798134089370,
-    "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns": 1798134089370,
-    "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/": 1798134089370,
-    "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears": 1798134089370,
-    "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/": 1798134089370,
-    "https://www.channelnewsasia.com/world/meta-ordered-halt-sales-smart-glasses-in-netherlands-6736061": 1798134089370,
     "https://thehill.com/homenews/campaign/6301747-john-mcentee-nick-fuentes/": 1798152437592,
     "https://timesofindia.indiatimes.com/world/us/ex-trump-aide-john-mcentee-refuses-to-disavow-nick-fuentes-support-its-america-you-can-tell-edgy-jokes-its-ok/articleshow/137027094.cms": 1798152437592,
     "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html": 1798152446250,
@@ -222,11 +210,16 @@
     "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss": 1798713615966,
     "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/": 1798713615966,
     "https://www.thehindu.com/news/international/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/article71875274.ece": 1798713615966,
-    "https://www.channelnewsasia.com/world/trump-signs-legislation-ban-chinese-cars-least-2042-6744106": 1798713615966
+    "https://www.channelnewsasia.com/world/trump-signs-legislation-ban-chinese-cars-least-2042-6744106": 1798713615966,
+    "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html": 1798742344935,
+    "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/": 1798742344935,
+    "https://sports.yahoo.com/nfl/articles/three-resolutions-packers-182115666.html": 1798742358712,
+    "\n                                                https://www.cbssports.com/college-football/news/college-football-new-year-resolutions-every-team-2027/\n                    ": 1798742358712,
+    "https://variety.com/2026/film/box-office/dune-part-three-opens-third-china-leads-new-years-day-presales-1236987020/": 1798742358712,
+    "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss": 1798742358712,
+    "https://www.billboard.com/music/pop/greatest-pop-stars-podcast-new-years-resolutions-2027-1236415420/": 1798742358712
   },
   "fps": {
-    "bring-charges-criminal-megaspeed-singapore": 1798134073816,
-    "court-dutch-fears-glasses-halt-meta-orders-privacy": 1798134089370,
     "fuentes-mcentee-support-welcome": 1798152437592,
     "bombing-funeral-kills-least-pakistan-suicide": 1798152446250,
     "astronauts-begin-christmas-cooling-eve-fix-fluid-iss": 1798167783841,
@@ -270,6 +263,8 @@
     "apologizes-ceo-clients-cows-kering-like-luca-meo": 1798684430653,
     "airstrike-before-cuba-kneel-never-vows-wake": 1798684456803,
     "annual-biggest-gain-heads-iran-jump-major-oil": 1798713598769,
-    "banning-bill-cars-chinese-next-signs-trump-years": 1798713615966
+    "banning-bill-cars-chinese-next-signs-trump-years": 1798713615966,
+    "block-california-google-judge-meta-move-rejects-restrictions": 1798742344935,
+    "packers-resolutions-three-year": 1798742358712
   }
 }
