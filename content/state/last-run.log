@@ -1,25 +1,40 @@
-02:33:41 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-02:33:41 collecting videos…
-02:33:41   video feed BBC News: 15 in feed, 5 kept
-02:33:41   video feed Al Jazeera English: 15 in feed, 5 kept
-02:33:41   video feed DW News: 15 in feed, 5 kept
-02:33:41   video feed FRANCE 24 English: 15 in feed, 5 kept
-02:33:41   video feed Sky News: 15 in feed, 5 kept
-02:33:41   video feed Reuters: 15 in feed, 5 kept
-02:33:41   video feed Associated Press: 15 in feed, 5 kept
-02:33:41 videos: saved 24
-02:33:41 collecting feeds…
-02:33:44 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-02:33:44 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-02:33:44 596 new items
-02:33:45 460 candidate stories
-02:33:45 categories needing stories: business, technology, health, sports, entertainment, world → reserved business
-02:33:45 writing: Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked ‘Like Cows’ (2 sources)
-02:33:45   source text: 3648 / 0 chars
-02:34:11   ✓ published: /news/kering-chief-executive-apologises-after-controversial-client-remarks/ [business] image: openverse via name "Gucci"
-02:34:11 writing: Cuba vows never to ‘kneel’ before U.S. in wake of airstrike (4 sources)
-02:34:11   source text: 5539 / 4701 / 1550 chars
-02:34:19   ✓ published: /news/cuba-rejects-us-demands-after-american-airstrikes-hit-havana/ [world] image: openverse via idea "Miguel Diaz-Canel Cuba"
-02:34:19 writing explainer for: Cuba vows never to ‘kneel’ before U.S. in wake of airstrike
-02:34:23   ✓ explainer: /news/why-are-tensions-escalating-between-the-united-states-and-cuba/
-02:34:23 done — 2 stories
+10:39:31 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+10:39:31 collecting videos…
+10:39:31   video feed BBC News: 15 in feed, 5 kept
+10:39:31   video feed Al Jazeera English: 15 in feed, 5 kept
+10:39:31   video feed DW News: 15 in feed, 5 kept
+10:39:31   video feed FRANCE 24 English: 15 in feed, 5 kept
+10:39:31   video feed Sky News: 15 in feed, 5 kept
+10:39:31   video feed Reuters: 15 in feed, 5 kept
+10:39:31   video feed Associated Press: 15 in feed, 5 kept
+10:39:31 videos: saved 24
+10:39:31 collecting feeds…
+10:39:34 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+10:39:34 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+10:39:34 555 new items
+10:39:35 417 candidate stories
+10:39:35 categories needing stories: politics, technology, health, sports, entertainment, business → reserved politics
+10:39:35 writing: Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years (4 sources)
+10:39:35   source text: 2672 / 2391 / 0 / 0 chars
+10:39:40   too close to source wording — rewriting
+10:39:43 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+10:40:02   ✓ published: /news/crude-oil-markets-surge-as-washington-weighs-fresh-military-action/ [politics] image: openverse via idea "oil tanker ship"
+10:40:02 writing: Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years (7 sources)
+10:40:03   source text: 3986 / 3074 / 2457 chars
+10:40:03 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+10:40:18   ✓ published: /news/united-states-bans-chinese-vehicles-and-software-until-2042/ [world] image: openverse via idea "Donald Trump"
+10:40:18 done — 2 stories

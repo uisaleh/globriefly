@@ -1,12 +1,5 @@
 {
   "urls": {
-    "https://www.nytimes.com/2026/12/24/technology/personaltech/have-you-found-these-features-in-your-phones-web-browser.html": 1798107014097,
-    "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/": 1798107079166,
-    "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use": 1798107079166,
-    "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss": 1798107079166,
-    "https://www.japantimes.co.jp/business/2026/12/24/tech/spacex-starlink-ukraine-drone/": 1798107079166,
-    "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss": 1798107079166,
-    "https://www.scmp.com/news/world/russia-central-asia/article/3379179/spacex-says-it-slowed-starlink-ukraine-over-unauthorised-drone-use": 1798107079166,
     "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html": 1798134073816,
     "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/": 1798134073816,
     "https://thehill.com/policy/international/6301082-singapore-to-charge-megaspeed/": 1798134073816,
@@ -217,10 +210,21 @@
     "https://www.japantimes.co.jp/news/2026/12/31/world/cuba-us-airstrike/": 1798684456803,
     "https://www.channelnewsasia.com/world/cuba-never-kneel-us-airstrike-6743576": 1798684456803,
     "https://www.thehindu.com/news/international/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike/article71874007.ece": 1798684456803,
-    "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss": 1798684456803
+    "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss": 1798684456803,
+    "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html": 1798713598769,
+    "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss": 1798713598769,
+    "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/": 1798713598769,
+    "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html": 1798713598769,
+    "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html": 1798713615966,
+    "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill": 1798713615966,
+    "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece": 1798713615966,
+    "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf": 1798713615966,
+    "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss": 1798713615966,
+    "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/": 1798713615966,
+    "https://www.thehindu.com/news/international/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/article71875274.ece": 1798713615966,
+    "https://www.channelnewsasia.com/world/trump-signs-legislation-ban-chinese-cars-least-2042-6744106": 1798713615966
   },
   "fps": {
-    "connection-drone-due-spacex-starlink-throttled-ukraine-unauthorized": 1798107079166,
     "bring-charges-criminal-megaspeed-singapore": 1798134073816,
     "court-dutch-fears-glasses-halt-meta-orders-privacy": 1798134089370,
     "fuentes-mcentee-support-welcome": 1798152437592,
@@ -264,6 +268,8 @@
     "adults-depression-exercise-helps-high-improves-intensity-mood": 1798665423599,
     "2026-best-pairs": 1798665432344,
     "apologizes-ceo-clients-cows-kering-like-luca-meo": 1798684430653,
-    "airstrike-before-cuba-kneel-never-vows-wake": 1798684456803
+    "airstrike-before-cuba-kneel-never-vows-wake": 1798684456803,
+    "annual-biggest-gain-heads-iran-jump-major-oil": 1798713598769,
+    "banning-bill-cars-chinese-next-signs-trump-years": 1798713615966
   }
 }
