@@ -1,0 +1,110 @@
+{
+  "slug": "why-are-tensions-escalating-between-the-united-states-and-cuba",
+  "status": "published",
+  "type": "explainer",
+  "category": "world",
+  "region": "Americas",
+  "headline": "Why are tensions escalating between the United States and Cuba?",
+  "standfirst": "Following a rare U.S. airstrike on Havana, Cuban leadership vows defiance while international bodies call for calm.",
+  "keyPoints": [
+    "The U.S. military launched an airstrike targeting a naval shipyard in Havana.",
+    "Washington claimed the facility housed security threats including drones and torpedoes.",
+    "Cuban President Miguel Diaz-Canel denied the weapons allegations and vowed defiance.",
+    "The strike drew international criticism from the UN, China, Russia, and European allies."
+  ],
+  "sections": [
+    {
+      "heading": "What sparked the sudden military confrontation?",
+      "paragraphs": [
+        "Tensions between Washington and Havana escalated sharply following a direct U.S. military strike on a naval shipyard in the Cuban capital. The bombing marked the first direct military action against the island nation since the failed Bay of Pigs invasion decades ago. U.S. officials defended the operation by claiming the targeted facilities were being used to develop offensive drones and advanced weaponry that posed a security threat close to American shores.",
+        "In the wake of the attack, Cuban President Miguel Diaz-Canel delivered a defiant response on state-run radio. He rejected the U.S. allegations, insisting that the targeted sites included peaceful manufacturing assembly plants for household goods and that the equipment in question posed no danger. Diaz-Canel declared that his government would never surrender or bow to foreign pressure."
+      ]
+    },
+    {
+      "heading": "What are the broader political demands?",
+      "paragraphs": [
+        "The Trump administration has made it clear that it expects a fundamental change in Cuba, aiming for an end to the communist ruling authority that has governed the island for decades. U.S. Secretary of State Marco Rubio stated during a meeting with regional leaders in Florida that Washington's ultimate goal is to see democratic elections and self-determination for the Cuban people.",
+        "Despite the aggressive posture, diplomatic channels have not entirely closed. U.S. officials indicated that backchannel communications were underway with figures in Havana, though details of any potential agreement remain scarce. Meanwhile, domestic security inside Cuba has tightened, with armed police patrols visible across the capital."
+      ]
+    },
+    {
+      "heading": "How has the international community reacted?",
+      "paragraphs": [
+        "The U.S. military action triggered swift global condemnation and an emergency meeting of the United Nations Security Council. Traditional critics of Washington, including China and Russia, condemned the airstrike, while several U.S. allies, such as Britain and Germany, questioned the legality of the intervention under international law.",
+        "United Nations Secretary-General Antonio Guterres urged all parties to exercise maximum restraint to prevent further military escalation. Pope Leo XIV also weighed in, calling for mutual respect for national sovereignty and encouraging both Washington and Havana to engage in sincere and constructive dialogue to resolve their long-standing differences."
+      ]
+    }
+  ],
+  "highlight": "The first direct military attack on Cuba since 1961's failed CIA-backed Bay of Pigs invasion ramped up months of US pressure to cripple the island's economy and overturn its government.",
+  "timeline": [
+    {
+      "when": "December 28, 2026",
+      "what": "U.S. forces launch an airstrike against a naval shipyard and industrial complex in Havana."
+    },
+    {
+      "when": "December 30, 2026",
+      "what": "Cuban President Miguel Diaz-Canel publicly vows that his country will never kneel before the U.S."
+    }
+  ],
+  "tags": [
+    "Cuba",
+    "United States",
+    "Havana",
+    "Miguel Diaz-Canel",
+    "Donald Trump",
+    "geopolitics"
+  ],
+  "socialSummary": "Discover why U.S.-Cuba tensions have reached a boiling point after a rare airstrike on Havana and a defiant response from local leaders.",
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg/1920px-Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "View of Vedado, Havana, Cuba",
+    "credit": "Flickr User: Kuhnmi / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana,_Cuba.jpg",
+    "license": "CC BY 2.0",
+    "provider": "wikimedia",
+    "query": "Havana skyline Cuba",
+    "matchedBy": "idea"
+  },
+  "imageSearch": {
+    "query": "Havana skyline Cuba",
+    "names": [
+      "Cuba",
+      "Havana",
+      "Miguel Diaz-Canel",
+      "Donald Trump"
+    ],
+    "subject": "historic waterfront buildings in Havana"
+  },
+  "sources": [
+    {
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/31/world/cuba-us-airstrike/"
+    },
+    {
+      "name": "CNA",
+      "url": "https://www.channelnewsasia.com/world/cuba-never-kneel-us-airstrike-6743576"
+    },
+    {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike/article71874007.ece"
+    },
+    {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "sourceTitles": [
+    "Cuba vows never to ‘kneel’ before U.S. in wake of airstrike",
+    "Cuba vows never to 'kneel' before US in wake of airstrike",
+    "Cuba vows never to ‘kneel’ before U.S. in wake of airstrike",
+    "Cuba 'will not kneel before the empire', President Díaz-Canel says"
+  ],
+  "sourceCount": 4,
+  "importance": 8,
+  "breaking": false,
+  "publishedAt": "2026-12-31T02:34:22.712Z",
+  "updatedAt": "2026-12-31T02:34:22.712Z",
+  "readingMinutes": 2,
+  "facebook": null,
+  "ogImage": "/og/why-are-tensions-escalating-between-the-united-states-and-cuba.jpg"
+}

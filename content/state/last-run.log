@@ -1,32 +1,25 @@
-21:16:31 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-21:16:31 collecting videos…
-21:16:31   video feed BBC News: 15 in feed, 5 kept
-21:16:31   video feed Al Jazeera English: 15 in feed, 5 kept
-21:16:32   video feed DW News: 15 in feed, 5 kept
-21:16:32   video feed FRANCE 24 English: 15 in feed, 5 kept
-21:16:32   video feed Sky News: 15 in feed, 5 kept
-21:16:32   video feed Reuters: 15 in feed, 5 kept
-21:16:32   video feed Associated Press: 15 in feed, 5 kept
-21:16:32 videos: saved 24
-21:16:32 collecting feeds…
-21:16:38 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-21:16:38 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-21:16:38 699 new items
-21:16:39 530 candidate stories
-21:16:39 categories needing stories: health, sports, entertainment, world, business, technology → reserved health
-21:16:39 writing: High-intensity exercise improves young adults' mood and helps reduce symptoms of depression (1 sources)
-21:16:40   source text: 2961 chars
-21:16:41 gemini gemini-3.5-flash-lite failed (503): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-21:16:55   too close to source wording — rewriting
-21:17:03   skipped
-21:17:03 writing: The Best TV Pairs of 2026 (7 sources)
-21:17:04   source text: 7000 / 7000 / 4529 chars
-21:17:13   ✓ published: /news/a-historic-year-of-spaceflight-milestones-and-exploration/ [science] image: wikimedia via idea "Artemis II rocket launch"
-21:17:13 done — 1 stories
+02:33:41 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+02:33:41 collecting videos…
+02:33:41   video feed BBC News: 15 in feed, 5 kept
+02:33:41   video feed Al Jazeera English: 15 in feed, 5 kept
+02:33:41   video feed DW News: 15 in feed, 5 kept
+02:33:41   video feed FRANCE 24 English: 15 in feed, 5 kept
+02:33:41   video feed Sky News: 15 in feed, 5 kept
+02:33:41   video feed Reuters: 15 in feed, 5 kept
+02:33:41   video feed Associated Press: 15 in feed, 5 kept
+02:33:41 videos: saved 24
+02:33:41 collecting feeds…
+02:33:44 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+02:33:44 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+02:33:44 596 new items
+02:33:45 460 candidate stories
+02:33:45 categories needing stories: business, technology, health, sports, entertainment, world → reserved business
+02:33:45 writing: Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked ‘Like Cows’ (2 sources)
+02:33:45   source text: 3648 / 0 chars
+02:34:11   ✓ published: /news/kering-chief-executive-apologises-after-controversial-client-remarks/ [business] image: openverse via name "Gucci"
+02:34:11 writing: Cuba vows never to ‘kneel’ before U.S. in wake of airstrike (4 sources)
+02:34:11   source text: 5539 / 4701 / 1550 chars
+02:34:19   ✓ published: /news/cuba-rejects-us-demands-after-american-airstrikes-hit-havana/ [world] image: openverse via idea "Miguel Diaz-Canel Cuba"
+02:34:19 writing explainer for: Cuba vows never to ‘kneel’ before U.S. in wake of airstrike
+02:34:23   ✓ explainer: /news/why-are-tensions-escalating-between-the-united-states-and-cuba/
+02:34:23 done — 2 stories

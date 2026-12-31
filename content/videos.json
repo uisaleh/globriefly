@@ -1,53 +1,109 @@
 {
-  "updatedAt": "2026-12-30T21:16:32.123Z",
+  "updatedAt": "2026-12-31T02:33:41.982Z",
   "videos": [
     {
-      "id": "1QGrQGT1CsQ",
-      "title": "How Cubans might respond to further US attacks",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-30T20:45:36.000Z",
-      "description": "US President Donald Trump is stepping up pressure on Cuba, hinting at further military action and vowing to drive communism out of the Western hemisphere. But how is Cuba's leadership responding? Would ordinary Cubans we"
+      "id": "REW4ksMPmCM",
+      "title": "Rio de Janeiro faces scorching heat and power cuts ahead of New Year’s Eve",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-31T02:00:07.000Z",
+      "description": "Rio de Janeiro continued to sizzle on Wednesday as a punishing heatwave drove up temperatures, causing power cuts across the metropolitan area as it geared up for its renowned New Years’ Eve celebrations. The heatwave, d"
     },
     {
-      "id": "zqjmJarnwIc",
-      "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+      "id": "agqNGqEP0_I",
+      "title": "California hit with record breaking storm, impacting millions",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-30T20:45:34.000Z",
-      "description": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaza. Meanwhile, children face freezing conditions in displacement tents, while arrests, settler violen"
+      "publishedAt": "2026-12-31T01:45:03.000Z",
+      "description": "A powerful winter storm is battering California, bringing blizzards and flash floods. More than 80cm (2.6 feet) of snow fell in just 12 hours at one ski resort, while rising floodwaters forced evacuations elsewhere. Al J"
     },
     {
-      "id": "7debvk8ATxM",
-      "title": "Boss of Gucci owner apologises after saying they “milk” big spenders like cows.",
+      "id": "HCNr9YKWH_M",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid'.",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-30T20:45:16.000Z",
+      "publishedAt": "2026-12-31T01:15:20.000Z",
       "description": ""
     },
     {
-      "id": "a8zz6nMB7RQ",
-      "title": "Water rushes through Argentine streets as heavy rain hits",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-30T20:13:58.000Z",
-      "description": "Streets were flooded in the central Argentine city of Cordoba, due to an intense rainstorm that brought thunder, hail and damage."
+      "id": "13AmyAw16QQ",
+      "title": "German town gives Canada a new Lake Ontario",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-31T00:27:03.000Z",
+      "description": "Trump renamed Lake Ontario Lake America. Germany's response? Give Canada a spare."
     },
     {
-      "id": "PF6oII4fIPg",
-      "title": "Family sentenced for neglecting dozens of dogs kept in 'filthy and squalid' conditions",
+      "id": "bOhO5U7pGQY",
+      "title": "Meet the New Year Honours recipients",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-30T20:02:03.000Z",
-      "description": "A senior social worker and his wife have been given suspended prison sentences after 84 dogs and a host of other animals were kept in an isolated cottage in Doncaster."
+      "publishedAt": "2026-12-30T23:57:41.000Z",
+      "description": "Wallace And Gromit creator Nick Park has been knighted in the New Year Honours, with Strictly judge Shirley Ballas and DJ Goldie also recognised."
     },
     {
-      "id": "CCuJ3Mft4eE",
-      "title": "Times Square ball drop tested ahead of New Year’s Eve celebrations",
+      "id": "hTFUEFHkeWU",
+      "title": "Judge rejects jury sequestration for Lindsay Clancy retrial",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-30T22:04:18.000Z",
+      "description": "A Massachusetts judge rejected prosecutors' requests to sequester jurors in a hotel without access to the news or social media during Lindsay Clancy's upcoming murder retrial. He also barred spectators from wearing pink "
+    },
+    {
+      "id": "e4DOLvXbFso",
+      "title": "South Africans voice solidarity after US strikes on Cuba • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-30T21:57:18.000Z",
+      "description": "First, South Africans have turned out again in support of Cuba to voice their anger over the Trump administration's airstrikes on the Caribbean country. A top figure from the ANC says that speaking up may further strain "
+    },
+    {
+      "id": "EtS5tBrEcdg",
+      "title": "Fidel Castro's daughter says US strikes should make Cuba’s leaders feel 'not invincible'",
       "channel": "Associated Press",
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-30T19:57:01.000Z",
-      "description": "Organizers tested New York’s iconic ball drop on Wednesday ahead of New Year’s Eve celebrations in Times Square. The ball features 5,280 Waterford crystals of three different sizes, with LED lights fitted beneath them."
+      "publishedAt": "2026-12-30T23:10:00.000Z",
+      "description": "The daughter of late Cuban leader Fidel Castro, Alina Fernandez, says she hopes the island leaders no longer feel 'invincible' following U.S. airstrikes on a naval shipyard in Cuba’s capital. "
+    },
+    {
+      "id": "D9dA2FXdMZ8",
+      "title": "Israel strikes bus near Tripoli as Lebanon denies Hezbollah weapons claim",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-31T01:30:12.000Z",
+      "description": "The Lebanese army has denied a claim by Israel that a bus it targetted by a strike was carrying weapons destined for Hezbollah"
+    },
+    {
+      "id": "6Wjsspf4D8U",
+      "title": "Two fighter jets catch fire after collision at Arizona airport.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-30T22:00:03.000Z",
+      "description": ""
+    },
+    {
+      "id": "R4DMFa2qU0I",
+      "title": "How young innovators are taking on Delhi's toxic air",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-30T22:40:33.000Z",
+      "description": "Delhi's air pollution has prompted two teenage cousins to develop a low-cost classroom air purifier. Another young innovator is working on bio-based filters using materials such as wool, cotton, and charcoal. Their ideas"
+    },
+    {
+      "id": "I9QN78n1QvU",
+      "title": "What's next for Trump and the Cuba crisis?",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-30T23:22:08.000Z",
+      "description": "\"Trump likes beachfront resorts - and that is what Cuba has.\""
+    },
+    {
+      "id": "4VjJFjyo9sw",
+      "title": "NYPD sees no credible threats to Times Square on New Year's Eve",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-30T21:33:26.000Z",
+      "description": "New York City will deploy thousands of police officers and specialized units around Times Square for New Year's Eve, with about 1 million people expected."
     },
     {
       "id": "ed6PAIjTTFk",
@@ -58,52 +114,52 @@
       "description": "As drone attacks become an increasingly serious threat on the battlefield, Russian and Ukrainian forces are moving underground, building artillery positions, training camps and field hospitals deep beneath the earth's su"
     },
     {
-      "id": "biJ2mmAwZNM",
-      "title": "Russia and Ukraine swap 700 prisoners amid ongoing hostilities",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-30T19:19:39.000Z",
-      "description": "A rare sign of cooperation between Russia and Ukraine amid continuing hostilities. Both sides have exchanged 350 prisoners of war, with thousands more potentially set to return home. The United States and United Arab Emi"
+      "id": "7oZHjrq4qmA",
+      "title": "Gambia was a safe haven for vultures. Now they are turning up dead without their heads",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-30T22:30:25.000Z",
+      "description": "Gambia has long been a safe haven for critically endangered hooded vultures. Now the birds are being poisoned and beheaded to supply an illegal trade in their body parts, prized by some for their supposed powers to bring"
     },
     {
-      "id": "ZXry-kUP7iA",
-      "title": "Greece to ban social media for children under 15",
+      "id": "1JNyzHo4XvQ",
+      "title": "Al Jazeera journalist killed in drone strike on hotel in eastern Sudan",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-30T20:25:57.000Z",
-      "description": "Greece is moving to restrict social media access for children under the age of 15, targeting platforms including TikTok, Instagram and YouTube. Under the proposed legislation, social media companies would be required to "
+      "publishedAt": "2026-12-31T00:57:23.000Z",
+      "description": "Al Jazeera cameraman Al-Tayeb Hassan has been killed in a drone strike in Sudan, targeting a hotel in the city of Gadarif - that's in the southeast of the country."
     },
     {
-      "id": "Ee1IBHy2lCA",
-      "title": "Houseboat floats to Boston airport during storm.",
+      "id": "7debvk8ATxM",
+      "title": "Boss of Gucci owner apologises after saying they “milk” big spenders like cows.",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-30T20:00:36.000Z",
+      "publishedAt": "2026-12-30T20:45:16.000Z",
       "description": ""
     },
     {
-      "id": "Eb6KKaN8xzY",
-      "title": "Madrid dog walk raises awareness of animal abandonment",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-30T19:05:15.000Z",
-      "description": "Madrid's streets filled with wagging tails as dogs and their owners took part in the traditional Sanperrestre walk to raise awareness about animal abandonment."
+      "id": "hdyNG2e2uwU",
+      "title": "Is it time for Germany to ban fireworks?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-30T22:19:10.000Z",
+      "description": "Every New Year's Eve, fireworks in Germany cause serious injuries, including among children, while emergency workers face attacks from revellers. With nearly two-thirds of Germans backing a nationwide ban, is it time to "
     },
     {
-      "id": "n5JqLsm44KQ",
-      "title": "Live from Havana as Trump says Iran could have supplied Cuba with drones",
+      "id": "Ghi1nQsWBkU",
+      "title": "The Wrap",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-30T19:09:39.000Z",
-      "description": "Watch live from Cuba's capital after US launched airstrikes, leading to the most dramatic rupture in relations between the two countries in decades. "
+      "publishedAt": "2026-12-30T23:03:03.000Z",
+      "description": "The Wrap will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight."
     },
     {
-      "id": "1sNOL2zVMlc",
-      "title": "Can Congress push back on Trump over Cuba?",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-30T19:24:58.000Z",
-      "description": "Congress is preparing to challenge President Donald Trump over the U.S. military action in Cuba. Incoming Democratic leaders plan to push legislation to limit the president’s military powers, scrutinize Pentagon funding "
+      "id": "a8zz6nMB7RQ",
+      "title": "Water rushes through Argentine streets as heavy rain hits",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-30T20:13:58.000Z",
+      "description": "Streets were flooded in the central Argentine city of Cordoba, due to an intense rainstorm that brought thunder, hail and damage."
     },
     {
       "id": "VSq-AzzA-R4",
@@ -114,46 +170,6 @@
       "description": "In Madagascar, police have stepped up security in the capital, Antananarivo, ahead of the end-of-year holidays, when urban crime traditionally rises as people seek quick cash to finance the festivities. A major operation"
     },
     {
-      "id": "zGKRbLrdB7I",
-      "title": "How Cuba's economy became dependent on the US",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-30T16:58:23.000Z",
-      "description": "Even before the US launched strikes on Cuba, Washington was already reshaping the island's economy. How did Cuba involuntarily end up with the United States as its biggest trading partner? #dwbusiness"
-    },
-    {
-      "id": "E_Ji8eLjo7I",
-      "title": "Gaza 2023: Naming a Genocide",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-30T20:00:25.000Z",
-      "description": "“The word ‘massacre’ didn’t fit anymore.”"
-    },
-    {
-      "id": "jQzc_DncTY8",
-      "title": "Destruction as car crashes through Colorado craft store.",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-30T19:30:29.000Z",
-      "description": "Three people suffered minor injuries after a car crashed into a craft shop in Colorado. Police are investigating whether the 80-year-old driver, who was unharmed, experienced a medical episode. #Colorado #US #Drone #Whea"
-    },
-    {
-      "id": "wgACfhpa5Cg",
-      "title": "‘Not true’: Panama's president rejects Trump's $1 Panama Canal claim",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-30T19:00:18.000Z",
-      "description": "Panama's President Jose Raul Mulino rejected Donald Trump's claim that Panama bought the Panama Canal for $1, interjecting \"that is not true,\" during a Shield of the Americas meeting in Florida."
-    },
-    {
-      "id": "NisG2V_Eo5Q",
-      "title": "Russia launches missile and drone attack on Ukraine just hours before New Year ceasefire",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-30T11:35:17.000Z",
-      "description": "Russia has launched a missile and drone attack on Ukraine just hours before a New Year ceasefire was due to start. "
-    },
-    {
       "id": "aR0jcSROA8Y",
       "title": "Police in Italy detonate several tons of illegal fireworks",
       "channel": "Associated Press",
@@ -162,36 +178,20 @@
       "description": "Italian border police seized several tons of illegal fireworks and detonated them on a pier at the southern port of Gioia Tauro in December. Italian police regularly seize fireworks, pyrotechnic products and firecrackers"
     },
     {
-      "id": "zqHnTifNMRc",
-      "title": "China embraces the skiing boom • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-30T13:37:21.000Z",
-      "description": "Skiing is rapidly gaining popularity in China, with the government actively promoting the sport as part of an effort to encourage more citizens to take to the slopes and boost the country's performance in international c"
-    },
-    {
-      "id": "_5PbwUgkb1Q",
-      "title": "GeoGuess: Follow the clues and figure out this place!",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-30T16:00:03.000Z",
-      "description": "It's time for a riddle! Have you been following the news? Then you might be able to guess this geopolitical hotspot that's been making headlines in 2026."
-    },
-    {
-      "id": "H2wROtPgb98",
-      "title": "Tourist bypasses security and parachutes from Tower of Pisa",
+      "id": "zqjmJarnwIc",
+      "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-30T14:04:46.000Z",
-      "description": "A man used a standard admission ticket to enter the Leaning Tower of Pisa before bypassing internal safety barriers and parachuting from an upper level, landing safely on the lawn below. Police later tracked him down, se"
+      "publishedAt": "2026-12-30T20:45:34.000Z",
+      "description": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaza. Meanwhile, children face freezing conditions in displacement tents, while arrests, settler violen"
     },
     {
-      "id": "xNprT8uuWk0",
-      "title": "Google’s secret AI code was just stolen. What now?",
+      "id": "Ee1IBHy2lCA",
+      "title": "Houseboat floats to Boston airport during storm.",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-30T19:00:15.000Z",
-      "description": "Google said on Tuesday that hackers have stolen copies of the code behind two of its cutting-edge AI models after a cyber-security breach over Christmas."
+      "publishedAt": "2026-12-30T20:00:36.000Z",
+      "description": ""
     }
   ]
 }
