@@ -107,6 +107,9 @@
   "publishedAt": "2027-01-01T23:30:25.406Z",
   "updatedAt": "2027-01-01T23:30:25.406Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178624656681745",
+    "sharedAt": "2027-01-01T23:34:01.091Z"
+  },
   "ogImage": "/og/regional-tensions-rise-as-washington-and-tehran-trade-fresh-warnings.jpg"
 }
