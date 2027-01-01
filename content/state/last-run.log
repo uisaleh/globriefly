@@ -1,26 +1,25 @@
-00:22:40 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-00:22:40 collecting videos…
-00:22:40   video feed BBC News: 15 in feed, 5 kept
-00:22:40   video feed Al Jazeera English: 15 in feed, 5 kept
-00:22:40   video feed DW News: 15 in feed, 5 kept
-00:22:40   video feed FRANCE 24 English: 15 in feed, 5 kept
-00:22:40   video feed Sky News: 15 in feed, 5 kept
-00:22:40   video feed Reuters: 15 in feed, 5 kept
-00:22:40   video feed Associated Press: 15 in feed, 5 kept
-00:22:40 videos: saved 24
-00:22:40 collecting feeds…
-00:22:42 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-00:22:42 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-00:22:42 525 new items
-00:22:43 382 candidate stories
-00:22:43 categories needing stories: technology, science, health, entertainment, politics, business, sports → reserved technology
-00:22:43 writing: Are Googlebooks powerful enough to replace your daily laptop? (1 sources)
-00:22:43   source text: 5561 chars
-00:22:51   ✓ published: /news/evaluating-googlebooks-as-daily-laptop-alternatives/ [technology] image: wikimedia via idea "Dell XPS laptop"
-00:22:51 writing: Trump announces Lee Zeldin as acting U.S. Ambassador to the UN (6 sources)
-00:22:51   source text: 1344 / 1649 / 2880 chars
-00:22:58   too close to source wording — rewriting
-00:23:06   skipped
-00:23:06 writing explainer for: Are Googlebooks powerful enough to replace your daily laptop?
-00:23:11   ✓ explainer: /news/can-googlebooks-truly-replace-your-everyday-laptop/
-00:23:11 done — 1 stories
+08:07:58 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+08:07:58 collecting videos…
+08:07:58   video feed BBC News: 15 in feed, 5 kept
+08:07:58   video feed Al Jazeera English: 15 in feed, 5 kept
+08:07:58   video feed DW News: 15 in feed, 5 kept
+08:07:58   video feed FRANCE 24 English: 15 in feed, 5 kept
+08:07:58   video feed Sky News: 15 in feed, 5 kept
+08:07:58   video feed Reuters: 15 in feed, 5 kept
+08:07:58   video feed Associated Press: 15 in feed, 5 kept
+08:07:58 videos: saved 24
+08:07:58 collecting feeds…
+08:07:59 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+08:07:59 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+08:07:59 443 new items
+08:08:00 307 candidate stories
+08:08:00 categories needing stories: business, science, health, entertainment, world, politics, sports → reserved business
+08:08:00 writing: Trump raises US auto tariffs on Canada in trade war escalation (5 sources)
+08:08:01   source text: 4598 / 4598 / 2730 chars
+08:08:06 writer returned unusable output: { "headline": "United States raises Canadian vehicle tariffs to thirty-five percent", "standfirst": "President Donald Trump has signed a proclamation increa
+08:08:06   skipped
+08:08:06 writing: Trump revives anti-communist Cold War law to (7 sources)
+08:08:07   source text: 2865 / 2959 / 3627 chars
+08:08:12   too close to source wording — rewriting
+08:08:29   ✓ published: /news/us-president-directs-federal-agencies-to-enforce-1954-communist-law/ [politics] image: openverse via idea "White House Washington DC"
+08:08:29 done — 1 stories

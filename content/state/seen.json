@@ -1,16 +1,5 @@
 {
   "urls": {
-    "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line": 1798167783841,
-    "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html": 1798167783841,
-    "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump": 1798167783841,
-    "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump": 1798167783841,
-    "https://www.japantimes.co.jp/news/2026/12/25/world/ukraine-russia-christmas-truce/": 1798167791003,
-    "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins": 1798167791003,
-    "https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511": 1798167791003,
-    "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides": 1798167791003,
-    "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html": 1798167791003,
-    "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece": 1798167791003,
-    "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins": 1798167791003,
     "https://sports.yahoo.com/nfl/articles/christmas-day-nfl-playoff-clinching-171856347.html": 1798220463394,
     "\n                                                https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-55-bonus-packers-vs-bears-nfl-christmas-day-week-16/\n                    ": 1798220463394,
     "\n                                                https://www.cbssports.com/betting/news/packers-vs-bears-picks-odds-prediction-time-betting-preview-best-bets-for-christmas-day-nfl-week-16/\n                    ": 1798220463394,
@@ -215,11 +204,21 @@
     "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html": 1798762986523,
     "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations": 1798762986523,
     "https://www.scmp.com/news/world/united-states-canada/article/3380004/trump-taps-epa-chief-zeldin-acting-us-envoy-un-replacing-mike-waltz": 1798762986523,
-    "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss": 1798762986523
+    "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss": 1798762986523,
+    "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss": 1798790886254,
+    "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html": 1798790886254,
+    "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html": 1798790886254,
+    "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts": 1798790886254,
+    "https://www.scmp.com/news/world/united-states-canada/article/3380005/trump-raises-canada-auto-tariffs-35-escalating-trade-tensions": 1798790886254,
+    "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law-to/a-80329581?maca=en-rss-en-all-1573-rdf": 1798790899676,
+    "https://www.channelnewsasia.com/world/us-trump-cold-war-era-communist-control-act-outlaw-6745371": 1798790899676,
+    "https://www.scmp.com/news/world/united-states-canada/article/3380011/trump-urges-us-probes-under-cold-war-era-anti-communist-law": 1798790899676,
+    "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss": 1798790899676,
+    "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law": 1798790899676,
+    "https://thehill.com/homenews/administration/6311182-trump-invokes-communist-control-act-cuba/": 1798790899676,
+    "https://www.thehindu.com/news/international/trump-urges-federal-probes-using-cold-war-era-law-that-outlawed-communist-party/article71878018.ece": 1798790899676
   },
   "fps": {
-    "astronauts-begin-christmas-cooling-eve-fix-fluid-iss": 1798167783841,
-    "begins-blame-christmas-russia-trade-truce-ukraine-violations": 1798167791003,
     "christmas-clinching-day-nfl-playoff-scenarios": 1798220463394,
     "cruise-downed-finland-likely-missile-object-russian": 1798220469206,
     "clashes-democrat-department-epstein-files-house-justice-top": 1798238845523,
@@ -263,6 +262,8 @@
     "block-california-google-judge-meta-move-rejects-restrictions": 1798742344935,
     "packers-resolutions-three-year": 1798742358712,
     "daily-enough-googlebooks-laptop-powerful-replace-your": 1798762970724,
-    "acting-ambassador-announces-lee-trump-zeldin": 1798762986523
+    "acting-ambassador-announces-lee-trump-zeldin": 1798762986523,
+    "auto-canada-escalation-raises-tariffs-trade-trump-war": 1798790886254,
+    "anti-cold-communist-law-revives-trump-war": 1798790899676
   }
 }
