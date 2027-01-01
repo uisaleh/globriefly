@@ -111,6 +111,9 @@
   "publishedAt": "2027-01-01T08:08:20.474Z",
   "updatedAt": "2027-01-01T08:08:20.474Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178582998681745",
+    "sharedAt": "2027-01-01T08:11:43.328Z"
+  },
   "ogImage": "/og/us-president-directs-federal-agencies-to-enforce-1954-communist-law.jpg"
 }
