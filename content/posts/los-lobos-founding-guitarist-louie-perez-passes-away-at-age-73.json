@@ -103,6 +103,9 @@
   "publishedAt": "2027-01-01T17:18:31.071Z",
   "updatedAt": "2027-01-01T17:18:31.071Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178609860681745",
+    "sharedAt": "2027-01-01T17:22:07.136Z"
+  },
   "ogImage": "/og/los-lobos-founding-guitarist-louie-perez-passes-away-at-age-73.jpg"
 }

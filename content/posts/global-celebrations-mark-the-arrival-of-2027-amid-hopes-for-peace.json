@@ -113,6 +113,9 @@
   "publishedAt": "2027-01-01T17:18:15.532Z",
   "updatedAt": "2027-01-01T17:18:15.532Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178609746681745",
+    "sharedAt": "2027-01-01T17:21:42.470Z"
+  },
   "ogImage": "/og/global-celebrations-mark-the-arrival-of-2027-amid-hopes-for-peace.jpg"
 }
