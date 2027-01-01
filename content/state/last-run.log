@@ -1,25 +1,24 @@
-08:07:58 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-08:07:58 collecting videos…
-08:07:58   video feed BBC News: 15 in feed, 5 kept
-08:07:58   video feed Al Jazeera English: 15 in feed, 5 kept
-08:07:58   video feed DW News: 15 in feed, 5 kept
-08:07:58   video feed FRANCE 24 English: 15 in feed, 5 kept
-08:07:58   video feed Sky News: 15 in feed, 5 kept
-08:07:58   video feed Reuters: 15 in feed, 5 kept
-08:07:58   video feed Associated Press: 15 in feed, 5 kept
-08:07:58 videos: saved 24
-08:07:58 collecting feeds…
-08:07:59 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-08:07:59 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-08:07:59 443 new items
-08:08:00 307 candidate stories
-08:08:00 categories needing stories: business, science, health, entertainment, world, politics, sports → reserved business
-08:08:00 writing: Trump raises US auto tariffs on Canada in trade war escalation (5 sources)
-08:08:01   source text: 4598 / 4598 / 2730 chars
-08:08:06 writer returned unusable output: { "headline": "United States raises Canadian vehicle tariffs to thirty-five percent", "standfirst": "President Donald Trump has signed a proclamation increa
-08:08:06   skipped
-08:08:06 writing: Trump revives anti-communist Cold War law to (7 sources)
-08:08:07   source text: 2865 / 2959 / 3627 chars
-08:08:12   too close to source wording — rewriting
-08:08:29   ✓ published: /news/us-president-directs-federal-agencies-to-enforce-1954-communist-law/ [politics] image: openverse via idea "White House Washington DC"
-08:08:29 done — 1 stories
+17:18:02 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+17:18:02 collecting videos…
+17:18:02   video feed BBC News: 15 in feed, 5 kept
+17:18:02   video feed Al Jazeera English: 15 in feed, 5 kept
+17:18:02   video feed DW News: 15 in feed, 5 kept
+17:18:02   video feed FRANCE 24 English: 15 in feed, 5 kept
+17:18:02   video feed Sky News: 15 in feed, 5 kept
+17:18:02   video feed Reuters: 15 in feed, 5 kept
+17:18:02   video feed Associated Press: 15 in feed, 5 kept
+17:18:02 videos: saved 24
+17:18:02 collecting feeds…
+17:18:04 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+17:18:04 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+17:18:04 573 new items
+17:18:05 421 candidate stories
+17:18:05 categories needing stories: world, business, science, health, entertainment, politics, sports → reserved world
+17:18:05 writing: New Year celebrations Highlights: World welcomes 2027 with hopes and reflection (7 sources)
+17:18:07   source text: 7000 / 0 / 7000 / 1406 chars
+17:18:16   ✓ published: /news/global-celebrations-mark-the-arrival-of-2027-amid-hopes-for-peace/ [world] image: openverse via idea "Times Square New York"
+17:18:16 writing: Louie Pérez Dies: Los Lobos Guitarist & Founding Member Was 73 (3 sources)
+17:18:17   source text: 2432 / 1911 / 0 chars
+17:18:24   too close to source wording — rewriting
+17:18:31   ✓ published: /news/los-lobos-founding-guitarist-louie-perez-passes-away-at-age-73/ [entertainment] image: wikimedia via idea "Los Lobos band performance"
+17:18:31 done — 2 stories

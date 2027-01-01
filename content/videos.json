@@ -1,13 +1,133 @@
 {
-  "updatedAt": "2027-01-01T08:07:58.489Z",
+  "updatedAt": "2027-01-01T17:18:02.367Z",
   "videos": [
     {
-      "id": "KxKu80sD7fI",
-      "title": "North Korean leader Kim visits missile factory and warship under construction",
+      "id": "VYuN_ihzWAk",
+      "title": "Revelers in Times Square ring in 2027",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2027-01-01T16:54:33.000Z",
+      "description": "Revelers waited hours to ring in 2027 during New York’s iconic Times Square New Year’s Eve ball drop."
+    },
+    {
+      "id": "pwGo7GWge-s",
+      "title": "Russia, Ukraine accuse each other of ceasefire violations • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2027-01-01T16:50:23.000Z",
+      "description": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six civilians since the 48-hour ceasefire came"
+    },
+    {
+      "id": "z5dK2_fLz_E",
+      "title": "Israeli tanks advance in southern Syria on first day of 2027",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2027-01-01T16:45:02.000Z",
+      "description": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027, amid reports of three incursions across southern Syria. The advance follows more than 1,000 reported Israeli incursions in 2026, along"
+    },
+    {
+      "id": "kkmOMu4EJG4",
+      "title": "These are five things you can do to save money on your bills",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2027-01-01T16:32:37.000Z",
+      "description": "As energy bills, inflation and mortgage rates continue to soar, the 'Complaining Cow' consumer expert Helen Dewdney shares how you can save on your bills this year."
+    },
+    {
+      "id": "_08AzxNj9us",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him.",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2027-01-01T16:30:04.000Z",
+      "description": ""
+    },
+    {
+      "id": "yOfauxZ1K5A",
+      "title": "Zelenskyy details a possible military equipment deal with the US in New Year's address",
       "channel": "Associated Press",
       "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2027-01-01T07:30:28.000Z",
-      "description": "North Korean leader Kim Jong Un said the country has the technological expertise to develop its own modern military equipment, state media reported, following a visit to a missile production facility."
+      "publishedAt": "2027-01-01T16:28:10.000Z",
+      "description": "Ukrainian President Volodymyr Zelenskyy said in his New Year's address that a purchase of an additional 100 F-16s is being negotiated with the US."
+    },
+    {
+      "id": "3saZCC4PmvU",
+      "title": "The UN can't decide on a new leader",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2027-01-01T15:45:21.000Z",
+      "description": "The UN Security Council couldn't agree on a successor to Antonio Guterres for months. Now a short-term caretaker, Catherine Pollard, is taking over his post. What does the leadership crisis tell us about the future of th"
+    },
+    {
+      "id": "EatNRQShcVc",
+      "title": "Trump-backed panel approves DC golf course redevelopment",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2027-01-01T16:54:11.000Z",
+      "description": "A Trump-dominated planning commission approved a plan to redevelop East Potomac Park into a championship golf course, days before Democrats take control of Congress."
+    },
+    {
+      "id": "ALzS-5FoeGE",
+      "title": "Uk enforces \"smoke-free generation\" law • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2027-01-01T16:48:55.000Z",
+      "description": "The UK has become the first country in Europe to introduce a generational ban on tobacco sales, as a new law comes into force. Anyone born on or after January 1, 2009 will never be legally allowed to buy cigarettes under"
+    },
+    {
+      "id": "ufTzUipaVuQ",
+      "title": "Kashmiri man mourns 28 family members killed in avalanche",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2027-01-01T15:40:30.000Z",
+      "description": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley. One resident, Ghulam Nabi Bhat, lost 28 members of his extended family. "
+    },
+    {
+      "id": "Z3woy0YEl8A",
+      "title": "Does Andy Burnham worry too much about his media coverage?",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2027-01-01T11:44:31.000Z",
+      "description": "Does Andy Burnham worry too much about his media coverage?"
+    },
+    {
+      "id": "tlVHB1LPRxQ",
+      "title": "Israeli strikes kill at least 15 Palestinians in Gaza, rescuers say",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2027-01-01T16:00:29.000Z",
+      "description": "At least 15 Palestinians have been killed in Israeli attacks in Gaza, rescuers in the territory have said."
+    },
+    {
+      "id": "UNon02NFSDU",
+      "title": "North Korea welcomes the 2027 New Year in Pyongyang",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2027-01-01T15:30:03.000Z",
+      "description": "North Koreans welcomed the New Year on a chilly Thursday with many enjoying a day off for the holiday."
+    },
+    {
+      "id": "JESeBmTINdg",
+      "title": "The world in 2027: Wars, elections, and shifting global power",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2027-01-01T15:25:47.000Z",
+      "description": "What will shape the world in 2027? From the fallout of US strikes on Cuba, and the prospect of renewed conflict with Iran, to Russia's ongoing war in Ukraine, the new year presents a series of geopolitical challenges. In"
+    },
+    {
+      "id": "VG0fPhZuO0w",
+      "title": "Canada tariffs, British tobacco ban and AI hacks",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2027-01-01T15:18:41.000Z",
+      "description": "A Trump-appointed federal commission approved several DC makeover projects in a marathon New Year's Eve meeting, days before Democrats take control of Congress. The US raised tariffs on Canadian cars and auto parts to 35"
+    },
+    {
+      "id": "SHuDECSi198",
+      "title": "Macron delivers his final New Year's address ahead of departure this spring • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2027-01-01T16:41:19.000Z",
+      "description": "French President Emmanuel Macron delivered his annual New Year's Eve address on Thursday night, marking his final such speech before leaving office this spring. Simon Moritz looks back at the key moments and messages fro"
     },
     {
       "id": "JSN0JmQLBI0",
@@ -18,28 +138,36 @@
       "description": "Hezbollah supporters blocked major roads across Beirut and its southern suburbs in renewed protests against plans to bring the group’s weapons under state control. Demonstrators set tyres alight and fired fireworks as cl"
     },
     {
-      "id": "2CbR5BGjrY4",
-      "title": "London sets off 12,000 fireworks in Europe's biggest spectacle",
+      "id": "1a00O_EN4YQ",
+      "title": "Teenager describes escaping deadly nightclub blaze on New Year's 2026",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2027-01-01T06:43:09.000Z",
-      "description": "Tens of thousands crowded around the River Thames in London for the annual New Year display, said to involve as many as 12,000 fireworks."
+      "publishedAt": "2027-01-01T10:58:22.000Z",
+      "description": "One year on from the New Year's Eve nightclub fire in the Swiss ski resort of Crans-Montana, a survivor has spoken to Sky News' Europe Correspondent Alistair Bunkall about her lucky escape. "
     },
     {
-      "id": "ap28-cLvdiY",
-      "title": "Pakistani soldiers killed in year-end violence",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2027-01-01T06:23:42.000Z",
-      "description": "Pakistan has ended 2026 with another deadly wave of militant violence. At least 23 soldiers have been killed in attacks and counterterrorism operations in Balochistan and Khyber Pakhtunkhwa, according to the military. Th"
-    },
-    {
-      "id": "CwNl5wu32fs",
-      "title": "Happy New Year! Watch London's fireworks live as UK welcomes 2027.",
+      "id": "aX6MCcu-WoE",
+      "title": "Storm Eric brings snow and strong wind warnings to parts of UK",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2027-01-01T00:37:47.000Z",
-      "description": "Subscribe to our channel here: https://bbc.in/bbcnews"
+      "publishedAt": "2027-01-01T15:15:06.000Z",
+      "description": "Storm Eric is bringing snow, ice and strong winds, with weather warnings in place for parts of the UK on New Year's Day."
+    },
+    {
+      "id": "WWKKVbAfqEE",
+      "title": "Taiwan’s Lai warns against force and coercion in New Year’s address",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2027-01-01T15:00:02.000Z",
+      "description": "Taiwan President Lai Ching-te warned against attempts to change the status quo in the Indo-Pacific through force or coercion in his New Year’s address, calling for Taiwan to strengthen its defense capabilities, economic "
+    },
+    {
+      "id": "GVuYuWbZRK8",
+      "title": "One year on from Swiss bar fire",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2027-01-01T13:04:37.000Z",
+      "description": "One year after the New Year's Eve inferno at a nightclub in Crans-Montana, people in the Swiss resort town gathered in remembrance. One young survivor tells his story of recovery and loss."
     },
     {
       "id": "0jwYDaOIu3g",
@@ -50,62 +178,6 @@
       "description": "Major cities across Asia and the Middle East welcomed 2027 with dazzling fireworks and drone displays "
     },
     {
-      "id": "I8tLEmhn2Ew",
-      "title": "France's Macron calls for unity, peace and resilience in final New Year address • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-31T20:15:17.000Z",
-      "description": "French President Emmanuel Macron on Thursday called on the nation's \"spirit of resistance\" to prevail as he delivered the final New Year address of his 10-year presidency. Macron acknowledged he did \"not succeed in every"
-    },
-    {
-      "id": "E5FkyU56Ci8",
-      "title": "Trump says Iran 'misbehaving', comments on Cuba and Canada tariffs",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2027-01-01T06:05:09.000Z",
-      "description": "U.S. President Donald Trump addressed the situations in Iran and Cuba, as well as tariffs on Canada, as he arrived at a New Year's Eve party in Palm Beach, Florida, on Thursday. Duties on passenger cars and car parts fro"
-    },
-    {
-      "id": "mWSPQeFcJBE",
-      "title": "Putin hails war effort as Russians wish for peace",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2027-01-01T05:57:30.000Z",
-      "description": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory in his New Year's address. But in Moscow, residents celebrating the start of 2027 say their biggest wish is for "
-    },
-    {
-      "id": "lWI0bkk0seE",
-      "title": "Survivor of Swiss nightclub inferno crawled between people's legs to escape flames",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2027-01-01T06:00:20.000Z",
-      "description": "A teenager who survived the Crans-Montana nightclub blaze has told Sky News she crawled through people's legs as flames ripped through the building."
-    },
-    {
-      "id": "uNQMc02aoUA",
-      "title": "9-year-old Roma girl shot and killed in Hungary",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2027-01-01T05:33:40.000Z",
-      "description": "A 9-year-old Roma girl was shot dead in Hungary, prompting calls for a probe into a racist motive. #dwnews​"
-    },
-    {
-      "id": "zaBYQWhoE4w",
-      "title": "How is 2027 being welcomed around the world?",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-31T20:45:23.000Z",
-      "description": "Large parts of Asia, including India and Pakistan, are welcoming 2027. "
-    },
-    {
-      "id": "Yqh4m8Ml7FQ",
-      "title": "New Year’s Eve celebrations across Asia and the Middle East",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-31T22:48:44.000Z",
-      "description": "Revelers in Hong Kong, Dubai, Abu Dhabi, Bangkok and Taipei welcome 2027 with fireworks and festive fanfare."
-    },
-    {
       "id": "cCe9MDCJCJU",
       "title": "Indian Kashmir: Protesters demand evacuation after avalanche kills 65 • FRANCE 24 English",
       "channel": "FRANCE 24 English",
@@ -114,84 +186,12 @@
       "description": "Residents of the remote Gurez Valley staged a protest in Srinagar on Thursday, urging authorities to speed up rescue efforts after an avalanche buried a village in the mountainous region, killing at least 65 people and l"
     },
     {
-      "id": "GUHo0M50CP4",
-      "title": "Drone attack on Russia's Lgov kills at least 19 and injures 40",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-31T10:00:30.000Z",
-      "description": "A Ukrainian drone attack on the Russian city of Lgov in the Kursk region killed 19 people and injured 40, regional Governor Alexander Khinshtein said on Thursday. The strikes hit a grocery store, a bus station and police"
-    },
-    {
-      "id": "XvDI1fipLRI",
-      "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+      "id": "mWSPQeFcJBE",
+      "title": "Putin hails war effort as Russians wish for peace",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2027-01-01T05:53:04.000Z",
-      "description": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion in his New Year's address to the nation. "
-    },
-    {
-      "id": "_g86Ug55VqA",
-      "title": "Iran intends to 'run down the clock' on Trump",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-31T23:19:48.000Z",
-      "description": "The last three months have seen a significant increase in the number of Iranian attacks on ships in the Strait of Hormuz. Sky's Tom Cheshire looks at the data and what it tells us about Iran's strategy."
-    },
-    {
-      "id": "Z7BXiiSCQfw",
-      "title": "An icy dip in the North Sea to welcome 2027",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-31T23:42:30.000Z",
-      "description": "To welcome 2027, thousands of swimmers in Denmark brave the icy North Sea in an annual New Year's Eve tradition. #dwnews"
-    },
-    {
-      "id": "ThjraH79bJo",
-      "title": "Hong Kong enters 2027 with huge fireworks display.",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-31T19:53:41.000Z",
-      "description": ""
-    },
-    {
-      "id": "T0aAYpl6F7w",
-      "title": "New Year ceasefire begins as Russia, Ukraine swap POWs",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-31T19:07:51.000Z",
-      "description": "Residents of Russian-controlled Donetsk were skeptical on the first day of a New Year truce, doubting that the temporary ceasefire would lead to lasting peace"
-    },
-    {
-      "id": "rSCvgdqwiys",
-      "title": "Bus crash on highway in northeast Turkey kills 23 people • FRANCE 24 English",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-31T16:31:25.000Z",
-      "description": "A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy mountainous highway early on Thursday, killing 23 people and injuring 25 others."
-    },
-    {
-      "id": "EtS5tBrEcdg",
-      "title": "Fidel Castro's daughter says US strikes should make Cuba’s leaders feel 'not invincible'",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-30T23:10:00.000Z",
-      "description": "The daughter of late Cuban leader Fidel Castro, Alina Fernandez, says she hopes the island leaders no longer feel 'invincible' following U.S. airstrikes on a naval shipyard in Cuba’s capital. "
-    },
-    {
-      "id": "cF3OeRCt4R8",
-      "title": "Al Jazeera cameraman killed in Sudan: The life and work of Eltayib Hassan",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2027-01-01T00:00:01.000Z",
-      "description": "Sudan's military says the drone attack that killed Al Jazeera journalist Eltayib Hassan was carried out by the paramilitary Rapid Support Forces (RSF)."
-    },
-    {
-      "id": "oo-Ziqdo7kc",
-      "title": "Record firework display as Australia and New Zealand celebrate new year",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-31T18:10:26.000Z",
-      "description": "Sydney's 2027 fireworks display was its biggest ever, according to officials. More than nine tonnes of fireworks and 13,500 aerial shells were used."
+      "publishedAt": "2027-01-01T05:57:30.000Z",
+      "description": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory in his New Year's address. But in Moscow, residents celebrating the start of 2027 say their biggest wish is for "
     }
   ]
 }
