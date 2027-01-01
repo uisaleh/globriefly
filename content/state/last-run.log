@@ -1,26 +1,26 @@
-18:38:48 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-18:38:48 collecting videos…
-18:38:48   video feed BBC News: 15 in feed, 5 kept
-18:38:48   video feed Al Jazeera English: 15 in feed, 5 kept
-18:38:48   video feed DW News: 15 in feed, 5 kept
-18:38:48   video feed FRANCE 24 English: 15 in feed, 5 kept
-18:38:48   video feed Sky News: 15 in feed, 5 kept
-18:38:48   video feed Reuters: 15 in feed, 5 kept
-18:38:48   video feed Associated Press: 15 in feed, 5 kept
-18:38:48 videos: saved 24
-18:38:48 collecting feeds…
-18:38:52 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-18:38:52 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-18:38:52 606 new items
-18:38:53 455 candidate stories
-18:38:53 categories needing stories: technology, health, sports, entertainment, politics, business → reserved technology
-18:38:53 writing: Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions (2 sources)
-18:38:53   source text: 2027 / 0 chars
-18:38:59   too close to source wording — rewriting
-18:39:04 writer returned unusable output: { "headline": "California social media restrictions for minors withstand legal challenge", "standfirst": "Major technology firms failed to halt a new Califo
-18:39:04   skipped
-18:39:04 writing: Three New Year’s resolutions for the Packers (5 sources)
-18:39:05   source text: 5835 / 7000 / 2877 chars
-18:39:10   too close to source wording — rewriting
-18:39:21   ✓ published: /news/real-madrid-secures-young-manchester-united-forward-jj-gabriel/ [sports] image: openverse via name "Real Madrid"
-18:39:21 done — 1 stories
+00:22:40 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+00:22:40 collecting videos…
+00:22:40   video feed BBC News: 15 in feed, 5 kept
+00:22:40   video feed Al Jazeera English: 15 in feed, 5 kept
+00:22:40   video feed DW News: 15 in feed, 5 kept
+00:22:40   video feed FRANCE 24 English: 15 in feed, 5 kept
+00:22:40   video feed Sky News: 15 in feed, 5 kept
+00:22:40   video feed Reuters: 15 in feed, 5 kept
+00:22:40   video feed Associated Press: 15 in feed, 5 kept
+00:22:40 videos: saved 24
+00:22:40 collecting feeds…
+00:22:42 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+00:22:42 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+00:22:42 525 new items
+00:22:43 382 candidate stories
+00:22:43 categories needing stories: technology, science, health, entertainment, politics, business, sports → reserved technology
+00:22:43 writing: Are Googlebooks powerful enough to replace your daily laptop? (1 sources)
+00:22:43   source text: 5561 chars
+00:22:51   ✓ published: /news/evaluating-googlebooks-as-daily-laptop-alternatives/ [technology] image: wikimedia via idea "Dell XPS laptop"
+00:22:51 writing: Trump announces Lee Zeldin as acting U.S. Ambassador to the UN (6 sources)
+00:22:51   source text: 1344 / 1649 / 2880 chars
+00:22:58   too close to source wording — rewriting
+00:23:06   skipped
+00:23:06 writing explainer for: Are Googlebooks powerful enough to replace your daily laptop?
+00:23:11   ✓ explainer: /news/can-googlebooks-truly-replace-your-everyday-laptop/
+00:23:11 done — 1 stories

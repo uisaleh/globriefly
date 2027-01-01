@@ -1,29 +1,93 @@
 {
-  "updatedAt": "2026-12-31T18:38:48.419Z",
+  "updatedAt": "2027-01-01T00:22:40.199Z",
   "videos": [
     {
-      "id": "_l6EpcMthNI",
-      "title": "Iran 'ready' to confront US as Trump reportedly mulls new strikes",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-31T18:15:01.000Z",
-      "description": "Donald Trump is reportedly weighing fresh military strikes against Iran, while Tehran warns its forces are \"locked and loaded.\" With negotiations stalled and tensions mounting across the Middle East, could another US att"
-    },
-    {
-      "id": "NLvfUAyLK1M",
-      "title": "Cuba deploys military vehicle in Havana after US strike",
+      "id": "c6LY9m54dCI",
+      "title": "Danes brave icy North Sea for New Year's Eve swim",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-31T18:14:25.000Z",
-      "description": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard."
+      "publishedAt": "2027-01-01T00:04:42.000Z",
+      "description": "Thousands gathered in Sondervig on Denmark's west coast for an annual New Year's Eve swim in the icy North Sea. Swimmers say the cold-water dip is a fun way to celebrate together and welcome the year ahead."
     },
     {
-      "id": "oo-Ziqdo7kc",
-      "title": "Record firework display as Australia and New Zealand celebrate new year",
+      "id": "B8LGeWg_SZs",
+      "title": "Goodbye 2026, hello 2027",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-31T18:10:26.000Z",
-      "description": "Sydney's 2027 fireworks display was its biggest ever, according to officials. More than nine tonnes of fireworks and 13,500 aerial shells were used."
+      "publishedAt": "2026-12-31T23:47:51.000Z",
+      "description": "The Wrap will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight."
+    },
+    {
+      "id": "Yqh4m8Ml7FQ",
+      "title": "New Year’s Eve celebrations across Asia and the Middle East",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-31T22:48:44.000Z",
+      "description": "Revelers in Hong Kong, Dubai, Abu Dhabi, Bangkok and Taipei welcome 2027 with fireworks and festive fanfare."
+    },
+    {
+      "id": "aE-cBZMVbdU",
+      "title": "Why Trump is banning Chinese cars from the US until 2042",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-31T21:15:11.000Z",
+      "description": "Donald Trump has banned Chinese cars from the US until at least 2042. Washington says it's about protecting American jobs and national security. But could keeping Chinese competitors out actually hurt America's auto indu"
+    },
+    {
+      "id": "zaBYQWhoE4w",
+      "title": "How is 2027 being welcomed around the world?",
+      "channel": "BBC News",
+      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
+      "publishedAt": "2026-12-31T20:45:23.000Z",
+      "description": "Large parts of Asia, including India and Pakistan, are welcoming 2027. "
+    },
+    {
+      "id": "I8tLEmhn2Ew",
+      "title": "France's Macron calls for unity, peace and resilience in final New Year address • FRANCE 24 English",
+      "channel": "FRANCE 24 English",
+      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "publishedAt": "2026-12-31T20:15:17.000Z",
+      "description": "French President Emmanuel Macron on Thursday called on the nation's \"spirit of resistance\" to prevail as he delivered the final New Year address of his 10-year presidency. Macron acknowledged he did \"not succeed in every"
+    },
+    {
+      "id": "GUHo0M50CP4",
+      "title": "Drone attack on Russia's Lgov kills at least 19 and injures 40",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-31T10:00:30.000Z",
+      "description": "A Ukrainian drone attack on the Russian city of Lgov in the Kursk region killed 19 people and injured 40, regional Governor Alexander Khinshtein said on Thursday. The strikes hit a grocery store, a bus station and police"
+    },
+    {
+      "id": "cF3OeRCt4R8",
+      "title": "Al Jazeera cameraman killed in Sudan: The life and work of Eltayib Hassan",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2027-01-01T00:00:01.000Z",
+      "description": "Sudan's military says the drone attack that killed Al Jazeera journalist Eltayib Hassan was carried out by the paramilitary Rapid Support Forces (RSF)."
+    },
+    {
+      "id": "_g86Ug55VqA",
+      "title": "Iran intends to 'run down the clock' on Trump",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-31T23:19:48.000Z",
+      "description": "The last three months have seen a significant increase in the number of Iranian attacks on ships in the Strait of Hormuz. Sky's Tom Cheshire looks at the data and what it tells us about Iran's strategy."
+    },
+    {
+      "id": "T0aAYpl6F7w",
+      "title": "New Year ceasefire begins as Russia, Ukraine swap POWs",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-31T19:07:51.000Z",
+      "description": "Residents of Russian-controlled Donetsk were skeptical on the first day of a New Year truce, doubting that the temporary ceasefire would lead to lasting peace"
+    },
+    {
+      "id": "O25-LFKYsU0",
+      "title": "Ukraine war: Is there any hope for peace in 2027?",
+      "channel": "DW News",
+      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
+      "publishedAt": "2026-12-31T20:15:14.000Z",
+      "description": "A New Year ceasefire between Russia and Ukraine is already under strain. Ukrainian officials say a Russian drone attack has killed a child in Kharkiv, while Moscow accuses Kyiv of hundreds of violations. Despite a major "
     },
     {
       "id": "OLz2dul8aUA",
@@ -34,20 +98,36 @@
       "description": ""
     },
     {
-      "id": "O26kPgFLiSU",
-      "title": "India New Year 2027: LIVE countdown and celebrations in Mumbai",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-31T16:50:11.000Z",
-      "description": "Watch live as the New Year’s countdown begins in Mumbai, India, to ring in 2027."
-    },
-    {
       "id": "cCe9MDCJCJU",
       "title": "Indian Kashmir: Protesters demand evacuation after avalanche kills 65 • FRANCE 24 English",
       "channel": "FRANCE 24 English",
       "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
       "publishedAt": "2026-12-31T16:41:16.000Z",
       "description": "Residents of the remote Gurez Valley staged a protest in Srinagar on Thursday, urging authorities to speed up rescue efforts after an avalanche buried a village in the mountainous region, killing at least 65 people and l"
+    },
+    {
+      "id": "1pfJJ2zwwmg",
+      "title": "New Year’s countdown 2027: LIVE ball drop in New York",
+      "channel": "Associated Press",
+      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+      "publishedAt": "2026-12-31T08:10:35.000Z",
+      "description": "Watch live as the New Year’s countdown begins in New York to ring in 2027 with a ball drop and fireworks."
+    },
+    {
+      "id": "skjzj25Gko8",
+      "title": "Trump weighs renewed US strikes on Iran as Tehran warns of retaliation",
+      "channel": "Al Jazeera English",
+      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "publishedAt": "2026-12-31T22:52:50.000Z",
+      "description": "A US official has told Al Jazeera that President Donald Trump has met senior military officials to discuss the Iran war."
+    },
+    {
+      "id": "oo-Ziqdo7kc",
+      "title": "Record firework display as Australia and New Zealand celebrate new year",
+      "channel": "Sky News",
+      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
+      "publishedAt": "2026-12-31T18:10:26.000Z",
+      "description": "Sydney's 2027 fireworks display was its biggest ever, according to officials. More than nine tonnes of fireworks and 13,500 aerial shells were used."
     },
     {
       "id": "4lovP3zQk2M",
@@ -66,36 +146,12 @@
       "description": "German Chancellor Friedrich Merz stressed that supporting Ukraine also serves Germany's own security. \"We can be relied upon,\" he said in his New Year's address, adding: \"We are living in security — despite all the threa"
     },
     {
-      "id": "gS8WGNijm2k",
-      "title": "Ukraine's deadliest attacks: Revisiting a year of Russian strikes",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-31T18:03:36.000Z",
-      "description": "As another year of war draws to a close, Ukrainians face continued Russian attacks with no immediate end to the conflict in sight. Russian aerial strikes have taken an increasing toll on cities across the country, with c"
-    },
-    {
-      "id": "VZe5YU0pV-o",
-      "title": "Mornings",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-31T17:18:00.000Z",
-      "description": "Coming to you live from the heart of London, Mornings brings you the day's essential stories - and drives the conversation with agenda-setting interviews."
-    },
-    {
       "id": "9dTAQs8cQcs",
       "title": "What are Donald Trump's military options in Cuba?",
       "channel": "BBC News",
       "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
       "publishedAt": "2026-12-31T15:30:12.000Z",
       "description": "The BBC’s Security Brief has analysed the operation which saw the US strike a warehouse in the Port of Havana, accusing Cuba of \"covertly building, developing and testing\" weapons at the site."
-    },
-    {
-      "id": "GUHo0M50CP4",
-      "title": "Drone attack on Russia's Lgov kills at least 19 and injures 40",
-      "channel": "Associated Press",
-      "channelUrl": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
-      "publishedAt": "2026-12-31T10:00:30.000Z",
-      "description": "A Ukrainian drone attack on the Russian city of Lgov in the Kursk region killed 19 people and injured 40, regional Governor Alexander Khinshtein said on Thursday. The strikes hit a grocery store, a bus station and police"
     },
     {
       "id": "rSCvgdqwiys",
@@ -106,46 +162,6 @@
       "description": "A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy mountainous highway early on Thursday, killing 23 people and injuring 25 others."
     },
     {
-      "id": "F-L_UputSP0",
-      "title": "Mongolia installs 11-year-old spiritual leader",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-31T10:05:55.000Z",
-      "description": "Mongolia's 11-year-old spiritual leader was enthroned in a Buddhist ceremony in Ulaanbaatar."
-    },
-    {
-      "id": "RY82EWcXEdo",
-      "title": "Berlin police are on high alert ahead of New Year’s Eve",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-31T14:45:06.000Z",
-      "description": "Police have seized more than 51,000 fireworks in Berlin since mid-August. Meanwhile, far-left extremists are calling on supporters to \"plunge Berlin into chaos\" during the New Year’s celebrations."
-    },
-    {
-      "id": "gZRKcmYpbJc",
-      "title": "Why the Strait of Hormuz matters to global trade and energy supplies",
-      "channel": "Al Jazeera English",
-      "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-31T17:13:41.000Z",
-      "description": "The Strait of Hormuz is one of the world's most strategically important shipping routes, playing a major role in global trade and energy supplies. Its significance came into sharp focus in 2026, when the waterway became "
-    },
-    {
-      "id": "KspsDySctA0",
-      "title": "Knighthoods for Lando Norris, Shirley Ballas and Wallace & Gromit creator",
-      "channel": "Sky News",
-      "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-31T10:21:22.000Z",
-      "description": "Wallace And Gromit creator Nick Park has been knighted in the New Year Honours, with Strictly judge Shirley Ballas and DJ Goldie also recognised."
-    },
-    {
-      "id": "uH8NzQWkLp8",
-      "title": "Montreal gallery launches 'Tinder' for art app.",
-      "channel": "BBC News",
-      "channelUrl": "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-      "publishedAt": "2026-12-31T15:00:29.000Z",
-      "description": ""
-    },
-    {
       "id": "EtS5tBrEcdg",
       "title": "Fidel Castro's daughter says US strikes should make Cuba’s leaders feel 'not invincible'",
       "channel": "Associated Press",
@@ -154,44 +170,28 @@
       "description": "The daughter of late Cuban leader Fidel Castro, Alina Fernandez, says she hopes the island leaders no longer feel 'invincible' following U.S. airstrikes on a naval shipyard in Cuba’s capital. "
     },
     {
-      "id": "HciWJHp3Wbs",
-      "title": "From the capture of Maduro to French students protests: The events that defined 2026 • FRANCE 24",
-      "channel": "FRANCE 24 English",
-      "channelUrl": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "publishedAt": "2026-12-31T16:06:15.000Z",
-      "description": "Conflicts, natural disasters, elections, cyberattacks... to name a few. As the year draws to a close, FRANCE 24 brings you a roundup of some of the significant events that made the headlines in 2026."
-    },
-    {
-      "id": "y77tK49vsVA",
-      "title": "Flooding, power outages hit California",
-      "channel": "Reuters",
-      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
-      "publishedAt": "2026-12-31T08:36:16.000Z",
-      "description": "Thousands lose power after a massive storm hit Northern California, flooding streets and stranding cars as heavy rains hit the region."
-    },
-    {
-      "id": "HGRPwqZqqPs",
-      "title": "'Worst storm in 50 years' leaves dozens dead",
-      "channel": "DW News",
-      "channelUrl": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg",
-      "publishedAt": "2026-12-31T13:39:16.000Z",
-      "description": "An avalanche in a remote area of Indian-controlled Kashmir has buried an entire village, killing dozens of people. Rescuers are working through meters of snow and ice looking for the missing. Rescue crews are facing extr"
-    },
-    {
-      "id": "3gbF5YqYdFk",
-      "title": "What’s next for the global economy in 2027?",
+      "id": "s6g4TUeXfx8",
+      "title": "Iran’s foreign minister sends warning to US on visit to Minab school",
       "channel": "Al Jazeera English",
       "channelUrl": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "publishedAt": "2026-12-31T17:00:15.000Z",
-      "description": "It was a year of economic contradictions."
+      "publishedAt": "2026-12-31T22:10:52.000Z",
+      "description": "Subscribe to our channel: http://bit.ly/AJSubscribe"
     },
     {
-      "id": "Ghi1nQsWBkU",
-      "title": "The Wrap",
+      "id": "VZe5YU0pV-o",
+      "title": "Mornings",
       "channel": "Sky News",
       "channelUrl": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ",
-      "publishedAt": "2026-12-30T23:03:03.000Z",
-      "description": "The Wrap will focus on debating, analysing and making sense of the day's news, not just reporting it, and will run from 10pm until midnight."
+      "publishedAt": "2026-12-31T17:18:00.000Z",
+      "description": "Coming to you live from the heart of London, Mornings brings you the day's essential stories - and drives the conversation with agenda-setting interviews."
+    },
+    {
+      "id": "F-L_UputSP0",
+      "title": "Mongolia installs 11-year-old spiritual leader",
+      "channel": "Reuters",
+      "channelUrl": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+      "publishedAt": "2026-12-31T10:05:55.000Z",
+      "description": "Mongolia's 11-year-old spiritual leader was enthroned in a Buddhist ceremony in Ulaanbaatar."
     }
   ]
 }

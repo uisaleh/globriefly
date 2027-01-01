@@ -1,14 +1,5 @@
 {
   "urls": {
-    "https://thehill.com/homenews/campaign/6301747-john-mcentee-nick-fuentes/": 1798152437592,
-    "https://timesofindia.indiatimes.com/world/us/ex-trump-aide-john-mcentee-refuses-to-disavow-nick-fuentes-support-its-america-you-can-tell-edgy-jokes-its-ok/articleshow/137027094.cms": 1798152437592,
-    "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html": 1798152446250,
-    "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss": 1798152446250,
-    "https://abcnews.com/International/wireStory/bomb-kills-10-people-funeral-gathering-northwestern-pakistan-139163466": 1798152446250,
-    "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan": 1798152446250,
-    "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece": 1798152446250,
-    "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf": 1798152446250,
-    "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan": 1798152446250,
     "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line": 1798167783841,
     "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html": 1798167783841,
     "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump": 1798167783841,
@@ -217,11 +208,16 @@
     "\n                                                https://www.cbssports.com/college-football/news/college-football-new-year-resolutions-every-team-2027/\n                    ": 1798742358712,
     "https://variety.com/2026/film/box-office/dune-part-three-opens-third-china-leads-new-years-day-presales-1236987020/": 1798742358712,
     "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss": 1798742358712,
-    "https://www.billboard.com/music/pop/greatest-pop-stars-podcast-new-years-resolutions-2027-1236415420/": 1798742358712
+    "https://www.billboard.com/music/pop/greatest-pop-stars-podcast-new-years-resolutions-2027-1236415420/": 1798742358712,
+    "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/": 1798762970724,
+    "https://www.thehindu.com/news/international/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un/article71878013.ece": 1798762986523,
+    "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html": 1798762986523,
+    "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html": 1798762986523,
+    "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations": 1798762986523,
+    "https://www.scmp.com/news/world/united-states-canada/article/3380004/trump-taps-epa-chief-zeldin-acting-us-envoy-un-replacing-mike-waltz": 1798762986523,
+    "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss": 1798762986523
   },
   "fps": {
-    "fuentes-mcentee-support-welcome": 1798152437592,
-    "bombing-funeral-kills-least-pakistan-suicide": 1798152446250,
     "astronauts-begin-christmas-cooling-eve-fix-fluid-iss": 1798167783841,
     "begins-blame-christmas-russia-trade-truce-ukraine-violations": 1798167791003,
     "christmas-clinching-day-nfl-playoff-scenarios": 1798220463394,
@@ -265,6 +261,8 @@
     "annual-biggest-gain-heads-iran-jump-major-oil": 1798713598769,
     "banning-bill-cars-chinese-next-signs-trump-years": 1798713615966,
     "block-california-google-judge-meta-move-rejects-restrictions": 1798742344935,
-    "packers-resolutions-three-year": 1798742358712
+    "packers-resolutions-three-year": 1798742358712,
+    "daily-enough-googlebooks-laptop-powerful-replace-your": 1798762970724,
+    "acting-ambassador-announces-lee-trump-zeldin": 1798762986523
   }
 }
