@@ -1,24 +1,24 @@
-17:18:02 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-17:18:02 collecting videos…
-17:18:02   video feed BBC News: 15 in feed, 5 kept
-17:18:02   video feed Al Jazeera English: 15 in feed, 5 kept
-17:18:02   video feed DW News: 15 in feed, 5 kept
-17:18:02   video feed FRANCE 24 English: 15 in feed, 5 kept
-17:18:02   video feed Sky News: 15 in feed, 5 kept
-17:18:02   video feed Reuters: 15 in feed, 5 kept
-17:18:02   video feed Associated Press: 15 in feed, 5 kept
-17:18:02 videos: saved 24
-17:18:02 collecting feeds…
-17:18:04 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-17:18:04 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-17:18:04 573 new items
-17:18:05 421 candidate stories
-17:18:05 categories needing stories: world, business, science, health, entertainment, politics, sports → reserved world
-17:18:05 writing: New Year celebrations Highlights: World welcomes 2027 with hopes and reflection (7 sources)
-17:18:07   source text: 7000 / 0 / 7000 / 1406 chars
-17:18:16   ✓ published: /news/global-celebrations-mark-the-arrival-of-2027-amid-hopes-for-peace/ [world] image: openverse via idea "Times Square New York"
-17:18:16 writing: Louie Pérez Dies: Los Lobos Guitarist & Founding Member Was 73 (3 sources)
-17:18:17   source text: 2432 / 1911 / 0 chars
-17:18:24   too close to source wording — rewriting
-17:18:31   ✓ published: /news/los-lobos-founding-guitarist-louie-perez-passes-away-at-age-73/ [entertainment] image: wikimedia via idea "Los Lobos band performance"
-17:18:31 done — 2 stories
+23:30:01 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+23:30:01 collecting videos…
+23:30:01   video feed BBC News: 15 in feed, 5 kept
+23:30:01   video feed Al Jazeera English: 15 in feed, 5 kept
+23:30:01   video feed DW News: 15 in feed, 5 kept
+23:30:01   video feed FRANCE 24 English: 15 in feed, 5 kept
+23:30:01   video feed Sky News: 15 in feed, 5 kept
+23:30:01   video feed Reuters: 15 in feed, 5 kept
+23:30:01   video feed Associated Press: 15 in feed, 5 kept
+23:30:01 videos: saved 24
+23:30:01 collecting feeds…
+23:30:06 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+23:30:06 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+23:30:06 514 new items
+23:30:06 381 candidate stories
+23:30:06 categories needing stories: business, science, health, sports, world, politics → reserved business
+23:30:06 writing: Your supply chain isn’t resilient—it’s just hiding risk on your smallest supplier’s balance sheet (1 sources)
+23:30:07   source text: 5041 chars
+23:30:13   ✓ published: /news/supply-chain-resilience-often-masks-hidden-financial-risks-for-smaller/ [business] image: wikimedia via idea "shipping containers port logistics"
+23:30:13 writing: Here’s the latest. (7 sources)
+23:30:14   source text: 4534 / 6797 / 4675 chars
+23:30:18   too close to source wording — rewriting
+23:30:26   ✓ published: /news/regional-tensions-rise-as-washington-and-tehran-trade-fresh-warnings/ [world] image: wikimedia via idea "Strait of Hormuz tanker"
+23:30:26 done — 2 stories
