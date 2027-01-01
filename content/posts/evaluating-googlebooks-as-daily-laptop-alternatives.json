@@ -94,6 +94,9 @@
   "publishedAt": "2027-01-01T00:22:51.065Z",
   "updatedAt": "2027-01-01T00:22:51.065Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178559076681745",
+    "sharedAt": "2027-01-01T00:26:20.289Z"
+  },
   "ogImage": "/og/evaluating-googlebooks-as-daily-laptop-alternatives.jpg"
 }
