@@ -110,6 +110,9 @@
   "publishedAt": "2027-01-02T05:59:36.148Z",
   "updatedAt": "2027-01-02T05:59:36.148Z",
   "readingMinutes": 2,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178646736681745",
+    "sharedAt": "2027-01-02T06:03:29.828Z"
+  },
   "ogImage": "/og/why-did-the-us-and-israel-launch-major-new-airstrikes-on-iran.jpg"
 }

@@ -111,6 +111,9 @@
   "publishedAt": "2027-01-02T05:59:20.382Z",
   "updatedAt": "2027-01-02T05:59:20.382Z",
   "readingMinutes": 4,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178646544681745",
+    "sharedAt": "2027-01-02T06:03:08.406Z"
+  },
   "ogImage": "/og/us-and-israel-launch-major-new-airstrikes-targeting-iranian-leadership.jpg"
 }

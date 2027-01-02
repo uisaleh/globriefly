@@ -85,6 +85,9 @@
   "publishedAt": "2027-01-02T05:59:10.216Z",
   "updatedAt": "2027-01-02T05:59:10.216Z",
   "readingMinutes": 3,
-  "facebook": null,
+  "facebook": {
+    "postId": "508173335710467_122178646370681745",
+    "sharedAt": "2027-01-02T06:02:46.211Z"
+  },
   "ogImage": "/og/snap-reaches-massive-multi-state-settlement-over-child-protection.jpg"
 }
