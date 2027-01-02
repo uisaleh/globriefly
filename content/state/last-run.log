@@ -1,24 +1,33 @@
-23:30:01 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
-23:30:01 collecting videos…
-23:30:01   video feed BBC News: 15 in feed, 5 kept
-23:30:01   video feed Al Jazeera English: 15 in feed, 5 kept
-23:30:01   video feed DW News: 15 in feed, 5 kept
-23:30:01   video feed FRANCE 24 English: 15 in feed, 5 kept
-23:30:01   video feed Sky News: 15 in feed, 5 kept
-23:30:01   video feed Reuters: 15 in feed, 5 kept
-23:30:01   video feed Associated Press: 15 in feed, 5 kept
-23:30:01 videos: saved 24
-23:30:01 collecting feeds…
-23:30:06 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
-23:30:06 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
-23:30:06 514 new items
-23:30:06 381 candidate stories
-23:30:06 categories needing stories: business, science, health, sports, world, politics → reserved business
-23:30:06 writing: Your supply chain isn’t resilient—it’s just hiding risk on your smallest supplier’s balance sheet (1 sources)
-23:30:07   source text: 5041 chars
-23:30:13   ✓ published: /news/supply-chain-resilience-often-masks-hidden-financial-risks-for-smaller/ [business] image: wikimedia via idea "shipping containers port logistics"
-23:30:13 writing: Here’s the latest. (7 sources)
-23:30:14   source text: 4534 / 6797 / 4675 chars
-23:30:18   too close to source wording — rewriting
-23:30:26   ✓ published: /news/regional-tensions-rise-as-washington-and-tehran-trade-fresh-warnings/ [world] image: wikimedia via idea "Strait of Hormuz tanker"
-23:30:26 done — 2 stories
+05:56:25 start — writer: Gemini key set (gemini-3.5-flash-lite, gemini-3.6-flash); photos: Wikimedia + Openverse; review mode: false
+05:56:25 collecting videos…
+05:56:51   video feed BBC News failed: Status code 503
+05:57:17   video feed Al Jazeera English failed: Status code 503
+05:57:43   video feed DW News failed: Status code 503
+05:58:10   video feed FRANCE 24 English failed: Status code 503
+05:58:36   video feed Sky News failed: Status code 503
+05:58:55 videos: saved 24
+05:58:55 collecting feeds…
+05:59:00 feed failed: Politico Europe https://www.politico.eu/feed/ — Status code 403
+05:59:00 feed failed: ESA https://www.esa.int/rssfeed/Our_Activities/Space_News — Status code 404
+05:59:00 431 new items
+05:59:01 312 candidate stories
+05:59:01 categories needing stories: technology, science, health, sports, politics, business, world → reserved technology
+05:59:01 writing: Snap's $350 million settlement includes increased protections from online predators (1 sources)
+05:59:01   source text: 1875 chars
+05:59:02   video feed Reuters failed: Status code 503
+05:59:10   ✓ published: /news/snap-reaches-massive-multi-state-settlement-over-child-protection/ [technology] image: none
+05:59:10 writing: U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader (9 sources)
+05:59:11   source text: 7000 / 3759 / 310 / 7000 chars
+05:59:20   ✓ published: /news/us-and-israel-launch-major-new-airstrikes-targeting-iranian-leadership/ [world] image: wikimedia via name "Mojtaba Khamenei"
+05:59:20 writing explainer for: U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader
+05:59:23 gemini gemini-3.5-flash-lite failed (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+05:59:28   video feed Associated Press failed: Status code 503
+05:59:36   ✓ explainer: /news/why-did-the-us-and-israel-launch-major-new-airstrikes-on-iran/
+05:59:36 done — 2 stories

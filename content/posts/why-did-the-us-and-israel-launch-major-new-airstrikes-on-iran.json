@@ -1,0 +1,115 @@
+{
+  "slug": "why-did-the-us-and-israel-launch-major-new-airstrikes-on-iran",
+  "status": "published",
+  "type": "explainer",
+  "category": "world",
+  "region": "Middle East",
+  "headline": "Why did the US and Israel launch major new airstrikes on Iran?",
+  "standfirst": "The United States and Israel have launched a massive wave of airstrikes targeting Iran's leadership and nuclear facilities, shattering a months-long stalemate.",
+  "keyPoints": [
+    "The US and Israel launched major airstrikes across several Iranian cities including Tehran and Mashhad.",
+    "President Trump stated there is a high probability the strikes targeted and possibly killed Iran's Supreme Leader, Mojtaba Khamenei.",
+    "The Fordo nuclear enrichment facility was reportedly hit, though authorities claim no radiation leak occurred.",
+    "Iran responded with regional missile and drone fire, leading to interception debris causing casualties as far away as Dubai."
+  ],
+  "sections": [
+    {
+      "heading": "What sparked the sudden military escalation?",
+      "paragraphs": [
+        "A fierce new campaign of airstrikes was launched against Iran by the United States and Israel, abruptly ending a months-long lull in the ongoing regional conflict. Explosions shook major Iranian cities including Tehran, Mashhad, and Tabriz as air defense systems lit up the night skies. The renewed military action marks a significant and violent escalation in a war that had largely settled into a diplomatic stalemate following intense clashes last year.",
+        "The surprise offensive was confirmed by leaders in Washington and Jerusalem, who cited an urgent need to counter advancing threats. Officials pointed to intelligence regarding renewed efforts by Tehran to accelerate its nuclear and unconventional weapons programs. The strikes hit multiple strategic sites, including military installations, air defenses, and the heavily fortified Fordo nuclear enrichment facility buried deep inside a mountain."
+      ]
+    },
+    {
+      "heading": "Who was targeted in the latest attacks?",
+      "paragraphs": [
+        "Reports indicate that the joint military operation specifically aimed at Iran's top leadership structure. US President Donald Trump noted that the operation targeted a high-level meeting, raising significant questions over the fate and whereabouts of Iran's reclusive Supreme Leader, Mojtaba Khamenei. While Iranian state media and officials have scrambled to manage the aftermath, the U.S. administration suggested there is a strong possibility key figures were eliminated in the blasts.",
+        "Alongside leadership compounds, the U.S. military deployed massive conventional firepower, including dropping a GBU-43 Massive Ordnance Air Blast munition—frequently referred to as the 'mother of all bombs'—on an Iranian island used by the Islamic Revolutionary Guard Corps. The strikes also claimed the life of Saeed Jalili, a prominent hardliner and representative of the supreme leader."
+      ]
+    },
+    {
+      "heading": "How is Iran and the region responding?",
+      "paragraphs": [
+        "In the wake of the bombings, Iran vowed severe retaliation against its enemies and regional allies. Iranian forces launched counter-missiles and drones toward Israel and areas near U.S. interests across the Persian Gulf. The defensive interceptions caused falling debris outside of Iran, resulting in tragic incidents such as a reported fatality in Dubai after shrapnel struck a building.",
+        "Neighboring Gulf nations, which had long urged restraint to prevent widespread economic devastation and energy crises, immediately called for de-escalation and a return to diplomacy. Meanwhile, Iran requested an emergency meeting of the United Nations Security Council to address what it termed a flagrant breach of international peace, setting the stage for intense diplomatic fallout on the global stage."
+      ]
+    }
+  ],
+  "highlight": "The renewed military action marks a significant and violent escalation in a war that had largely settled into a diplomatic stalemate following intense clashes last year.",
+  "timeline": [
+    {
+      "when": "Early 2025",
+      "what": "Initial 12-day war between Israel and Iran involving extensive regional strikes."
+    },
+    {
+      "when": "Early 2026",
+      "what": "Mojtaba Khamenei is appointed supreme leader following the death of his father."
+    },
+    {
+      "when": "January 2, 2027",
+      "what": "US and Israel launch a new wave of heavy airstrikes targeting Iranian leadership and nuclear sites."
+    }
+  ],
+  "tags": [
+    "Iran",
+    "United States",
+    "Israel",
+    "Mojtaba Khamenei",
+    "nuclear program",
+    "middle east conflict"
+  ],
+  "socialSummary": "US and Israel launch massive airstrikes on Iran, targeting leadership and nuclear sites and shattering a months-long stalemate.",
+  "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Mojtaba_Khamenei_and_Ali_Larijani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Ayatollah Sayyid Mojtaba Khamenei with Dr. Ali Larijani",
+    "credit": "khamenei.ir / Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Mojtaba_Khamenei_and_Ali_Larijani.jpg",
+    "license": "CC BY 4.0",
+    "provider": "wikimedia",
+    "query": "Mojtaba Khamenei",
+    "matchedBy": "name"
+  },
+  "imageSearch": {
+    "query": "Fordo nuclear facility Iran",
+    "names": [
+      "Mojtaba Khamenei",
+      "Fordo",
+      "Tehran"
+    ],
+    "subject": "nuclear enrichment facility mountain"
+  },
+  "sources": [
+    {
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+    },
+    {
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/"
+    },
+    {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/article71882518.ece"
+    },
+    {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran"
+    }
+  ],
+  "sourceTitles": [
+    "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+    "U.S. and Israel launch new strikes against Iran after monthslong lull",
+    "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader",
+    "US and Israel launch strikes on Iran",
+    "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+    "U.S. and Israel renew widespread bombing across Iran and target Supreme Leader Khamenei. Incoming House Speaker vows bill to end war early next week"
+  ],
+  "sourceCount": 9,
+  "importance": 9,
+  "breaking": false,
+  "publishedAt": "2027-01-02T05:59:36.148Z",
+  "updatedAt": "2027-01-02T05:59:36.148Z",
+  "readingMinutes": 2,
+  "facebook": null,
+  "ogImage": "/og/why-did-the-us-and-israel-launch-major-new-airstrikes-on-iran.jpg"
+}

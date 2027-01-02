@@ -1,13 +1,5 @@
 {
   "urls": {
-    "https://news.sky.com/story/huge-uptick-in-scam-emails-to-come-as-wave-of-cyberattacks-could-get-worse-experts-say-13626377": 1798253765908,
-    "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece": 1798253780939,
-    "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html": 1798253780939,
-    "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead": 1798253780939,
-    "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/": 1798253780939,
-    "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf": 1798253780939,
-    "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss": 1798253780939,
-    "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452": 1798253780939,
     "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027": 1798278411136,
     "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends": 1798278477719,
     "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/": 1798278477719,
@@ -211,11 +203,20 @@
     "https://www.billboard.com/music/music-news/anne-hathaway-taylor-swift-potential-collaboration-1236415929/": 1798846225022,
     "https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-evening": 1798846225022,
     "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them": 1798846225022,
-    "https://www.livescience.com/physics-mathematics/cats-always-land-on-their-feet-heres-the-physics-behind-why": 1798846225022
+    "https://www.livescience.com/physics-mathematics/cats-always-land-on-their-feet-heres-the-physics-behind-why": 1798846225022,
+    "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/": 1798869546249,
+    "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/": 1798869559499,
+    "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/": 1798869559499,
+    "https://www.thehindu.com/news/international/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/article71882518.ece": 1798869559499,
+    "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran": 1798869559499,
+    "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump": 1798869559499,
+    "https://fortune.com/2027/01/01/us-israel-iran-war-senior-leaders-mojtaba-khamenei-democratic-congress/": 1798869559499,
+    "https://www.japantimes.co.jp/news/2027/01/02/world/us-israel-attacks-iran-supreme-leader/": 1798869559499,
+    "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss": 1798869559499,
+    "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike": 1798869559499,
+    "https://www.channelnewsasia.com/world/us-israel-new-military-strikes-against-iran-6746186": 1798869559499
   },
   "fps": {
-    "come-cyberattacks-experts-get-huge-scams-uptick-worse": 1798253765908,
-    "charity-christmas-dead-event-least-leaves-nigeria-stampede": 1798253780939,
     "2027-crash-economy-five-global-threats": 1798278411136,
     "christmas-ends-hits-kyiv-missiles-russia-truce": 1798278477719,
     "2027-full-how-january-moon-see-when-where": 1798301871428,
@@ -259,6 +260,8 @@
     "2027-celebrations-highlights-hopes-reflection-welcomes-world-year": 1798823894766,
     "dies-founding-guitarist-lobos-los-louie-member-rez": 1798823910763,
     "balance-chain-hiding-isn-just-resilient-risk-sheet": 1798846211668,
-    "here-latest": 1798846225022
+    "here-latest": 1798846225022,
+    "350-includes-increased-million-online-predators-protections-settlement": 1798869546249,
+    "airstrikes-iran-iranian-israel-launch-leader-supreme-targeting": 1798869559499
   }
 }
